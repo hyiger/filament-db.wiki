@@ -1,0 +1,213 @@
+[FDM Polymers — A Technical Reference](FDM-Polymers-Technical-Reference) ›
+
+## Part I — Foundations
+
+_Scope and methodology, polymer taxonomy, process physics that applies to every FDM polymer, hardware requirement tiers, and safety/emissions context — written once, referenced throughout._
+
+### 1. Scope, methodology, and data caveats
+
+Fused filament fabrication — referred to interchangeably as FFF or FDM — is overwhelmingly a thermoplastic process: a polymer is melted, extruded through a nozzle, and resolidifies as a welded bead bonded to the previous layer. Almost any thermoplastic that can be drawn into stable filament and re-melted within a printer's thermal envelope can be used; in practice, the commercial filament market clusters into nine polymer families covered in this volume.
+
+#### 1.1 Polymer families in scope
+
+- **PLA:** the default commodity material; an aliphatic polyester (see Chapter 9 for why it is a family of its own).
+- **Polyesters and copolyesters:** PETG, PET, PCTG, CPE, nGen, t-glase, AthenaX.
+- **Styrenics:** ABS, ASA, HIPS.
+- **Polyolefins:** PP and PE (unfilled, GF-reinforced, CF-reinforced).
+- **Polyamides:** aliphatic nylons (PA6, PA66, PA12, PA612, PA11) and the PPA family.
+- **Polycarbonate and PC blends:** PC/ABS, PC/PBT, PC-CF, PC-GF, PC-PTFE, ESD-PC, FR-PC.
+- **Elastomers:** TPU, TPE, TPEE.
+- **High-performance specialty:** PMMA, POM, PVDF, PPS, PSU, PPSU, PEI, PAEK (PEEK, PEKK).
+- **Support and niche:** PVA, BVOH, PVB, PHA, PCL.
+#### 1.2 What is intentionally out of scope
+
+Resin-based processes (SLA, DLP, LCD, MSLA), powder-bed processes (SLS, MJF, MJ), metal AM, and pellet-fed industrial FGF are not covered. The technical content here applies to the desktop and prosumer FFF/FDM hardware tier (typical maximum nozzle 350 °C, bed 120 °C, optional heated chamber to 65 °C). The ultra-high-temperature PAEK and PEI sections in Chapters 18–19 reach beyond this envelope and identify the hardware required.
+
+#### 1.3 Data hierarchy and citation discipline
+
+Property data in this volume follow a strict source hierarchy. **Tier 1** is manufacturer technical datasheets (TDS) for filaments specifically (not pellet/resin), with printed-specimen values where the TDS explicitly identifies them. **Tier 2** is the resin manufacturer's TDS for the underlying base polymer (Eastman, BASF, Covestro, DuPont, Solvay), used when the filament TDS is silent on a property of interest and the filament is
+
+clearly built on that resin. Tier 3 is peer-reviewed literature and independent third-party testing of printed specimens. Where vendor marketing language conflicts with TDS values, the TDS wins; where TDS values conflict with independent testing, both are reported and the discrepancy noted.
+
+#### 1.4 Key caveats the reader should internalize
+
+**Anisotropy is structural.** FFF parts are mechanically anisotropic. Reported tensile and impact strengths refer to XY-direction loading (the strongest direction) unless explicitly stated as Z-direction. Z-direction values are commonly 40–60% of XY for unfilled polymers, and 60–85% of XY for the toughest CF-reinforced grades. Engineering design that loads the print in Z without bracket testing on the actual machine is design by hope.
+
+**Resin TDS values overstate printed performance.** A polymer's injection-molded tensile strength is typically 10–30% above the same polymer's FDM-printed tensile strength under good conditions, and a larger margin under typical conditions. The notched impact gap is wider: layer-bonded FDM parts can lose 50–70% of resin-grade notched Izod values. When a filament TDS quotes the resin value rather than a
+
+printed-coupon value, this is usually obvious from the cited test method (ISO 527 on “test bars” rather than printed specimens) and is flagged in the polymer chapters.
+
+**HDT, T<sub>g</sub>, Vicat, and continuous-use temperature are not interchangeable.** Heat deflection temperature (HDT) varies with load: HDT@0.45 MPa is a generous marketing-friendly number, HDT@1.8 MPa is closer to engineering reality. Vicat softening temperature reports a different phenomenon entirely (needle penetration). Glass transition (T<sub>g</sub>) and melting point (T<sub>m</sub>) are the polymer-physics anchors. For amorphous polymers (PETG, PCTG, ABS, ASA, PC), service temperature is bounded by T<sub>g</sub> - parts will creep under sustained load above it. For semi-crystalline polymers (PA, PP, PE, PPS, PEEK), crystallinity governs the actual heat performance, and a printed part with low crystallinity will deform far below the resin's HDT.
+
+**Moisture is a first-order variable.** Polyamides, soluble supports, PCTG-CF, PP-GF (despite the polymer being non-hygroscopic), and most high-performance polymers all lose print quality and mechanical performance when wet. Active drying is hardware, not optional convenience. The polymer chapters identify which materials are forgiving (PLA, PP, PCTG unfilled) and which are not (PA6, PVA, PEI, PEEK).
+
+**Brand-to-brand variance within a single polymer class.** “PETG” from one vendor and “PETG” from another are not the same material in any rigorous sense — they share a backbone family, but additive packages, impact modifiers, colorants, and base resin grade vary enough to shift tensile strength by 20%, elongation by 100%, and printability significantly. The brand surveys in each chapter document these variations where vendor TDS data supports it.
+
+### 2. FDM polymer taxonomy and the labeling problem
+
+Filament marketing names are not chemistry. Three persistent confusions dominate the FDM materials landscape and create the most reliable source of bad purchasing decisions.
+
+#### 2.1 The PETG / PCTG / PCT continuum
+
+All three are terephthalate copolyesters built from terephthalic acid (TPA) plus a glycol mix. The dominant glycol determines the name. With 1,4-cyclohexanedimethanol (CHDM) less than 50 mol% of the diol fraction the polymer is PETG; with CHDM above 50 mol% it is PCTG; pure TPA + CHDM with no ethylene glycol gives PCT, a semi-crystalline polyester with a 285 °C melting point that is impractical for desktop FDM. Eastman Tritan, marketed as a polycarbonate substitute, is technically a terpolymer of TPA + CHDM + tetramethyl-cyclobutanediol (TMCD); filament marketed as “PCTG” built on Tritan resin is chemically distinct from generic CHDM-rich copolyester “PCTG” even though both wear the same three letters.
+
+#### 2.2 PP, PPA, PPS — three unrelated families sharing initials
+
+**PP** (polypropylene) is a polyolefin commodity plastic, T<sub>g</sub> below room temperature, T<sub>m</sub> near 160 °C, Shore D around 70, hydrophobic, low surface energy. **PPA** (polyphthalamide) is a semi-aromatic polyamide — a nylon with phthalic acid in the backbone — T<sub>g</sub> 120–140 °C, T<sub>m</sub> 290–320 °C, hygroscopic. **PPS** (polyphenylene sulfide) is an aromatic engineering polymer with near-universal chemical resistance and continuous-use temperatures above 200 °C. The polymers, processing windows, hardware requirements, mechanical properties, and applications have essentially nothing in common; only the leading letters coincide.
+
+#### 2.3 The PAHT / HTN / PPA mess
+
+“PAHT” (Polyamide High-Temperature) is a marketing category, not a chemistry. It originally referred to PPA-based filaments around 2020–2022 but has been applied to modified PA6, modified PA12, and PA6/66 copolymers. Siraya Tech Fibreheart PAHT (pre-2024) was true PPA chemistry and was rebranded to Fibreheart PPA in late 2024; Bambu Lab PAHT-CF is PA12-based, not PPA; BCN3D PAHT CF15 is an unspecified high-temperature PA blend; Qidi labels theirs “PAHT (PPA)” on the packaging itself, acknowledging the chemistry. “HTN” (High-Temperature Nylon), used by 3DXTech for the CarbonX HTN+CF product line, is functionally synonymous with PPA at the chemistry level. The result is that filaments labeled PAHT, HTN, PA-HT, and PPA span four different base polymers; the technical datasheet, not the product name, is the only reliable identifier.
+
+#### 2.4 “PC” is almost always an alloy or composite
+
+Pure unmodified polycarbonate is rare in commercial filament. The PC market in FDM divides into **polymer alloys** (PC blended with another polymer to reduce warping or shift mechanical balance — most commonly PC/ABS or PC/PBT) and **PC composites** (PC compounded with carbon fiber, glass fiber, PTFE, conductive additives, or flame-retardant packages). When a filament is sold as “PC,” the TDS will typically reveal it as one of these — and the property envelope, processing window, and printability all depend on which alloying or compounding strategy was used. Prusament PC Blend, Bambu PC, and PolyMax PC are the most well-documented “general-purpose PC” products and are all alloys with undisclosed partner polymers.
+
+#### 2.5 Filler designations and content disclosure
+
+Carbon-fiber and glass-fiber reinforcement levels are usually quoted as weight percent but are rarely confirmed: a “PC-CF” spool may contain anywhere from 10% to 25% chopped carbon fiber, and the mechanical envelope shifts substantially across that range. Spectrum, Prusament, Fiberlogy, 3DXTech, and Polymaker typically disclose the fiber loading (e.g., Spectrum PCTG-CF10 means 10% CF; Polymaker PA6-CF20 means 20% CF). Bambu and several Asian-market brands do not disclose. When the loading is undisclosed, the practical rule is that printed-specimen modulus values in the range of 5–7 GPa indicate roughly 15–20% CF; modulus above 9 GPa indicates 20% or higher CF; modulus below 4 GPa indicates less than 15% CF (or significant fiber breakage during compounding).
+
+### 3. Process physics common to all FDM polymers
+
+Every FDM print encounters the same handful of underlying physics problems regardless of polymer family. Understanding them once makes the polymer-specific chapters readable as variations on shared themes rather than five disconnected sets of rules.
+
+#### 3.1 Interlayer welding and anisotropy
+
+Layer-to-layer bonding in FDM is driven by polymer chain inter-diffusion across the boundary between an extruded bead and the previously-deposited bead beneath it. The diffusion process requires temperatures above the polymer's glass transition (for amorphous polymers) or near/above the melting point (for semi-crystalline polymers), sufficient time before the interface cools below those thresholds, and adequate pressure (controlled by extrusion multiplier and line width).
+
+The result: parts are mechanically anisotropic. XY tensile strength (load applied parallel to the build plate) is the strongest direction. Z tensile strength (load applied perpendicular to the layers) is dominated by the interlayer weld quality and is consistently lower. For unfilled low-crystallinity prints like PLA and PETG with good print conditions, Z is 60–85% of XY. For fiber-filled polymers, the gap widens because the fibers align in the print direction and contribute nothing to Z strength: Z values can be 40–60% of XY for PA6-CF or PPA-CF. For high-temperature semi-crystalline polymers like PEEK printed below the chamber temperature required for full crystallization, Z strength can drop below 30% of XY.
+
+Practical implications: design load-bearing parts so the principal stress aligns with XY; increase wall count (3–5 perimeters rather than the typical 2) to compensate for interlayer weakness in walls; raise print temperature toward the upper end of the polymer's recommended range for parts that load Z; reduce or eliminate part cooling for polymers where layer adhesion is marginal (PP, PC, PEEK, PPS); when in doubt, bracket-test the actual loading geometry.
+
+#### 3.2 Warp: crystallization shrinkage vs thermal contraction
+
+Warping has two distinct mechanisms that get conflated. **Thermal contraction** happens to every polymer as it cools from melt to room temperature; the dimensional change is small (0.4–1% for amorphous polymers) and reversible if the part is heated again. **Crystallization shrinkage** happens only in semi-crystalline polymers (PP, PE, PA, PPS, PEEK) as ordered crystalline regions form during cooling; it is irreversible (the polymer chains lock in place) and the volumetric change is large — 1.5–2.5% for polypropylene, 2–3% for some nylons. When this shrinkage is accumulated layer-by-layer in an FFF print, the in-plane component pulls inward on every layer and concentrates stress at the part edges.
+
+This explains why amorphous polymers (ABS, PC, ASA) warp from thermal contraction alone — their absolute shrinkage is modest but the stress concentrates over large flat areas — while semi-crystalline polymers (PP, PA) warp far more aggressively for any given part size. It also explains why fiber reinforcement reduces warp so effectively: glass and carbon fibers do not crystallize, do not shrink thermally to the same degree, and physically constrain matrix shrinkage. A 30% glass-loaded PP exhibits roughly one-third the linear shrinkage of unfilled PP in the print direction; the warp tendency is correspondingly reduced from “effectively unprintable on parts larger than a few centimeters” to “routinely printable on a 250 mm bed.”
+
+#### 3.3 Bed adhesion as an interfacial chemistry problem
+
+Bed adhesion is, fundamentally, wetting and intermolecular attraction between the molten first-layer polymer and the build surface. Polar polymers (PLA, PETG, PCTG, ABS, PC, PA) present hydrogen-bond acceptors and dipoles that can form interactions with polar build surfaces — PEI (polyetherimide, surface energy ~40 mN/m) is the dominant build surface because it grips this entire family. Glass and powder-coated steel work via similar polar mechanisms with somewhat lower energy.
+
+Non-polar polymers — polypropylene above all others, with surface energy around 30 mN/m — cannot present polar groups for those interactions. PEI, glass, mirror, and powder-coated steel all fail to grip PP regardless of bed temperature. The practical solutions reduce to the same principle: place a polypropylene-compatible surface on the bed and let PP-on-PP self-adhesion carry the print. This is why printer manufacturers and the broader PP community converged on dedicated PP-coated print sheets, PP packing tape, and PP-specific adhesives (Magigoo PP). See Chapter 24 for the consolidated by-family adhesion guide.
+
+#### 3.4 Moisture: which polymers care and why
+
+Polymer moisture sensitivity in FDM has two distinct consequences: print-quality degradation (stringing, oozing, surface roughness, bubbling, micro-voids in the bead) and mechanical property degradation (loss of stiffness as water plasticizes amide bonds in polyamides; hydrolytic chain scission in some polyesters at elevated temperature).
+
+**Highly hygroscopic** (active drying mandatory): PA6 (saturated absorption 8–10%), PVA and BVOH (soluble supports — both are hydrophilic by design), PEI (1.25% nominal, but the parts of interest are printed near 400 °C and any moisture flashes catastrophically), PEEK and PEKK (low absolute uptake but extreme print temperatures amplify any moisture).
+
+**Moderately hygroscopic** (drying strongly recommended before serious prints): PA12 (saturated ~1.5%), PA612 (~3%), PPA (~2.5%; less than PA6 but still problematic), PCTG and PETG (0.1–0.4%; cosmetic effect on optical-clarity prints, modest mechanical effect), PC and PC blends (0.3–0.5%), most TPU formulations.
+
+**Not hygroscopic** (drying generally unnecessary): polypropylene (saturated <0.05%), polyethylene, PVDF, PPS, PLA in normal storage conditions (PLA can pick up enough moisture over months in humid storage to cause cosmetic issues, but mechanical performance is largely unaffected).
+
+#### 3.5 Drying protocols
+
+| **Polymer family** | **Temp (°C)** | **Time (h)** | **Notes** |
+| --- | --- | --- | --- |
+| **PLA** | 45–55 | 4–6 | Rarely required; only after months in humid storage |
+| **PETG, PCTG** | 60–70 | 4–6 | Required for transparent or optical-clarity prints |
+| **ABS, ASA, HIPS** | 60–70 | 4–6 | Rarely critical but improves first-layer quality |
+| **TPU, TPE** | 50–65 | 4–6 | Softer grades (60A–80A) use the lower end; do not exceed Vicat |
+| **PA12, PA612** | 70–80 | 8–12 | Mandatory before every serious print |
+| **PA6, PA66** | 80–90 | 10–16 | Mandatory; spool can deform above 90 °C |
+| **PPA, PPA-CF, PPA-GF** | 100–140 | 8–12 | Convection oven preferred; do not exceed 160 °C |
+| **PC, PC blends** | 80–100 | 6–8 | Stringing is the most common moisture symptom |
+| **PC-CF, PC-GF** | 90–110 | 8–10 | Fiber loading increases moisture pickup rate and capacity |
+| **PVA, BVOH** | 45–60 | 8–12 | Hygroscopic by design; print directly from a dryer |
+| **PEI (ULTEM-class)** | 130–150 | 4–6 | Industrial-grade dryer required at these temperatures |
+| **PEEK, PEKK** | 120–130 | ‡4 | Convection oven required; in-chamber drying generally inadequate |
+| **PP, PE** | (not required) | — | Saturated absorption <0.05%; drying offers no benefit |
+
+_Table 3.1 — Drying protocols by polymer family. Source: manufacturer TDS values; PEEK/PEKK row reflects general guidance for high-temperature polymer printing. Conservative protocol for engineering work: dry before every print; for prototyping and casual use, follow the “rarely required” exceptions only when filament has been in low-humidity storage._
+
+#### 3.6 Crystallinity and annealing
+
+For amorphous polymers, annealing relieves residual stress but does not change crystallinity (there is none). Practical gains are modest: a small reduction in long-term creep, slight improvement in dimensional stability, no meaningful HDT shift. Annealing temperature must stay below T<sub>g</sub> to avoid distortion; for PCTG the safe range is 60–70 °C for 2–4 hours.
+
+For semi-crystalline polymers, annealing is a fundamentally different operation. The FDM process cools rapidly enough that crystallinity is incomplete; post-print heat treatment above T<sub>g</sub> but below T<sub>m</sub> allows further crystallization, which dramatically improves HDT and stiffness. PLA is the canonical example: annealing PLA at 90–110 °C for 1–2 hours can shift HDT from ~55 °C to about 120 °C by raising crystallinity from below 5% to above 30%. The cost is dimensional change (shrinkage during crystallization, typically 1–3%) and warp risk for thin walls. PA, PP, and PEEK respond similarly; PPA's specific annealing schedules are detailed in Chapter 14. **Unfilled PPA is the notable exception**: Siraya explicitly advises against annealing it because the as-printed warp tendency carries through the heat soak; anneal the CF and GF variants instead.
+
+### 4. Hardware requirement tiers
+
+FDM printer capability defines which polymer families are accessible. Four practical hardware tiers, mapped to the polymer families this volume covers:
+
+| **Tier** | **Capability envelope** | **Accessible polymers** | **Distinguishing features** |
+| --- | --- | --- | --- |
+| **1 — Baseline desktop** | Nozzle £250 °C, bed £100 °C, open or passive enclosure | PLA, PETG, PCTG, HIPS, soft TPU, PVA, BVOH, PVB, PHA, basic PP | Brass nozzle, single-extruder, no chamber heat; entry-level price tier |
+| **2 — Engineering desktop** | Nozzle 260–300 °C, bed 100–120 °C, enclosed, no active chamber | Plus ABS, ASA, PA12, PA612, PC blends, PP-GF, PP-CF, ESD-PC, PVDF | Enclosed CoreXY or bedslinger with hardened-nozzle support and 250+ °C hotend |
+| **3 — Engineering with active chamber** | Nozzle to 350 °C, bed to 120 °C, active chamber to 65 °C, hardened/abrasive nozzles standard | Plus PA6, PA6-CF, PA66, PPA, PPA-CF, PPA-GF, PC-CF, PC-GF, PPS-CF | Thermostat-controlled chamber, sealed enclosure, integrated filament drying; upper bound of the prosumer envelope |
+| **4 — Ultra-high-temperature industrial** | Nozzle 380–450 °C, bed 140–155 °C, chamber ‡85 °C, controlled atmosphere | Plus PEEK, PEEK-CF, PEKK, PEKK-CF, PEI/ULTEM, PSU, PPSU, PPS unfilled | Industrial-class: high-temp hotend, actively-controlled enclosure, vendor-supplied profiles |
+
+_Table 4.1 — Hardware capability tiers and polymer accessibility. Tier crossings are not discrete: Tier 2 hardware will run Tier 3 materials with degraded reliability for small parts; Tier 3 hardware will run Tier 4 materials only on small parts with careful chamber management._
+
+#### 4.1 Nozzle materials by polymer
+
+- **Brass:** the default - fine for unfilled PLA, PETG, PCTG, ABS, ASA, HIPS, PC blends, unfilled nylons, and TPU;
+wears too fast for any fiber-filled material.
+
+- **Hardened steel:** the practical minimum for any CF- or GF-reinforced filament; lasts hundreds of hours on typical
+CF loadings.
+
+- **Ruby and tungsten carbide:** extend life on heavy fiber loadings (PA-CF, PPA-CF, PPS-CF, PEEK-CF) and on
+metal-filled or ESD-conductive filaments.
+
+- **Polycrystalline diamond (PCD):** the E3D Diamondback family, the most wear-resistant option available and the
+consensus choice for fiber-filled production work. PCD tips are non-conductive, so inductive nozzle-offset sensors cannot detect them - camera-based offset calibration is required.
+
+- **Obxidian:** hardened steel with an embedded nano-coating; sits between hardened steel and PCD on the
+wear/cost curve.
+
+#### 4.2 Build surface ecosystems
+
+- **Smooth PEI:** the spring-steel plate ubiquitous on prosumer hardware; grips PLA, PETG, PCTG, ABS, ASA, PC,
+PA12, PA612, and most TPUs without adhesives.
+
+- **Textured PEI:** the powder-coated variant; grips the same materials with slightly lower force, eases part removal,
+and is preferred for production work.
+
+- **Glass:** the universal low-friction surface; works for materials that bond via an adhesive layer (packing tape,
+Magigoo, glue stick) rather than chemical affinity.
+
+- **G10 garolite:** preferred for high-warp nylons and long PC Blend prints, where PEI grip can damage the plate or
+the part.
+
+- **Dedicated PP sheets:** the most reproducible option for polypropylene and best for large PP prints; smaller PP
+parts also adhere with PP packing tape or Magigoo PP.
+
+#### 4.3 Enclosure and chamber strategy
+
+A passive enclosure (just walls and a top) raises ambient air temperature around the print to roughly 40–50 °C and reduces convective heat loss; sufficient for ABS, ASA, PC blends, unfilled nylons, and most everything in Tier 2. An active heated chamber (thermostatically controlled heating element) is required for PPA, PPS, PEEK, PEKK, and PEI because their print-process temperature windows are narrow enough that even passive convection drops the upper-layer temperature below crystallization onset, ruining layer adhesion.
+
+Active chamber temperature is itself a constraint on filament storage in multi-material buffer systems: moisture-sensitive filaments in a chamber above 45 °C will dry passively but other filaments in the same enclosure may soften (TPU, PLA), and spool deformation can occur in extreme cases. Newer thermally-isolated buffer systems separate the storage compartment from the printer enclosure to mitigate this.
+
+### 5. Safety, emissions, and sustainability
+
+FDM printing emits ultrafine particles (UFPs) and volatile organic compounds (VOCs). The magnitudes and chemical identities vary by polymer, additive package, and nozzle temperature. This chapter is the consolidated safety discussion; the polymer-specific chapters reference back here rather than repeating the framework.
+
+#### 5.1 What the literature actually shows
+
+Multiple peer-reviewed studies and government guidance documents (NIOSH 2024-103, ANSI/CAN/UL 2904, EPA studies) converge on a few robust findings. **UFP emission rates rise sharply with nozzle temperature**; PEEK and PEI printing at 400+ °C produces orders of magnitude more particles than PLA at 210 °C. **ABS emits styrene** as a prominent VOC; this is the most consistent VOC association in the literature. **Filled and additive-heavy filaments shift the emission profile**: CNT-filled ESD grades, flame-retardant compounds, and metal-filled aesthetic filaments produce different particle chemistries than the base polymer. **Source control beats dilution**: a ventilated enclosure with local exhaust reduces room particle concentrations by 99% in NIOSH measurements; raising the room HVAC rate produces much smaller reductions.
+
+#### 5.2 Practical engineering controls
+
+**Enclosure with active exhaust** is the most effective control for Tier 3 and Tier 4 polymer printing. Many modern enclosed printers include HEPA plus activated-carbon filtration as part of the chamber cycle; this is necessary but not sufficient for the highest-emission materials. Vent the enclosure exhaust to outdoors for PEEK, PEI, PEKK, and PPS work.
+
+**Material-specific timing**: high-emission materials should be printed during off-hours in occupied spaces; the post-print filtration cycle (a feature of most enclosed printers) is most valuable in the 5–15 minutes after extrusion stops, when chamber concentrations are highest. A material-conditional Start/End G-code template can hold the filtration cycle for longer durations on the higher-emission materials (typical values: 180 s for ABS/ASA/PA/PPA-CF, 300 s for PC, none for PLA/PETG/PCTG/standard TPU) — see Appendix B for the worked-example template.
+
+#### 5.3 Material-specific hazards
+
+**POM/acetal** can release formaldehyde when overheated; multiple SDS documents specifically warn of heavy formaldehyde fuming above 230 °C, and POM should be printed only with active ventilation. **Polypropylene combustion** in failed prints produces standard hydrocarbon combustion products (CO, CO<sub>2</sub>, water); not uniquely hazardous but a normal fire risk in an enclosed printer. **PC pyrolysis** can produce phenol-like compounds with characteristic odor; if you smell phenol while printing PC, the nozzle is overheated. **Fluoropolymers** (PVDF, PTFE-filled PC) can release hydrogen fluoride at extreme temperatures (‡ 315°C for PVDF; PTFE itself decomposes above 350 °C); avoid running PTFE tubing in hotend zones for filaments processed above 280 °C.
+
+**Solvent post-processing** introduces a separate hazard class. Acetone (used for ABS, ASA, HIPS smoothing) is highly flammable with a low flash point; limonene (HIPS dissolution) is a skin sensitizer; dichloromethane (PCTG and PC dissolution) is toxic and an OSHA-regulated carcinogen. Treat solvent post-processing as a chemical handling operation: PPE, ventilation, ignition source control, secondary
+
+containment.
+
+#### 5.4 End-of-life and recyclability
+
+“Recyclable thermoplastic” in chemistry does not mean “recycled in practice.” PLA carries a credible composting story under industrial conditions; PETG and PCTG are polyester (resin code 7 in most jurisdictions) and are theoretically recyclable but curbside infrastructure rarely accepts them. ABS and PC are technically recyclable but practically downcycled. Filled grades (CF, GF, FR, ESD) are essentially non-recyclable because the additives prevent clean melt reprocessing.
+
+Vendors with active recycled-content programs: 3D-Fuel ReFuel (regrind PCTG, mechanical envelope indistinguishable from virgin), Fiberlogy R PP (100% post-consumer/post-industrial PP), Braskem FL900PP-CF (100% recycled CF feedstock), Polymaker PolyTerra PLA (carbon-offset PLA with paper spool), Fishy Filaments / Fillamentum Porthcurno (ocean-recovered PP-GF). These are real progress; treat them as marginal improvements over virgin material rather than as license to print recklessly.
+
+---
+
+[← Contents](FDM-Polymers-Technical-Reference)  ·  [Part II — PLA Family ›](FDM-Part-II-PLA-Family)
