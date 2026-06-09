@@ -1,16 +1,18 @@
 [FDM Polymers — A Technical Reference](FDM-Polymers-Technical-Reference) ›
 
+<div align="justify">
+
 ## Part III — Polyester Family
 
-_The polyester family in FDM: PETG and PCTG, the glycol-modified copolyesters that dominate functional printing, and PET with its reinforced PET-CF and PET-GF grades._
+_The polyester fam­i­ly in FDM: PETG and PCTG, the gly­col-mod­i­fied copolyesters that dom­i­nate func­tion­al print­ing, and PET with its re­in­forced PET-CF and PET-GF grades._
 
 ### 7. PETG and the copolyester family
 
-PETG (polyethylene terephthalate glycol-modified) is the workhorse functional filament: easier to print than ABS, tougher than PLA, chemically resistant to a wider range of solvents than either, and available from essentially every filament manufacturer at $15–25/kg. The copolyester family extends beyond strict PETG into marketed-as-CPE, nGen, AthenaX, and t-glase variants · all chemically related, all amorphous, all CHDM-containing.
+PETG (poly­eth­yl­ene tereph­tha­late gly­col-mod­i­fied) is the work­horse func­tion­al fil­a­ment: eas­i­er to print than ABS, tougher than PLA, chem­i­cal­ly re­sis­tant to a wider range of sol­vents than ei­ther, and avail­able from es­sen­tial­ly every fil­a­ment man­u­fac­tur­er at $15–25/kg. The copolyester fam­i­ly ex­tends be­yond strict PETG into mar­ket­ed-as-CPE, nGen, AthenaX, and t-glase vari­ants · all chem­i­cal­ly re­lat­ed, all amor­phous, all CHDM-con­tain­ing.
 
 #### 7.1 Chemistry
 
-PETG is polyethylene terephthalate (PET) with a fraction of the ethylene glycol replaced by 1,4-cyclohexanedimethanol (CHDM). When CHDM is less than 50 mol% of the diol fraction, the polymer is called PETG; the CHDM disrupts crystalline packing enough to keep the polymer amorphous (no melt-driven crystallization, no Schlieren texture, full optical transparency in clear grades) while leaving the PET-class tensile envelope intact. Eastman Amphora and Eastman Eastar are the dominant base resins; SK Skygreen and Chinese-sourced PETG-equivalents fill the lower price tier.
+PETG is poly­eth­yl­ene tereph­tha­late (PET) with a frac­tion of the eth­yl­ene gly­col re­placed by 1,4-cy­clo­hex­anedimethanol (CHDM). When CHDM is less than 50 mol% of the diol frac­tion, the poly­mer is called PETG; the CHDM dis­rupts crys­talline pack­ing enough to keep the poly­mer amor­phous (no melt-driv­en crys­tal­liza­tion, no Schlieren tex­ture, full op­ti­cal trans­paren­cy in clear grades) while leav­ing the PET-class ten­sile en­ve­lope in­tact. East­man Am­pho­ra and East­man Eas­t­ar are the dom­i­nant base resins; SK Sky­green and Chi­nese-sourced PETG-equiv­a­lents fill the lower price tier.
 
 #### 7.2 Property envelope
 
@@ -28,29 +30,29 @@ PETG is polyethylene terephthalate (PET) with a fraction of the ethylene glycol 
 | **Optical clarity** | good | Clear grades 85–90% transmittance |
 | **UV stability** | moderate | Months outdoor; pigments help |
 
-_Table 7.1 — PETG typical property envelope. Brand-to-brand variation is approximately ±15% on tensile and ±50% on elongation._
+_Table 7.1 — PETG typ­i­cal prop­er­ty en­ve­lope. Brand-to-brand vari­a­tion is ap­prox­i­mate­ly ±15% on ten­sile and ±50% on elon­ga­tion._
 
 #### 7.3 Process parameters
 
-Nozzle 230–250 °C (some impact-modified grades up to 260 °C), bed 80–90 °C, part cooling 30–60% (lower than PLA, higher than ABS), brim recommended for parts over 60 mm in longest dimension. Pressure advance bracket typically 0.030–0.060. Max volumetric flow 10–14 mm<sup>3</sup>/s on standard hotends. PETG is sticky in melt and tends to over-adhere to smooth PEI: glue stick on glass, or PVP coating, or accept reduced bed temperature on textured PEI to prevent sheet damage on part removal.
+Noz­zle 230–250 °C (some im­pact-mod­i­fied grades up to 260 °C), bed 80–90 °C, part cool­ing 30–60% (lower than PLA, high­er than ABS), brim rec­om­mend­ed for parts over 60 mm in long­est di­men­sion. Pres­sure ad­vance brack­et typ­i­cal­ly 0.030–0.060. Max vol­u­met­ric flow 10–14 mm<sup>3</sup>/s on stan­dard ho­tends. PETG is sticky in melt and tends to over-ad­here to smooth PEI: glue stick on glass, or PVP coat­ing, or ac­cept re­duced bed tem­per­a­ture on tex­tured PEI to pre­vent sheet dam­age on part re­moval.
 
 #### 7.4 Variants and the broader copolyester family
 
-**Tough PETG / PETG+ / co-PETG**: impact-modified grades from Polymaker (PolyMax PETG), Fiberlogy, and others; elongation pushed to 100%+ at modest tensile sacrifice. PolyMax PETG in particular is high-CHDM PETG and approaches PCTG behavior without being labeled as such. nGen, CPE, CPE+, **Amphora-based**: Eastman Amphora copolyester grades marketed under various proprietary names; functionally similar to PETG with slightly higher T<sub>g</sub> and toughness. t-glase, PETT Taulman's high-clarity copolyester; sold as “100% recyclable” though local infrastructure rarely supports it. **AthenaX** (FormFutura): positioned in the FormFutura X-line as a step above ApolloX (ASA) and TitanX (ABS); chemistry not disclosed but property envelope is PCTG-class.
+**Tough PETG / PETG+ / co-PETG**: im­pact-mod­i­fied grades from Poly­mak­er (Poly­Max PETG), Fiber­l­ogy, and oth­ers; elon­ga­tion pushed to 100%+ at mod­est ten­sile sac­ri­fice. Poly­Max PETG in par­tic­u­lar is high-CHDM PETG and ap­proach­es PCTG be­hav­ior with­out being la­beled as such. nGen, CPE, CPE+, **Am­pho­ra-based**: East­man Am­pho­ra copolyester grades mar­ket­ed under var­i­ous pro­pri­etary names; func­tion­al­ly sim­i­lar to PETG with slight­ly high­er T<sub>g</sub> and tough­ness. t-glase, PETT Taul­man's high-clar­i­ty copolyester; sold as “100% re­cy­clable” though local in­fra­struc­ture rarely sup­ports it. **AthenaX** (Form­Fu­tu­ra): po­si­tioned in the Form­Fu­tu­ra X-line as a step above Apol­loX (ASA) and Ti­tanX (ABS); chem­istry not dis­closed but prop­er­ty en­ve­lope is PCTG-class.
 
 #### 7.5 Application fit
 
-PETG is the right choice for: functional prototypes that need toughness PLA lacks, parts that see occasional bumps but not sustained impact, transparent enclosures (in clear grades), indoor mechanical parts that see service up to 60 °C, parts requiring food-contact compatibility at the resin level (not the printed surface). It is _not_ the right choice for: parts that see repeated drops or impact loading (use PCTG or PC blend), parts above 70 °C service (T<sub>g</sub> ceiling), outdoor UV exposure exceeding a few months (use ASA), or precision-fit assemblies where the higher moisture sensitivity and shrinkage variability matter.
+PETG is the right choice for: func­tion­al pro­to­types that need tough­ness PLA lacks, parts that see oc­ca­sion­al bumps but not sus­tained im­pact, trans­par­ent en­clo­sures (in clear grades), in­door me­chan­i­cal parts that see ser­vice up to 60 °C, parts re­quir­ing food-con­tact com­pat­i­bil­i­ty at the resin level (not the print­ed sur­face). It is _not_ the right choice for: parts that see re­peat­ed drops or im­pact load­ing (use PCTG or PC blend), parts above 70 °C ser­vice (T<sub>g</sub> ceil­ing), out­door UV ex­po­sure ex­ceed­ing a few months (use ASA), or pre­ci­sion-fit as­sem­blies where the high­er mois­ture sen­si­tiv­i­ty and shrink­age vari­abil­i­ty mat­ter.
 
 ### 8. PCTG — deep dive
 
-PCTG occupies a useful niche between PETG and PC. The headline mechanical signature is an order-of-magnitude improvement in notched impact strength over PETG — typical Izod values of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while sharing the same processing envelope. Where PETG loses
+PCTG oc­cu­pies a use­ful niche be­tween PETG and PC. The head­line me­chan­i­cal sig­na­ture is an order-of-mag­ni­tude im­prove­ment in notched im­pact strength over PETG — typ­i­cal Izod val­ues of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while shar­ing the same pro­cess­ing en­ve­lope. Where PETG loses
 
-energy to crack propagation, PCTG absorbs it in plastic deformation. The cost is a $10–15/kg premium over PETG and (more importantly) the fact that not every spool marketed as “PCTG” uses the same base resin.
+en­er­gy to crack prop­a­ga­tion, PCTG ab­sorbs it in plas­tic de­for­ma­tion. The cost is a $10–15/kg pre­mi­um over PETG and (more im­por­tant­ly) the fact that not every spool mar­ket­ed as “PCTG” uses the same base resin.
 
 #### 8.1 Polymer chemistry: CHDM, TMCD, and the Tritan caveat
 
-PCTG is built on the same TPA + glycol-mix backbone as PETG, but with CHDM above 50 mol% of the diol fraction. The dominant CHDM raises T<sub>g</sub> modestly (85–95 °C vs PETG's 75–80), eliminates crystallinity completely (full transparency, no Schlieren scattering), and produces the notched-impact toughness step-up. Three monomers define the compositional space:
+PCTG is built on the same TPA + gly­col-mix back­bone as PETG, but with CHDM above 50 mol% of the diol frac­tion. The dom­i­nant CHDM rais­es T<sub>g</sub> mod­est­ly (85–95 °C vs PETG's 75–80), elim­i­nates crys­tallini­ty com­plete­ly (full trans­paren­cy, no Schlieren scat­ter­ing), and pro­duces the notched-im­pact tough­ness step-up. Three monomers de­fine the com­po­si­tion­al space:
 
 | **Monomer** | **Role in the polymer** | **Effect when dominant** |
 | --- | --- | --- |
@@ -59,13 +61,13 @@ PCTG is built on the same TPA + glycol-mix backbone as PETG, but with CHDM above
 | **1,4-cyclohexanedimethanol (CHDM)** | Bulky cycloaliphatic diol | Disrupts crystallinity; raises T<sub>g</sub> and toughness |
 | **2,2,4,4-tetramethyl-1,3-cyclobutanediol (TMCD)** | Rigid cyclic diol; Tritan-specific | Further raises T<sub>g</sub>; improves hydrolytic stability |
 
-_Table 8.1 — The compositional building blocks of the PETG–PCTG–Tritan family._
+_Table 8.1 — The com­po­si­tion­al build­ing blocks of the PETG–PCTG–Tri­tan fam­i­ly._
 
-Eastman Tritan (the resin behind most premium “PCTG” filaments) is technically a terpolymer of TPA + CHDM + TMCD — not strictly PCTG. The TMCD ring lifts T<sub>g</sub> and hydrolytic stability beyond what TPA + CHDM alone produces, which is why Eastman markets Tritan as a polycarbonate substitute in dishware applications. Filaments built on Tritan-class resins (3D-Fuel Pro PCTG, Essentium PCTG, some Spectrum and Fiberlogy grades) should be expected to outperform pure TPA-CHDM PCTG on the temperature and hydrolysis axes; the converse is that not every filament sold as “PCTG” is the same polymer. The filament TDS rarely identifies the underlying resin grade.
+East­man Tri­tan (the resin be­hind most pre­mi­um “PCTG” fil­a­ments) is tech­ni­cal­ly a ter­poly­mer of TPA + CHDM + TMCD — not strict­ly PCTG. The TMCD ring lifts T<sub>g</sub> and hy­drolyt­ic sta­bil­i­ty be­yond what TPA + CHDM alone pro­duces, which is why East­man mar­kets Tri­tan as a poly­car­bon­ate sub­sti­tute in dish­ware ap­pli­ca­tions. Fil­a­ments built on Tri­tan-class resins (3D-Fuel Pro PCTG, Es­sen­tium PCTG, some Spec­trum and Fiber­l­ogy grades) should be ex­pect­ed to out­per­form pure TPA-CHDM PCTG on the tem­per­a­ture and hy­drol­y­sis axes; the con­verse is that not every fil­a­ment sold as “PCTG” is the same poly­mer. The fil­a­ment TDS rarely iden­ti­fies the un­der­ly­ing resin grade.
 
 #### 8.2 Reference property envelope: Eastman Tritan TX1001 (resin)
 
-The values below are from the Eastman TX1001 TDS. These are test-bar values, not printed-part values; printed mechanical envelope runs 10–30% below the tensile and modulus numbers here, with notched Izod the most sensitive to layer-bonding quality.
+The val­ues below are from the East­man TX1001 TDS. These are test-bar val­ues, not print­ed-part val­ues; print­ed me­chan­i­cal en­ve­lope runs 10–30% below the ten­sile and mod­u­lus num­bers here, with notched Izod the most sen­si­tive to layer-bond­ing qual­i­ty.
 
 | **Property** | **Method** | **Value** |
 | --- | --- | --- |
@@ -90,7 +92,7 @@ The values below are from the Eastman TX1001 TDS. These are test-bar values, not
 | **Drying schedule** | — | 88 °C, 4–6 h |
 | **Melt processing range (°C)** | — | 260–282 |
 
-_Table 8.2 — Eastman Tritan TX1001 resin TDS. Note the gap between resin HDT (99 °C) and typical filament HDT (~76 °C) — characteristic of additive packages that prioritize printability over peak heat performance._
+_Table 8.2 — East­man Tri­tan TX1001 resin TDS. Note the gap be­tween resin HDT (99 °C) and typ­i­cal fil­a­ment HDT (~76 °C) — char­ac­ter­is­tic of ad­di­tive pack­ages that pri­or­i­tize print­abil­i­ty over peak heat per­for­mance._
 
 #### 8.3 Filament-form property envelope (representative brands)
 
@@ -108,11 +110,11 @@ _Table 8.2 — Eastman Tritan TX1001 resin TDS. Note the gap between resin HDT (
 | **Vicat softening (°C)** | 88 | — | — | — |
 | **Rockwell R hardness** | 105 | — | — | 112 |
 
-_Table 8.3 — PCTG filament property envelope by brand. Dashes indicate values not published. The filament-vs-resin HDT gap is consistent with Z-axis weakness of FDM parts plus printability-tuned additive packages. * Notched-Izod figures are resin-basis TDS values; printed PCTG specimens run far lower —see the printed envelope in §8.2._
+_Table 8.3 — PCTG fil­a­ment prop­er­ty en­ve­lope by brand. Dash­es in­di­cate val­ues not pub­lished. The fil­a­ment-vs-resin HDT gap is con­sis­tent with Z-axis weak­ness of FDM parts plus print­abil­i­ty-tuned ad­di­tive pack­ages. * Notched-Izod fig­ures are resin-basis TDS val­ues; print­ed PCTG spec­i­mens run far lower —see the print­ed en­ve­lope in §8.2._
 
 #### 8.4 Chemical and environmental resistance
 
-PCTG is moderately polar and resistant to most non-polar solvents, dilute mineral acids, salt solutions, and aliphatic oils. It is attacked by strong bases, concentrated mineral acids, ketones (acetone, MEK), chlorinated solvents (DCM, chloroform), and many aromatic solvents (toluene, xylene). The CHDM/TMCD-rich backbone gives PCTG a real step up over PETG against acids, alcohols, and detergents — 3D-Fuel publishes chemical-resistance ratio (CRR) data claiming 1.5–2× PCTG advantage over PETG across most cleaner and oil exposures.
+PCTG is mod­er­ate­ly polar and re­sis­tant to most non-polar sol­vents, di­lute min­er­al acids, salt so­lu­tions, and aliphat­ic oils. It is at­tacked by strong bases, con­cen­trat­ed min­er­al acids, ke­tones (ace­tone, MEK), chlo­ri­nat­ed sol­vents (DCM, chlo­ro­form), and many aro­mat­ic sol­vents (toluene, xy­lene). The CHDM/TMCD-rich back­bone gives PCTG a real step up over PETG against acids, al­co­hols, and de­ter­gents — 3D-Fuel pub­lish­es chem­i­cal-re­sis­tance ratio (CRR) data claim­ing 1.5–2× PCTG ad­van­tage over PETG across most clean­er and oil ex­po­sures.
 
 | **Class** | **Examples** | **PCTG behavior** |
 | --- | --- | --- |
@@ -129,7 +131,7 @@ PCTG is moderately polar and resistant to most non-polar solvents, dilute minera
 | **Fuels** | Gasoline, diesel | Marginal; both PETG/PCTG swell over time |
 | **UV exposure** | Outdoor sun | Better than PLA/PETG; pigment-dependent |
 
-_Table 8.4 — PCTG chemical compatibility. Tritan-class grades carry hydrolytic-stability marketing claims supported by Eastman's dishwasher test data._
+_Table 8.4 — PCTG chem­i­cal com­pat­i­bil­i­ty. Tri­tan-class grades carry hy­drolyt­ic-sta­bil­i­ty mar­ket­ing claims sup­port­ed by East­man's dish­wash­er test data._
 
 #### 8.5 Brand landscape
 
@@ -145,19 +147,19 @@ _Table 8.4 — PCTG chemical compatibility. Tritan-class grades carry hydrolytic
 | **Tangled Filament** | PCTG (preorder) | ~22 | Aggressive price target ($13/kg eventual) |
 | **Polymaker** | PolyMax PETG | ~22 | _Marketed as PETG;_ chemically high-CHDM PETG, near PCTG |
 
-_Table 8.5 — PCTG brand landscape (early 2026). Prices are typical 1 kg / 1.75 mm retail, expect ±15% drift. Polymaker PolyMax PETG is included because Polymaker's wiki identifies it as high-CHDM PETG, which puts it chemically adjacent to_
+_Table 8.5 — PCTG brand land­scape (early 2026). Prices are typ­i­cal 1 kg / 1.75 mm re­tail, ex­pect ±15% drift. Poly­mak­er Poly­Max PETG is in­clud­ed be­cause Poly­mak­er's wiki iden­ti­fies it as high-CHDM PETG, which puts it chem­i­cal­ly ad­ja­cent to_
 
-_PCTG; nominally still PETG._
+_PCTG; nom­i­nal­ly still PETG._
 
 #### 8.6 Reinforced and specialty grades
 
-**PCTG-CF (typically 10% chopped CF).** Reference values from Spectrum PCTG CF10: tensile yield 70 MPa (+59% vs unfilled), elongation @ break 5% (-98%), notched Izod 4 kJ/m <sup>2</sup> (-96%), HDT @ 0.455 MPa 78 °C (+3%). The CF gives strength and stiffness but trades away the headline impact toughness; PCTG-CF behaves more like PETG-CF or short-fiber nylon than unfilled PCTG. Use for stiff, dimensionally stable fixtures and brackets, not impact-loaded parts. Hardened nozzle mandatory.
+**PCTG-CF (typ­i­cal­ly 10% chopped CF).** Ref­er­ence val­ues from Spec­trum PCTG CF10: ten­sile yield 70 MPa (+59% vs un­filled), elon­ga­tion @ break 5% (-98%), notched Izod 4 kJ/m <sup>2</sup> (-96%), HDT @ 0.455 MPa 78 °C (+3%). The CF gives strength and stiff­ness but trades away the head­line im­pact tough­ness; PCTG-CF be­haves more like PETG-CF or short-fiber nylon than un­filled PCTG. Use for stiff, di­men­sion­al­ly sta­ble fix­tures and brack­ets, not im­pact-load­ed parts. Hard­ened noz­zle manda­to­ry.
 
-**PCTG-GF (typically 10% GF).** Similar trade as CF, slightly less stiff, lighter color (white/translucent matte). 3D-Fuel, Spectrum, and Fiberlogy offer 10% GF grades. Processing window matches CF closely. Aggressive drying because fiber surface area increases moisture uptake.
+**PCTG-GF (typ­i­cal­ly 10% GF).** Sim­i­lar trade as CF, slight­ly less stiff, lighter color (white/translu­cent matte). 3D-Fuel, Spec­trum, and Fiber­l­ogy offer 10% GF grades. Pro­cess­ing win­dow match­es CF close­ly. Ag­gres­sive dry­ing be­cause fiber sur­face area in­creas­es mois­ture up­take.
 
-**Tritan-based grades.** Where a vendor specifies Tritan resin (or the property envelope strongly implies it: notched Izod >15 kJ/m<sup>2</sup>, HDT >80 °C, <1% haze), expect better dishwasher/hot-fluid behavior, marginally better UV, and a small ($3-7/kg) price premium. For repeatable food-contact or medical-adjacent work, Tritan-based PCTG is the defensible choice.
+**Tri­tan-based grades.** Where a ven­dor spec­i­fies Tri­tan resin (or the prop­er­ty en­ve­lope strong­ly im­plies it: notched Izod >15 kJ/m<sup>2</sup>, HDT >80 °C, <1% haze), ex­pect bet­ter dish­wash­er/hot-fluid be­hav­ior, marginal­ly bet­ter UV, and a small ($3-7/kg) price pre­mi­um. For re­peat­able food-con­tact or med­i­cal-ad­ja­cent work, Tri­tan-based PCTG is the de­fen­si­ble choice.
 
-**Recycled / ReFuel.** 3D-Fuel's ReFuel Pro PCTG is built from regrind. Mechanical envelope is essentially indistinguishable from virgin Pro PCTG on tensile and impact; color is restricted (natural, black) and diameter tolerance is the same ±0.02 mm. Useful for jigs and prototyping where the recycled story matters and color flexibility doesn't.
+**Re­cy­cled / Re­Fu­el.** 3D-Fuel's Re­Fu­el Pro PCTG is built from re­grind. Me­chan­i­cal en­ve­lope is es­sen­tial­ly in­dis­tin­guish­able from vir­gin Pro PCTG on ten­sile and im­pact; color is re­strict­ed (nat­u­ral, black) and di­am­e­ter tol­er­ance is the same ±0.02 mm. Use­ful for jigs and pro­to­typ­ing where the re­cy­cled story mat­ters and color flex­i­bil­i­ty doesn't.
 
 #### 8.7 Print process and calibration
 
@@ -175,27 +177,27 @@ _PCTG; nominally still PETG._
 | **XY shrinkage compensation** | 0.2–0.5% | Some users report 2–2.5% scaling needed for fit to non-PCTG mates |
 | **Drying** | 65–70 °C, 4–6 h | Required for transparent prints; resin TDS spec is 88 °C |
 
-_Table 8.6 — PCTG starting print parameters (0.4 mm nozzle). Per-spool calibration mandatory; the Spectrum-vs-3D-Fuel temperature split reflects real composition differences._
+_Table 8.6 — PCTG start­ing print pa­ram­e­ters (0.4 mm noz­zle). Per-spool cal­i­bra­tion manda­to­ry; the Spec­trum-vs-3D-Fuel tem­per­a­ture split re­flects real com­po­si­tion dif­fer­ences._
 
 #### 8.8 Slicer-level cautions specific to PCTG
 
-- **Avoid grid infill.** Grid lines cross within the same layer, dragging the nozzle through extruded material twice and
-depositing PCTG on the nozzle until it eventually drops onto the part. 3D-Fuel's published process profiles override the typical slicer default to cubic or gyroid for exactly this reason.
+- **Avoid grid in­fill.** Grid lines cross with­in the same layer, drag­ging the noz­zle through ex­trud­ed ma­te­ri­al twice and
+de­posit­ing PCTG on the noz­zle until it even­tu­al­ly drops onto the part. 3D-Fuel's pub­lished process pro­files over­ride the typ­i­cal slicer de­fault to cubic or gy­roid for ex­act­ly this rea­son.
 
-- **Disable avoid_crossing_perimeters.** A travel-path bug in current major slicer branches (2.9.x era) causes
-phantom artifacts when this option is enabled with PCTG/PETG-class materials; the workaround is to leave the option off.
+- **Dis­able avoid_cross­ing_perime­ters.** A trav­el-path bug in cur­rent major slicer branch­es (2.9.x era) caus­es
+phan­tom ar­ti­facts when this op­tion is en­abled with PCTG/PETG-class ma­te­ri­als; the work­around is to leave the op­tion off.
 
-- **Watch top-surface dishing.** On low-density sparse infill (≤15%) thin top surfaces can pull down between rafters
-as PCTG cools — same mechanism as the PC Blend issue, just less severe. Use 6–8 top layers, 20–25% cubic infill, or both.
+- **Watch top-sur­face dish­ing.** On low-den­si­ty sparse in­fill (≤15%) thin top sur­faces can pull down be­tween rafters
+as PCTG cools — same mech­a­nism as the PC Blend issue, just less se­vere. Use 6–8 top lay­ers, 20–25% cubic in­fill, or both.
 
-- **Multi-material with PETG and PLA.** PCTG bonds well to PETG; pair freely in multi-material prints. PCTG bonds
-poorly to PLA — useful as a release interface for PLA supports, deliberately. Purge volumes between PCTG and PETG can be lower than the typical slicer default.
+- **Multi-ma­te­ri­al with PETG and PLA.** PCTG bonds well to PETG; pair freely in multi-ma­te­ri­al prints. PCTG bonds
+poor­ly to PLA — use­ful as a re­lease in­ter­face for PLA sup­ports, de­lib­er­ate­ly. Purge vol­umes be­tween PCTG and PETG can be lower than the typ­i­cal slicer de­fault.
 
 #### 8.9 Application fit
 
-**Choose PCTG when:** impact loading or drop survival matters (tool housings, drone bodies, RC parts, lab equipment); ductile failure mode is required (living hinges, snap-fits with more than a few cycles, clips, latches); optical clarity matters (light pipes, transparent enclosures, fluid sight glasses, optical mockups — 90% transmittance at <1% haze is materially better than PETG clear); food and drinking-water contact at the resin level (Tritan carries FDA 21 CFR food-contact compliance and NSF/ANSI 51/61 at the resin level, verify per-filament additives); cold-weather toughness (PCTG retains useful notched Izod at -40 °C where PETG embrittles).
+**Choose PCTG when:** im­pact load­ing or drop sur­vival mat­ters (tool hous­ings, drone bod­ies, RC parts, lab equip­ment); duc­tile fail­ure mode is re­quired (liv­ing hinges, snap-fits with more than a few cy­cles, clips, latch­es); op­ti­cal clar­i­ty mat­ters (light pipes, trans­par­ent en­clo­sures, fluid sight glass­es, op­ti­cal mock­ups — 90% trans­mit­tance at <1% haze is ma­te­ri­al­ly bet­ter than PETG clear); food and drink­ing-water con­tact at the resin level (Tri­tan car­ries FDA 21 CFR food-con­tact com­pli­ance and NSF/ANSI 51/61 at the resin level, ver­i­fy per-fil­a­ment ad­di­tives); cold-weath­er tough­ness (PCTG re­tains use­ful notched Izod at -40 °C where PETG em­brit­tles).
 
-**Do not choose PCTG when:** heat above ~80 °C is in scope (use PC, PC-CF, ASA, or PPA); long-term outdoor UV (use ASA); wear surfaces under sliding load (use POM, PEEK, or iglidur); solvent smoothing is part of the workflow (no common workshop solvent works on PCTG); lowest-cost prototyping (PETG saves $10–20/kg with comparable printability).
+**Do not choose PCTG when:** heat above ~80 °C is in scope (use PC, PC-CF, ASA, or PPA); long-term out­door UV (use ASA); wear sur­faces under slid­ing load (use POM, PEEK, or iglidur); sol­vent smooth­ing is part of the work­flow (no com­mon work­shop sol­vent works on PCTG); low­est-cost pro­to­typ­ing (PETG saves $10–20/kg with com­pa­ra­ble print­abil­i­ty).
 
 #### 8.10 Post-processing
 
@@ -213,43 +215,43 @@ poorly to PLA — useful as a release interface for PLA supports, deliberately. 
 | **Threading / tapping** | Excellent | Ductility holds threads better than PETG |
 | **Gluing** | Good | CA for fast; Loctite Plastic Bonder for structural |
 
-_Table 8.7 — Post-processing options for PCTG. The chemical resistance that makes PCTG service-friendly also limits the solvent-smoothing workflow._
+_Table 8.7 — Post-pro­cess­ing op­tions for PCTG. The chem­i­cal re­sis­tance that makes PCTG ser­vice-friend­ly also lim­its the sol­vent-smooth­ing work­flow._
 
 #### 8.11 Open questions and honest uncertainty
 
-**Resin identity is rarely disclosed.** Most filament TDSs identify the material as “PCTG” without naming the resin. Whether any given spool is Tritan, generic Eastman PCTG (Eastar series), SK Skygreen or a Chinese copolyester materially affects performance — and is generally only inferable from price and property envelope.
+**Resin iden­ti­ty is rarely dis­closed.** Most fil­a­ment TDSs iden­ti­fy the ma­te­ri­al as “PCTG” with­out nam­ing the resin. Whether any given spool is Tri­tan, gener­ic East­man PCTG (Eas­t­ar se­ries), SK Sky­green or a Chi­nese copolyester ma­te­ri­al­ly af­fects per­for­mance — and is gen­er­al­ly only in­fer­able from price and prop­er­ty en­ve­lope.
 
-**Z-direction values are largely unpublished.** Vendors publish XY tensile and Izod; Z values can be 40–60% lower. Engineering design requires bracket testing on the actual machine.
+**Z-di­rec­tion val­ues are large­ly un­pub­lished.** Ven­dors pub­lish XY ten­sile and Izod; Z val­ues can be 40–60% lower. En­gi­neer­ing de­sign re­quires brack­et test­ing on the ac­tu­al ma­chine.
 
-**UV field-life data is sparse.** “UV resistant” on a TDS rarely comes with hours of QUV exposure or color-shift data. Outdoor service life claims should be tested, not trusted.
+**UV field-life data is sparse.** “UV re­sis­tant” on a TDS rarely comes with hours of QUV ex­po­sure or color-shift data. Out­door ser­vice life claims should be test­ed, not trust­ed.
 
-**Food-contact compliance does not transfer to printed parts.** Resin certifications (FDA 21 CFR, NSF 51, NSF 61) apply to the resin as molded. FDM layer lines harbor bacteria and contamination from hotend residues; for repeated-use food contact, coat or seal. Filament-level certifications typically cover the resin plus additives — not the printed surface.
+**Food-con­tact com­pli­ance does not trans­fer to print­ed parts.** Resin cer­ti­fi­ca­tions (FDA 21 CFR, NSF 51, NSF 61) apply to the resin as mold­ed. FDM layer lines har­bor bac­te­ria and con­tam­i­na­tion from ho­tend residues; for re­peat­ed-use food con­tact, coat or seal. Fil­a­ment-level cer­ti­fi­ca­tions typ­i­cal­ly cover the resin plus ad­di­tives — not the print­ed sur­face.
 
-Independent third-party test coverage of PCTG remains thin relative to PLA and PETG. Cross-brand
+In­de­pen­dent third-party test cov­er­age of PCTG re­mains thin rel­a­tive to PLA and PETG. Cross-brand
 
-impact and tensile comparisons under uniform print conditions remain the largest open empirical gap for this material.
+im­pact and ten­sile com­par­isons under uni­form print con­di­tions re­main the largest open em­pir­i­cal gap for this ma­te­ri­al.
 
 ### 9. PET and reinforced PET grades
 
-Polyethylene terephthalate is the parent polyester of the family this Part covers: PETG and PCTG are both glycol-modified descendants of PET, engineered specifically to defeat the property that makes unmodified PET awkward to print. That makes PET worth a chapter of its own — not because plain PET filament is common (it is not), but because understanding why it is uncommon explains the entire copolyester category, and because the two reinforced grades that _are_ printable in practice, PET-CF and PET-GF, behave unlike anything else in Part III.
+Poly­eth­yl­ene tereph­tha­late is the par­ent polyester of the fam­i­ly this Part cov­ers: PETG and PCTG are both gly­col-mod­i­fied de­scen­dants of PET, en­gi­neered specif­i­cal­ly to de­feat the prop­er­ty that makes un­mod­i­fied PET awk­ward to print. That makes PET worth a chap­ter of its own — not be­cause plain PET fil­a­ment is com­mon (it is not), but be­cause un­der­stand­ing why it is un­com­mon ex­plains the en­tire copolyester cat­e­go­ry, and be­cause the two re­in­forced grades that _are_ print­able in prac­tice, PET-CF and PET-GF, be­have un­like any­thing else in Part III.
 
 #### 9.1 Chemistry: the parent polyester
 
-PET is the condensation polymer of terephthalic acid (TPA) and ethylene glycol (EG) — a rigid aromatic diacid joined to a short, regular two-carbon diol. The regularity is the point: an unbranched, symmetric backbone packs readily into crystalline domains. PET is therefore a strongly semi-crystalline polymer, with a melting transition near 250–260 °C and a glass transition near 70–80 °C. In its crystalline form it is the material of drink bottles, polyester fiber, and thermoformed packaging — strong, stiff, chemically durable, and inexpensive at industrial scale.
+PET is the con­den­sa­tion poly­mer of tereph­thal­ic acid (TPA) and eth­yl­ene gly­col (EG) — a rigid aro­mat­ic diacid joined to a short, reg­u­lar two-car­bon diol. The reg­u­lar­i­ty is the point: an un­branched, sym­met­ric back­bone packs read­i­ly into crys­talline do­mains. PET is there­fore a strong­ly semi-crys­talline poly­mer, with a melt­ing tran­si­tion near 250–260 °C and a glass tran­si­tion near 70–80 °C. In its crys­talline form it is the ma­te­ri­al of drink bot­tles, polyester fiber, and ther­mo­formed pack­ag­ing — strong, stiff, chem­i­cal­ly durable, and in­ex­pen­sive at in­dus­tri­al scale.
 
-That same crystallinity is what makes PET difficult as an FDM feedstock. A polymer that crystallizes readily also crystallizes _unevenly_ during the rapid, directional cooling of fused-filament deposition: crystalline and amorphous regions form at different rates in different parts of the bead, they have different densities, and the resulting differential shrinkage drives warping, poor layer registration, and opacity. PETG and PCTG exist to solve exactly this. Substituting some of the ethylene glycol with the bulky, ring-shaped cyclohexanedimethanol (CHDM) disrupts the backbone regularity enough that the polymer can no longer crystallize on FDM timescales — it stays amorphous, prints predictably, and finishes clear. PETG is the glycol-modified grade; PCTG is the higher-CHDM grade with greater toughness. Both trade PET's crystalline stiffness and temperature resistance for printability.
+That same crys­tallini­ty is what makes PET dif­fi­cult as an FDM feed­stock. A poly­mer that crys­tal­lizes read­i­ly also crys­tal­lizes _un­even­ly_ dur­ing the rapid, di­rec­tion­al cool­ing of fused-fil­a­ment de­po­si­tion: crys­talline and amor­phous re­gions form at dif­fer­ent rates in dif­fer­ent parts of the bead, they have dif­fer­ent den­si­ties, and the re­sult­ing dif­fer­en­tial shrink­age drives warp­ing, poor layer reg­is­tra­tion, and opac­i­ty. PETG and PCTG exist to solve ex­act­ly this. Sub­sti­tut­ing some of the eth­yl­ene gly­col with the bulky, ring-shaped cy­clo­hex­anedimethanol (CHDM) dis­rupts the back­bone reg­u­lar­i­ty enough that the poly­mer can no longer crys­tal­lize on FDM timescales — it stays amor­phous, prints pre­dictably, and fin­ish­es clear. PETG is the gly­col-mod­i­fied grade; PCTG is the high­er-CHDM grade with greater tough­ness. Both trade PET's crys­talline stiff­ness and tem­per­a­ture re­sis­tance for print­abil­i­ty.
 
-One point of vocabulary is worth settling here, because it causes recurring confusion. PLA is also a polyester — Part II covers it as its own family — so a reader is entitled to ask why it is not simply folded into this Part. The answer is that “polyester” names a bond, not a behavior: any polymer whose backbone is built from ester linkages qualifies. PET, PETG, and PCTG are _aromatic_ copolyesters — their stiffness and thermal resistance come from the benzene ring in the terephthalic-acid unit. PLA is an _aliphatic_ polyester, built from lactic-acid units with no aromatic ring at all. That single structural difference cascades into everything a practitioner cares about: PLA is bio-derived, prints cold, barely warps, and softens well below 60 °C, whereas the aromatic PET family prints hot, is hygroscopic, and holds its shape far higher. Grouping by printing behavior — PLA in Part II, the aromatic copolyesters in Part III — is therefore more useful to the reader than grouping by the shared ester bond, even though the latter is the stricter chemical taxonomy.
+One point of vo­cab­u­lary is worth set­tling here, be­cause it caus­es re­cur­ring con­fu­sion. PLA is also a polyester — Part II cov­ers it as its own fam­i­ly — so a read­er is en­ti­tled to ask why it is not sim­ply fold­ed into this Part. The an­swer is that “polyester” names a bond, not a be­hav­ior: any poly­mer whose back­bone is built from ester link­ages qual­i­fies. PET, PETG, and PCTG are _aro­mat­ic_ copolyesters — their stiff­ness and ther­mal re­sis­tance come from the ben­zene ring in the tereph­thal­ic-acid unit. PLA is an _aliphat­ic_ polyester, built from lac­tic-acid units with no aro­mat­ic ring at all. That sin­gle struc­tural dif­fer­ence cas­cades into ev­ery­thing a prac­ti­tion­er cares about: PLA is bio-de­rived, prints cold, bare­ly warps, and soft­ens well below 60 °C, where­as the aro­mat­ic PET fam­i­ly prints hot, is hy­gro­scop­ic, and holds its shape far high­er. Group­ing by print­ing be­hav­ior — PLA in Part II, the aro­mat­ic copolyesters in Part III — is there­fore more use­ful to the read­er than group­ing by the shared ester bond, even though the lat­ter is the stricter chem­i­cal tax­on­o­my.
 
 #### 9.2 Why plain PET is uncommon as a filament
 
-Unmodified PET is sold as filament only rarely, and it is worth being explicit about why rather than treating it as a routine option. Three factors compound. First, the crystallization behavior above: a part can warp, delaminate, or finish cloudy depending on cooling history, and the cooling history is hard to control across a whole print. Second, PET is aggressively hygroscopic and must be printed dry — wet PET hydrolyses at melt temperature, and chain scission permanently lowers the molecular weight, so a poorly dried spool yields brittle parts no print setting can recover. Third, PETG already occupies the niche plain PET would fill: it is easier to print, nearly as strong, clearer, and costs no more. For an unreinforced polyester, there is little practical reason to choose PET over PETG, and the market reflects that. Where PET earns its place is reinforced — and there the calculus changes completely.
+Un­mod­i­fied PET is sold as fil­a­ment only rarely, and it is worth being ex­plic­it about why rather than treat­ing it as a rou­tine op­tion. Three fac­tors com­pound. First, the crys­tal­liza­tion be­hav­ior above: a part can warp, de­lam­i­nate, or fin­ish cloudy de­pend­ing on cool­ing his­to­ry, and the cool­ing his­to­ry is hard to con­trol across a whole print. Sec­ond, PET is ag­gres­sive­ly hy­gro­scop­ic and must be print­ed dry — wet PET hy­drol­y­ses at melt tem­per­a­ture, and chain scis­sion per­ma­nent­ly low­ers the molec­u­lar weight, so a poor­ly dried spool yields brit­tle parts no print set­ting can re­cov­er. Third, PETG al­ready oc­cu­pies the niche plain PET would fill: it is eas­i­er to print, near­ly as strong, clear­er, and costs no more. For an un­re­in­forced polyester, there is lit­tle prac­ti­cal rea­son to choose PET over PETG, and the mar­ket re­flects that. Where PET earns its place is re­in­forced — and there the cal­cu­lus changes com­plete­ly.
 
 #### 9.3 Reinforced grades: PET-CF and PET-GF
 
-Adding chopped carbon fiber (PET-CF) or short glass fiber (PET-GF) to a PET matrix does something more useful than simply stiffening it. The fibers act as nucleation sites and as a physical brake on shrinkage: they give crystallization a controlled, distributed set of starting points and they mechanically restrain the matrix as it cools, so the differential-shrinkage warping that plagues unfilled PET is substantially suppressed. The reinforcement that is added for stiffness also happens to fix PET's core printability problem. The result is a pair of filaments that are stiffer and more dimensionally stable than PETG, with a usefully higher service temperature, and that print with far less drama than unfilled PET ever would.
+Adding chopped car­bon fiber (PET-CF) or short glass fiber (PET-GF) to a PET ma­trix does some­thing more use­ful than sim­ply stiff­en­ing it. The fibers act as nu­cle­ation sites and as a phys­i­cal brake on shrink­age: they give crys­tal­liza­tion a con­trolled, dis­trib­uted set of start­ing points and they me­chan­i­cal­ly re­strain the ma­trix as it cools, so the dif­fer­en­tial-shrink­age warp­ing that plagues un­filled PET is sub­stan­tial­ly sup­pressed. The re­in­force­ment that is added for stiff­ness also hap­pens to fix PET's core print­abil­i­ty prob­lem. The re­sult is a pair of fil­a­ments that are stiffer and more di­men­sion­al­ly sta­ble than PETG, with a use­ful­ly high­er ser­vice tem­per­a­ture, and that print with far less drama than un­filled PET ever would.
 
-**PET-CF** is the stiffer of the two and the lighter relative to PET-GF. Chopped carbon fiber raises modulus sharply; it also raises the compound's density slightly over the base resin, since carbon fiber is denser than PET — but the increase is far smaller than the glass-fiber equivalent, which is why PET-CF parts come out lighter than PET-GF parts of the same geometry. Parts are dark grey to black with a matte finish, dimensionally stable, and well suited to jigs, fixtures, and structural brackets where rigidity matters more than impact toughness. As with every carbon-filled filament, the trade is abrasion: a hardened or wear-resistant nozzle is mandatory, and the headline impact toughness drops well below that of unfilled PETG — PET-CF behaves like a stiff, brittle composite, not a ductile polymer. **PET-GF** trades some of that stiffness for a tougher, less brittle failure mode and a lower price; glass-filled parts are typically white or translucent-matte. Both grades are hygroscopic and fiber-reinforced filaments take up moisture faster than their base resin because the fiber–matrix interface offers additional surface area — drying is not optional.
+**PET-CF** is the stiffer of the two and the lighter rel­a­tive to PET-GF. Chopped car­bon fiber rais­es mod­u­lus sharply; it also rais­es the com­pound's den­si­ty slight­ly over the base resin, since car­bon fiber is denser than PET — but the in­crease is far small­er than the glass-fiber equiv­a­lent, which is why PET-CF parts come out lighter than PET-GF parts of the same ge­om­e­try. Parts are dark grey to black with a matte fin­ish, di­men­sion­al­ly sta­ble, and well suit­ed to jigs, fix­tures, and struc­tural brack­ets where rigid­i­ty mat­ters more than im­pact tough­ness. As with every car­bon-filled fil­a­ment, the trade is abra­sion: a hard­ened or wear-re­sis­tant noz­zle is manda­to­ry, and the head­line im­pact tough­ness drops well below that of un­filled PETG — PET-CF be­haves like a stiff, brit­tle com­pos­ite, not a duc­tile poly­mer. **PET-GF** trades some of that stiff­ness for a tougher, less brit­tle fail­ure mode and a lower price; glass-filled parts are typ­i­cal­ly white or translu­cent-matte. Both grades are hy­gro­scop­ic and fiber-re­in­forced fil­a­ments take up mois­ture faster than their base resin be­cause the fiber–ma­trix in­ter­face of­fers ad­di­tion­al sur­face area — dry­ing is not op­tion­al.
 
 | **Property** | **PETG (reference)** | **PET-CF** | **PET-GF** |
 | --- | --- | --- | --- |
@@ -261,11 +263,11 @@ Adding chopped carbon fiber (PET-CF) or short glass fiber (PET-GF) to a PET matr
 | **Nozzle** | brass acceptable | hardened mandatory | hardened mandatory |
 | **Typical appearance** | clear / tinted | matte black / grey | white / matte |
 
-_Table 9.1 — Reinforced PET grades against PETG as the familiar reference point. The columns are qualitative by design: published datasheet values for PET-CF and PET-GF vary widely between vendors because fiber loading, fiber length, and base-resin grade are all uncontrolled variables, and a filament-level number is not portable between brands. Treat the table as a direction-of-effect guide and calibrate against the specific spool in hand._
+_Table 9.1 — Re­in­forced PET grades against PETG as the fa­mil­iar ref­er­ence point. The col­umns are qual­i­ta­tive by de­sign: pub­lished datasheet val­ues for PET-CF and PET-GF vary wide­ly be­tween ven­dors be­cause fiber load­ing, fiber length, and base-resin grade are all un­con­trolled vari­ables, and a fil­a­ment-level num­ber is not por­ta­ble be­tween brands. Treat the table as a di­rec­tion-of-ef­fect guide and cal­i­brate against the spe­cif­ic spool in hand._
 
 #### 9.4 Print process
 
-The reinforced PET grades print hotter than PETG and demand the same discipline as any fiber-filled engineering filament: dry the spool, fit a hardened nozzle, and calibrate rather than trust the datasheet. The worked figures below are from a calibrated Fiberon PET-GF15 profile on a Core One with a 0.4 mm hardened (E3D Diamondback) nozzle, and are offered as a concrete, reproducible starting point rather than a universal specification — a different PET-GF spool, or a PET-CF grade, will need its own calibration pass.
+The re­in­forced PET grades print hot­ter than PETG and de­mand the same dis­ci­pline as any fiber-filled en­gi­neer­ing fil­a­ment: dry the spool, fit a hard­ened noz­zle, and cal­i­brate rather than trust the datasheet. The worked fig­ures below are from a cal­i­brat­ed Fiberon PET-GF15 pro­file on a Core One with a 0.4 mm hard­ened (E3D Di­a­mond­back) noz­zle, and are of­fered as a con­crete, re­pro­ducible start­ing point rather than a uni­ver­sal spec­i­fi­ca­tion — a dif­fer­ent PET-GF spool, or a PET-CF grade, will need its own cal­i­bra­tion pass.
 
 | **Parameter** | **Fiberon PET-GF15 (calibrated)** | **Notes** |
 | --- | --- | --- |
@@ -276,13 +278,15 @@ The reinforced PET grades print hotter than PETG and demand the same discipline 
 | **Pressure advance** | ~0.040 (starting value) | stored in the filament profile; tune per machine |
 | **Drying** | mandatory before printing | fiber interface accelerates moisture uptake |
 
-_Table 9.2 — A calibrated PET-GF15 process profile (Core One, 0.4 mm hardened nozzle). The extrusion-multiplier and pressure-advance values are the result of the standard calibration workflow — temperature tower, volumetric-flow ceiling, extrusion multiplier by single-wall measurement, then pressure advance — not datasheet figures. Fans-off is deliberate: like the semi-crystalline engineering filaments, reinforced PET bonds layers better and warps less without part cooling._
+_Table 9.2 — A cal­i­brat­ed PET-GF15 process pro­file (Core One, 0.4 mm hard­ened noz­zle). The ex­tru­sion-mul­ti­pli­er and pres­sure-ad­vance val­ues are the re­sult of the stan­dard cal­i­bra­tion work­flow — tem­per­a­ture tower, vol­u­met­ric-flow ceil­ing, ex­tru­sion mul­ti­pli­er by sin­gle-wall mea­sure­ment, then pres­sure ad­vance — not datasheet fig­ures. Fans-off is de­lib­er­ate: like the semi-crys­talline en­gi­neer­ing fil­a­ments, re­in­forced PET bonds lay­ers bet­ter and warps less with­out part cool­ing._
 
-Two process points carry over from the rest of Part III. Bed adhesion is straightforward — the polyester chemistry grips PEI well, as it does for PETG and PCTG — but the higher nozzle temperature and the absence of part cooling make a clean first layer and a stable chamber more important than they are for plain PETG. And the abrasion caution is not negotiable: a brass nozzle will measurably wear within a single large PET-CF or PET-GF print, after which extrusion consistency degrades.
+Two process points carry over from the rest of Part III. Bed ad­he­sion is straight­for­ward — the polyester chem­istry grips PEI well, as it does for PETG and PCTG — but the high­er noz­zle tem­per­a­ture and the ab­sence of part cool­ing make a clean first layer and a sta­ble cham­ber more im­por­tant than they are for plain PETG. And the abra­sion cau­tion is not ne­go­tiable: a brass noz­zle will mea­sur­ably wear with­in a sin­gle large PET-CF or PET-GF print, after which ex­tru­sion con­sis­ten­cy de­grades.
 
 #### 9.5 Application fit
 
-**Choose PET-CF when:** the part is a jig, fixture, or structural bracket where stiffness and dimensional stability are the priority and impact loading is not; weight matters; and a hardened nozzle is available. **Choose PET-GF when:** the same stiffness-and-stability requirement applies but the part may see impact or handling stress, where PET-GF's less brittle failure mode is worth the modest loss of rigidity, and where cost is a consideration. **Choose plain PETG or PCTG instead when:** the part needs ductility, optical clarity, or food-contact compliance, or when a hardened nozzle is not available — the reinforced PET grades give up all of those. **Reach past PET entirely when:** the service temperature or chemical demands exceed what a reinforced polyester delivers, at which point the polyamide and polycarbonate families in the Parts that follow are the right place to look.
+**Choose PET-CF when:** the part is a jig, fix­ture, or struc­tural brack­et where stiff­ness and di­men­sion­al sta­bil­i­ty are the pri­or­i­ty and im­pact load­ing is not; weight mat­ters; and a hard­ened noz­zle is avail­able. **Choose PET-GF when:** the same stiff­ness-and-sta­bil­i­ty re­quire­ment ap­plies but the part may see im­pact or han­dling stress, where PET-GF's less brit­tle fail­ure mode is worth the mod­est loss of rigid­i­ty, and where cost is a con­sid­er­a­tion. **Choose plain PETG or PCTG in­stead when:** the part needs duc­til­i­ty, op­ti­cal clar­i­ty, or food-con­tact com­pli­ance, or when a hard­ened noz­zle is not avail­able — the re­in­forced PET grades give up all of those. **Reach past PET en­tire­ly when:** the ser­vice tem­per­a­ture or chem­i­cal de­mands ex­ceed what a re­in­forced polyester de­liv­ers, at which point the polyamide and poly­car­bon­ate fam­i­lies in the Parts that fol­low are the right place to look.
+
+</div>
 
 ---
 

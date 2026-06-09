@@ -1,18 +1,20 @@
 [FDM Polymers — A Technical Reference](FDM-Polymers-Technical-Reference) ›
 
+<div align="justify">
+
 ## Appendices
 
-_Cross-polymer property comparison tables, the author's bench-measured calibration profiles for a_
+_Cross-poly­mer prop­er­ty com­par­i­son ta­bles, the au­thor's bench-mea­sured cal­i­bra­tion pro­files for a_
 
-_representative prosumer setup, an alphabetical brand index keyed to chapter references, and the_
+_rep­re­sen­ta­tive pro­sumer setup, an al­pha­bet­i­cal brand index keyed to chap­ter ref­er­ences, and the_
 
-_consolidated source list for data values cited throughout the volume._
+_con­sol­i­dat­ed source list for data val­ues cited through­out the vol­ume._
 
 ### Appendix A — Master cross-polymer property comparison
 
-Consolidated property tables across the polymer families in this volume. Values are typical FDM-printed-specimen envelopes from manufacturer TDS data, biased toward XY-direction tensile and modulus values where vendors publish them. Specific filament brands and batches will vary within each polymer's range by 10–25%. Cross-reference the per-polymer chapter for engineering decisions.
+Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in this vol­ume. Val­ues are typ­i­cal FDM-print­ed-spec­i­men en­velopes from man­u­fac­tur­er TDS data, bi­ased to­ward XY-di­rec­tion ten­sile and mod­u­lus val­ues where ven­dors pub­lish them. Spe­cif­ic fil­a­ment brands and batch­es will vary with­in each poly­mer's range by 10–25%. Cross-ref­er­ence the per-poly­mer chap­ter for en­gi­neer­ing de­ci­sions.
 
-**A.1 Thermal envelope**
+**A.1 Ther­mal en­ve­lope**
 
 | **Polymer** | **T<sub>g</sub>(°C)** | **T<sub>m</sub>(°C)** | **HDT @ 0.45 MPa (°C)** | **Continuous service (°C)** |
 | --- | --- | --- | --- | --- |
@@ -52,9 +54,9 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **TPEE 55D** | — | ~200 | 90–110 | 110 |
 | **PEBA 40D** | — | ~200 | 80–95 | 90 |
 
-_Table A.1 — Thermal envelope across the polymer families covered in this volume. Continuous service temperature is engineering best practice (T_<sub>g</sub> _minus 20–30 °C for amorphous; T_<sub>m</sub> _minus 60 °C for semi-crystalline) — not the absolute upper limit, which is closer to T_<sub>g</sub> _or HDT. Use this column for service-life calculations; use HDT for short-duration thermal events. (a) PETG is an amorphous copolyester with no true crystalline melting point; it is processed across a melt/processing range of roughly 230–250 °C rather than at a defined T_<sub>m</sub>_. (b) The PEKK row is the amorphous grade (PEKK-A); semi-crystalline PEKK runs a higher continuous-service envelope of roughly 220–240 °C, as noted in §19.4. (c) The PPA rows give printable filament-grade values: commercial PPA filaments are printability-modified semi-aromatic copolymers with a melting point near 230–260 °C, well below the 290–320 °C of neat high-temperature PA6T/PA9T resins. PPA-CF HDT is strongly load- and anneal-dependent — roughly 120 °C at 1.80 MPa rising to ~200 °C at 0.45 MPa after annealing — so the filament datasheet should be read with the test basis in mind._
+_Table A.1 — Ther­mal en­ve­lope across the poly­mer fam­i­lies cov­ered in this vol­ume. Con­tin­u­ous ser­vice tem­per­a­ture is en­gi­neer­ing best prac­tice (T_<sub>g</sub> _minus 20–30 °C for amor­phous; T_<sub>m</sub> _minus 60 °C for semi-crys­talline) — not the ab­so­lute upper limit, which is clos­er to T_<sub>g</sub> _or HDT. Use this col­umn for ser­vice-life cal­cu­la­tions; use HDT for short-du­ra­tion ther­mal events. (a) PETG is an amor­phous copolyester with no true crys­talline melt­ing point; it is pro­cessed across a melt/pro­cess­ing range of rough­ly 230–250 °C rather than at a de­fined T_<sub>m</sub>_. (b) The PEKK row is the amor­phous grade (PEKK-A); semi-crys­talline PEKK runs a high­er con­tin­u­ous-ser­vice en­ve­lope of rough­ly 220–240 °C, as noted in §19.4. (c) The PPA rows give print­able fil­a­ment-grade val­ues: com­mer­cial PPA fil­a­ments are print­abil­i­ty-mod­i­fied semi-aro­mat­ic copoly­mers with a melt­ing point near 230–260 °C, well below the 290–320 °C of neat high-tem­per­a­ture PA6T/PA9T resins. PPA-CF HDT is strong­ly load- and an­neal-de­pen­dent — rough­ly 120 °C at 1.80 MPa ris­ing to ~200 °C at 0.45 MPa after an­neal­ing — so the fil­a­ment datasheet should be read with the test basis in mind._
 
-**A.2 Mechanical envelope (XY-direction, dry as-printed)**
+**A.2 Me­chan­i­cal en­ve­lope (XY-di­rec­tion, dry as-print­ed)**
 
 | **Polymer** | **Density (g/cm<sup>3</sup>)** | **Tensile (MPa)** | **Modulus (GPa)** | **Elongation (%)** | **Notched Izod (kJ/m<sup>2</sup>)** |
 | --- | --- | --- | --- | --- | --- |
@@ -84,9 +86,9 @@ _Table A.1 — Thermal envelope across the polymer families covered in this volu
 | **TPU 95A** | 1.20–1.25 | 30–45 | ~0.05 | 400–600 | — |
 | **PEBA 40D** | 1.01 | 35–55 | ~0.08 | 400–700 | — |
 
-_Table A.2 — Mechanical envelope across the polymer families. Reinforced grades (CF, GF) carry the highest stiffness numbers but the lowest elongation and notched impact — the brittle/stiff trade is structural. Elastomer modulus values are reported low because the polymer flexes under test load; tensile strength remains useful as a relative metric even though elongation dominates elastomer applications. (b) PCTG notched-impact figures vary widely with test method (ISO 180 Izod vs ISO 179 Charpy) and print orientation; the ~8–24 kJ/m_<sup>2</sup> _range spans vendor TDS values near the low end and independently measured flat-printed specimens near the high end. Treat it as orientation- and method-dependent, not a single allowable._
+_Table A.2 — Me­chan­i­cal en­ve­lope across the poly­mer fam­i­lies. Re­in­forced grades (CF, GF) carry the high­est stiff­ness num­bers but the low­est elon­ga­tion and notched im­pact — the brit­tle/stiff trade is struc­tural. Elas­tomer mod­u­lus val­ues are re­port­ed low be­cause the poly­mer flex­es under test load; ten­sile strength re­mains use­ful as a rel­a­tive met­ric even though elon­ga­tion dom­i­nates elas­tomer ap­pli­ca­tions. (b) PCTG notched-im­pact fig­ures vary wide­ly with test method (ISO 180 Izod vs ISO 179 Charpy) and print ori­en­ta­tion; the ~8–24 kJ/m_<sup>2</sup> _range spans ven­dor TDS val­ues near the low end and in­de­pen­dent­ly mea­sured flat-print­ed spec­i­mens near the high end. Treat it as ori­en­ta­tion- and method-de­pen­dent, not a sin­gle al­low­able._
 
-**A.3 Process envelope**
+**A.3 Process en­ve­lope**
 
 | **Polymer** | **Nozzle (°C)** | **Bed (°C)** | **Chamber** | **Drying** | **Tier** |
 | --- | --- | --- | --- | --- | --- |
@@ -118,15 +120,15 @@ _Table A.2 — Mechanical envelope across the polymer families. Reinforced grade
 | **PVA / BVOH** | 195–225 | 50–65 | none | 45–60 °C, 8–12 h | 1 |
 | **PVB** | 215±10 | 70–80 | none | 45 °C, 8 h | 1 |
 
-_Table A.3 — Process envelope and hardware tier across the polymer families. The tier column maps to the §4 hardware definitions: Tier 1 baseline desktop, Tier 2 engineering desktop, Tier 3 active-chamber engineering, Tier 4 ultra-high-temperature industrial (beyond prosumer scope). Filament selection outside the hardware's tier capability produces unreliable results. *PEI-CF straddles the Tier 3/Tier 4 boundary: it prints in a Tier 3 active chamber, but its 140–155 °C bed and 350–390 °C nozzle exceed the Tier 3 envelope defined in §4 (bed_ £_120 °C) and require Tier 4 thermal hardware. Treat it as boundary hardware, not standard Tier 3. (d) PPA drying guidance varies by brand: the upper end (~140 °C, 8–12 h) suits the higher-melting engineering PPAs such as Bambu PPA-CF, while the printability-modified grades such as Siraya Fibreheart PPA specify a milder 80–100 °C for 4–6 h and treat drying as needed only when moisture symptoms appear. Follow the spool's own datasheet rather than a single family schedule._
+_Table A.3 — Process en­ve­lope and hard­ware tier across the poly­mer fam­i­lies. The tier col­umn maps to the §4 hard­ware def­i­ni­tions: Tier 1 base­line desk­top, Tier 2 en­gi­neer­ing desk­top, Tier 3 ac­tive-cham­ber en­gi­neer­ing, Tier 4 ultra-high-tem­per­a­ture in­dus­tri­al (be­yond pro­sumer scope). Fil­a­ment se­lec­tion out­side the hard­ware's tier ca­pa­bil­i­ty pro­duces un­re­li­able re­sults. *PEI-CF strad­dles the Tier 3/Tier 4 bound­ary: it prints in a Tier 3 ac­tive cham­ber, but its 140–155 °C bed and 350–390 °C noz­zle ex­ceed the Tier 3 en­ve­lope de­fined in §4 (bed_ £_120 °C) and re­quire Tier 4 ther­mal hard­ware. Treat it as bound­ary hard­ware, not stan­dard Tier 3. (d) PPA dry­ing guid­ance varies by brand: the upper end (~140 °C, 8–12 h) suits the high­er-melt­ing en­gi­neer­ing PPAs such as Bambu PPA-CF, while the print­abil­i­ty-mod­i­fied grades such as Sir­aya Fi­bre­heart PPA spec­i­fy a milder 80–100 °C for 4–6 h and treat dry­ing as need­ed only when mois­ture symp­toms ap­pear. Fol­low the spool's own datasheet rather than a sin­gle fam­i­ly sched­ule._
 
 ### Appendix B — Example calibrated filament profiles
 
-Bench-measured calibration values for specific filaments, captured on a representative prosumer setup as worked examples of the §23 calibration workflow. These values are **measured**, not vendor-supplied; they should be treated as starting points for re-calibration on the reader's actual hardware rather than as universal values. Spool-to-spool drift of 5–10% on EM and PA is normal within the same brand and color.
+Bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ments, cap­tured on a rep­re­sen­ta­tive pro­sumer setup as worked ex­am­ples of the §23 cal­i­bra­tion work­flow. These val­ues are **mea­sured**, not ven­dor-sup­plied; they should be treat­ed as start­ing points for re-cal­i­bra­tion on the read­er's ac­tu­al hard­ware rather than as uni­ver­sal val­ues. Spool-to-spool drift of 5–10% on EM and PA is nor­mal with­in the same brand and color.
 
-**B.1 Reference hardware setup** All values below were measured on a single enclosed CoreXY prosumer printer with a 0.4 mm hardened-tip nozzle (PCD-tipped for the CF-loaded and abrasive grades, hardened steel for the unfilled engineering polymers), in an active-chamber configuration capable of 45–55 °C ambient. Per-spool drying was performed to the §3.5 protocol before each calibration. The calibrations reported here used the Califlower Mk2 XY-shrinkage methodology and the 12-sample wall measurement EM method described in §23.4. Where a different nozzle size was used (0.6 mm high-flow), it is noted in the per-profile entry.
+**B.1 Ref­er­ence hard­ware setup** All val­ues below were mea­sured on a sin­gle en­closed CoreXY pro­sumer print­er with a 0.4 mm hard­ened-tip noz­zle (PCD-tipped for the CF-load­ed and abra­sive grades, hard­ened steel for the un­filled en­gi­neer­ing poly­mers), in an ac­tive-cham­ber con­fig­u­ra­tion ca­pa­ble of 45–55 °C am­bi­ent. Per-spool dry­ing was per­formed to the §3.5 pro­to­col be­fore each cal­i­bra­tion. The cal­i­bra­tions re­port­ed here used the Cal­iflow­er Mk2 XY-shrink­age method­ol­o­gy and the 12-sam­ple wall mea­sure­ment EM method de­scribed in §23.4. Where a dif­fer­ent noz­zle size was used (0.6 mm high-flow), it is noted in the per-pro­file entry.
 
-**B.2 Calibrated profiles (engineering polymers)**
+**B.2 Cal­i­brat­ed pro­files (en­gi­neer­ing poly­mers)**
 
 | **Filament** | **Nozzle (°C)** | **Bed (°C)** | **Max vol. (mm<sup>3</sup>/s)** | **EM** | **PA** | **XY shrink (%)** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -140,9 +142,9 @@ Bench-measured calibration values for specific filaments, captured on a represen
 | **iglidur I150-PF (PA6 tribological)** | 245 | 60 | 4 | 1.030 | 0.01–0.06 | — |
 | **Siraya Tech TPU 64D** | 260 | 45 | 5 | 0.970 | tuned | — |
 
-_Table B.1 — Bench-measured calibration profiles on a 0.4 mm PCD-tipped or hardened-steel nozzle. Bed surface varies by polymer family per §24; the values above assume the bed surface from that chapter's recommendation. The Prusament ASA profile is in progress at compilation; pressure advance and XY shrinkage are pending._
+_Table B.1 — Bench-mea­sured cal­i­bra­tion pro­files on a 0.4 mm PCD-tipped or hard­ened-steel noz­zle. Bed sur­face varies by poly­mer fam­i­ly per §24; the val­ues above as­sume the bed sur­face from that chap­ter's rec­om­men­da­tion. The Prusa­ment ASA pro­file is in progress at com­pi­la­tion; pres­sure ad­vance and XY shrink­age are pend­ing._
 
-**B.3 Calibrated profiles (0.6 mm high-flow nozzle)**
+**B.3 Cal­i­brat­ed pro­files (0.6 mm high-flow noz­zle)**
 
 | **Filament** | **Nozzle (°C)** | **Bed (°C)** | **Chamber (°C)** | **Max vol. (mm<sup>3</sup>/s)** | **EM** | **PA** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -150,13 +152,13 @@ _Table B.1 — Bench-measured calibration profiles on a 0.4 mm PCD-tipped or har
 | **Polymaker Fiberon PET-GF15 (0.6 mm HF)** | 290 | 80 | 55–60 | 13 | tuned | 0.030 |
 | **Polymaker Fiberon PPS-CF10 (0.6 mm Diamondback)** | 350 | 120 | 55–65 | ~10 | tuned | tuned |
 
-_Table B.2 — 0.6 mm high-flow profiles where the larger nozzle was used instead of the 0.4 mm default. Overhang fan settings: 40% for PET-GF15 (reduces stringing on the longer-melt high-flow setup); 0% for ASA and PPS-CF (interlayer adhesion sensitive to cooling at this nozzle scale)._
+_Table B.2 — 0.6 mm high-flow pro­files where the larg­er noz­zle was used in­stead of the 0.4 mm de­fault. Over­hang fan set­tings: 40% for PET-GF15 (re­duces string­ing on the longer-melt high-flow setup); 0% for ASA and PPS-CF (in­ter­lay­er ad­he­sion sen­si­tive to cool­ing at this noz­zle scale)._
 
-**B.4 Notes on workflow** Pressure advance is best stored per-filament rather than as a single machine-wide value, so the correct compensation travels with the material instead of requiring a manual reset between filaments. Most firmware implementations expose a way to do this: a per-filament start-G-code command (for example, `M900 K…` on Marlin, `M572 D0 S…` on RepRapFirmware and Prusa Buddy firmware, or the `SET_PRESSURE_ADVANCE` macro on Klipper), or a per-filament field in the slicer profile on printers that manage the value in firmware. The profiles above were captured with the value in the filament start G-code; the reader should use whichever mechanism their own firmware and slicer provide. Skew correction, where the frame is measured out of square, is applied either in firmware or as a G-code post-processing step and validated against a printed skew calibration model; the residual after correction on the reference setup was below 0.02°. Z-shrinkage compensation was intentionally skipped on most profiles where Z-axis dimensional precision was already within the engineering tolerance for the intended application; it is worth measuring only where tall parts must hold a tight Z dimension.
+**B.4 Notes on work­flow** Pres­sure ad­vance is best stored per-fil­a­ment rather than as a sin­gle ma­chine-wide value, so the cor­rect com­pen­sa­tion trav­els with the ma­te­ri­al in­stead of re­quir­ing a man­u­al reset be­tween fil­a­ments. Most firmware im­ple­men­ta­tions ex­pose a way to do this: a per-fil­a­ment start-G-code com­mand (for ex­am­ple, `M900 K…` on Mar­lin, `M572 D0 S…` on RepRap­Firmware and Prusa Buddy firmware, or the `SET_PRESSURE_ADVANCE` macro on Klip­per), or a per-fil­a­ment field in the slicer pro­file on print­ers that man­age the value in firmware. The pro­files above were cap­tured with the value in the fil­a­ment start G-code; the read­er should use which­ever mech­a­nism their own firmware and slicer pro­vide. Skew cor­rec­tion, where the frame is mea­sured out of square, is ap­plied ei­ther in firmware or as a G-code post-pro­cess­ing step and val­i­dat­ed against a print­ed skew cal­i­bra­tion model; the resid­u­al after cor­rec­tion on the ref­er­ence setup was below 0.02°. Z-shrink­age com­pen­sa­tion was in­ten­tion­al­ly skipped on most pro­files where Z-axis di­men­sion­al pre­ci­sion was al­ready with­in the en­gi­neer­ing tol­er­ance for the in­tend­ed ap­pli­ca­tion; it is worth mea­sur­ing only where tall parts must hold a tight Z di­men­sion.
 
 ### Appendix C — Brand index
 
-Alphabetical index of filament brands cited in this volume, with their primary product families and the chapter references where they appear. Brands with single-chapter coverage are listed once; brands spanning multiple polymer families are listed with the primary application axis noted.
+Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with their pri­ma­ry prod­uct fam­i­lies and the chap­ter ref­er­ences where they ap­pear. Brands with sin­gle-chap­ter cov­er­age are list­ed once; brands span­ning mul­ti­ple poly­mer fam­i­lies are list­ed with the pri­ma­ry ap­pli­ca­tion axis noted.
 
 | **Brand** | **Primary product families** | **Chapters** |
 | --- | --- | --- |
@@ -200,15 +202,15 @@ Alphabetical index of filament brands cited in this volume, with their primary p
 
 ### Appendix D — Consolidated references
 
-Source list for the data values, methodologies, and references cited throughout the volume. Per the editorial principle in §1.3, the citation hierarchy is manufacturer filament TDS first, resin manufacturer TDS second, peer-reviewed literature and independent testing third, with vendor marketing relegated to the bottom of the source stack. Where a stable canonical location exists, the URL is given below with the date it was last checked (May 2026). Filament technical datasheets are versioned and their document paths change with vendor website updates; for those, the manufacturer's official domain is given as the stable entry point rather than a deep link that will rot, and the reader should expect the live TDS to supersede any figure quoted here. This list does not claim per-claim version provenance: individual numeric values were drawn from whichever TDS revision was current during preparation, and that revision is not always recoverable. Treat the volume's figures as starting points to be confirmed against current vendor data, exactly as §1.3 and the Preface state.
+Source list for the data val­ues, method­olo­gies, and ref­er­ences cited through­out the vol­ume. Per the ed­i­to­ri­al prin­ci­ple in §1.3, the ci­ta­tion hi­er­ar­chy is man­u­fac­tur­er fil­a­ment TDS first, resin man­u­fac­tur­er TDS sec­ond, peer-re­viewed lit­er­a­ture and in­de­pen­dent test­ing third, with ven­dor mar­ket­ing rel­e­gat­ed to the bot­tom of the source stack. Where a sta­ble canon­i­cal lo­ca­tion ex­ists, the URL is given below with the date it was last checked (May 2026). Fil­a­ment tech­ni­cal datasheets are ver­sioned and their doc­u­ment paths change with ven­dor web­site up­dates; for those, the man­u­fac­tur­er's of­fi­cial do­main is given as the sta­ble entry point rather than a deep link that will rot, and the read­er should ex­pect the live TDS to su­per­sede any fig­ure quot­ed here. This list does not claim per-claim ver­sion prove­nance: in­di­vid­u­al nu­mer­ic val­ues were drawn from which­ever TDS re­vi­sion was cur­rent dur­ing prepa­ra­tion, and that re­vi­sion is not al­ways re­cov­er­able. Treat the vol­ume's fig­ures as start­ing points to be con­firmed against cur­rent ven­dor data, ex­act­ly as §1.3 and the Pref­ace state.
 
-**D.1 Independent testing datasets MyTechFun comparative filament test database.** An independently compiled dataset of tensile, layer-adhesion, and thermal measurements for a large number of filaments, tested on a single reference machine with a uniform test geometry. It is a useful cross-brand sanity check on manufacturers' TDS-published values. The database is the property of its author and is distributed to the project's Patreon supporters; its specific measured values are not reproduced in this volume. Readers who want the underlying numbers should obtain them directly from the MyTechFun project (mytechfun.com and the associated Patreon), under that project's own terms. §13.7 and §14.11 discuss, in general terms, the patterns such independent testing reveals — datasheet stiffness overstating printed-part performance, and heat figures diverging by test method — without citing any of the database's figures.
+**D.1 In­de­pen­dent test­ing datasets MyTech­Fun com­par­a­tive fil­a­ment test data­base.** An in­de­pen­dent­ly com­piled dataset of ten­sile, layer-ad­he­sion, and ther­mal mea­sure­ments for a large num­ber of fil­a­ments, test­ed on a sin­gle ref­er­ence ma­chine with a uni­form test ge­om­e­try. It is a use­ful cross-brand san­i­ty check on man­u­fac­tur­ers' TDS-pub­lished val­ues. The data­base is the prop­er­ty of its au­thor and is dis­trib­uted to the project's Pa­tre­on sup­port­ers; its spe­cif­ic mea­sured val­ues are not re­pro­duced in this vol­ume. Read­ers who want the un­der­ly­ing num­bers should ob­tain them di­rect­ly from the MyTech­Fun project (mytech­fun.com and the as­so­ci­at­ed Pa­tre­on), under that project's own terms. §13.7 and §14.11 dis­cuss, in gen­er­al terms, the pat­terns such in­de­pen­dent test­ing re­veals — datasheet stiff­ness over­stat­ing print­ed-part per­for­mance, and heat fig­ures di­verg­ing by test method — with­out cit­ing any of the data­base's fig­ures.
 
-**Prosumer-printer community troubleshooting analysis.** The author's statistical analysis of ~910 community-reported troubleshooting threads on a single prosumer printer model, classified into 15 issue categories. Cited in the polymer chapters as the empirical basis for the relative frequency of failure modes (VFA, layer adhesion loss, bed adhesion, warp) across polymer families. Method and classifier are documented in the author's published write-up; see the revision note in D.5 for where errata and supporting material are tracked.
+**Pro­sumer-print­er com­mu­ni­ty trou­bleshoot­ing anal­y­sis.** The au­thor's sta­tis­ti­cal anal­y­sis of ~910 com­mu­ni­ty-re­port­ed trou­bleshoot­ing threads on a sin­gle pro­sumer print­er model, clas­si­fied into 15 issue cat­e­gories. Cited in the poly­mer chap­ters as the em­pir­i­cal basis for the rel­a­tive fre­quen­cy of fail­ure modes (VFA, layer ad­he­sion loss, bed ad­he­sion, warp) across poly­mer fam­i­lies. Method and clas­si­fi­er are doc­u­ment­ed in the au­thor's pub­lished write-up; see the re­vi­sion note in D.5 for where er­ra­ta and sup­port­ing ma­te­ri­al are tracked.
 
-**Califlower Mk2 dimensional calibration methodology.** A multi-feature XY-shrinkage test geometry published on community model repositories alongside the calibration methodology used throughout this volume. Provides both external and internal dimensional checks for shrinkage compensation tuning. The model and accompanying method notes are published on the author's Printables profile (accessed May 2026).
+**Cal­iflow­er Mk2 di­men­sion­al cal­i­bra­tion method­ol­o­gy.** A multi-fea­ture XY-shrink­age test ge­om­e­try pub­lished on com­mu­ni­ty model repos­i­to­ries along­side the cal­i­bra­tion method­ol­o­gy used through­out this vol­ume. Pro­vides both ex­ter­nal and in­ter­nal di­men­sion­al checks for shrink­age com­pen­sa­tion tun­ing. The model and ac­com­pa­ny­ing method notes are pub­lished on the au­thor's Print­a­bles pro­file (ac­cessed May 2026).
 
-**D.2 Manufacturer technical datasheets** Filament TDS data is cited from the manufacturers' published documents on their official websites and distributor portals. The principal manufacturer reference points used across the volume:
+**D.2 Man­u­fac­tur­er tech­ni­cal datasheets** Fil­a­ment TDS data is cited from the man­u­fac­tur­ers' pub­lished doc­u­ments on their of­fi­cial web­sites and dis­trib­u­tor por­tals. The prin­ci­pal man­u­fac­tur­er ref­er­ence points used across the vol­ume:
 
 | **Manufacturer** | **Product families with TDS data cited** |
 | --- | --- |
@@ -232,74 +234,76 @@ Source list for the data values, methodologies, and references cited throughout 
 | **Siraya Tech** | Fibreheart PPA/PPA-CF/PPA-CF Core, TPU 64D, foaming product line |
 | **Spectrum** | PCTG, PC CF, PC/PTFE, PC/ABS FR V0, HDPE, PMMA |
 
-_Table D.1 — Manufacturer TDS sources by filament family. Each manufacturer publishes current technical datasheets on its official domain (e.g. bambulab.com, prusa3d.com, polymaker.com, 3dxtech.com, fiberlogy.com, spectrumfilaments.com, basf-forward-am.com, eastman.com); those domains are the stable entry point and were the live source checked May 2026. Deep links to individual TDS PDFs are deliberately not listed because vendors revise document paths frequently — but, unlike a prior revision of this appendix, the official domains above are given so the source is locatable. Where a datasheet states a version, the volume cites it inline (for example Table 14.6 cites the Bambu Lab PPA-CF TDS V1.0); where it does not, the figure should be treated as the revision current at the time of writing and reconfirmed against the live TDS._
+_Table D.1 — Man­u­fac­tur­er TDS sources by fil­a­ment fam­i­ly. Each man­u­fac­tur­er pub­lish­es cur­rent tech­ni­cal datasheets on its of­fi­cial do­main (e.g. bam­bu­lab.com, prusa3d.com, poly­mak­er.com, 3dx­tech.com, fiber­l­ogy.com, spec­trum­fil­a­ments.com, basf-for­ward-am.com, east­man.com); those do­mains are the sta­ble entry point and were the live source checked May 2026. Deep links to in­di­vid­u­al TDS PDFs are de­lib­er­ate­ly not list­ed be­cause ven­dors re­vise doc­u­ment paths fre­quent­ly — but, un­like a prior re­vi­sion of this ap­pen­dix, the of­fi­cial do­mains above are given so the source is lo­cat­able. Where a datasheet states a ver­sion, the vol­ume cites it in­line (for ex­am­ple Table 14.6 cites the Bambu Lab PPA-CF TDS V1.0); where it does not, the fig­ure should be treat­ed as the re­vi­sion cur­rent at the time of writ­ing and re­con­firmed against the live TDS._
 
-**D.3 Resin manufacturer reference data** Base-polymer TDS data is cited from the resin producers where the filament TDS is silent on a property of interest and the filament is clearly built on a documented resin grade. The principal resin producers referenced, with their official material-data domains (accessed May 2026):
+**D.3 Resin man­u­fac­tur­er ref­er­ence data** Base-poly­mer TDS data is cited from the resin pro­duc­ers where the fil­a­ment TDS is silent on a prop­er­ty of in­ter­est and the fil­a­ment is clear­ly built on a doc­u­ment­ed resin grade. The prin­ci­pal resin pro­duc­ers ref­er­enced, with their of­fi­cial ma­te­ri­al-data do­mains (ac­cessed May 2026):
 
-- **Eastman** — Tritan, Amphora, Eastar copolyester grades (eastman.com; product catalog at
-productcatalog.eastman.com).
+- **East­man** — Tri­tan, Am­pho­ra, Eas­t­ar copolyester grades (east­man.com; prod­uct cat­a­log at
+pro­duct­cat­a­log.east­man.com).
 
-- **Covestro** — Makrolon polycarbonate (covestro.com / solutions.covestro.com).
+- **Cove­stro** — Makrolon poly­car­bon­ate (cove­stro.com / so­lu­tions.cove­stro.com).
 - **SABIC** — Lexan PC, ULTEM PEI (sabic.com).
-- **BASF** — Elastollan TPU, Ultramid PA, Ultrason PSU/PPSU (basf.com; Forward AM at
-basf-forward-am.com).
+- **BASF** — Elas­tol­lan TPU, Ul­tra­mid PA, Ul­tra­son PSU/PPSU (basf.com; For­ward AM at
+basf-for­ward-am.com).
 
-- **Arkema** — Pebax PEBA, Kynar PVDF (arkema.com; hpp.arkema.com for the Kynar fluoropolymer
-family).
+- **Arke­ma** — Pebax PEBA, Kynar PVDF (arke­ma.com; hpp.arke­ma.com for the Kynar flu­o­ropoly­mer
+fam­i­ly).
 
-- **Solvay / Syensqo** — Radel PPSU, Ryton PPS, KetaSpire PEEK, AvaSpire PAEK (syensqo.com,
-formerly solvay.com specialty polymers).
+- **Solvay / Syen­sqo** — Radel PPSU, Ryton PPS, Ke­taSpire PEEK, AvaSpire PAEK (syen­sqo.com,
+for­mer­ly solvay.com spe­cial­ty poly­mers).
 
-- **DuPont** — Zytel and Zytel HTN polyamides, Delrin POM (dupont.com; note Delrin and the HTN line
-have moved through divestitures and may appear under successor-company domains).
+- **DuPont** — Zytel and Zytel HTN polyamides, Del­rin POM (dupont.com; note Del­rin and the HTN line
+have moved through di­vesti­tures and may ap­pear under suc­ces­sor-com­pa­ny do­mains).
 
-- **Victrex** — PEEK 450G and related grades (victrex.com).
-- **Kuraray** — Genestar PA9T (kuraray.com).
-Resin TDS and SDS documents on these domains are versioned; cite the version shown on the retrieved document for any audit use.
+- **Vic­trex** — PEEK 450G and re­lat­ed grades (vic­trex.com).
+- **Ku­raray** — Gen­es­tar PA9T (ku­raray.com).
+Resin TDS and SDS doc­u­ments on these do­mains are ver­sioned; cite the ver­sion shown on the re­trieved doc­u­ment for any audit use.
 
-**D.4 Standards bodies and occupational safety** Test-method standards are cited by their standard number, which is the stable identifier; full texts are obtained from the issuing body's catalog. **Mechanical testing:** ISO 527 (tensile), ISO 178 (flexural), ISO 179 / ISO 180 (Charpy / Izod impact); ASTM D638 (tensile), ASTM D790 (flexural), ASTM D256 (Izod) — ISO standards via iso.org, ASTM standards via astm.org. **Thermal testing:** ISO 75 / ASTM D648 (HDT), ISO 306 / ASTM D1525 (Vicat), ASTM D3418 (DSC), ASTM D955 (mold shrinkage). **Optical and surface:** ASTM D1003 (haze and transmittance), ASTM D785 (Rockwell hardness). **Flammability:** UL94 (flame test, via ulse.org), EN45545 (rail-vehicle fire-safety, via cen.eu / national standards bodies).
+**D.4 Stan­dards bod­ies and oc­cu­pa­tion­al safe­ty** Test-method stan­dards are cited by their stan­dard num­ber, which is the sta­ble iden­ti­fi­er; full texts are ob­tained from the is­su­ing body's cat­a­log. **Me­chan­i­cal test­ing:** ISO 527 (ten­sile), ISO 178 (flex­u­ral), ISO 179 / ISO 180 (Charpy / Izod im­pact); ASTM D638 (ten­sile), ASTM D790 (flex­u­ral), ASTM D256 (Izod) — ISO stan­dards via iso.org, ASTM stan­dards via astm.org. **Ther­mal test­ing:** ISO 75 / ASTM D648 (HDT), ISO 306 / ASTM D1525 (Vicat), ASTM D3418 (DSC), ASTM D955 (mold shrink­age). **Op­ti­cal and sur­face:** ASTM D1003 (haze and trans­mit­tance), ASTM D785 (Rock­well hard­ness). **Flamma­bil­i­ty:** UL94 (flame test, via ulse.org), EN45545 (rail-ve­hi­cle fire-safe­ty, via cen.eu / na­tion­al stan­dards bod­ies).
 
-**Indoor air and emissions.** ANSI/CAN/UL 2904, "Standard Method for Testing and Assessing Particle and Chemical Emissions from 3D Printers" (first edition, 2019) — UL Standards & Engagement, ulse.org; background and the underlying UL Chemical Safety / Georgia Tech research at chemicalinsights.ul.org. NIOSH, "Approaches to Safe 3D Printing: A Guide for Makerspace Users, Schools, Libraries, and Small Businesses," DHHS (NIOSH) Publication No. 2024-103, at cdc.gov/niosh/docs/2024-103/. NIOSH Health Hazard Evaluation Report 2017-0059-3291, "Evaluation of 3-D printer emissions and personal exposures at a manufacturing facility," at cdc.gov/niosh/hhe/ (reports/pdfs/2017-0059-3291.pdf). All accessed May 2026.
+**In­door air and emis­sions.** ANSI/CAN/UL 2904, "Stan­dard Method for Test­ing and As­sess­ing Par­ti­cle and Chem­i­cal Emis­sions from 3D Print­ers" (first edi­tion, 2019) — UL Stan­dards & En­gage­ment, ulse.org; back­ground and the un­der­ly­ing UL Chem­i­cal Safe­ty / Geor­gia Tech re­search at chem­i­calin­sights.ul.org. NIOSH, "Ap­proach­es to Safe 3D Print­ing: A Guide for Mak­erspace Users, Schools, Li­braries, and Small Busi­ness­es," DHHS (NIOSH) Pub­li­ca­tion No. 2024-103, at cdc.gov/niosh/docs/2024-103/. NIOSH Health Haz­ard Eval­u­a­tion Re­port 2017-0059-3291, "Eval­u­a­tion of 3-D print­er emis­sions and per­son­al ex­po­sures at a man­u­fac­tur­ing fa­cil­i­ty," at cdc.gov/niosh/hhe/ (re­ports/pdfs/2017-0059-3291.pdf). All ac­cessed May 2026.
 
-**Food contact and biocompatibility.** U.S. FDA food-contact regulations under 21 CFR Part 177 (polymer-specific subparts), via ecfr.gov; NSF/ANSI 51 (food-equipment materials) and NSF/ANSI/CAN 61 (drinking-water system components), via nsf.org. FDA, "Technical Considerations for Additive Manufactured Medical Devices — Guidance for Industry and Food and Drug Administration Staff" (finalized 5 December 2017; docket FDA-2016-D-1210), via fda.gov. ISO 10993-1, "Biological evaluation of medical devices — Part 1: Evaluation and testing within a risk management process," via iso.org. All accessed May 2026. As §8.9 and §19.4 stress, food-contact and biocompatibility certifications attach to a resin grade or a cleared device and validated process — not to filament generically.
+**Food con­tact and bio­com­pat­i­bil­i­ty.** U.S. FDA food-con­tact reg­u­la­tions under 21 CFR Part 177 (poly­mer-spe­cif­ic sub­parts), via ecfr.gov; NSF/ANSI 51 (food-equip­ment ma­te­ri­als) and NSF/ANSI/CAN 61 (drink­ing-water sys­tem com­po­nents), via nsf.org. FDA, "Tech­ni­cal Con­sid­er­a­tions for Ad­di­tive Man­u­fac­tured Med­i­cal De­vices — Guid­ance for In­dus­try and Food and Drug Ad­min­is­tra­tion Staff" (fi­nal­ized 5 De­cem­ber 2017; dock­et FDA-2016-D-1210), via fda.gov. ISO 10993-1, "Bi­o­log­i­cal eval­u­a­tion of med­i­cal de­vices — Part 1: Eval­u­a­tion and test­ing with­in a risk man­age­ment process," via iso.org. All ac­cessed May 2026. As §8.9 and §19.4 stress, food-con­tact and bio­com­pat­i­bil­i­ty cer­ti­fi­ca­tions at­tach to a resin grade or a cleared de­vice and val­i­dat­ed process — not to fil­a­ment gener­i­cal­ly.
 
-**D.5 Editorial scope and revision context** This volume was compiled May 2026, with brand surveys current to early 2026 and calibration profiles measured on the author's prosumer hardware in 2025–2026. The polymer-chemistry foundations and process-physics principles will remain accurate; the brand surveys, price ranges, and specific product availability will drift and should be verified against current vendor data for procurement decisions. Errata and updates are tracked on the author's GitHub repository alongside the supporting calibration methodology and the associated slicer calibration-edition fork.
+**D.5 Ed­i­to­ri­al scope and re­vi­sion con­text** This vol­ume was com­piled May 2026, with brand sur­veys cur­rent to early 2026 and cal­i­bra­tion pro­files mea­sured on the au­thor's pro­sumer hard­ware in 2025–2026. The poly­mer-chem­istry foun­da­tions and process-physics prin­ci­ples will re­main ac­cu­rate; the brand sur­veys, price ranges, and spe­cif­ic prod­uct avail­abil­i­ty will drift and should be ver­i­fied against cur­rent ven­dor data for pro­cure­ment de­ci­sions. Er­ra­ta and up­dates are tracked on the au­thor's GitHub repos­i­to­ry along­side the sup­port­ing cal­i­bra­tion method­ol­o­gy and the as­so­ci­at­ed slicer cal­i­bra­tion-edi­tion fork.
 
 ### Appendix E — License and terms of use
 
-This document is released under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license (CC BY-NC-ND 4.0)**. The full legal text and the plain-language summary are published by Creative Commons at creativecommons.org/licenses/by-nc-nd/4.0/. The summary below states what that license means in practice; where this summary and the official license text differ, the official text governs.
+This doc­u­ment is re­leased under the **Cre­ative Com­mons At­tri­bu­tion-Non­Com­mer­cial-NoDeriva­tives 4.0 In­ter­na­tion­al li­cense (CC BY-NC-ND 4.0)**. The full legal text and the plain-lan­guage sum­ma­ry are pub­lished by Cre­ative Com­mons at cre­ativecom­mons.org/li­cens­es/by-nc-nd/4.0/. The sum­ma­ry below states what that li­cense means in prac­tice; where this sum­ma­ry and the of­fi­cial li­cense text dif­fer, the of­fi­cial text gov­erns.
 
 **E.1 What you may do**
 
-- **Download and keep it.** You may download this document, store it, and read it on any device, at no
+- **Down­load and keep it.** You may down­load this doc­u­ment, store it, and read it on any de­vice, at no
 cost.
 
-- **Share it unchanged.** You may copy and redistribute the document in any medium or format — for
-example, sharing the PDF with others or hosting it for free download — provided it is the complete, unmodified document.
+- **Share it un­changed.** You may copy and re­dis­tribute the doc­u­ment in any medi­um or for­mat — for
+ex­am­ple, shar­ing the PDF with oth­ers or host­ing it for free down­load — pro­vid­ed it is the com­plete, un­mod­i­fied doc­u­ment.
 
-- **Use it freely for your own work.** You may apply the information here to your own printing, calibration,
-and material-selection decisions without restriction.
+- **Use it freely for your own work.** You may apply the in­for­ma­tion here to your own print­ing, cal­i­bra­tion,
+and ma­te­ri­al-se­lec­tion de­ci­sions with­out re­stric­tion.
 
-**E.2 Conditions and limits**
+**E.2 Con­di­tions and lim­its**
 
-- **Attribution.** When you share the document, keep the author identifier ("hyiger") and this license notice
-intact, and do not imply the author endorses you or your use of it.
+- **At­tri­bu­tion.** When you share the doc­u­ment, keep the au­thor iden­ti­fi­er ("hyiger") and this li­cense no­tice
+in­tact, and do not imply the au­thor en­dors­es you or your use of it.
 
-- **NonCommercial.** You may not use the document, in whole or in part, for commercial purposes. It may
-not be sold, bundled into a paid product or service, placed behind a paywall, or used primarily for commercial advantage or monetary compensation.
+- **Non­Com­mer­cial.** You may not use the doc­u­ment, in whole or in part, for com­mer­cial pur­pos­es. It may
+not be sold, bun­dled into a paid prod­uct or ser­vice, placed be­hind a pay­wall, or used pri­mar­i­ly for com­mer­cial ad­van­tage or mon­e­tary com­pen­sa­tion.
 
-- **NoDerivatives.** If you remix, transform, adapt, or otherwise build upon the document, you may not
-distribute the modified material. Share it as the complete original document, not as excerpts repackaged as a new work. (Brief quotation for review, commentary, teaching, or similar purposes, where permitted by applicable copyright exceptions such as fair use or fair dealing, is unaffected by this license.)
+- **NoDeriva­tives.** If you remix, trans­form, adapt, or oth­er­wise build upon the doc­u­ment, you may not
+dis­trib­ute the mod­i­fied ma­te­ri­al. Share it as the com­plete orig­i­nal doc­u­ment, not as ex­cerpts repack­aged as a new work. (Brief quo­ta­tion for re­view, com­men­tary, teach­ing, or sim­i­lar pur­pos­es, where per­mit­ted by ap­pli­ca­ble copy­right ex­cep­tions such as fair use or fair deal­ing, is un­af­fect­ed by this li­cense.)
 
-**E.3 No warranty and limitation of liability** This document is provided **as-is and as-available**, for general informational and educational purposes only. To the fullest extent permitted by law, the author offers it with no warranties of any kind concerning the document — express, implied, statutory, or otherwise — including, without limitation, warranties of accuracy, completeness, fitness for a particular purpose, or absence of errors. This as-is/as-available disclaimer is part of the CC BY-NC-ND 4.0 license and is restated here for clarity.
+**E.3 No war­ran­ty and lim­i­ta­tion of li­a­bil­i­ty** This doc­u­ment is pro­vid­ed **as-is and as-avail­able**, for gen­er­al in­for­ma­tion­al and ed­u­ca­tion­al pur­pos­es only. To the fullest ex­tent per­mit­ted by law, the au­thor of­fers it with no war­ranties of any kind con­cern­ing the doc­u­ment — ex­press, im­plied, statu­to­ry, or oth­er­wise — in­clud­ing, with­out lim­i­ta­tion, war­ranties of ac­cu­ra­cy, com­plete­ness, fit­ness for a par­tic­u­lar pur­pose, or ab­sence of er­rors. This as-is/as-avail­able dis­claimer is part of the CC BY-NC-ND 4.0 li­cense and is re­stat­ed here for clar­i­ty.
 
-3D printing involves high temperatures, moving machinery, electrical equipment, solvents, and material emissions. The processes, temperatures, chemicals, and settings described in this document carry real risk of personal injury, property damage, and equipment damage. Material data is summarized from manufacturer datasheets and other sources that change over time and may contain errors. **You are responsible for your own safety and for verifying any information before you rely on it.** Follow the safety data sheet and technical datasheet for your specific filament, the documentation for your specific hardware, and the chemical-handling and ventilation guidance appropriate to your workspace.
+3D print­ing in­volves high tem­per­a­tures, mov­ing ma­chin­ery, elec­tri­cal equip­ment, sol­vents, and ma­te­ri­al emis­sions. The pro­cess­es, tem­per­a­tures, chem­i­cals, and set­tings de­scribed in this doc­u­ment carry real risk of per­son­al in­jury, prop­er­ty dam­age, and equip­ment dam­age. Ma­te­ri­al data is sum­ma­rized from man­u­fac­tur­er datasheets and other sources that change over time and may con­tain er­rors. **You are re­spon­si­ble for your own safe­ty and for ver­i­fy­ing any in­for­ma­tion be­fore you rely on it.** Fol­low the safe­ty data sheet and tech­ni­cal datasheet for your spe­cif­ic fil­a­ment, the doc­u­men­ta­tion for your spe­cif­ic hard­ware, and the chem­i­cal-han­dling and ven­ti­la­tion guid­ance ap­pro­pri­ate to your workspace.
 
-To the fullest extent permitted by applicable law, the author ("hyiger") accepts no liability for any loss, injury, or damage of any kind arising from the use of, or reliance on, this document or the information in it. Use of
+To the fullest ex­tent per­mit­ted by ap­pli­ca­ble law, the au­thor ("hyiger") ac­cepts no li­a­bil­i­ty for any loss, in­jury, or dam­age of any kind aris­ing from the use of, or re­liance on, this doc­u­ment or the in­for­ma­tion in it. Use of
 
-this document is entirely at your own risk.
+this doc­u­ment is en­tire­ly at your own risk.
 
-**E.4 Trademarks and third-party material** Brand names, product names, company names, and standards designations in this document are the property of their respective owners and are used for identification and descriptive purposes only. Their use does not imply any affiliation with, sponsorship by, or endorsement from those owners. This license covers the text and original tables of this document; it does not grant any rights in third-party trademarks, datasheets, standards texts, or other referenced material, which remain governed by their own terms.
+**E.4 Trade­marks and third-party ma­te­ri­al** Brand names, prod­uct names, com­pa­ny names, and stan­dards des­ig­na­tions in this doc­u­ment are the prop­er­ty of their re­spec­tive own­ers and are used for iden­ti­fi­ca­tion and de­scrip­tive pur­pos­es only. Their use does not imply any af­fil­i­a­tion with, spon­sor­ship by, or en­dorse­ment from those own­ers. This li­cense cov­ers the text and orig­i­nal ta­bles of this doc­u­ment; it does not grant any rights in third-party trade­marks, datasheets, stan­dards texts, or other ref­er­enced ma­te­ri­al, which re­main gov­erned by their own terms.
+
+</div>
 
 ---
 
