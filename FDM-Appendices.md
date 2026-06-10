@@ -35,9 +35,6 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PC blend (general)** | 105–150 | — | 95–145 | 100 |
 | **PC-CF** | 142+ | — | 140 | 130 |
 | **ESD-PC** | 143 | — | 135–138 | 120 |
-
-| **Polymer** | **T<sub>g</sub>(°C)** | **T<sub>m</sub>(°C)** | **HDT @ 0.45 MPa (°C)** | **Continuous service (°C)** |
-| --- | --- | --- | --- | --- |
 | **PEI 9085-CF** | 186 | — | 180 | 170 |
 | **PEI 1010-CF** | 217 | — | 210 | 200 |
 | **PEEK** | 143 | 343 | 160 / 240 annealed | 250 |
@@ -51,6 +48,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PEBA 40D** | — | ~200 | 80–95 | 90 |
 
 <sub><em>Table A.1 — Ther­mal en­ve­lope across the poly­mer fam­i­lies cov­ered in this vol­ume. Con­tin­u­ous ser­vice tem­per­a­ture is derived from RTI/HDT data and creep behavior per polymer — there is no reliable T-offset formula — and is not the ab­so­lute upper limit, which is clos­er to T<sub>g</sub> or HDT. Use this col­umn for ser­vice-life cal­cu­la­tions; use HDT for short-du­ra­tion ther­mal events. (a) PETG is an amor­phous copolyester with no true crys­talline melt­ing point; it is pro­cessed across a melt/pro­cess­ing range of rough­ly 230–250 °C rather than at a de­fined T<sub>m</sub>. (b) The PEKK row is the amor­phous grade (PEKK-A); semi-crys­talline PEKK runs a high­er con­tin­u­ous-ser­vice en­ve­lope of rough­ly 220–240 °C, as noted in §19.4. (c) The PPA rows give print­able fil­a­ment-grade val­ues: com­mer­cial PPA fil­a­ments are print­abil­i­ty-mod­i­fied semi-aro­mat­ic copoly­mers with a melt­ing point near 230–260 °C, well below the 290–320 °C of neat high-tem­per­a­ture PA6T/PA9T resins. PPA-CF HDT is strong­ly load- and an­neal-de­pen­dent — rough­ly 120 °C at 1.80 MPa ris­ing to ~200 °C at 0.45 MPa after an­neal­ing — so the fil­a­ment datasheet should be read with the test basis in mind. The continuous-service figures reflect RTI-class data adjusted for grade: the low-crystallinity printability-modified unfilled grades are creep-limited near their ~80 °C T<sub>g</sub>, while CF grades retain stiffness well above it; the 180–200 °C figures sometimes quoted for PPA-CF are short-term or annealed HDT values, not continuous service.</em></sub>
+
 **A.2 Me­chan­i­cal en­ve­lope (XY-di­rec­tion, dry as-print­ed)**
 
 | **Polymer** | **Density (g/cm<sup>3</sup>)** | **Tensile (MPa)** | **Modulus (GPa)** | **Elongation (%)** | **Notched Izod (kJ/m<sup>2</sup>)** |
@@ -63,9 +61,6 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PP unfilled** | 0.90–0.91 | 15–25 | 1.0–1.4 | 100–600 | 5–15 |
 | **PP-GF (15–30%)** | 1.05–1.15 | 30–50 | 2.0–3.0 | 3–10 | 7–12 |
 | **PP-CF (15–30%)** | 0.91–1.00 | 25–45 | 2.0–4.0 | 3–6 | 10–15 |
-
-| **Polymer** | **Density (g/cm<sup>3</sup>)** | **Tensile (MPa)** | **Modulus (GPa)** | **Elongation (%)** | **Notched Izod (kJ/m<sup>2</sup>)** |
-| --- | --- | --- | --- | --- | --- |
 | **PA6 dry** | 1.13 | 70–85 | 2.0–3.0 | 30 / 5 (Z) | 5–8 |
 | **PA12** | 1.01 | 45–55 | 1.1–1.5 | 30–80 | 4–6 |
 | **PA6-CF (15–25%)** | 1.15 | 90–130 | 5–9 | 3–6 | 8–12 |
@@ -82,6 +77,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PEBA 40D** | 1.01 | 35–55 | ~0.08 | 400–700 | — |
 
 <sub><em>Table A.2 — Me­chan­i­cal en­ve­lope across the poly­mer fam­i­lies. Re­in­forced grades (CF, GF) carry the high­est stiff­ness num­bers but the low­est elon­ga­tion and notched im­pact — the brit­tle/stiff trade is struc­tural. Elas­tomer mod­u­lus val­ues are re­port­ed low be­cause the poly­mer flex­es under test load; ten­sile strength re­mains use­ful as a rel­a­tive met­ric even though elon­ga­tion dom­i­nates elas­tomer ap­pli­ca­tions. (b) PCTG elongation and notched-impact figures vary widely with resin grade, test method (ISO 180 Izod vs ISO 179 Charpy), specimen basis, and print ori­en­ta­tion; the ~8–24 kJ/m<sup>2</sup> impact range spans ven­dor TDS val­ues near the low end and in­de­pen­dent­ly mea­sured flat-print­ed spec­i­mens near the high end. Treat these as ori­en­ta­tion- and method-de­pen­dent, not single allowables.</em></sub>
+
 **A.3 Process en­ve­lope**
 
 | **Polymer** | **Nozzle (°C)** | **Bed (°C)** | **Chamber** | **Drying** | **Tier** |
@@ -92,9 +88,6 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **ABS / ASA** | 240–270 | 95–110 | enclosed | 60–70 °C, 4–6 h | 2 |
 | **PP family** | 200–280 | 20–105 | optional | unfilled: not required; GF/CF: follow TDS (some specify none; some 60–80 °C, 4–6 h) | 2 |
 | **PA12 / 612 / 11** | 245–280 | 60–90 | enclosed | 70–80 °C, 8–12 h | 2 |
-
-| **Polymer** | **Nozzle (°C)** | **Bed (°C)** | **Chamber** | **Drying** | **Tier** |
-| --- | --- | --- | --- | --- | --- |
 | **PA6 / 66** | 260–290 | 90–110 | passive 40–50 | 80–90 °C, 10–16 h | 2 |
 | **PA-CF / GF** | 265–295 | 90–110 | passive 40–50 | 90–110 °C, 8–10 h | 2 |
 | **PPA (unfilled)** | 275–310 | 80–110 | passive 40–60 | 80–140 °C, 4–12 h (d) | 3 |
@@ -115,6 +108,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PVB** | 215±10 | 70–80 | none | 45 °C, 8 h | 1 |
 
 <sub><em>Table A.3 — Process en­ve­lope and hard­ware tier across the poly­mer fam­i­lies. The tier col­umn maps to the §4 hard­ware def­i­ni­tions: Tier 1 base­line desk­top, Tier 2 en­gi­neer­ing desk­top, Tier 3 ac­tive-cham­ber en­gi­neer­ing, Tier 4 ultra-high-tem­per­a­ture in­dus­tri­al (be­yond pro­sumer scope). Fil­a­ment se­lec­tion out­side the hard­ware's tier ca­pa­bil­i­ty pro­duces un­re­li­able re­sults. *PEI-CF strad­dles the Tier 3/Tier 4 bound­ary: it prints in a Tier 3 ac­tive cham­ber, but its 140–155 °C bed and 350–390 °C noz­zle ex­ceed the Tier 3 en­ve­lope de­fined in §4 (bed <=120 °C) and re­quire Tier 4 ther­mal hard­ware. Treat it as bound­ary hard­ware, not stan­dard Tier 3. (d) PPA dry­ing guid­ance varies by brand: the upper end (~140 °C, 8–12 h) suits the high­er-melt­ing en­gi­neer­ing PPAs such as Bambu PPA-CF, while the print­abil­i­ty-mod­i­fied grades such as Sir­aya Fi­bre­heart PPA spec­i­fy a milder 80–100 °C for 4–6 h and treat dry­ing as need­ed only when mois­ture symp­toms ap­pear. Fol­low the spool's own datasheet rather than a sin­gle fam­i­ly sched­ule.</em></sub>
+
 ### Appendix B — Example calibrated filament profiles
 
 Bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ments, cap­tured on a rep­re­sen­ta­tive pro­sumer setup as worked ex­am­ples of the §23 cal­i­bra­tion work­flow. These val­ues are **mea­sured**, not ven­dor-sup­plied; they should be treat­ed as start­ing points for re-cal­i­bra­tion on the read­er's ac­tu­al hard­ware rather than as uni­ver­sal val­ues. Spool-to-spool drift of 5–10% on EM and PA is nor­mal with­in the same brand and color.
@@ -175,9 +169,6 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **NinjaTek** | NinjaFlex 85A, Cheetah 95A, Armadillo 75D | 16 |
 | **Nobufil** | PCTG, color-focused European specialty | 8 |
 | **Overture** | Easy Nylon (CoPA), ASA, PETG, generic engineering | 10, 13 |
-
-| **Brand** | **Primary product families** | **Chapters** |
-| --- | --- | --- |
 | **Polymaker** | PolyMax PC, PolyLite PC, PC-ABS, PC-PBT, PolyMide CoPA, Fiberon PA6-CF20, PA612-CF15, PA6-GF25, PPS-CF10, PolyFlex TPU, PolyMax TPU, PolyDissolve S1, PolyTerra PLA, PolyMax PETG | 6, 7, 13, 15, 16, 18, 20 |
 | **PPprint** | P-filament 721, P-support 279, P-surface 141 (PP system) | 11 |
 | **Prusament** | PC Blend, PC Blend CF, PC Space Grade Black, ASA, PETG, PVB, PA11-CF Carbon Fiber, PP CF, PP GF, PLA | 6, 7, 10, 11, 13, 15, 21 |
@@ -208,9 +199,6 @@ Source list for the data val­ues, method­olo­gies, and ref­er­ences cited t
 | **3D-Fuel** | Pro PCTG, ReFuel PCTG |
 | **3DXTech** | CarbonX, ThermaX, FluorX, 3DXSTAT product families |
 | **AzureFilm** | PC-ABS |
-
-| **Manufacturer** | **Product families with TDS data cited** |
-| --- | --- |
 | **Bambu Lab** | PC, PC FR, PPA-CF, PAHT-CF, PA6-CF, PA6-GF, TPU 95A |
 | **Braskem** | FL900PP-CF, FL500PP-GF, FL100PP, FL105PP, FL300PE |
 | **Eastman** | Tritan TX1001 resin TDS (foundational PCTG reference) |
@@ -226,6 +214,7 @@ Source list for the data val­ues, method­olo­gies, and ref­er­ences cited t
 | **Spectrum** | PCTG, PC CF, PC/PTFE, PC/ABS FR V0, HDPE, PMMA |
 
 <sub><em>Table D.1 — Man­u­fac­tur­er TDS sources by fil­a­ment fam­i­ly. Each man­u­fac­tur­er pub­lish­es cur­rent tech­ni­cal datasheets on its of­fi­cial do­main (e.g. bam­bu­lab.com, prusa3d.com, poly­mak­er.com, 3dx­tech.com, fiber­l­ogy.com, spec­trum­fil­a­ments.com, basf-for­ward-am.com, east­man.com); those do­mains are the sta­ble entry point and were the live source checked May 2026. Deep links to in­di­vid­u­al TDS PDFs are de­lib­er­ate­ly not list­ed be­cause ven­dors re­vise doc­u­ment paths fre­quent­ly — but, un­like a prior re­vi­sion of this ap­pen­dix, the of­fi­cial do­mains above are given so the source is lo­cat­able. Where a datasheet states a ver­sion, the vol­ume cites it in­line (for ex­am­ple Table 14.6 cites the Bambu Lab PPA-CF TDS V1.0); where it does not, the fig­ure should be treat­ed as the re­vi­sion cur­rent at the time of writ­ing and re­con­firmed against the live TDS.</em></sub>
+
 **D.3 Resin man­u­fac­tur­er ref­er­ence data** Base-poly­mer TDS data is cited from the resin pro­duc­ers where the fil­a­ment TDS is silent on a prop­er­ty of in­ter­est and the fil­a­ment is clear­ly built on a doc­u­ment­ed resin grade. The prin­ci­pal resin pro­duc­ers ref­er­enced, with their of­fi­cial ma­te­ri­al-data do­mains (ac­cessed May 2026):
 
 - **East­man** — Tri­tan, Am­pho­ra, Eas­t­ar copolyester grades (east­man.com; prod­uct cat­a­log at
