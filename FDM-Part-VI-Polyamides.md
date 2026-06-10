@@ -4,9 +4,7 @@
 
 ## Part VI — Polyamides
 
-_The polyamide fam­i­ly in FDM splits clean­ly into two tiers: aliphat­ic ny­lons (PA6, PA66, PA12, PA612,_
-
-_PA11) — the clas­sic en­gi­neer­ing fil­a­ments where the dom­i­nant vari­able is mois­ture; and the_
+_The polyamide fam­i­ly in FDM splits clean­ly into two tiers: aliphat­ic ny­lons (PA6, PA66, PA12, PA612, PA11) — the clas­sic en­gi­neer­ing fil­a­ments where the dom­i­nant vari­able is mois­ture; and the_
 
 _semi-aro­mat­ic PPA fam­i­ly — where higher T<sub>g</sub>, higher HDT, and an order-of-mag­ni­tude re­duc­tion in mois­ture sen­si­tiv­i­ty come at the cost of nar­row­er pro­cess­ing win­dows and ac­tive cham­ber_
 
