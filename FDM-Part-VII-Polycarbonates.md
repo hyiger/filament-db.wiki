@@ -143,9 +143,6 @@ The con­sumer-ac­ces­si­ble PC mar­ket clus­ters around eight ven­dors wi
 | **Brand** | **Catalog** | **Distinguishing notes** |
 | --- | --- | --- |
 | **Prusament (Prusa Polymers)** | PC Blend; PC Blend Carbon Fiber; PC Space Grade Black | Three-tier line from consumer engineering through space-qualified specialty; published printed-specimen data; the most-documented consumer PC brand |
-
-| **Brand** | **Catalog** | **Distinguishing notes** |
-| --- | --- | --- |
 | **Bambu Lab** | PC; PC FR | Tuned for reduced shrinkage; specifies chamber 45–60 °C; FR variant carries UL94 V-0 claim; mainstream consumer pricing |
 | **Polymaker** | PolyMax PC; PolyLite PC; PC-ABS; PC-PBT | Engineered alloys with partner polymers named on the TDS for PC-ABS and PC-PBT; PolyMax PC is the unnamed alloy in the consumer tier |
 | **Forward AM (BASF)** | Ultrafuse PC/ABS FR Black; Ultrafuse PC GF30 | Rail-vehicle FR certification (EN45545-2) on the FR product; GF30 is the stiffest commonly-available PC composite at the consumer tier |
@@ -155,6 +152,7 @@ The con­sumer-ac­ces­si­ble PC mar­ket clus­ters around eight ven­dors wi
 | **Nanovia** | PC family (PC-CF and PC-ABS variants) | French specialty manufacturer; product documentation requires distributor access; mechanical envelope places products in the engineering tier |
 
 <sub><em>Table 15.8 — Con­sumer-ac­ces­si­ble PC brand land­scape (early 2026). Prusa­ment, Bambu, and Poly­mak­er dom­i­nate con­sumer-tier shelves and ac­count for the ma­jor­i­ty of com­mu­ni­ty-shared print pro­files. For­ward AM Ul­tra­fuse and 3DX­Tech are the en­gi­neer­ing-qual­i­fi­ca­tion de­faults. Spec­trum's PC/PTFE is the only con­sumer ac­cess point for that spe­cif­ic com­pos­ite chem­istry. Brand cross-sub­sti­tu­tion with­in a sub-cat­e­go­ry (e.g., Prusa­ment PC Blend vs Bambu PC) is not free — the alloy part­ner dif­fers even when nei­ther brand names it, and the print­ed en­ve­lope can shift 10–20% on ten­sile and sub­stan­tial­ly more on T<sub>g</sub>.</em></sub>
+
 #### 15.13 Application fit
 
 **Choose gen­er­al-pur­pose PC blend when:** the part loads me­chan­i­cal­ly at ser­vice tem­per­a­tures 80–120 °C (en­gine-bay com­po­nents away from di­rect heat, elec­tron­ics hous­ings in warm en­vi­ron­ments, ma­chine guards near mo­tors); the selected PC blend's printed notched-impact performance is required and has been compared against PETG/PCTG on the same test basis; the part will be sol­vent-bond­ed or vapor-fin­ished (PC re­sponds well to di­chloro­meth­ane bond­ing for en­gi­neer­ing joints, with the han­dling caveats of §5.3); cost and print­abil­i­ty out­weigh the max­i­mum ther­mal en­ve­lope.
