@@ -18,7 +18,7 @@ PETG is poly­eth­yl­ene tereph­tha­late (PET) with a frac­tion of the eth�
 
 | **Property** | **Typical PETG** | **Notes** |
 | --- | --- | --- |
-| **Density (g/cm3)** | 1.23–1.27 | Pigment-dependent |
+| **Density (g/cm<sup>3</sup>)** | 1.23–1.27 | Pigment-dependent |
 | **T<sub>g</sub>(°C)** | 75–80 | Service ceiling (amorphous; annealing does not raise it) |
 | **T<sub>m</sub>(°C)** | n/a | No true T<sub>m</sub> - amorphous; print 230-250 |
 | **HDT @ 0.45 MPa (°C)** | 70–75 | Filament-form value |
@@ -98,7 +98,7 @@ _Table 8.2 — East­man Tri­tan TX1001 resin TDS. Note the gap be­tween resin
 
 | **Property** | **Spectrum Premium** | **Fiberlogy PCTG** | **FormFutura AthenaX** | **Tritan TX1001 (resin)** |
 | --- | --- | --- | --- | --- |
-| **Density (g/cm3)** | 1.23 | ~1.23 | ~1.23 | 1.18 |
+| **Density (g/cm<sup>3</sup>)** | 1.23 | ~1.23 | ~1.23 | 1.18 |
 | **Tensile @ yield (MPa)** | 44 | — | 44 | 43 |
 | **Tensile @ break (MPa)** | 46 | — | 44 | 58 |
 | **Elongation @ break (%)** | 220 | — | 220 | 185 |
@@ -153,7 +153,7 @@ _PCTG; nom­i­nal­ly still PETG._
 
 #### 8.6 Reinforced and specialty grades
 
-**PCTG-CF (typ­i­cal­ly 10% chopped CF).** Ref­er­ence val­ues from Spec­trum PCTG CF10: ten­sile yield 70 MPa (+59% vs un­filled), elon­ga­tion @ break 5% (-98%), notched Izod 4 kJ/m <sup>2</sup> (-96%), HDT @ 0.455 MPa 78 °C (+3%). The CF gives strength and stiff­ness but trades away the head­line im­pact tough­ness; PCTG-CF be­haves more like PETG-CF or short-fiber nylon than un­filled PCTG. Use for stiff, di­men­sion­al­ly sta­ble fix­tures and brack­ets, not im­pact-load­ed parts. Hard­ened noz­zle manda­to­ry.
+**PCTG-CF (typ­i­cal­ly 10% chopped CF).** Ref­er­ence val­ues from Spec­trum PCTG CF10: ten­sile yield 70 MPa (+59% vs the same ven­dor's un­filled PCTG), elon­ga­tion @ break 5% (-98% on that same comparison basis), notched Izod 4 kJ/m<sup>2</sup>, HDT @ 0.455 MPa 78 °C (+3%). Because im­pact data is strongly test-method and specimen-basis dependent, compare the CF and un­filled grades only against the same ven­dor's TDS or an identical printed-coupon test. The CF gives strength and stiff­ness but trades away the head­line im­pact tough­ness; PCTG-CF be­haves more like PETG-CF or short-fiber nylon than un­filled PCTG. Use for stiff, di­men­sion­al­ly sta­ble fix­tures and brack­ets, not im­pact-load­ed parts. Hard­ened noz­zle manda­to­ry.
 
 **PCTG-GF (typ­i­cal­ly 10% GF).** Sim­i­lar trade as CF, slight­ly less stiff, lighter color (white/translu­cent matte). 3D-Fuel, Spec­trum, and Fiber­l­ogy offer 10% GF grades. Pro­cess­ing win­dow match­es CF close­ly. Ag­gres­sive dry­ing be­cause fiber sur­face area in­creas­es mois­ture up­take.
 
@@ -170,7 +170,7 @@ _PCTG; nom­i­nal­ly still PETG._
 | **Chamber** | open or passively warm | No active heating required |
 | **Part cooling fan (%)** | 30–60 | Lower than PLA, higher than ABS; 100% acceptable on small features |
 | **Print speed (mm/s)** | 40–80 body / 30–50 wall | High melt strength tolerates fast moves; stringing increases |
-| **Max volumetric flow (mm3/s)** | 8–12 | 20+ on high-flow hotends (CHT, Bambu HF); always calibrate |
+| **Max volumetric flow (mm<sup>3</sup>/s)** | 8–12 | 20+ on high-flow hotends (CHT, Bambu HF); always calibrate |
 | **Retraction (direct drive)** | 0.6–1.2 mm @ 30–45 mm/s |  |
 | **Retraction (Bowden)** | 3–6 mm @ 30–45 mm/s |  |
 | **Pressure advance** | 0.03–0.06 | 3D-Fuel Pro PCTG calibrated at 0.053 in author's testing (see Appendix B) |
@@ -184,8 +184,7 @@ _Table 8.6 — PCTG start­ing print pa­ram­e­ters (0.4 mm noz­zle). Per-spo
 - **Avoid grid in­fill.** Grid lines cross with­in the same layer, drag­ging the noz­zle through ex­trud­ed ma­te­ri­al twice and
 de­posit­ing PCTG on the noz­zle until it even­tu­al­ly drops onto the part. 3D-Fuel's pub­lished process pro­files over­ride the typ­i­cal slicer de­fault to cubic or gy­roid for ex­act­ly this rea­son.
 
-- **Dis­able avoid_cross­ing_perime­ters.** A trav­el-path bug in cur­rent major slicer branch­es (2.9.x era) caus­es
-phan­tom ar­ti­facts when this op­tion is en­abled with PCTG/PETG-class ma­te­ri­als; the work­around is to leave the op­tion off.
+- **Dis­able avoid_cross­ing_perime­ters when it produces artifacts.** Some PCTG/PETG users have reported travel-path artifacts in recent slicer builds when this option is enabled; because the behavior is version- and model-specific, treat this as a troubleshooting switch rather than a universal rule.
 
 - **Watch top-sur­face dish­ing.** On low-den­si­ty sparse in­fill (≤15%) thin top sur­faces can pull down be­tween rafters
 as PCTG cools — same mech­a­nism as the PC Blend issue, just less se­vere. Use 6–8 top lay­ers, 20–25% cubic in­fill, or both.
@@ -203,7 +202,7 @@ poor­ly to PLA — use­ful as a re­lease in­ter­face for PLA sup­ports, de
 
 | **Method** | **PCTG suitability** | **Notes** |
 | --- | --- | --- |
-| **Sanding (dry/wet)** | Good | Wet sand 320 ﬁ 800 ﬁ 1500 for matte; keep moving, keep wet |
+| **Sanding (dry/wet)** | Good | Wet sand 320 -> 800 -> 1500 for matte; keep moving, keep wet |
 | **Mechanical polishing** | Good | After 2000 grit, plastic polish or buffing for near-transparent on clear grades |
 | **Acetone vapor smoothing** | Not effective | Attacks but doesn't flow; produces degraded matte surface |
 | **Ethyl acetate vapor smoothing** | Marginal | Better than acetone; PCTG response is inconsistent |

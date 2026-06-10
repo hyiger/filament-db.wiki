@@ -8,11 +8,11 @@ _The styren­ics: ABS, ASA, and HIPS - the orig­i­nal en­gi­neer­ing-ad­ja
 
 ### 10. Styrenics: ABS, ASA, HIPS
 
-The styrenic fam­i­ly is built on poly­styrene chem­istry with var­i­ous copoly­mer ad­di­tions for tough­ness, weather­abil­i­ty, or sol­u­bil­i­ty. Its three FDM-rel­e­vant mem­bers — ABS, ASA, and HIPS — share an ace­tone-based vapor-smooth­ing ca­pa­bil­i­ty and a char­ac­ter­is­tic warp­ing be­hav­ior that de­fines how they are print­ed. The fam­i­ly has been par­tial­ly dis­placed from desk­top FDM by PCTG and the poly­car­bon­ate blends for gen­er­al en­gi­neer­ing use, but it re­mains the most cost-ef­fec­tive en­closed-print ma­te­ri­al, the canon­i­cal choice for out­door ser­vice in the case of ASA, and the only wide­ly prac­ti­cal sol­u­ble-bath sup­port for the fam­i­ly in the case of HIPS. This chap­ter treats the shared chem­istry first, then each ma­te­ri­al in turn, then the process, post-pro­cess­ing, and se­lec­tion ques­tions com­mon to all three.
+The styrenic fam­i­ly is built on poly­styrene chem­istry with var­i­ous copoly­mer ad­di­tions for tough­ness, weather­abil­i­ty, or sol­u­bil­i­ty. Its three FDM-rel­e­vant mem­bers — ABS, ASA, and HIPS — share a char­ac­ter­is­tic warp­ing be­hav­ior that de­fines how they are print­ed, but their solvent workflows differ: ABS and ASA are normally smoothed with acetone, while HIPS is primarily dissolved or finished with limonene and is easily over-etched by acetone. The fam­i­ly has been par­tial­ly dis­placed from desk­top FDM by PCTG and the poly­car­bon­ate blends for gen­er­al en­gi­neer­ing use, but it re­mains the most cost-ef­fec­tive en­closed-print ma­te­ri­al, the canon­i­cal choice for out­door ser­vice in the case of ASA, and the only wide­ly prac­ti­cal sol­u­ble-bath sup­port for the fam­i­ly in the case of HIPS. This chap­ter treats the shared chem­istry first, then each ma­te­ri­al in turn, then the process, post-pro­cess­ing, and se­lec­tion ques­tions com­mon to all three.
 
 #### 10.1 Styrenic chemistry: the shared backbone
 
-All three ma­te­ri­als are amor­phous poly­mers built on a poly­styrene back­bone. Poly­styrene it­self is rigid, glossy, easy to process, and brit­tle; the styrenic en­gi­neer­ing fil­a­ments are all strate­gies for keep­ing the pro­cess­abil­i­ty and gloss while de­feat­ing the brit­tle­ness. Be­cause the back­bone is amor­phous, none of the three has a true melt­ing point — they soft­en pro­gres­sive­ly above a glass tran­si­tion near 100 °C rather than melt­ing sharply — and ABS and ASA share acetone vapor smoothing, while HIPS responds to the same technique using limonene — which is why a single post-processing technique (solvent vapor smoothing) applies across the family.
+All three ma­te­ri­als are amor­phous poly­mers built on a poly­styrene back­bone. Poly­styrene it­self is rigid, glossy, easy to process, and brit­tle; the styrenic en­gi­neer­ing fil­a­ments are all strate­gies for keep­ing the pro­cess­abil­i­ty and gloss while de­feat­ing the brit­tle­ness. Be­cause the back­bone is amor­phous, none of the three has a true melt­ing point — they soft­en pro­gres­sive­ly above a glass tran­si­tion near 100 °C rather than melt­ing sharply — and all three can be solvent-finished, but not with the same solvent: ABS and ASA are acetone-vapor materials, while HIPS is a limonene-soluble polystyrene-family support and finishing material.
 
 **ABS** (acry­loni­trile-bu­ta­di­ene-styrene) is a ter­poly­mer: acry­loni­trile con­trib­utes rigid­i­ty and chem­i­cal re­sis­tance, bu­ta­di­ene con­trib­utes im­pact tough­ness as a dis­crete dis­persed rub­ber phase, and styrene con­trib­utes pro­cess­abil­i­ty and sur­face gloss. **ASA** (acrylic-styrene-acry­loni­trile) re­places ABS's bu­ta­di­ene with an acry­late elas­tomer. That sin­gle sub­sti­tu­tion is the whole point of ASA: bu­ta­di­ene's car­bon–car­bon dou­ble bonds are the site of UV photo-ox­i­da­tion, so an ABS part chalks, yel­lows, and em­brit­tles with­in months of out­door ex­po­sure, where­as the sat­u­rat­ed acry­late rub­ber in ASA has no such dou­ble bonds and sur­vives years of UV. **HIPS** (high-im­pact poly­styrene) is the sim­plest of the three: poly­styrene im­pact-mod­i­fied with a dis­crete polybu­ta­di­ene phase, with no acry­loni­trile. It is less rigid and less chem­i­cal­ly re­sis­tant than ABS, but its poly­styrene base makes it sol­u­ble in limonene — the prop­er­ty that gives HIPS its main role as a sol­u­ble sup­port ma­te­ri­al.
 
@@ -20,7 +20,7 @@ The shared amor­phous back­bone also ex­plains the fam­i­ly's defin­ing pr
 
 #### 10.2 ABS
 
-ABS is the orig­i­nal en­gi­neer­ing fil­a­ment and re­mains the ref­er­ence against which the fam­i­ly is judged. Its glass tran­si­tion near 105 °C, ten­sile strength of rough­ly 30–45 MPa, mod­u­lus near 2 GPa, and elon­ga­tion of 10–40 % de­scribe a stiff, mod­er­ate­ly tough ma­te­ri­al with us­able heat re­sis­tance well above PLA or PETG. 2 Its head­line notched-Izod im­pact of rough­ly 15–25 kJ/m re­flects the bu­ta­di­ene rub­ber phase doing its job.
+ABS is the orig­i­nal en­gi­neer­ing fil­a­ment and re­mains the ref­er­ence against which the fam­i­ly is judged. Its glass tran­si­tion near 105 °C, ten­sile strength of rough­ly 30–45 MPa, mod­u­lus near 2 GPa, and elon­ga­tion of 10–40 % de­scribe a stiff, mod­er­ate­ly tough ma­te­ri­al with us­able heat re­sis­tance well above PLA or PETG. Its head­line notched-Izod im­pact of rough­ly 15–25 kJ/m<sup>2</sup> re­flects the bu­ta­di­ene rub­ber phase doing its job.
 
 The cost of that prop­er­ty set is print­abil­i­ty. ABS shrinks roughly 0.4–0.8 % linearly on cooling — modest, but accumulated layer by layer — and on parts larger than about 100 mm in any dimension the resulting warp is severe without an enclosure. The prac­ti­cal con­se­quence is that ABS is an en­closed-print­er ma­te­ri­al: a pas­sive en­clo­sure hold­ing the cham­ber at 40–50 °C is the re­al­is­tic min­i­mum, and prints will still lift at the cor­ners with­out good first-layer ad­he­sion and a brim. ABS also emits styrene and fine par­tic­u­late dur­ing print­ing; ven­ti­la­tion or fil­tra­tion is a mean­ing­ful con­sid­er­a­tion
 
@@ -57,14 +57,14 @@ The three ma­te­ri­als are close enough me­chan­i­cal­ly that a side-by-s
 
 | **Property** | **ABS** | **ASA** | **HIPS** |
 | --- | --- | --- | --- |
-| **Glass transition (T<sub>9</sub>)** | ~105 °C | ~100 °C | ~90–100 °C |
+| **Glass transition (T<sub>g</sub>)** | ~105 °C | ~100 °C | ~90–100 °C |
 | **Tensile strength** | 30–45 MPa | similar to ABS | ~34 MPa |
 | **Modulus** | ~2 GPa | similar to ABS | ~1.9 GPa |
 | **Elongation at break** | 10–40 % | similar to ABS | lower than ABS |
 | **Notched Izod impact** | 15–25 kJ/m<sup>2</sup> | similar to ABS | moderate |
 | **UV stability** | poor (months outdoors) | excellent (years outdoors) | poor |
 | **Chemical resistance** | moderate | moderate | lower (no acrylonitrile) |
-| **Solvent smoothing** | acetone | acetone | limonene |
+| **Solvent smoothing** | acetone | acetone | limonene; acetone only with caution because it over-etches |
 | **Primary role** | cost-driven engineering parts | outdoor service parts | soluble support |
 
 _Table 10.2 — Styrenic prop­er­ty en­ve­lope. ABS and ASA are me­chan­i­cal­ly near-equiv­a­lent; the col­umns that ac­tu­al­ly sep­a­rate the fam­i­ly are UV sta­bil­i­ty and the choice of smooth­ing sol­vent. HIPS trades rigid­i­ty and chem­i­cal re­sis­tance for limonene sol­u­bil­i­ty, which is what makes it use­ful as a sup­port._
@@ -95,7 +95,7 @@ ABS and ASA are smoothed with ace­tone, ap­plied as a con­trolled vapor rathe
 
 #### 10.8 Multi-material: HIPS as breakaway support
 
-On dual-ho­tend or IDEX hard­ware, HIPS pairs well with the poly­car­bon­ate blends as a break­away sup­port in­ter­face. The PC-to-HIPS ad­he­sion is in­ter­me­di­ate by na­ture — strong enough to hold the sup­port in place dur­ing the print, weak enough to re­lease clean­ly on cool-down with­out any dis­so­lu­tion step. A prac­ti­cal work­flow for PC Blend with HIPS break­away sup­port is a PEI or garo­lite plate pre­pared with Magi­goo PC, with two lay­ers of PCTG in­ter­face (rec­ti­lin­ear, 0.2 mm spac­ing, zero Z-gap) laid above the HIPS sup­port body. The PCTG in­ter­face re­leas­es more clean­ly than HIPS print­ed di­rect­ly against PC Blend, and it avoids the limonene bath en­tire­ly — a mean­ing­ful sim­pli­fi­ca­tion when the sup­port only needs to break away rather than dis­solve.
+On dual-ho­tend or IDEX hard­ware, HIPS pairs well with the poly­car­bon­ate blends as a break­away sup­port in­ter­face. The PC-to-HIPS ad­he­sion is in­ter­me­di­ate by na­ture — strong enough to hold the sup­port in place dur­ing the print, weak enough to re­lease clean­ly on cool-down with­out any dis­so­lu­tion step. A prac­ti­cal work­flow for PC Blend with HIPS break­away sup­port is a PEI or garo­lite plate pre­pared with Magi­goo PC, with HIPS used as both support body and interface at a tight but non-welded Z-gap tuned on the machine. Avoid PCTG as the PC interface: PC and copolyesters bond strongly enough that the interface can weld rather than release.
 
 #### 10.9 Brand landscape
 

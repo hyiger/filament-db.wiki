@@ -14,7 +14,7 @@ _after the poly­mer chap­ters; re­turn to them as work­flow ques­tions aris
 
 ### 22. Material selection decision framework
 
-Poly­mer se­lec­tion is the en­gi­neer­ing de­ci­sion that con­strains every down­stream choice on a print — process pa­ram­e­ters, hard­ware, post-pro­cess­ing, cost, and ul­ti­mate­ly ser­vice per­for­mance. The frame­work below is se­quen­tial: fil­ter by the hard­est con­straint first, then re­fine through the soft­er ones. When two poly­mers tie on the bind­ing con­straint, pick the cheap­er or more print­able one — the vol­ume's chap­ters cover when the sec­ond-tier choice is the right one to spend on.
+Poly­mer se­lec­tion is the en­gi­neer­ing de­ci­sion that con­strains every down­stream choice on a print — process pa­ram­e­ters, hard­ware, post-pro­cess­ing, cost, and ul­ti­mate­ly ser­vice per­for­mance. The frame­work below is constraint-first: identify the hard requirements, intersect the candidate polymer sets, then refine by cost, printability, and available hardware. When two poly­mers tie on the bind­ing con­straint, pick the cheap­er or more print­able one — the vol­ume's chap­ters cover when the sec­ond-tier choice is the right one to spend on.
 
 #### 22.1 The four decision axes
 
@@ -22,9 +22,9 @@ Poly­mer se­lec­tion is the en­gi­neer­ing de­ci­sion that con­strains 
 
 #### 22.2 Decision walkthrough
 
-The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Each step rules out poly­mers that fail the cur­rent con­straint; the sur­viv­ing set is the right an­swer.
+The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Evaluate all constraints that apply, mark every yes answer, then intersect the candidate sets. If only one hard constraint applies, the listed set is the starting answer; if none apply, use the default-tier choices at the end.
 
-| **Step** | **Question** | **If yes** ﬁ | **If no** ﬁ |
+| **Step** | **Question** | **If yes** -> | **If no** -> |
 | --- | --- | --- | --- |
 | **1** | Does the part need to be flexible (Shore D < 70)? | TPU, TPEE, PEBA, foaming elastomer (Ch 16) | Continue to step 2 |
 | **2** | Does the part see continuous service above 180 °C? | PPS-CF up to ~180 °C; above 200 °C, PAEK or outsource (Ch 18–19) | Continue to step 3 |
@@ -38,12 +38,12 @@ The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Each step
 | **10** | ESD-dissipative surface required? | ESD-PC (Ch 15) | Continue to step 11 |
 | **11** | Flame retardance (UL94 V-0) required? | FR-PC, PPS, PEI (Ch 15, 18) | Continue to step 12 |
 
-| **Step** | **Question** | **If yes** ﬁ | **If no** ﬁ |
+| **Step** | **Question** | **If yes** -> | **If no** -> |
 | --- | --- | --- | --- |
 | **12** | Optical clarity required? | PCTG (Ch 8), PETG clear, PMMA, PC clear (Ch 7, 17, 15) | Continue to step 13 |
 | **13** | None of the above special requirements apply? | PETG (cost), PLA (printability), PCTG (toughness step-up) | — |
 
-_Table 22.1 — Se­quen­tial ma­te­ri­al se­lec­tion de­ci­sion walk­through. Each yes an­swer ter­mi­nates the walk and se­lects from the list­ed poly­mers; each no an­swer con­tin­ues to the next step. The order of the steps reflects constraint dominance — the hardest-to-satisfy requirements come first. If more than one step answers yes, intersect the candidate sets rather than stopping at the first match; default-tier polymer choice (step 13) handles the bulk of all hobbyist work._
+_Table 22.1 — Ma­te­ri­al se­lec­tion de­ci­sion walk­through. The order of the steps reflects constraint dominance — the hardest-to-satisfy requirements come first — but real parts often answer yes to more than one row. Mark every applicable row, intersect the candidate sets, and then choose by cost, printability, and available hardware. Step 13 applies only when no special requirement dominates; it handles the bulk of hobbyist work._
 
 #### 22.3 Quick-reference: by application
 
@@ -82,7 +82,7 @@ A tem­per­a­ture tower prints a sin­gle tall ge­om­e­try with the noz­zl
 
 #### 23.3 Step 3 — Max volumetric flow
 
-3 Max vol­u­met­ric flow (mm /s) is the rate at which the ho­tend can melt and ex­trude fil­a­ment with­out under-ex­tru­sion. The test prints a sin­gle-wall ge­om­e­try with the flow rate stepped up­ward — typ­i­cal bands 3 3 3 span 5 mm /s to 20 mm /s in 1 mm /s steps. The fail­ure point is vis­i­ble as a sud­den tran­si­tion from solid wall to thin, gappy, or vis­i­bly under-ex­trud­ed bead. The measured maximum (MVF<sub>max</sub>) is the highest band before that failure. Slice at no more than 0.8 × MVF<sub>max</sub> for general work; engineering-grade work uses 0.6–0.7 × MVF<sub>max</sub> — both fractions of the measured maximum, not of an already-derated value — to build process margin against drift.
+Max vol­u­met­ric flow (mm<sup>3</sup>/s) is the rate at which the ho­tend can melt and ex­trude fil­a­ment with­out under-ex­tru­sion. The test prints a sin­gle-wall ge­om­e­try with the flow rate stepped up­ward — typical bands span 5 mm<sup>3</sup>/s to 20 mm<sup>3</sup>/s in 1 mm<sup>3</sup>/s steps. The fail­ure point is vis­i­ble as a sud­den tran­si­tion from solid wall to thin, gappy, or vis­i­bly under-ex­trud­ed bead. The measured maximum (MVF<sub>max</sub>) is the highest band before that failure. Slice at no more than 0.8 × MVF<sub>max</sub> for general work; engineering-grade work uses 0.6–0.7 × MVF<sub>max</sub> — both fractions of the measured maximum, not of an already-derated value — to build process margin against drift.
 
 #### 23.4 Step 4 — Extrusion multiplier (12-sample wall measurement)
 
@@ -136,7 +136,7 @@ Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3:
 | **PEBA** | smooth PEI | none | 50–60 | Releases cleanly without adhesive; easier than TPU |
 | **PMMA** | smooth PEI | glue stick | 100–110 | Brittle; thermal stress dominates; cool fully |
 | **POM** | glass + glue stick or PA-class sheet | Magigoo PA | 100–115 | Low surface energy; brim mandatory; ventilation required |
-| **PVDF** | smooth PEI | high-temp adhesive (e.g. Nano Polymer) | 90–110 | Warp-prone; all-metal hotend; chamber recommended |
+| **PVDF** | smooth PEI | none for small parts; high-temp adhesive/release for large or warp-prone parts | 90–110 | All-metal hotend; chamber recommended for warp control |
 | **PPS-CF** | G10 garolite | Magigoo PA | 110–120 | Active chamber 55–65 °C required; hardened nozzle mandatory |
 | **PEI / PEEK / PEKK** | industrial adhesive | beyond prosumer scope | 140–155 | Industrial chamber required; outside this volume's scope |
 | **PVA / BVOH** | smooth PEI | none | 50–65 | Print directly from a dryer; ambient air degrades quickly |
@@ -211,7 +211,7 @@ Multi-ma­te­ri­al print­ing ex­tends FDM be­yond sin­gle-color, sin­gle-
 
 #### 25.1 Four hardware architectures
 
-**Sin­gle-ex­trud­er multi-ma­te­ri­al (MMU) sys­tems** share one noz­zle across mul­ti­ple fil­a­ment feeds via an up­stream switch­ing mech­a­nism. Fil­a­ments swap by re­tract­ing the ac­tive fil­a­ment, ad­vanc­ing the new fil­a­ment through the cut­ter or splicer, and purg­ing the melt zone be­fore re­sum­ing the print. The ar­chi­tec­ture is me­chan­i­cal­ly sim­ple and cost-ef­fec­tive but in­tro­duces a sub­stan­tial purge tax: typ­i­cal purge vol­umes per 3 swap are 50–200 mm , ac­cu­mu­lat­ing quick­ly across a multi-color print to vol­umes that may ex­ceed the model it­self. Cham­ber com­pat­i­bil­i­ty be­tween fil­a­ments is also a hard con­straint — every load­ed fil­a­ment must tol­er­ate the cham­ber tem­per­a­ture dic­tat­ed by the high­est-tem­per­a­ture ma­te­ri­al in the print.
+**Sin­gle-ex­trud­er multi-ma­te­ri­al (MMU) sys­tems** share one noz­zle across mul­ti­ple fil­a­ment feeds via an up­stream switch­ing mech­a­nism. Fil­a­ments swap by re­tract­ing the ac­tive fil­a­ment, ad­vanc­ing the new fil­a­ment through the cut­ter or splicer, and purg­ing the melt zone be­fore re­sum­ing the print. The ar­chi­tec­ture is me­chan­i­cal­ly sim­ple and cost-ef­fec­tive but in­tro­duces a sub­stan­tial purge tax: typ­i­cal purge vol­umes per swap are 50–200 mm<sup>3</sup>, ac­cu­mu­lat­ing quick­ly across a multi-color print to vol­umes that may ex­ceed the model it­self. Cham­ber com­pat­i­bil­i­ty be­tween fil­a­ments is also a hard con­straint — every load­ed fil­a­ment must tol­er­ate the cham­ber tem­per­a­ture dic­tat­ed by the high­est-tem­per­a­ture ma­te­ri­al in the print.
 
 **Dual-ho­tend sys­tems** mount two in­de­pen­dent ho­tends on a shared tool­head. One ho­tend lifts out of the way while the other prints. Fil­a­ment swaps re­quire only switch­ing which ho­tend is ac­tive — no purge, no melt-zone con­tam­i­na­tion. The cost is me­chan­i­cal com­plex­i­ty and ad­di­tion­al cal­i­bra­tion: ho­tend off­set (XY and Z) must be char­ac­ter­ized for each ma­chine. Dual-ho­tend sys­tems sup­port com­bi­na­tions that MMU can­not, be­cause the two fil­a­ments never share a melt zone — dif­fer­ent tem­per­a­ture win­dows, dif­fer­ent filler sys­tems, even in­com­pat­i­ble ma­te­ri­als can be com­bined.
 
@@ -245,7 +245,7 @@ Sup­port ma­te­ri­al is the most com­mon multi-ma­te­ri­al ap­pli­ca­
 
 #### 25.4 Purge cost economics
 
-3 Sin­gle-ex­trud­er multi-ma­te­ri­al print­ing on a four-color part with 100 fil­a­ment swaps and a 100 mm purge per 3 3 swap con­sumes 10,000 mm of purged ma­te­ri­al — rough­ly 12 g for a 1.24 g/cm poly­mer. For a small model the purge weight may ex­ceed the model weight. Mit­i­ga­tions: re­duce purge vol­ume per swap (cal­i­brate against ac­tu­al cross-con­tam­i­na­tion; many sys­tems use high­er de­fault purge than nec­es­sary); de­sign the model to min­i­mize swaps (color block­ing rather than fine de­tail); use dual-ho­tend hard­ware which elim­i­nates purge en­tire­ly for fil­a­ment tran­si­tions; or ac­cept the purge cost as the price of color ca­pa­bil­i­ty.
+Sin­gle-ex­trud­er multi-ma­te­ri­al print­ing on a four-color part with 100 fil­a­ment swaps and a 100 mm<sup>3</sup> purge per swap con­sumes 10,000 mm<sup>3</sup> of purged ma­te­ri­al — rough­ly 12 g for a 1.24 g/cm<sup>3</sup> poly­mer. For a small model the purge weight may ex­ceed the model weight. Mit­i­ga­tions: re­duce purge vol­ume per swap (cal­i­brate against ac­tu­al cross-con­tam­i­na­tion; many sys­tems use high­er de­fault purge than nec­es­sary); de­sign the model to min­i­mize swaps (color block­ing rather than fine de­tail); use dual-ho­tend hard­ware which elim­i­nates purge en­tire­ly for fil­a­ment tran­si­tions; or ac­cept the purge cost as the price of color ca­pa­bil­i­ty.
 
 ### 26. Post-processing strategies
 
@@ -262,7 +262,7 @@ Vapor smooth­ing and bath smooth­ing in com­pat­i­ble sol­vents pro­duce 
 | **Polymer** | **Compatible solvent** | **Method** | **Hazard tier** |
 | --- | --- | --- | --- |
 | **ABS, ASA** | Acetone | Vapor smoothing in closed container with brief warm-vapor exposure | Flammable; ventilation required |
-| **HIPS** | Limonene; acetone | Bath dissolution; vapor smoothing also works | Skin sensitizer (limonene); flammable (acetone) |
+| **HIPS** | Limonene; acetone with caution | Limonene bath dissolution/finishing; acetone can surface-finish but over-etches easily | Skin sensitizer (limonene); flammable (acetone) |
 | **PVB** | Isopropyl alcohol | Vapor or bath; vendor-recommended workflow | Low; household-tier solvent |
 | **PLA** | No safe household-tier solvent; DCM and ethyl acetate work | Heat-gun gloss possible; mechanical only for matte | OSHA carcinogen (DCM); flammable (ethyl acetate) |
 | **PETG, PCTG** | No safe household-tier solvent; DCM works (same hazard tier as the PC row) | Mechanical preferred; XTC-3D / 2K epoxy for gloss | OSHA carcinogen (DCM); fume hood mandatory |
@@ -281,7 +281,7 @@ Sur­face coat­ings cover three ap­pli­ca­tion class­es: **gloss and fill**
 
 #### 26.4 Heat treatment (annealing)
 
-An­neal­ing serves dif­fer­ent pur­pos­es for amor­phous and semi-crys­talline poly­mers. For amor­phous poly­mers (PETG, PCTG, ABS, ASA, PC), an­neal­ing re­lieves resid­u­al stress from rapid layer cool­ing — mod­est im­prove­ment to di­men­sion­al sta­bil­i­ty and creep re­sis­tance, no change to HDT. Tem­per­a­ture must stay below T by 10–15 °C to avoid dis­tor­tion; typ­i­cal sched­ules 60–100 °C for 2–4 hours de­pend­ing on poly­mer. g For semi-crys­talline poly­mers (PLA, PA, PP, PPA, PEEK), an­neal­ing de­vel­ops crys­tallini­ty — sub­stan­tial gains in HDT and stiff­ness, di­men­sion­al change of 1–3% as the poly­mer chains pack into or­dered re­gions. Sched­ule must stay above T but below T . Per-poly­mer de­tail in §3.6 and the poly­mer chap­ters; the g m un­filled-PPA ex­cep­tion in §14.9 is the most im­por­tant caveat (warp dur­ing the heat soak car­ries through to the final part).
+An­neal­ing serves dif­fer­ent pur­pos­es for amor­phous and semi-crys­talline poly­mers. For amor­phous poly­mers (PETG, PCTG, ABS, ASA, PC), an­neal­ing re­lieves resid­u­al stress from rapid layer cool­ing — mod­est im­prove­ment to di­men­sion­al sta­bil­i­ty and creep re­sis­tance, no change to HDT. Tem­per­a­ture must stay below T<sub>g</sub> by 10–15 °C to avoid dis­tor­tion; typ­i­cal sched­ules 60–100 °C for 2–4 hours de­pend­ing on poly­mer. For semi-crys­talline poly­mers (PLA, PA, PP, PPA, PEEK), an­neal­ing de­vel­ops crys­tallini­ty — sub­stan­tial gains in HDT and stiff­ness, di­men­sion­al change of 1–3% as the poly­mer chains pack into or­dered re­gions. Sched­ule must stay above T<sub>g</sub> but below T<sub>m</sub>. Per-poly­mer de­tail in §3.6 and the poly­mer chap­ters; the un­filled-PPA ex­cep­tion in §14.9 is the most im­por­tant caveat (warp dur­ing the heat soak car­ries through to the final part).
 
 #### 26.5 Assembly: gluing, fastening, inserts
 

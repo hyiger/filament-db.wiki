@@ -34,7 +34,7 @@ _Table 11.1 — PP fil­a­ment vari­ants. Fiber re­in­force­ment is the pri
 
 | **Property** | **Unfilled PP** | **PP-GF (15–30%)** | **PP-CF (15–30%)** |
 | --- | --- | --- | --- |
-| **Density (g/cm3)** | 0.90–0.91 | 1.05–1.15 | 0.91–1.00 |
+| **Density (g/cm<sup>3</sup>)** | 0.90–0.91 | 1.05–1.15 | 0.91–1.00 |
 | **Tensile strength, XY (MPa)** | 15–25 | 30–50 | 25–45 |
 | **Tensile modulus, XY (GPa)** | 1.0–1.4 | 2.0–3.0 | 2.0–4.0 |
 | **Elongation @ break (%)** | 100–600 | 3–10 | 3–6 |
@@ -49,7 +49,7 @@ _Table 11.1 — PP fil­a­ment vari­ants. Fiber re­in­force­ment is the pri
 | **Living-hinge capable** | yes | no | no |
 | **Hardened nozzle required** | no | yes | yes |
 
-_Table 11.2 — PP prop­er­ty en­ve­lope by vari­ant. HDT fig­ures should be read cau­tious­ly: the 158 °C value quot­ed for some PP-CF grades at 0.45 MPa is con­sis­tent with the test method but does not mean the part is func­tion­al under load at that tem­per­a­ture. PP creeps above 60–70 °C re­gard­less of HDT fig­ure._
+_Table 11.2 — PP prop­er­ty en­ve­lope by vari­ant. HDT fig­ures should be read cau­tious­ly: the 158 °C value quot­ed for some PP-CF grades at 0.45 MPa is con­sis­tent with the test method but does not mean the part is func­tion­al under sustained load at that tem­per­a­ture. Un­filled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound._
 
 **Chem­i­cal re­sis­tance is where PP gen­uine­ly ex­cels.** Across ven­dor data and the pub­lished lit­er­a­ture, PP demon­strates re­sis­tance to di­lute and con­cen­trat­ed acids (acetic, boric, hy­drochlo­ric, phos­phor­ic, sul­fu­ric), hy­drox­ide bases (am­mo­ni­um, sodi­um, potas­si­um, bar­i­um, mag­ne­sium, cal­ci­um), most alcohols, polar organic solvents (acetone, ethanol, methyl ethyl ketone), salt solutions, and water up to 80 °C. PP is degraded by strong oxidizers (concentrated nitric acid, chromic acid, hot sulfuric acid above 60%), and aromatic and chlorinated hydrocarbons swell PP, increasingly at elevated temperature.
 
@@ -67,11 +67,11 @@ cool­ing for re­lease.
 
 **Prusa­ment PP Car­bon Fiber**
 
-Man­u­fac­tured by Prusa Poly­mers, Czech Re­pub­lic; car­bon fiber re­cy­cled from man­u­fac­tur­ing waste and end-of-life CF com­pos­ites. Den­si­ty 0.91 g/cm<sup>3</sup>, 0.03% 24-hour mois­ture ab­sorp­tion, HDT 158 °C / 115 °C (at 0.45 and 1.80 MPa). Tensile yield 27.3 ± 0.7 MPa horizontal (XY), 30.7 ± 0.3 MPa "vertical" (XZ specimen orientation, not Z interlayer loading — true Z interlayer adhesion is 13 ± 1 MPa per the same TDS); modulus 2.1 / 2.5 GPa; Charpy un­notched 19 kJ/m<sup>2</sup>. 650 g spools. Print at 270 ± 10 °C noz­zle, 85 ± 10 °C bed, £40 mm/s, fan off, ex­tru­sion mul­ti­pli­er 1.09. Prusa PP sheet rec­om­mend­ed; PEI smooth + PP pack­ing tape is the doc­u­ment­ed al­ter­na­tive. No en­clo­sure re­quired.
+Man­u­fac­tured by Prusa Poly­mers, Czech Re­pub­lic; car­bon fiber re­cy­cled from man­u­fac­tur­ing waste and end-of-life CF com­pos­ites. Den­si­ty 0.91 g/cm<sup>3</sup>, 0.03% 24-hour mois­ture ab­sorp­tion, HDT 158 °C / 115 °C (at 0.45 and 1.80 MPa). Tensile yield 27.3 ± 0.7 MPa horizontal (XY), 30.7 ± 0.3 MPa "vertical" (XZ specimen orientation, not Z interlayer loading — true Z interlayer adhesion is 13 ± 1 MPa per the same TDS); modulus 2.1 / 2.5 GPa; Charpy un­notched 19 kJ/m<sup>2</sup>. 650 g spools. Print at 270 ± 10 °C noz­zle, 85 ± 10 °C bed, <=40 mm/s, fan off, ex­tru­sion mul­ti­pli­er 1.09. Prusa PP sheet rec­om­mend­ed; PEI smooth + PP pack­ing tape is the doc­u­ment­ed al­ter­na­tive. No en­clo­sure re­quired.
 
 **Prusa­ment PP Glass Fiber**
 
-Glass-fiber sib­ling of PP-CF. Den­si­ty 1.12 g/cm<sup>3</sup>, MFR 14.7 g/10 min, HDT 138.3 / 112.6 °C, ten­sile yield 40.3 / 48.8 MPa hor­i­zon­tal/ver­ti­cal, mod­u­lus 2.1 / 2.5 GPa, Charpy un­notched 17.6 / 26.9 kJ/m<sup>2</sup>. 850 g spools, nat­u­ral color only. Print at 245 ± 10 °C, 95 ± 10 °C bed, £50 mm/s, ex­tru­sion mul­ti­pli­er 1.03, in­fill/perime­ter over­lap 15% (no­tably lower than the 40% used for PP-CF). PP sheet, hard­ened noz­zle. PP-GF is the stiffer, high­er-HDT, lower-cost choice with­in the Prusa­ment PP fam­i­ly.
+Glass-fiber sib­ling of PP-CF. Den­si­ty 1.12 g/cm<sup>3</sup>, MFR 14.7 g/10 min, HDT 138.3 / 112.6 °C, ten­sile yield 40.3 / 48.8 MPa hor­i­zon­tal/ver­ti­cal, mod­u­lus 2.1 / 2.5 GPa, Charpy un­notched 17.6 / 26.9 kJ/m<sup>2</sup>. 850 g spools, nat­u­ral color only. Print at 245 ± 10 °C, 95 ± 10 °C bed, <=50 mm/s, ex­tru­sion mul­ti­pli­er 1.03, in­fill/perime­ter over­lap 15% (no­tably lower than the 40% used for PP-CF). PP sheet, hard­ened noz­zle. PP-GF is the stiffer, high­er-HDT, lower-cost choice with­in the Prusa­ment PP fam­i­ly.
 
 **Braskem FL900PP fam­i­ly**
 
@@ -119,9 +119,9 @@ Ger­many; polypropy­lene spe­cial­ist. P-fil­a­ment 721 ex­trudes at only
 | **Enclosure** | beneficial | optional | not required |
 | **Chamber temp (°C)** | 25–50 | 25–50 | ambient |
 | **Nozzle hardness** | brass OK | hardened | hardened |
-| **Drying** | no | yes | yes |
+| **Drying** | no | per TDS | per TDS |
 
-_Table 11.3 — PP start­ing print pa­ram­e­ters. *Un­filled-PP bed tem­per­a­ture is dic­tat­ed by the ad­he­sion strat­e­gy: PP pack­ing tape works at 80–100 °C; the cold-bed ap­proach uses a 20 °C steady-state bed; the his­tor­i­cal Recreus work­flow used 40 °C on PEI with PP glue._
+_Table 11.3 — PP start­ing print pa­ram­e­ters. *Un­filled-PP bed tem­per­a­ture is dic­tat­ed by the ad­he­sion strat­e­gy: PP pack­ing tape works at 80–100 °C; the cold-bed ap­proach uses a 20 °C steady-state bed; the his­tor­i­cal Recreus work­flow used 40 °C on PEI with PP glue. Drying guidance is formulation-specific for PP-GF and PP-CF: some brands specify 60–80 °C for 4–6 h, while others explicitly do not require drying._
 
 Fan-off op­er­a­tion is es­sen­tial for layer ad­he­sion; PP's nar­row win­dow be­tween crys­tal­liza­tion onset and the tem­per­a­ture at which sub­se­quent lay­ers fuse means ag­gres­sive cool­ing pro­duces vis­i­ble layer sep­a­ra­tion. Walls 3–5 perime­ters to com­pen­sate for mod­est in­ter­lay­er strength (Prusa­ment PP-CF TDS: in­ter­lay­er ad­he­sion 13 ± 1 MPa vs bulk fil­a­ment ten­sile of 21 MPa). Top-sur­face dish­ing on sparse in­fill is a known fail­ure mode — switch from gy­roid to cubic at 20–25% den­si­ty and in­crease top lay­ers to 6–8.
 
@@ -145,7 +145,7 @@ Paint­ing and glu­ing are the prin­ci­pal lim­i­ta­tions. Stan­dard ad­
 
 #### 11.9 Multi-material and dual-hotend considerations
 
-Multi-ma­te­ri­al print­ers that share a sin­gle noz­zle (sin­gle-ex­trud­er MMU sys­tems) or that op­er­ate two ho­tends in a sin­gle en­clo­sure (dual-ho­tend, IDEX) face the same con­straint: the cham­ber tem­per­a­ture and bed tem­per­a­ture must be com­pat­i­ble with every fil­a­ment load­ed in the print. Sev­er­al print­er man­u­fac­tur­ers pub­lish ex­plic­it com­pat­i­bil­i­ty cat­e­gories at slice time; the un­der­ly­ing physics is the same re­gard­less of which print­er en­forces it. **PP, PP-CF, and PP-GF are medi­um-tem­per­a­ture** ma­te­ri­als in these schemes, along­side HIPS, PE, PE-CF, EVA, and PHA. High-tem­per­a­ture fil­a­ments (ABS, ASA, PC, PA, PA-CF, PA-GF, PA6-CF, PET-CF, PPS, PPS-CF, PPA-CF, PPA-GF, ABS-GF) can­not be mixed with PP in a sin­gle print be­cause the cham­ber and bed tem­per­a­tures re­quired for the en­gi­neer­ing ma­te­ri­al will de­grade or warp the PP. Low-tem­per­a­ture fil­a­ments (PLA, PETG, PETG-CF, TPU, PVA, BVOH, PCTG) can be mixed with PP with care­ful cham­ber tem­per­a­ture man­age­ment to avoid soft­en­ing the low-temp ma­te­ri­al. (Note that the classic HIPS-supports-ABS workflow of Chapter 10 is, under these slicer-enforced schemes, a cautioned high/medium pairing: it works because HIPS tolerates ABS's chamber and bed temperatures, not because the two share a temperature class.)
+Multi-ma­te­ri­al print­ers that share a sin­gle noz­zle (sin­gle-ex­trud­er MMU sys­tems) or that op­er­ate two ho­tends in a sin­gle en­clo­sure (dual-ho­tend, IDEX) face the same con­straint: the cham­ber tem­per­a­ture and bed tem­per­a­ture must be com­pat­i­ble with every fil­a­ment load­ed in the print. Sev­er­al print­er man­u­fac­tur­ers pub­lish ex­plic­it com­pat­i­bil­i­ty cat­e­gories at slice time; the un­der­ly­ing physics is the same re­gard­less of which print­er en­forces it. **PP, PP-CF, and PP-GF are medi­um-tem­per­a­ture** ma­te­ri­als in these schemes, along­side HIPS, PE, PE-CF, EVA, and PHA. High-tem­per­a­ture fil­a­ments (ABS, ASA, PC, PA, PA-CF, PA-GF, PA6-CF, PET-CF, PPS, PPS-CF, PPA-CF, PPA-GF, ABS-GF) are generally poor PP partners unless the specific materials and chamber profile are validated, because the chamber and bed temperatures required for the engineering material can degrade or warp the PP. Low-tem­per­a­ture fil­a­ments (PLA, PETG, PETG-CF, TPU, PVA, BVOH, PCTG) can be mixed with PP with care­ful cham­ber tem­per­a­ture man­age­ment to avoid soft­en­ing the low-temp ma­te­ri­al. (Note that the classic HIPS-supports-ABS workflow of Chapter 10 is, under these slicer-enforced schemes, a cautioned high/medium pairing: it works because HIPS tolerates ABS's chamber and bed temperatures, not because the two share a temperature class.)
 
 **Sup­port in­ter­faces.** PP's poor ad­he­sion to other ma­te­ri­als makes it an ex­cel­lent break­away sup­port in­ter­face in some pair­ings; in the re­verse di­rec­tion, PCTG and HIPS can serve as break­away in­ter­faces for PP. PP­print's P-sup­port 279 is a ded­i­cat­ed PP-com­pat­i­ble break­away sup­port that pairs with P-fil­a­ment 721. **Multi-ma­te­ri­al buf­fer sys­tems**: long multi-curve fil­a­ment paths in fil­a­ment buf­fers (AMS-style en­clo­sures, MMU buf­fers, side-mount­ed spool hold­ers with PTFE rout­ing) in­crease re­trac­tion-in­duced string­ing and fil­a­ment drag, both of which PP tol­er­ates poor­ly. Fiber-filled PP can wear in­ter­nal buf­fer com­po­nents on sys­tems not de­signed for abra­sive ma­te­ri­als; check that the buf­fer sys­tem doc­u­men­ta­tion lists fiber-filled ma­te­ri­al sup­port be­fore run­ning PP-CF or PP-GF through it.
 

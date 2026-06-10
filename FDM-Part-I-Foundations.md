@@ -55,7 +55,7 @@ All three are tereph­tha­late copolyesters built from tereph­thal­ic acid (T
 
 #### 2.2 PP, PPA, PPS — three unrelated families sharing initials
 
-**PP** (polypropy­lene) is a poly­olefin com­mod­i­ty plas­tic, T<sub>g</sub> below room tem­per­a­ture, T<sub>m</sub> near 160 °C, Shore D around 70, hy­dropho­bic, low sur­face en­er­gy. **PPA** (polyph­tha­la­mide) is a semi-aro­mat­ic polyamide — a nylon with ph­thal­ic acid in the back­bone — T<sub>g</sub> 120–140 °C, T<sub>m</sub> 290–320 °C, hy­gro­scop­ic. **PPS** (polypheny­lene sul­fide) is an aro­mat­ic en­gi­neer­ing poly­mer with near-uni­ver­sal chem­i­cal re­sis­tance and con­tin­u­ous-use tem­per­a­tures above 200 °C. The poly­mers, pro­cess­ing win­dows, hard­ware re­quire­ments, me­chan­i­cal prop­er­ties, and ap­pli­ca­tions have es­sen­tial­ly noth­ing in com­mon; only the lead­ing let­ters co­in­cide.
+**PP** (polypropy­lene) is a poly­olefin com­mod­i­ty plas­tic, T<sub>g</sub> below room tem­per­a­ture, T<sub>m</sub> near 160 °C, Shore D around 70, hy­dropho­bic, low sur­face en­er­gy. **PPA** (polyph­tha­la­mide) is a semi-aro­mat­ic polyamide — a nylon with ph­thal­ic acid in the back­bone. Neat in­dus­tri­al PPA resins com­mon­ly sit around T<sub>g</sub> 120–140 °C and T<sub>m</sub> 290–320 °C, while many print­able PPA fil­a­ments are print­abil­i­ty-mod­i­fied copoly­mers with lower T<sub>g</sub>/T<sub>m</sub> values; use the fil­a­ment TDS, not the resin-family shorthand, for process and service calculations. **PPS** (polypheny­lene sul­fide) is an aro­mat­ic en­gi­neer­ing poly­mer with near-uni­ver­sal chem­i­cal re­sis­tance and con­tin­u­ous-use tem­per­a­tures above 200 °C. The poly­mers, pro­cess­ing win­dows, hard­ware re­quire­ments, me­chan­i­cal prop­er­ties, and ap­pli­ca­tions have es­sen­tial­ly noth­ing in com­mon; only the lead­ing let­ters co­in­cide.
 
 #### 2.3 The PAHT / HTN / PPA mess
 
@@ -101,7 +101,7 @@ Poly­mer mois­ture sen­si­tiv­i­ty in FDM has two dis­tinct con­se­quen
 
 **Mod­er­ate­ly hy­gro­scop­ic** (dry­ing strong­ly rec­om­mend­ed be­fore se­ri­ous prints): PA12 (sat­u­rat­ed ~1.5%), PA612 (~3%), PPA (~2.5%; less than PA6 but still prob­lem­at­ic), PCTG and PETG (0.1–0.4%; cos­met­ic ef­fect on op­ti­cal-clar­i­ty prints, mod­est me­chan­i­cal ef­fect), PC and PC blends (0.3–0.5%), most TPU for­mu­la­tions.
 
-**Not hy­gro­scop­ic** (dry­ing gen­er­al­ly un­nec­es­sary): polypropy­lene (sat­u­rat­ed <0.05%), poly­eth­yl­ene, PVDF, PPS, PLA in nor­mal stor­age con­di­tions (PLA can pick up enough mois­ture over months in humid stor­age to cause cos­met­ic is­sues, but me­chan­i­cal per­for­mance is large­ly un­af­fect­ed).
+**Not hy­gro­scop­ic or low-uptake** (dry­ing gen­er­al­ly un­nec­es­sary unless the spool TDS says oth­er­wise): un­filled polypropy­lene (sat­u­rat­ed <0.05%), poly­eth­yl­ene, PVDF, PPS, PLA in nor­mal stor­age con­di­tions (PLA can pick up enough mois­ture over months in humid stor­age to cause cos­met­ic is­sues, but me­chan­i­cal per­for­mance is large­ly un­af­fect­ed). Fiber-filled PP should be treated as a for­mu­la­tion-specific case: the PP ma­trix is hy­dropho­bic, but fillers and add­i­tives can make some brands specify a dry­ing step for process con­sis­ten­cy.
 
 #### 3.5 Drying protocols
 
@@ -118,8 +118,9 @@ Poly­mer mois­ture sen­si­tiv­i­ty in FDM has two dis­tinct con­se­quen
 | **PC-CF, PC-GF** | 90–110 | 8–10 | Fiber loading increases moisture pickup rate and capacity |
 | **PVA, BVOH** | 45–60 | 8–12 | Hygroscopic by design; print directly from a dryer |
 | **PEI (ULTEM-class)** | 130–150 | 4–6 | Industrial-grade dryer required at these temperatures |
-| **PEEK, PEKK** | 120–130 | ‡4 | Convection oven required; in-chamber drying generally inadequate |
-| **PP, PE** | (not required) | — | Saturated absorption <0.05%; drying offers no benefit |
+| **PEEK, PEKK** | 120–130 | >=4 | Convection oven required; in-chamber drying generally inadequate |
+| **PP, PE (unfilled)** | (not required) | — | Saturated absorption <0.05%; drying normally offers no benefit |
+| **PP-GF, PP-CF** | per spool TDS | per spool TDS | Base PP is low-uptake; some filled formulations specify 60–80 °C for 4–6 h, while others explicitly do not require drying |
 
 _Table 3.1 — Dry­ing pro­to­cols by poly­mer fam­i­ly. Source: man­u­fac­tur­er TDS val­ues; PEEK/PEKK row re­flects gen­er­al guid­ance for high-tem­per­a­ture poly­mer print­ing. Con­ser­va­tive pro­to­col for en­gi­neer­ing work: dry be­fore every print; for pro­to­typ­ing and ca­su­al use, fol­low the “rarely re­quired” ex­cep­tions only when fil­a­ment has been in low-hu­mid­i­ty stor­age._
 
@@ -135,10 +136,10 @@ FDM print­er ca­pa­bil­i­ty de­fines which poly­mer fam­i­lies are ac­
 
 | **Tier** | **Capability envelope** | **Accessible polymers** | **Distinguishing features** |
 | --- | --- | --- | --- |
-| **1 — Baseline desktop** | Nozzle £250 °C, bed £100 °C, open or passive enclosure | PLA, PETG, lower-temperature PCTG grades only (e.g., Fiberlogy 230–260 °C), HIPS, soft TPU, PVA, BVOH, PVB, PHA, basic PP | Brass nozzle, single-extruder, no chamber heat; entry-level price tier |
+| **1 — Baseline desktop** | Nozzle <=250 °C, bed <=100 °C, open or passive enclosure | PLA, PETG, lower-temperature PCTG grades only (e.g., Fiberlogy 230–260 °C), HIPS, soft TPU, PVA, BVOH, PVB, PHA, basic PP | Brass nozzle, single-extruder, no chamber heat; entry-level price tier |
 | **2 — Engineering desktop** | Nozzle 260–300 °C, bed 100–120 °C, enclosed, no active chamber | Plus ABS, ASA, PA12, PA612, PC blends, PP-GF, PP-CF, ESD-PC, PVDF | Enclosed CoreXY or bedslinger with hardened-nozzle support and 250+ °C hotend |
 | **3 — Engineering with active chamber** | Nozzle to 350 °C, bed to 120 °C, active chamber to 65 °C, hardened/abrasive nozzles standard | Plus PA6, PA6-CF, PA66, PPA, PPA-CF, PPA-GF, PC-CF, PC-GF, PPS-CF | Thermostat-controlled chamber, sealed enclosure, integrated filament drying; upper bound of the prosumer envelope |
-| **4 — Ultra-high-temperature industrial** | Nozzle 380–450 °C, bed 140–155 °C, chamber ‡85 °C, controlled atmosphere | Plus PEEK, PEEK-CF, PEKK, PEKK-CF, PEI/ULTEM, PSU, PPSU, PPS unfilled | Industrial-class: high-temp hotend, actively-controlled enclosure, vendor-supplied profiles |
+| **4 — Ultra-high-temperature industrial** | Nozzle 380–450 °C, bed 140–155 °C, chamber >=85 °C, controlled atmosphere | Plus PEEK, PEEK-CF, PEKK, PEKK-CF, PEI/ULTEM, PSU, PPSU, PPS unfilled | Industrial-class: high-temp hotend, actively-controlled enclosure, vendor-supplied profiles |
 
 _Table 4.1 — Hard­ware ca­pa­bil­i­ty tiers and poly­mer ac­ces­si­bil­i­ty. Tier cross­ings are not dis­crete: Tier 2 hard­ware will run Tier 3 ma­te­ri­als with de­grad­ed re­li­a­bil­i­ty for small parts; Tier 3 hard­ware will run Tier 4 ma­te­ri­als only on small parts with care­ful cham­ber man­age­ment._
 
@@ -198,9 +199,9 @@ Mul­ti­ple peer-re­viewed stud­ies and gov­ern­ment guid­ance doc­u­men
 
 #### 5.3 Material-specific hazards
 
-**POM/ac­etal** can re­lease formalde­hyde when over­heat­ed; mul­ti­ple SDS doc­u­ments specif­i­cal­ly warn of heavy formalde­hyde fum­ing above 230 °C, and POM should be print­ed only with ac­tive ven­ti­la­tion. **Polypropy­lene com­bus­tion** in failed prints pro­duces stan­dard hy­dro­car­bon com­bus­tion prod­ucts (CO, CO<sub>2</sub>, water); not unique­ly haz­ardous but a nor­mal fire risk in an en­closed print­er. **PC py­rol­y­sis** can pro­duce phe­nol-like com­pounds with char­ac­ter­is­tic odor; if you smell phe­nol while print­ing PC, the noz­zle is over­heat­ed. **Flu­o­ropoly­mers** (PVDF, PTFE-filled PC) can re­lease hy­dro­gen flu­o­ride at ex­treme tem­per­a­tures (‡ 315°C for PVDF; PTFE it­self de­com­pos­es above 350 °C); avoid run­ning PTFE tub­ing in ho­tend zones for fil­a­ments pro­cessed above 280 °C.
+**POM/ac­etal** can re­lease formalde­hyde when over­heat­ed; mul­ti­ple SDS doc­u­ments specif­i­cal­ly warn of heavy formalde­hyde fum­ing above 230 °C, and POM should be print­ed only with ac­tive ven­ti­la­tion. **Polypropy­lene com­bus­tion** in failed prints pro­duces stan­dard hy­dro­car­bon com­bus­tion prod­ucts (CO, CO<sub>2</sub>, water); not unique­ly haz­ardous but a nor­mal fire risk in an en­closed print­er. **PC py­rol­y­sis** can pro­duce phe­nol-like com­pounds with char­ac­ter­is­tic odor; if you smell phe­nol while print­ing PC, the noz­zle is over­heat­ed. **Flu­o­ropoly­mers** (PVDF, PTFE-filled PC) can re­lease hy­dro­gen flu­o­ride at ex­treme tem­per­a­tures (>=315 °C for PVDF; PTFE it­self de­com­pos­es above 350 °C); avoid run­ning PTFE tub­ing in ho­tend zones for fil­a­ments pro­cessed above 280 °C.
 
-**Sol­vent post-pro­cess­ing** in­tro­duces a sep­a­rate haz­ard class. Ace­tone (used for ABS, ASA, HIPS smooth­ing) is high­ly flammable with a low flash point; limonene (HIPS dis­so­lu­tion) is a skin sen­si­tiz­er; di­chloro­meth­ane (PCTG and PC dis­so­lu­tion) is toxic and an OSHA-reg­u­lat­ed car­cino­gen. Treat sol­vent post-pro­cess­ing as a chem­i­cal han­dling op­er­a­tion: PPE, ven­ti­la­tion, ig­ni­tion source con­trol, sec­ondary
+**Sol­vent post-pro­cess­ing** in­tro­duces a sep­a­rate haz­ard class. Ace­tone (the normal ABS/ASA smoothing solvent, and an aggressive HIPS surface-finishing solvent when used with care) is high­ly flammable with a low flash point; limonene (HIPS dis­so­lu­tion and finishing) is a skin sen­si­tiz­er; di­chloro­meth­ane (PCTG and PC dis­so­lu­tion) is toxic and an OSHA-reg­u­lat­ed car­cino­gen. Treat sol­vent post-pro­cess­ing as a chem­i­cal han­dling op­er­a­tion: PPE, ven­ti­la­tion, ig­ni­tion source con­trol, sec­ondary
 
 con­tain­ment.
 

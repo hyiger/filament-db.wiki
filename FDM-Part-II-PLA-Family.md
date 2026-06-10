@@ -8,7 +8,7 @@ _The PLA fam­i­ly - the most-print­ed ma­te­ri­al in FDM and the nat­u­r
 
 ### 6. PLA family
 
-PLA (poly­lac­tic acid) is the most-pro­duced biopoly­mer and the most-con­sumed FDM fil­a­ment by vol­ume. Sourced from corn-de­rived lac­tic acid, it pro­cess­es at the low­est tem­per­a­ture and pres­sure of the main­stream struc­tur­al fil­a­ments (only niche ma­te­ri­als like PCL and PVB print cool­er), prints re­li­ably with­out an en­clo­sure, and ex­hibits the low­est emis­sion pro­file of any poly­mer fam­i­ly. The con­ven­tion­al “not strong” crit­i­cism of PLA mis­reads the ma­te­ri­al: PLA ex­ceeds PETG on ten­sile strength and mod­u­lus and match­es ABS on most non-im­pact met­rics. The ac­tu­al weak­ness­es are ther­mal (T<sub>g</sub> 55–65 °C) and notch sen­si­tiv­i­ty, not bulk ten­sile.
+PLA (poly­lac­tic acid) is the most-pro­duced biopoly­mer and the most-con­sumed FDM fil­a­ment by vol­ume. Sourced from corn-de­rived lac­tic acid, it pro­cess­es at the low­est tem­per­a­ture and pres­sure of the main­stream struc­tur­al fil­a­ments (only niche ma­te­ri­als like PCL and PVB print cool­er), prints re­li­ably with­out an en­clo­sure, and gen­er­al­ly sits among the low­est-emit­ting main­stream FDM ma­te­ri­als under typ­i­cal desk­top print­ing con­di­tions. The con­ven­tion­al “not strong” crit­i­cism of PLA mis­reads the ma­te­ri­al: PLA ex­ceeds PETG on ten­sile strength and mod­u­lus and match­es ABS on most non-im­pact met­rics. The ac­tu­al weak­ness­es are ther­mal (T<sub>g</sub> 55–65 °C) and notch sen­si­tiv­i­ty, not bulk ten­sile.
 
 #### 6.1 PLA variants in the commercial market
 
@@ -18,9 +18,9 @@ PLA (poly­lac­tic acid) is the most-pro­duced biopoly­mer and the most-con­
 
 | **Property** | **Standard PLA** | **PLA+ / Tough** | **HTPLA (annealed)** | **LW-PLA (foamed)** |
 | --- | --- | --- | --- | --- |
-| **Density (g/cm3)** | 1.24 | 1.20–1.24 | 1.24 | 0.6–0.9 |
+| **Density (g/cm<sup>3</sup>)** | 1.24 | 1.20–1.24 | 1.24 | 0.6–0.9 |
 | **T<sub>m</sub>(°C)** | 150–170 | 150–170 | 150–170 | 150–170 |
-| **T<sub>g</sub>(°C)** | 55–65 | 55–65 | 55–65 (post-anneal effective HDT ~120 | 55–65 |
+| **T<sub>g</sub>(°C)** | 55–65 | 55–65 | 55–65 (post-anneal effective HDT ~120 °C) | 55–65 |
 | **Tensile strength (MPa)** | 50–70 | 40–60 | 60–70 | 20–35 |
 | **Tensile modulus (GPa)** | 3–4 | 2–3 | 3–4 | 1–2 |
 | **Elongation @ break (%)** | 3–8 | 10–25 | 3–6 | 5–10 |
@@ -38,7 +38,7 @@ Cal­i­bra­tion order match­es the gener­ic FDM work­flow: tem­per­a­tur
 
 #### 6.4 Application fit
 
-PLA earns its dom­i­nant mar­ket share by being the right choice for pro­to­typ­ing, dis­play mod­els, RC air­craft (LW-PLA), ed­u­ca­tion­al and con­sumer 3D print­ing, and cos­met­ic parts that do not see ser­vice above 50 °C. It is _not_ the right choice for parts that see sum­mer car in­te­ri­ors (above 70 °C in­side; PLA creeps), re­peat­ed im­pact load­ing (brit­tle), out­door ser­vice of any du­ra­tion (UV and hu­mid­i­ty both de­grade unan­nealed PLA), or parts under sus­tained me­chan­i­cal load. An­nealed HTPLA broad­ens the tem­per­a­ture win­dow but does not fix the im­pact prob­lem.
+PLA earns its dom­i­nant mar­ket share by being the right choice for pro­to­typ­ing, dis­play mod­els, RC air­craft (LW-PLA), ed­u­ca­tion­al and con­sumer 3D print­ing, and cos­met­ic parts that do not see ser­vice above 50 °C. It is _not_ the right choice for parts that see sum­mer car in­te­ri­ors (above 70 °C in­side; PLA creeps), re­peat­ed im­pact load­ing (brit­tle), long-term unprotected outdoor service (UV and hu­mid­i­ty both de­grade unan­nealed PLA), or parts under sus­tained me­chan­i­cal load. An­nealed HTPLA broad­ens the tem­per­a­ture win­dow but does not fix the im­pact prob­lem.
 
 </div>
 
