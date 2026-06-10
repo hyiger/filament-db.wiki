@@ -256,6 +256,7 @@ Vapor smooth­ing and bath smooth­ing in com­pat­i­ble sol­vents pro­duce 
 | **TPU, TPE, PEBA** | No effective vapor solvent | Mechanical only; coatings limited by flexibility | — |
 
 <sub><em>Table 26.1 — Sol­vent-smooth­ing com­pat­i­bil­i­ty by poly­mer fam­i­ly. Most en­gi­neer­ing poly­mers in this vol­ume have no prac­ti­cal work­shop-sol­vent smooth­ing route — the chem­i­cal re­sis­tance that drives their en­gi­neer­ing value fore­clos­es chem­i­cal fin­ish­ing.</em></sub>
+
 _Me­chan­i­cal fin­ish­ing and coat­ings (2K epoxy, XTC-3D) are the prac­ti­cal routes for PETG, PCTG, ny­lons, polypropy­lene, and the high-per­for­mance spe­cial­ty poly­mers._
 
 #### 26.3 Coatings and paint
