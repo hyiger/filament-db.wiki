@@ -77,13 +77,11 @@ The styrenic print process is, in essence, stress man­age­ment. The con­sol­
 | **Bed temperature** | 95–110 °C | 105–110 °C | 100–110 °C |
 | **Chamber** | enclosed, passive 40–50 °C | enclosed | enclosed |
 | **Part cooling** | minimal to none | minimal to none | minimal to none |
-
-| **Parameter** | **ABS** | **ASA** | **HIPS** |
-| --- | --- | --- | --- |
 | **Bed surface** | PEI; brim for large parts | PEI; brim for large parts | PEI |
 | **Shrinkage** | ~0.4–0.8 % (linear) | similar to ABS | similar to ABS |
 
 <sub><em>Table 10.3 — Con­sol­i­dat­ed styrenic print pa­ram­e­ters. The ranges over­lap heav­i­ly be­cause the three ma­te­ri­als share a back­bone and a fail­ure mode; an en­clo­sure and re­strained part cool­ing mat­ter more than the exact tem­per­a­ture with­in these bands. Cal­i­brate the spe­cif­ic spool — the worked ASA ex­am­ple in Table 10.1 shows the method.</em></sub>
+
 #### 10.7 Post-processing: solvent vapor smoothing
 
 Sol­vent vapor smooth­ing is the styrenic fam­i­ly's sig­na­ture post-process and a gen­uine ad­van­tage over most other fil­a­ment fam­i­lies. Sus­pend­ing a part in the sol­vent vapor briefly liq­ue­fies the out­er­most sur­face layer; sur­face ten­sion then pulls that layer flat, eras­ing layer lines and pro­duc­ing a glossy, near-in­jec­tion-mould­ed fin­ish. The process also clos­es sur­face poros­i­ty, which im­proves the part's re­sis­tance to water ingress.
