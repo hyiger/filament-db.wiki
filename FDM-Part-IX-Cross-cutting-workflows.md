@@ -4,13 +4,7 @@
 
 ## Part IX — Cross-cutting workflows
 
-_Ma­te­ri­al se­lec­tion, cal­i­bra­tion, bed ad­he­sion, multi-ma­te­ri­al print­ing, post-pro­cess­ing,_
-
-_cost/pro­cure­ment, and tri­bo­log­i­cal fil­a­ments — seven syn­the­sis chap­ters that con­sol­i­date the_
-
-_per-poly­mer guid­ance scat­tered through Parts II–VIII into sin­gle-pur­pose ref­er­ences. Read these once_
-
-_after the poly­mer chap­ters; re­turn to them as work­flow ques­tions arise._
+_Ma­te­ri­al se­lec­tion, cal­i­bra­tion, bed ad­he­sion, multi-ma­te­ri­al print­ing, post-pro­cess­ing, cost/pro­cure­ment, and tri­bo­log­i­cal fil­a­ments — seven syn­the­sis chap­ters that con­sol­i­date the per-poly­mer guid­ance scat­tered through Parts II–VIII into sin­gle-pur­pose ref­er­ences. Read these once after the poly­mer chap­ters; re­turn to them as work­flow ques­tions arise._
 
 ### 22. Material selection decision framework
 
