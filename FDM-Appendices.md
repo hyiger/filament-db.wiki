@@ -34,8 +34,8 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PA12** | ~45 | 175–180 | 140–150 | 90 |
 | **PA612** | ~50 | 210–220 | 150–160 | 100 |
 | **PA11** | ~45 | 180–190 | 140–150 | 90 |
-| **PPA (unfilled, filament)** | ~80 | ~230–260 | 75–85 | 70 |
-| **PPA-CF (filament)** | ~80 | ~230–260 | 120–200 (c) | 180 |
+| **PPA (unfilled, filament)** | ~80 | ~230–260 | 75–85 | 70–90 (c) |
+| **PPA-CF (filament)** | ~80 | ~230–260 | 120–200 (c) | 130–150 (c) |
 | **PC blend (general)** | 105–150 | — | 95–145 | 100 |
 | **PC-CF** | 142+ | — | 140 | 130 |
 | **ESD-PC** | 143 | — | 135–138 | 120 |
@@ -54,7 +54,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **TPEE 55D** | — | ~200 | 90–110 | 110 |
 | **PEBA 40D** | — | ~200 | 80–95 | 90 |
 
-_Table A.1 — Ther­mal en­ve­lope across the poly­mer fam­i­lies cov­ered in this vol­ume. Con­tin­u­ous ser­vice tem­per­a­ture is en­gi­neer­ing best prac­tice (T_<sub>g</sub> _minus 20–30 °C for amor­phous; T_<sub>m</sub> _minus 60 °C for semi-crys­talline) — not the ab­so­lute upper limit, which is clos­er to T_<sub>g</sub> _or HDT. Use this col­umn for ser­vice-life cal­cu­la­tions; use HDT for short-du­ra­tion ther­mal events. (a) PETG is an amor­phous copolyester with no true crys­talline melt­ing point; it is pro­cessed across a melt/pro­cess­ing range of rough­ly 230–250 °C rather than at a de­fined T_<sub>m</sub>_. (b) The PEKK row is the amor­phous grade (PEKK-A); semi-crys­talline PEKK runs a high­er con­tin­u­ous-ser­vice en­ve­lope of rough­ly 220–240 °C, as noted in §19.4. (c) The PPA rows give print­able fil­a­ment-grade val­ues: com­mer­cial PPA fil­a­ments are print­abil­i­ty-mod­i­fied semi-aro­mat­ic copoly­mers with a melt­ing point near 230–260 °C, well below the 290–320 °C of neat high-tem­per­a­ture PA6T/PA9T resins. PPA-CF HDT is strong­ly load- and an­neal-de­pen­dent — rough­ly 120 °C at 1.80 MPa ris­ing to ~200 °C at 0.45 MPa after an­neal­ing — so the fil­a­ment datasheet should be read with the test basis in mind._
+_Table A.1 — Ther­mal en­ve­lope across the poly­mer fam­i­lies cov­ered in this vol­ume. Con­tin­u­ous ser­vice tem­per­a­ture is derived from RTI/HDT data and creep behavior per polymer — there is no reliable T-offset formula — and is not the ab­so­lute upper limit, which is clos­er to T_<sub>g</sub> _or HDT. Use this col­umn for ser­vice-life cal­cu­la­tions; use HDT for short-du­ra­tion ther­mal events. (a) PETG is an amor­phous copolyester with no true crys­talline melt­ing point; it is pro­cessed across a melt/pro­cess­ing range of rough­ly 230–250 °C rather than at a de­fined T_<sub>m</sub>_. (b) The PEKK row is the amor­phous grade (PEKK-A); semi-crys­talline PEKK runs a high­er con­tin­u­ous-ser­vice en­ve­lope of rough­ly 220–240 °C, as noted in §19.4. (c) The PPA rows give print­able fil­a­ment-grade val­ues: com­mer­cial PPA fil­a­ments are print­abil­i­ty-mod­i­fied semi-aro­mat­ic copoly­mers with a melt­ing point near 230–260 °C, well below the 290–320 °C of neat high-tem­per­a­ture PA6T/PA9T resins. PPA-CF HDT is strong­ly load- and an­neal-de­pen­dent — rough­ly 120 °C at 1.80 MPa ris­ing to ~200 °C at 0.45 MPa after an­neal­ing — so the fil­a­ment datasheet should be read with the test basis in mind. The continuous-service figures reflect RTI-class data adjusted for grade: the low-crystallinity printability-modified unfilled grades are creep-limited near their ~80 °C T_<sub>g</sub>_, while CF grades retain stiffness well above it; the 180–200 °C figures sometimes quoted for PPA-CF are short-term or annealed HDT values, not continuous service._
 
 **A.2 Me­chan­i­cal en­ve­lope (XY-di­rec­tion, dry as-print­ed)**
 
@@ -139,7 +139,7 @@ Bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ments, cap�
 | **Spectrum PCTG Matte Black CF (0.4 mm)** | 245 | 85 | 11 | 0.960 | tuned | 0.20 |
 | **Overture Easy Nylon (CoPA)** | 245 | 50 | 11 | 1.000 | 0.030 | 0.25 |
 | **Polymaker Fiberon PA6-CF20** | 290 | 95 | ~9 | 0.898 | tuned | 0.20 |
-| **iglidur I150-PF (PA6 tribological)** | 245 | 60 | 4 | 1.030 | 0.01–0.06 | — |
+| **iglidur I150-PF (PA6 tribological)** | 245 | 60 | 4 | 1.030 | geometry-dependent (not converged) | — |
 | **Siraya Tech TPU 64D** | 260 | 45 | 5 | 0.970 | tuned | — |
 
 _Table B.1 — Bench-mea­sured cal­i­bra­tion pro­files on a 0.4 mm PCD-tipped or hard­ened-steel noz­zle. Bed sur­face varies by poly­mer fam­i­ly per §24; the val­ues above as­sume the bed sur­face from that chap­ter's rec­om­men­da­tion. The Prusa­ment ASA pro­file is in progress at com­pi­la­tion; pres­sure ad­vance and XY shrink­age are pend­ing._
@@ -174,7 +174,7 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **eSun** | PVA, eTPU-95A, generic Nylon (CoPA), generic engineering filaments (budget tier) | 13, 16, 20 |
 | **Essentium** | PCTG (Tritan) | 8 |
 | **Fiberlogy** | PCTG, Nylon PA12, PA12-GF, PP, R PP (recycled), Inox metal-filled | 7, 8, 11, 13 |
-| **Fillamentum** | PP 2320, Porthcurno PP-GF (ocean-recovered), NonOilen PLA/PHA, PMMA | 11, 17, 21 |
+| **Fillamentum** | PP 2320, Porthcurno (with Fishy Filaments; 100% ocean-recovered PA6 from fishing nets), NonOilen PLA/PHA, PMMA | 11, 13, 17, 21 |
 | **Flashforge** | PPS-CF (LUVOCOM), PPA-CF, PEEK (limited) | 14, 18, 19 |
 | **FormFutura** | AthenaX (PCTG-class), ApolloX (ASA), TitanX (ABS), Centaur PP, Atlas Support | 7, 10, 11, 20 |
 | **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU 64D/85A/95A, PEBA | 15, 16 |
@@ -198,7 +198,7 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **Spectrum** | Premium PCTG, PCTG CF10, PCTG GF, HDPE, PC CF, PC/PTFE, PC/ABS FR V0, PMMA, ABS, ASA, PLA | 7, 8, 10, 12, 15, 17 |
 | **Sunlu** | TPU 95A, PETG, PLA, generic Nylon (budget tier) | 7, 11, 13, 16 |
 | **Tangled Filament** | PCTG (aggressive pricing target) | 8 |
-| **Verbatim** | Primalloy PVA, BVOH | 20 |
+| **Verbatim** | BVOH (soluble support); Primalloy (TPE flexible) | 20, 16 |
 
 ### Appendix D — Consolidated references
 
@@ -208,7 +208,7 @@ Source list for the data val­ues, method­olo­gies, and ref­er­ences cited t
 
 **Pro­sumer-print­er com­mu­ni­ty trou­bleshoot­ing anal­y­sis.** The au­thor's sta­tis­ti­cal anal­y­sis of ~910 com­mu­ni­ty-re­port­ed trou­bleshoot­ing threads on a sin­gle pro­sumer print­er model, clas­si­fied into 15 issue cat­e­gories. Cited in the poly­mer chap­ters as the em­pir­i­cal basis for the rel­a­tive fre­quen­cy of fail­ure modes (VFA, layer ad­he­sion loss, bed ad­he­sion, warp) across poly­mer fam­i­lies. Method and clas­si­fi­er are doc­u­ment­ed in the au­thor's pub­lished write-up; see the re­vi­sion note in D.5 for where er­ra­ta and sup­port­ing ma­te­ri­al are tracked.
 
-**Cal­iflow­er Mk2 di­men­sion­al cal­i­bra­tion method­ol­o­gy.** A multi-fea­ture XY-shrink­age test ge­om­e­try pub­lished on com­mu­ni­ty model repos­i­to­ries along­side the cal­i­bra­tion method­ol­o­gy used through­out this vol­ume. Pro­vides both ex­ter­nal and in­ter­nal di­men­sion­al checks for shrink­age com­pen­sa­tion tun­ing. The model and ac­com­pa­ny­ing method notes are pub­lished on the au­thor's Print­a­bles pro­file (ac­cessed May 2026).
+**Cal­iflow­er Mk2 di­men­sion­al cal­i­bra­tion method­ol­o­gy.** A multi-fea­ture XY-shrink­age test ge­om­e­try pub­lished on com­mu­ni­ty model repos­i­to­ries along­side the cal­i­bra­tion method­ol­o­gy used through­out this vol­ume. Pro­vides both ex­ter­nal and in­ter­nal di­men­sion­al checks for shrink­age com­pen­sa­tion tun­ing. The model and ac­com­pa­ny­ing method notes are pub­lished on its creator's (Vector3D's) Print­a­bles pro­file (ac­cessed May 2026).
 
 **D.2 Man­u­fac­tur­er tech­ni­cal datasheets** Fil­a­ment TDS data is cited from the man­u­fac­tur­ers' pub­lished doc­u­ments on their of­fi­cial web­sites and dis­trib­u­tor por­tals. The prin­ci­pal man­u­fac­tur­er ref­er­ence points used across the vol­ume:
 

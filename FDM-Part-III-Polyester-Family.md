@@ -12,14 +12,14 @@ PETG (poly­eth­yl­ene tereph­tha­late gly­col-mod­i­fied) is the work­h
 
 #### 7.1 Chemistry
 
-PETG is poly­eth­yl­ene tereph­tha­late (PET) with a frac­tion of the eth­yl­ene gly­col re­placed by 1,4-cy­clo­hex­anedimethanol (CHDM). When CHDM is less than 50 mol% of the diol frac­tion, the poly­mer is called PETG; the CHDM dis­rupts crys­talline pack­ing enough to keep the poly­mer amor­phous (no melt-driv­en crys­tal­liza­tion, no Schlieren tex­ture, full op­ti­cal trans­paren­cy in clear grades) while leav­ing the PET-class ten­sile en­ve­lope in­tact. East­man Am­pho­ra and East­man Eas­t­ar are the dom­i­nant base resins; SK Sky­green and Chi­nese-sourced PETG-equiv­a­lents fill the lower price tier.
+PETG is poly­eth­yl­ene tereph­tha­late (PET) with a frac­tion of the eth­yl­ene gly­col re­placed by 1,4-cy­clo­hex­anedimethanol (CHDM). When CHDM is less than 50 mol% of the diol frac­tion, the poly­mer is called PETG; the CHDM dis­rupts crys­talline pack­ing enough to keep the poly­mer amor­phous (no melt-driv­en crys­tal­liza­tion, no Schlieren tex­ture, full op­ti­cal trans­paren­cy in clear grades) while leav­ing the PET-class ten­sile en­ve­lope in­tact. East­man (Eas­t­ar, Am­pho­ra) and SK Chem­i­cals (Sky­green) are the major brand­ed base resins, with Sky­green prob­a­bly the largest by fil­a­ment vol­ume; un­brand­ed copolyesters fill the lower price tier.
 
 #### 7.2 Property envelope
 
 | **Property** | **Typical PETG** | **Notes** |
 | --- | --- | --- |
 | **Density (g/cm3)** | 1.23–1.27 | Pigment-dependent |
-| **T<sub>g</sub>(°C)** | 75–80 | Service ceiling without anneal |
+| **T<sub>g</sub>(°C)** | 75–80 | Service ceiling (amorphous; annealing does not raise it) |
 | **T<sub>m</sub>(°C)** | n/a | No true T<sub>m</sub> - amorphous; print 230-250 |
 | **HDT @ 0.45 MPa (°C)** | 70–75 | Filament-form value |
 | **Tensile strength @ yield (MPa)** | 40–50 | ISO 527, XY |
@@ -46,13 +46,13 @@ PETG is the right choice for: func­tion­al pro­to­types that need tough­nes
 
 ### 8. PCTG — deep dive
 
-PCTG oc­cu­pies a use­ful niche be­tween PETG and PC. The head­line me­chan­i­cal sig­na­ture is an order-of-mag­ni­tude im­prove­ment in notched im­pact strength over PETG — typ­i­cal Izod val­ues of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while shar­ing the same pro­cess­ing en­ve­lope. Where PETG loses
+PCTG oc­cu­pies a use­ful niche be­tween PETG and PC. The head­line me­chan­i­cal sig­na­ture is a two-to-three-fold im­prove­ment in print­ed notched im­pact strength over PETG — typ­i­cal Izod val­ues of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while shar­ing the same pro­cess­ing en­ve­lope; the order-of-mag­ni­tude gap (≈93 vs ≈7 kJ/m<sup>2</sup>) is a mold­ed-resin fig­ure that print­ed parts do not re­al­ize. Where PETG loses
 
 en­er­gy to crack prop­a­ga­tion, PCTG ab­sorbs it in plas­tic de­for­ma­tion. The cost is a $10–15/kg pre­mi­um over PETG and (more im­por­tant­ly) the fact that not every spool mar­ket­ed as “PCTG” uses the same base resin.
 
 #### 8.1 Polymer chemistry: CHDM, TMCD, and the Tritan caveat
 
-PCTG is built on the same TPA + gly­col-mix back­bone as PETG, but with CHDM above 50 mol% of the diol frac­tion. The dom­i­nant CHDM rais­es T<sub>g</sub> mod­est­ly (85–95 °C vs PETG's 75–80), elim­i­nates crys­tallini­ty com­plete­ly (full trans­paren­cy, no Schlieren scat­ter­ing), and pro­duces the notched-im­pact tough­ness step-up. Three monomers de­fine the com­po­si­tion­al space:
+PCTG is built on the same TPA + gly­col-mix back­bone as PETG, but with CHDM above 50 mol% of the diol frac­tion. The dom­i­nant CHDM rais­es T<sub>g</sub> mod­est­ly (85–95 °C vs PETG's 75–80), elim­i­nates crys­tallini­ty com­plete­ly (full trans­paren­cy, no Schlieren scat­ter­ing), and pro­duces the notched-im­pact tough­ness step-up. One di­acid (TPA) and three diols de­fine the com­po­si­tion­al space:
 
 | **Monomer** | **Role in the polymer** | **Effect when dominant** |
 | --- | --- | --- |
@@ -110,7 +110,7 @@ _Table 8.2 — East­man Tri­tan TX1001 resin TDS. Note the gap be­tween resin
 | **Vicat softening (°C)** | 88 | — | — | — |
 | **Rockwell R hardness** | 105 | — | — | 112 |
 
-_Table 8.3 — PCTG fil­a­ment prop­er­ty en­ve­lope by brand. Dash­es in­di­cate val­ues not pub­lished. The fil­a­ment-vs-resin HDT gap is con­sis­tent with Z-axis weak­ness of FDM parts plus print­abil­i­ty-tuned ad­di­tive pack­ages. * Notched-Izod fig­ures are resin-basis TDS val­ues; print­ed PCTG spec­i­mens run far lower —see the print­ed en­ve­lope in §8.2._
+_Table 8.3 — PCTG fil­a­ment prop­er­ty en­ve­lope by brand. Dash­es in­di­cate val­ues not pub­lished. The fil­a­ment-vs-resin HDT gap most plau­si­bly re­flects base-resin choice (gener­ic CHDM-rich PCTG HDT ~76 °C vs TMCD-con­tain­ing Tri­tan 99 °C) plus print­abil­i­ty-tuned ad­di­tive pack­ages; HDT is mod­u­lus-gov­erned and large­ly in­sen­si­tive to layer-bond qual­i­ty. * Notched-Izod fig­ures are resin-basis TDS val­ues; print­ed PCTG spec­i­mens run far lower._
 
 #### 8.4 Chemical and environmental resistance
 
@@ -174,7 +174,7 @@ _PCTG; nom­i­nal­ly still PETG._
 | **Retraction (direct drive)** | 0.6–1.2 mm @ 30–45 mm/s |  |
 | **Retraction (Bowden)** | 3–6 mm @ 30–45 mm/s |  |
 | **Pressure advance** | 0.03–0.06 | 3D-Fuel Pro PCTG calibrated at 0.053 in author's testing (see Appendix B) |
-| **XY shrinkage compensation** | 0.2–0.5% | Some users report 2–2.5% scaling needed for fit to non-PCTG mates |
+| **XY shrinkage compensation** | 0.2–0.5% | User reports of 2–2.5% scaling are inconsistent with amorphous shrinkage physics; likely calibration error (over-extrusion, hole compensation), not material shrinkage |
 | **Drying** | 65–70 °C, 4–6 h | Required for transparent prints; resin TDS spec is 88 °C |
 
 _Table 8.6 — PCTG start­ing print pa­ram­e­ters (0.4 mm noz­zle). Per-spool cal­i­bra­tion manda­to­ry; the Spec­trum-vs-3D-Fuel tem­per­a­ture split re­flects real com­po­si­tion dif­fer­ences._
@@ -195,7 +195,7 @@ poor­ly to PLA — use­ful as a re­lease in­ter­face for PLA sup­ports, de
 
 #### 8.9 Application fit
 
-**Choose PCTG when:** im­pact load­ing or drop sur­vival mat­ters (tool hous­ings, drone bod­ies, RC parts, lab equip­ment); duc­tile fail­ure mode is re­quired (liv­ing hinges, snap-fits with more than a few cy­cles, clips, latch­es); op­ti­cal clar­i­ty mat­ters (light pipes, trans­par­ent en­clo­sures, fluid sight glass­es, op­ti­cal mock­ups — 90% trans­mit­tance at <1% haze is ma­te­ri­al­ly bet­ter than PETG clear); food and drink­ing-water con­tact at the resin level (Tri­tan car­ries FDA 21 CFR food-con­tact com­pli­ance and NSF/ANSI 51/61 at the resin level, ver­i­fy per-fil­a­ment ad­di­tives); cold-weath­er tough­ness (PCTG re­tains use­ful notched Izod at -40 °C where PETG em­brit­tles).
+**Choose PCTG when:** im­pact load­ing or drop sur­vival mat­ters (tool hous­ings, drone bod­ies, RC parts, lab equip­ment); duc­tile fail­ure mode is re­quired (liv­ing hinges, snap-fits with more than a few cy­cles, clips, latch­es); op­ti­cal clar­i­ty mat­ters (light pipes, trans­par­ent en­clo­sures, fluid sight glass­es, op­ti­cal mock­ups — trans­mit­tance com­pa­ra­ble to PETG clear, with lower haze (<1%) in Tri­tan-class grades); food and drink­ing-water con­tact at the resin level (Tri­tan car­ries FDA 21 CFR food-con­tact com­pli­ance and NSF/ANSI 51/61 at the resin level, ver­i­fy per-fil­a­ment ad­di­tives); cold-weath­er tough­ness (PCTG re­tains use­ful notched Izod at -40 °C where PETG em­brit­tles).
 
 **Do not choose PCTG when:** heat above ~80 °C is in scope (use PC, PC-CF, ASA, or PPA); long-term out­door UV (use ASA); wear sur­faces under slid­ing load (use POM, PEEK, or iglidur); sol­vent smooth­ing is part of the work­flow (no com­mon work­shop sol­vent works on PCTG); low­est-cost pro­to­typ­ing (PETG saves $10–20/kg with com­pa­ra­ble print­abil­i­ty).
 
@@ -221,7 +221,7 @@ _Table 8.7 — Post-pro­cess­ing op­tions for PCTG. The chem­i­cal re­sis�
 
 **Resin iden­ti­ty is rarely dis­closed.** Most fil­a­ment TDSs iden­ti­fy the ma­te­ri­al as “PCTG” with­out nam­ing the resin. Whether any given spool is Tri­tan, gener­ic East­man PCTG (Eas­t­ar se­ries), SK Sky­green or a Chi­nese copolyester ma­te­ri­al­ly af­fects per­for­mance — and is gen­er­al­ly only in­fer­able from price and prop­er­ty en­ve­lope.
 
-**Z-di­rec­tion val­ues are large­ly un­pub­lished.** Ven­dors pub­lish XY ten­sile and Izod; Z val­ues can be 40–60% lower. En­gi­neer­ing de­sign re­quires brack­et test­ing on the ac­tu­al ma­chine.
+**Z-di­rec­tion val­ues are large­ly un­pub­lished.** Ven­dors pub­lish XY ten­sile and Izod; Z val­ues can be 15–40% lower. En­gi­neer­ing de­sign re­quires brack­et test­ing on the ac­tu­al ma­chine.
 
 **UV field-life data is sparse.** “UV re­sis­tant” on a TDS rarely comes with hours of QUV ex­po­sure or color-shift data. Out­door ser­vice life claims should be test­ed, not trust­ed.
 

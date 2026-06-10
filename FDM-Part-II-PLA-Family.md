@@ -8,7 +8,7 @@ _The PLA fam­i­ly - the most-print­ed ma­te­ri­al in FDM and the nat­u­r
 
 ### 6. PLA family
 
-PLA (poly­lac­tic acid) is the most-pro­duced biopoly­mer and the most-con­sumed FDM fil­a­ment by vol­ume. Sourced from corn-de­rived lac­tic acid, it pro­cess­es at the low­est tem­per­a­ture and pres­sure of any com­mer­cial fil­a­ment, prints re­li­ably with­out an en­clo­sure, and ex­hibits the low­est emis­sion pro­file of any poly­mer fam­i­ly. The con­ven­tion­al “not strong” crit­i­cism of PLA mis­reads the ma­te­ri­al: PLA ex­ceeds PETG on ten­sile strength and mod­u­lus and match­es ABS on most non-im­pact met­rics. The ac­tu­al weak­ness­es are ther­mal (T<sub>g</sub> 55–65 °C) and notch sen­si­tiv­i­ty, not bulk ten­sile.
+PLA (poly­lac­tic acid) is the most-pro­duced biopoly­mer and the most-con­sumed FDM fil­a­ment by vol­ume. Sourced from corn-de­rived lac­tic acid, it pro­cess­es at the low­est tem­per­a­ture and pres­sure of the main­stream struc­tur­al fil­a­ments (only niche ma­te­ri­als like PCL and PVB print cool­er), prints re­li­ably with­out an en­clo­sure, and ex­hibits the low­est emis­sion pro­file of any poly­mer fam­i­ly. The con­ven­tion­al “not strong” crit­i­cism of PLA mis­reads the ma­te­ri­al: PLA ex­ceeds PETG on ten­sile strength and mod­u­lus and match­es ABS on most non-im­pact met­rics. The ac­tu­al weak­ness­es are ther­mal (T<sub>g</sub> 55–65 °C) and notch sen­si­tiv­i­ty, not bulk ten­sile.
 
 #### 6.1 PLA variants in the commercial market
 

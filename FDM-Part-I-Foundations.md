@@ -33,7 +33,7 @@ clear­ly built on that resin. Tier 3 is peer-re­viewed lit­er­a­ture and in
 
 #### 1.4 Key caveats the reader should internalize
 
-**An­isot­ropy is struc­tural.** FFF parts are me­chan­i­cal­ly an­iso­trop­ic. Re­port­ed ten­sile and im­pact strengths refer to XY-di­rec­tion load­ing (the strong­est di­rec­tion) un­less ex­plic­it­ly stat­ed as Z-di­rec­tion. Z-di­rec­tion val­ues are com­mon­ly 40–60% of XY for un­filled poly­mers, and 60–85% of XY for the tough­est CF-re­in­forced grades. En­gi­neer­ing de­sign that loads the print in Z with­out brack­et test­ing on the ac­tu­al ma­chine is de­sign by hope.
+**An­isot­ropy is struc­tural.** FFF parts are me­chan­i­cal­ly an­iso­trop­ic. Re­port­ed ten­sile and im­pact strengths refer to XY-di­rec­tion load­ing (the strong­est di­rec­tion) un­less ex­plic­it­ly stat­ed as Z-di­rec­tion. Z-di­rec­tion val­ues are com­mon­ly 60–85% of XY for un­filled poly­mers, and 40–60% of XY for fiber-re­in­forced grades. En­gi­neer­ing de­sign that loads the print in Z with­out brack­et test­ing on the ac­tu­al ma­chine is de­sign by hope.
 
 **Resin TDS val­ues over­state print­ed per­for­mance.** A poly­mer's in­jec­tion-mold­ed ten­sile strength is typ­i­cal­ly 10–30% above the same poly­mer's FDM-print­ed ten­sile strength under good con­di­tions, and a larg­er mar­gin under typ­i­cal con­di­tions. The notched im­pact gap is wider: layer-bond­ed FDM parts can lose 50–70% of resin-grade notched Izod val­ues. When a fil­a­ment TDS quotes the resin value rather than a
 
@@ -83,7 +83,7 @@ Prac­ti­cal im­pli­ca­tions: de­sign load-bear­ing parts so the prin­ci�
 
 #### 3.2 Warp: crystallization shrinkage vs thermal contraction
 
-Warp­ing has two dis­tinct mech­a­nisms that get con­flat­ed. **Ther­mal con­trac­tion** hap­pens to every poly­mer as it cools from melt to room tem­per­a­ture; the di­men­sion­al change is small (0.4–1% for amor­phous poly­mers) and re­versible if the part is heat­ed again. **Crys­tal­liza­tion shrink­age** hap­pens only in semi-crys­talline poly­mers (PP, PE, PA, PPS, PEEK) as or­dered crys­talline re­gions form dur­ing cool­ing; it is ir­re­versible (the poly­mer chains lock in place) and the vol­u­met­ric change is large — 1.5–2.5% for polypropy­lene, 2–3% for some ny­lons. When this shrink­age is ac­cu­mu­lat­ed layer-by-layer in an FFF print, the in-plane com­po­nent pulls in­ward on every layer and con­cen­trates stress at the part edges.
+Warp­ing has two dis­tinct mech­a­nisms that get con­flat­ed. **Ther­mal con­trac­tion** hap­pens to every poly­mer as it cools from melt to room tem­per­a­ture; the di­men­sion­al change is small (0.4–1% for amor­phous poly­mers) and re­versible if the part is heat­ed again. **Crys­tal­liza­tion shrink­age** hap­pens only in semi-crys­talline poly­mers (PP, PE, PA, PPS, PEEK) as or­dered crys­talline re­gions form dur­ing cool­ing; it is ir­re­versible (the poly­mer chains lock in place) and the lin­ear shrink­age is large — 1.5–2.5% for polypropy­lene, 2–3% for some ny­lons. When this shrink­age is ac­cu­mu­lat­ed layer-by-layer in an FFF print, the in-plane com­po­nent pulls in­ward on every layer and con­cen­trates stress at the part edges.
 
 This ex­plains why amor­phous poly­mers (ABS, PC, ASA) warp from ther­mal con­trac­tion alone — their ab­so­lute shrink­age is mod­est but the stress con­cen­trates over large flat areas — while semi-crys­talline poly­mers (PP, PA) warp far more ag­gres­sive­ly for any given part size. It also ex­plains why fiber re­in­force­ment re­duces warp so ef­fec­tive­ly: glass and car­bon fibers do not crys­tal­lize, do not shrink ther­mal­ly to the same de­gree, and phys­i­cal­ly con­strain ma­trix shrink­age. A 30% glass-load­ed PP ex­hibits rough­ly one-third the lin­ear shrink­age of un­filled PP in the print di­rec­tion; the warp ten­den­cy is cor­re­spond­ing­ly re­duced from “ef­fec­tive­ly un­print­able on parts larg­er than a few cen­time­ters” to “rou­tine­ly print­able on a 250 mm bed.”
 
@@ -135,7 +135,7 @@ FDM print­er ca­pa­bil­i­ty de­fines which poly­mer fam­i­lies are ac­
 
 | **Tier** | **Capability envelope** | **Accessible polymers** | **Distinguishing features** |
 | --- | --- | --- | --- |
-| **1 — Baseline desktop** | Nozzle £250 °C, bed £100 °C, open or passive enclosure | PLA, PETG, PCTG, HIPS, soft TPU, PVA, BVOH, PVB, PHA, basic PP | Brass nozzle, single-extruder, no chamber heat; entry-level price tier |
+| **1 — Baseline desktop** | Nozzle £250 °C, bed £100 °C, open or passive enclosure | PLA, PETG, lower-temperature PCTG grades only (e.g., Fiberlogy 230–260 °C), HIPS, soft TPU, PVA, BVOH, PVB, PHA, basic PP | Brass nozzle, single-extruder, no chamber heat; entry-level price tier |
 | **2 — Engineering desktop** | Nozzle 260–300 °C, bed 100–120 °C, enclosed, no active chamber | Plus ABS, ASA, PA12, PA612, PC blends, PP-GF, PP-CF, ESD-PC, PVDF | Enclosed CoreXY or bedslinger with hardened-nozzle support and 250+ °C hotend |
 | **3 — Engineering with active chamber** | Nozzle to 350 °C, bed to 120 °C, active chamber to 65 °C, hardened/abrasive nozzles standard | Plus PA6, PA6-CF, PA66, PPA, PPA-CF, PPA-GF, PC-CF, PC-GF, PPS-CF | Thermostat-controlled chamber, sealed enclosure, integrated filament drying; upper bound of the prosumer envelope |
 | **4 — Ultra-high-temperature industrial** | Nozzle 380–450 °C, bed 140–155 °C, chamber ‡85 °C, controlled atmosphere | Plus PEEK, PEEK-CF, PEKK, PEKK-CF, PEI/ULTEM, PSU, PPSU, PPS unfilled | Industrial-class: high-temp hotend, actively-controlled enclosure, vendor-supplied profiles |
@@ -154,7 +154,7 @@ CF load­ings.
 metal-filled or ESD-con­duc­tive fil­a­ments.
 
 - **Poly­crys­talline di­a­mond (PCD):** the E3D Di­a­mond­back fam­i­ly, the most wear-re­sis­tant op­tion avail­able and the
-con­sen­sus choice for fiber-filled pro­duc­tion work. PCD tips are non-con­duc­tive, so in­duc­tive noz­zle-off­set sen­sors can­not de­tect them - cam­era-based off­set cal­i­bra­tion is re­quired.
+con­sen­sus choice for fiber-filled pro­duc­tion work. PCD tips are elec­tri­cal­ly non-con­duc­tive, so print­ers that lo­cate the noz­zle by elec­tri­cal con­tact with the bed can­not de­tect the tip - use load-cell, me­chan­i­cal, or cam­era-based off­set cal­i­bra­tion.
 
 - **Obx­i­d­i­an:** hard­ened steel with an em­bed­ded nano-coat­ing; sits be­tween hard­ened steel and PCD on the
 wear/cost curve.
@@ -178,7 +178,7 @@ parts also ad­here with PP pack­ing tape or Magi­goo PP.
 
 #### 4.3 Enclosure and chamber strategy
 
-A pas­sive en­clo­sure (just walls and a top) rais­es am­bi­ent air tem­per­a­ture around the print to rough­ly 40–50 °C and re­duces con­vec­tive heat loss; suf­fi­cient for ABS, ASA, PC blends, un­filled ny­lons, and most ev­ery­thing in Tier 2. An ac­tive heat­ed cham­ber (ther­mo­stat­i­cal­ly con­trolled heat­ing el­e­ment) is re­quired for PPA, PPS, PEEK, PEKK, and PEI be­cause their print-process tem­per­a­ture win­dows are nar­row enough that even pas­sive con­vec­tion drops the upper-layer tem­per­a­ture below crys­tal­liza­tion onset, ru­in­ing layer ad­he­sion.
+A pas­sive en­clo­sure (just walls and a top) rais­es am­bi­ent air tem­per­a­ture around the print to rough­ly 40–50 °C and re­duces con­vec­tive heat loss; suf­fi­cient for ABS, ASA, PC blends, un­filled ny­lons, and most ev­ery­thing in Tier 2. An ac­tive heat­ed cham­ber (ther­mo­stat­i­cal­ly con­trolled heat­ing el­e­ment) is re­quired for PPA, PPS, PEEK, and PEKK be­cause their print-process tem­per­a­ture win­dows are nar­row enough that even pas­sive con­vec­tion drops the upper-layer tem­per­a­ture below crys­tal­liza­tion onset, ru­in­ing layer ad­he­sion. Amor­phous PEI also re­quires an ac­tive cham­ber, but for a dif­fer­ent rea­son: ad­e­quate weld dif­fu­sion near its ~217 °C T<sub>g</sub> and con­trol of ther­mal-stress warp­ing.
 
 Ac­tive cham­ber tem­per­a­ture is it­self a con­straint on fil­a­ment stor­age in multi-ma­te­ri­al buf­fer sys­tems: mois­ture-sen­si­tive fil­a­ments in a cham­ber above 45 °C will dry pas­sive­ly but other fil­a­ments in the same en­clo­sure may soft­en (TPU, PLA), and spool de­for­ma­tion can occur in ex­treme cases. Newer ther­mal­ly-iso­lat­ed buf­fer sys­tems sep­a­rate the stor­age com­part­ment from the print­er en­clo­sure to mit­i­gate this.
 
@@ -208,7 +208,7 @@ con­tain­ment.
 
 “Re­cy­clable ther­mo­plas­tic” in chem­istry does not mean “re­cy­cled in prac­tice.” PLA car­ries a cred­i­ble com­post­ing story under in­dus­tri­al con­di­tions; PETG and PCTG are polyester (resin code 7 in most ju­ris­dic­tions) and are the­o­ret­i­cal­ly re­cy­clable but curb­side in­fra­struc­ture rarely ac­cepts them. ABS and PC are tech­ni­cal­ly re­cy­clable but prac­ti­cal­ly down­cy­cled. Filled grades (CF, GF, FR, ESD) are es­sen­tial­ly non-re­cy­clable be­cause the ad­di­tives pre­vent clean melt re­pro­cess­ing.
 
-Ven­dors with ac­tive re­cy­cled-con­tent pro­grams: 3D-Fuel Re­Fu­el (re­grind PCTG, me­chan­i­cal en­ve­lope in­dis­tin­guish­able from vir­gin), Fiber­l­ogy R PP (100% post-con­sumer/post-in­dus­tri­al PP), Braskem FL900PP-CF (100% re­cy­cled CF feed­stock), Poly­mak­er Poly­Ter­ra PLA (car­bon-off­set PLA with paper spool), Fishy Fil­a­ments / Fil­la­men­tum Porthcurno (ocean-re­cov­ered PP-GF). These are real progress; treat them as mar­gin­al im­prove­ments over vir­gin ma­te­ri­al rather than as li­cense to print reck­less­ly.
+Ven­dors with ac­tive re­cy­cled-con­tent pro­grams: 3D-Fuel Re­Fu­el (re­grind PCTG, me­chan­i­cal en­ve­lope in­dis­tin­guish­able from vir­gin), Fiber­l­ogy R PP (100% post-con­sumer/post-in­dus­tri­al PP), Braskem FL900PP-CF (100% re­cy­cled CF feed­stock), Poly­mak­er Poly­Ter­ra PLA (car­bon-off­set PLA with paper spool), Fishy Fil­a­ments Porthcurno (100% re­cy­cled PA6 from end-of-life fish­ing nets; OrCA adds 10% CF). These are real progress; treat them as mar­gin­al im­prove­ments over vir­gin ma­te­ri­al rather than as li­cense to print reck­less­ly.
 
 </div>
 

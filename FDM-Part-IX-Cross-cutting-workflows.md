@@ -18,7 +18,7 @@ Poly­mer se­lec­tion is the en­gi­neer­ing de­ci­sion that con­strains 
 
 #### 22.1 The four decision axes
 
-**Ser­vice tem­per­a­ture** is the first fil­ter. The poly­mer's glass tran­si­tion (for amor­phous poly­mers) or melt­ing/crys­tal­liza­tion en­ve­lope (for semi-crys­talline) sets a hard ceil­ing on con­tin­u­ous-load ser­vice: parts load­ed above T creep, parts load­ed near T de­form. Add a 20–30 °C mar­gin for en­gi­neer­ing work. g m **Me­chan­i­cal char­ac­ter** is the sec­ond fil­ter: stiff­ness vs tough­ness vs flex­i­bil­i­ty. Most FDM poly­mers are stiff (PLA, PETG, PC, ny­lons); a mi­nor­i­ty are tough (PCTG, PC blend, PPA-CF, PEBA); a few are flex­i­ble (TPU, TPEE, PEBA). **En­vi­ron­ment** is the third fil­ter: UV ex­po­sure, chem­i­cal con­tact, mois­ture, fuels, food con­tact, bio­com­pat­i­bil­i­ty. **Cost and print­abil­i­ty** are the fourth fil­ter — usu­al­ly a tie-break­er rather than a pri­ma­ry con­straint, but de­ci­sive when the ap­pli­ca­tion has no spe­cial re­quire­ment on the other three axes.
+**Ser­vice tem­per­a­ture** is the first fil­ter. The poly­mer's glass tran­si­tion (for amor­phous poly­mers) or melt­ing/crys­tal­liza­tion en­ve­lope (for semi-crys­talline) sets a hard ceil­ing on con­tin­u­ous-load ser­vice: amorphous parts loaded above T<sub>g</sub> creep; for semi-crystalline polymers the ceiling is set by HDT and creep, typically far below T<sub>m</sub> — use the continuous-service column in Appendix A.1. **Me­chan­i­cal char­ac­ter** is the sec­ond fil­ter: stiff­ness vs tough­ness vs flex­i­bil­i­ty. Most FDM poly­mers are stiff (PLA, PETG, PC, ny­lons, PPA-CF); a mi­nor­i­ty are tough (PCTG, PC blend, PA12, PEBA); a few are flex­i­ble (TPU, TPEE, PEBA). **En­vi­ron­ment** is the third fil­ter: UV ex­po­sure, chem­i­cal con­tact, mois­ture, fuels, food con­tact, bio­com­pat­i­bil­i­ty. **Cost and print­abil­i­ty** are the fourth fil­ter — usu­al­ly a tie-break­er rather than a pri­ma­ry con­straint, but de­ci­sive when the ap­pli­ca­tion has no spe­cial re­quire­ment on the other three axes.
 
 #### 22.2 Decision walkthrough
 
@@ -27,13 +27,13 @@ The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Each step
 | **Step** | **Question** | **If yes** ﬁ | **If no** ﬁ |
 | --- | --- | --- | --- |
 | **1** | Does the part need to be flexible (Shore D < 70)? | TPU, TPEE, PEBA, foaming elastomer (Ch 16) | Continue to step 2 |
-| **2** | Does the part see continuous service above 200 °C? | PPS-CF if available; otherwise PAEK or outsource (Ch 18–19) | Continue to step 3 |
+| **2** | Does the part see continuous service above 180 °C? | PPS-CF up to ~180 °C; above 200 °C, PAEK or outsource (Ch 18–19) | Continue to step 3 |
 | **3** | Does the part see continuous service above 100 °C? | PPA-CF, PC blend (high-PC), PPS-CF (Ch 14, 15, 18) | Continue to step 4 |
 | **4** | Outdoor UV exposure over months or years? | ASA, PMMA, PVDF (Ch 10, 17) | Continue to step 5 |
 | **5** | Aggressive chemical exposure (acids, bases, hydrocarbons, fuels)? | PP, PVDF, PPS, POM by chemistry (Ch 11, 17, 18) | Continue to step 6 |
-| **6** | Food or water contact? | PCTG on Tritan resin (preferred), PP, PCTG (Ch 8, 11) | Continue to step 7 |
+| **6** | Food or water contact? | copolyester (PCTG, or Tritan-based filament; preferred — subject to the §8.9 caveat), PP, PETG (Ch 8, 11) | Continue to step 7 |
 | **7** | Repeated impact loading or living-hinge cycling? | PCTG, PA6/PA12, PP unfilled, PEBA (Ch 8, 13, 11, 16) | Continue to step 8 |
-| **8** | High stiffness-to-weight for structural parts? | PA-CF, PPA-CF, PC-CF, PPS-CF, PEBA (Ch 13, 14, 15, 18, 16) | Continue to step 9 |
+| **8** | High stiffness-to-weight for structural parts? | PA-CF, PPA-CF, PC-CF, PPS-CF (Ch 13, 14, 15, 18) | Continue to step 9 |
 | **9** | Wear, friction, or sliding-contact applications? | POM, PC/PTFE, iglidur PA6 (Ch 17, 15, 13) | Continue to step 10 |
 | **10** | ESD-dissipative surface required? | ESD-PC (Ch 15) | Continue to step 11 |
 | **11** | Flame retardance (UL94 V-0) required? | FR-PC, PPS, PEI (Ch 15, 18) | Continue to step 12 |
@@ -43,7 +43,7 @@ The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Each step
 | **12** | Optical clarity required? | PCTG (Ch 8), PETG clear, PMMA, PC clear (Ch 7, 17, 15) | Continue to step 13 |
 | **13** | None of the above special requirements apply? | PETG (cost), PLA (printability), PCTG (toughness step-up) | — |
 
-_Table 22.1 — Se­quen­tial ma­te­ri­al se­lec­tion de­ci­sion walk­through. Each yes an­swer ter­mi­nates the walk and se­lects from the list­ed poly­mers; each no an­swer con­tin­ues to the next step. The order of the steps re­flects the fre­quen­cy at which each con­straint is bind­ing in prac­ti­cal FDM ap­pli­ca­tions — flex­i­bil­i­ty and high-tem­per­a­ture ser­vice are the most de­ci­sive fil­ters; de­fault-tier poly­mer choice (step 13) han­dles the bulk of all hob­by­ist work._
+_Table 22.1 — Se­quen­tial ma­te­ri­al se­lec­tion de­ci­sion walk­through. Each yes an­swer ter­mi­nates the walk and se­lects from the list­ed poly­mers; each no an­swer con­tin­ues to the next step. The order of the steps reflects constraint dominance — the hardest-to-satisfy requirements come first. If more than one step answers yes, intersect the candidate sets rather than stopping at the first match; default-tier polymer choice (step 13) handles the bulk of all hobbyist work._
 
 #### 22.3 Quick-reference: by application
 
@@ -60,7 +60,7 @@ _Table 22.1 — Se­quen­tial ma­te­ri­al se­lec­tion de­ci­sion walk­t
 | **Gaskets, vibration dampers** | TPU 95A | TPEE for heat, PEBA for dynamic flex |
 | **Wear surfaces, low-friction bushings** | POM | PC/PTFE for chemistry, PEEK for heat |
 | **Structural brackets, fixtures** | PETG or PC blend | PA6-CF or PPA-CF for stiffness |
-| **Food contact (resin-level compliance)** | PCTG on Tritan | Verify per-filament certification |
+| **Food contact (resin-level compliance)** | Copolyester (PCTG, or Tritan-based filament) | Verify per-filament certification |
 | **Athletic footwear, cushioning** | PEBA or foaming TPU | — |
 | **Aerospace, FR-rated electronics** | FR-PC | PEI if hardware tier supports it |
 
@@ -78,15 +78,15 @@ Dry­ing is the first step be­cause mois­ture con­founds every mea­sure­men
 
 #### 23.2 Step 2 — Temperature tower
 
-A tem­per­a­ture tower prints a sin­gle tall ge­om­e­try with the noz­zle tem­per­a­ture stepped down by 5 °C per 30 mm band, span­ning the ven­dor's rec­om­mend­ed range plus 5 °C above and below. Score each band on three axes: sur­face fin­ish (smooth and con­sis­tent), bridg­ing (no sag), and string­ing (no fine fil­a­ments be­tween fea­tures). The op­ti­mal tem­per­a­ture is the low­est band that scores well on all three — lower tem­per­a­tures tight­en the process win­dow and re­duce ther­mal stress in the print­ed part. Stock tem­per­a­ture-tower model files exist on com­mu­ni­ty model repos­i­to­ries; the spe­cif­ic tower ge­om­e­try is less im­por­tant than scor­ing the bands con­sis­tent­ly.
+A tem­per­a­ture tower prints a sin­gle tall ge­om­e­try with the noz­zle tem­per­a­ture stepped down by 5 °C per 30 mm band, span­ning the ven­dor's rec­om­mend­ed range plus 5 °C above and below. Score each band on three axes: sur­face fin­ish (smooth and con­sis­tent), bridg­ing (no sag), and string­ing (no fine fil­a­ments be­tween fea­tures). For cosmetic parts, the optimal temperature is the lowest band that scores well on all three; for functional parts, use the highest band that still bridges without stringing — interlayer adhesion rises with melt temperature, and the tower does not test it. Stock tem­per­a­ture-tower model files exist on com­mu­ni­ty model repos­i­to­ries; the spe­cif­ic tower ge­om­e­try is less im­por­tant than scor­ing the bands con­sis­tent­ly.
 
 #### 23.3 Step 3 — Max volumetric flow
 
-3 Max vol­u­met­ric flow (mm /s) is the rate at which the ho­tend can melt and ex­trude fil­a­ment with­out under-ex­tru­sion. The test prints a sin­gle-wall ge­om­e­try with the flow rate stepped up­ward — typ­i­cal bands 3 3 3 span 5 mm /s to 20 mm /s in 1 mm /s steps. The fail­ure point is vis­i­ble as a sud­den tran­si­tion from solid wall to thin, gappy, or vis­i­bly under-ex­trud­ed bead. The max vol­u­met­ric flow is the high­est band be­fore that fail­ure, less a 20% safe­ty mar­gin. En­gi­neer­ing-grade work uses 60–70% of the max value to build process mar­gin against drift; pro­duc­tion-tier work runs at the lower end of the band.
+3 Max vol­u­met­ric flow (mm /s) is the rate at which the ho­tend can melt and ex­trude fil­a­ment with­out under-ex­tru­sion. The test prints a sin­gle-wall ge­om­e­try with the flow rate stepped up­ward — typ­i­cal bands 3 3 3 span 5 mm /s to 20 mm /s in 1 mm /s steps. The fail­ure point is vis­i­ble as a sud­den tran­si­tion from solid wall to thin, gappy, or vis­i­bly under-ex­trud­ed bead. The measured maximum (MVF<sub>max</sub>) is the highest band before that failure. Slice at no more than 0.8 × MVF<sub>max</sub> for general work; engineering-grade work uses 0.6–0.7 × MVF<sub>max</sub> — both fractions of the measured maximum, not of an already-derated value — to build process margin against drift.
 
 #### 23.4 Step 4 — Extrusion multiplier (12-sample wall measurement)
 
-Ex­tru­sion mul­ti­pli­er (EM, also called flow or flow ratio de­pend­ing on the slicer) is the scal­ing fac­tor ap­plied to the slicer's cal­cu­lat­ed ex­tru­sion vol­ume. The de­fault value of 1.0 as­sumes per­fect fil­a­ment di­am­e­ter, per­fect ex­tru­sion step­per cal­i­bra­tion, and zero melt-shrink­age dur­ing cool­ing — rarely all true si­mul­ta­ne­ous­ly. The 12-sam­ple wall mea­sure­ment method: print a sin­gle-wall hol­low cube at a known wall-width slicer set­ting (typ­i­cal 0.45 mm for a 0.4 mm noz­zle). After cool­ing, mea­sure the ac­tu­al wall thick­ness with calipers at 12 points dis­trib­uted around the cube. Com­pute the av­er­age; di­vide the slicer's tar­get wall width by the mea­sured av­er­age to get the EM cor­rec­tion. Apply, re-print, re-mea­sure to ver­i­fy with­in ±0.5%. Typ­i­cal con­verged EM val­ues: 0.93 for high-fiber-load­ed grades, 0.97–1.00 for un­filled en­gi­neer­ing poly­mers, 1.03–1.05 for soft­er elas­tomers and PC blends.
+Ex­tru­sion mul­ti­pli­er (EM, also called flow or flow ratio de­pend­ing on the slicer) is the scal­ing fac­tor ap­plied to the slicer's cal­cu­lat­ed ex­tru­sion vol­ume. The de­fault value of 1.0 as­sumes per­fect fil­a­ment di­am­e­ter, per­fect ex­tru­sion step­per cal­i­bra­tion, and zero melt-shrink­age dur­ing cool­ing — rarely all true si­mul­ta­ne­ous­ly. The 12-sam­ple wall mea­sure­ment method: print a sin­gle-wall hol­low cube at a known wall-width slicer set­ting (typ­i­cal 0.45 mm for a 0.4 mm noz­zle). After cool­ing, mea­sure the ac­tu­al wall thick­ness with calipers at 12 points dis­trib­uted around the cube. Com­pute the av­er­age; di­vide the slicer's tar­get wall width by the mea­sured av­er­age to get the EM cor­rec­tion. Apply, re-print, re-mea­sure to ver­i­fy with­in ±0.5%. Typ­i­cal con­verged EM val­ues: 0.93 for high-fiber-load­ed grades, 0.97–1.00 for un­filled en­gi­neer­ing poly­mers (some unfilled copolyesters converge lower, near 0.94), 1.03–1.05 for soft­er elas­tomers and PC blends.
 
 **The YOLO method — a faster al­ter­na­tive for many users.** The wall-mea­sure­ment method has one real weak­ness: a caliper read­ing on a sin­gle ~0.45 mm wall is at the edge of what hand calipers re­solve re­li­ably, and the vase-mode print it­self can vary in width with cool­ing and seam place­ment. The YOLO flow-rate test, built into Or­caSlicer (and avail­able as com­mu­ni­ty test mod­els for other slicers), side­steps the caliper en­tire­ly. It prints a sin­gle plate of small blocks, each sliced at a slight­ly dif­fer­ent flow mod­i­fi­er — typ­i­cal­ly a range of -0.05 to +0.05 in steps of 0.01 — and the user picks the block with the clean­est top sur­face: the smoothest fill, no gaps be­tween the sur­face-pat­tern arcs, and no raised or sunken seam be­tween the inner and outer re­gions. The cho­sen mod­i­fi­er is ap­plied as `new = old ± modifier` in a sin­gle pass. Be­cause sur­face qual­i­ty is judged rather than mea­sured, YOLO is often the bet­ter choice for un­filled poly­mers on a well-be­haved ma­chine: it is faster, needs no calipers, and judg­ing "is this sur­face smooth" is a more for­giv­ing task than re­solv­ing hun­dredths of a mil­lime­tre on a thin wall. The wall-mea­sure­ment method still earns its place where an _ab­so­lute, trace­able_ num­ber is want­ed — qual­i­fy­ing a new ma­te­ri­al, doc­u­ment­ing a pro­file for pub­li­ca­tion, or cal­i­brat­ing fiber-filled and elas­tomer­ic grades whose top sur­faces are tex­tured enough that the vis­ual judg­ment be­comes am­bigu­ous. A rea­son­able de­fault: YOLO for rou­tine per-spool tun­ing, the 12-sam­ple mea­sure­ment when the value has to be de­fen­si­ble.
 
@@ -96,7 +96,7 @@ Pres­sure ad­vance (PA, some­times Lin­ear Ad­vance) com­pen­sates for th
 
 #### 23.6 Step 6 — XY shrinkage compensation
 
-Amor­phous poly­mers shrink 0.3–0.5% in the print plane on cool­ing; semi-crys­talline poly­mers can shrink 1.5–3% de­pend­ing on crys­tal­liza­tion be­hav­ior. The XY com­pen­sa­tion fac­tor in the slicer scales the model out­ward to com­pen­sate, pro­duc­ing di­men­sion­al­ly ac­cu­rate parts on cool-down. The Cal­iflow­er Mk2 model — a multi-fea­ture shrink­age test with both ex­ter­nal and in­ter­nal di­men­sion­al checks — is the prac­ti­cal com­mu­ni­ty-stan­dard ref­er­ence. Print, mea­sure key di­men­sions, com­pute the av­er­age shrink­age as a per­cent­age, set the slicer com­pen­sa­tion. Typ­i­cal con­verged val­ues: 0.20% for PCTG, 0.25% for ny­lons, 0.35% for ABS, 0.45% for ASA, 0.5% for un­filled PP.
+Amor­phous poly­mers shrink 0.3–0.5% in the print plane on cool­ing; semi-crys­talline poly­mers can shrink 1.5–3% de­pend­ing on crys­tal­liza­tion be­hav­ior. The XY com­pen­sa­tion fac­tor in the slicer scales the model out­ward to com­pen­sate, pro­duc­ing di­men­sion­al­ly ac­cu­rate parts on cool-down. The Cal­iflow­er Mk2 model — a multi-fea­ture shrink­age test with both ex­ter­nal and in­ter­nal di­men­sion­al checks — is the prac­ti­cal com­mu­ni­ty-stan­dard ref­er­ence. Print, mea­sure key di­men­sions, com­pute the av­er­age shrink­age as a per­cent­age, set the slicer com­pen­sa­tion. Typical converged values: 0.20% for PCTG, 0.25% for nylons (CoPA and CF-filled grades), 0.35% for ABS, 0.45% for ASA, 0.5% for filled PP; unfilled PA6 and unfilled PP can run ~1–2%, consistent with the semi-crystalline range above.
 
 #### 23.7 Step 7 — Z shrinkage
 
@@ -128,15 +128,15 @@ Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3:
 | **PC / PC blend** | G10 garolite (long-term) | glue stick / PVP on PEI | 100–115 | Over-grips PEI catastrophically; release layer non-negotiable |
 | **PC-CF / PC-GF / ESD-PC** | G10 garolite | Magigoo PC | 100–120 | Hardened nozzle mandatory; bed temperature near upper bound |
 | **PC/PTFE** | smooth PEI | Magigoo PC | 90–120 | All-metal hotend required; chamber recommended |
-| **TPU / TPE** | textured PEI | CryoGrip Glacier at 40–50 °C | 40–60 | Over-grips smooth PEI; release layer if smooth surface needed |
-| **TPEE** | textured PEI | CryoGrip Glacier | 50–70 | Similar to TPU; higher bed than soft TPU |
+| **TPU / TPE** | textured PEI or CryoGrip Glacier (40–50 °C) | glue stick as release if smooth PEI used | 40–60 | Over-grips smooth PEI; release layer if smooth surface needed |
+| **TPEE** | textured PEI or CryoGrip Glacier | glue stick as release if smooth PEI used | 50–70 | Similar to TPU; higher bed than soft TPU |
 
 | **Polymer family** | **Best surface** | **Adhesive/release** | **Bed (°C)** | **Removal notes** |
 | --- | --- | --- | --- | --- |
 | **PEBA** | smooth PEI | none | 50–60 | Releases cleanly without adhesive; easier than TPU |
 | **PMMA** | smooth PEI | glue stick | 100–110 | Brittle; thermal stress dominates; cool fully |
 | **POM** | glass + glue stick or PA-class sheet | Magigoo PA | 100–115 | Low surface energy; brim mandatory; ventilation required |
-| **PVDF** | smooth PEI | none | 90–110 | Adheres well; all-metal hotend; chamber for warp control |
+| **PVDF** | smooth PEI | high-temp adhesive (e.g. Nano Polymer) | 90–110 | Warp-prone; all-metal hotend; chamber recommended |
 | **PPS-CF** | G10 garolite | Magigoo PA | 110–120 | Active chamber 55–65 °C required; hardened nozzle mandatory |
 | **PEI / PEEK / PEKK** | industrial adhesive | beyond prosumer scope | 140–155 | Industrial chamber required; outside this volume's scope |
 | **PVA / BVOH** | smooth PEI | none | 50–65 | Print directly from a dryer; ambient air degrades quickly |
@@ -150,7 +150,7 @@ _Table 24.1 — Bed ad­he­sion strat­e­gy by poly­mer fam­i­ly (con­sol�
 
 #### 24.2 Build-plate adhesives: the product landscape
 
-Where Table 24.1 names an ad­he­sive or re­lease layer, the choice is rarely be­tween brands that be­have iden­ti­cal­ly. Build-plate ad­he­sives fall into four me­chan­i­cal class­es, and the class mat­ters more than the label. **Glue sticks** are solid PVA: cheap, water-sol­u­ble, avail­able any­where, and ad­e­quate for PLA and basic PETG, but they wear after a hand­ful of prints and apply un­even­ly. **Sprays** coat a large bed quick­ly and uni­form­ly — use­ful for big first lay­ers — at the cost of over­spray onto the ma­chine and a need for ven­ti­la­tion. **Liq­uid pen and brush ad­he­sives** are the pur­pose-built tier: for­mu­lat­ed to grip while the bed is hot and re­lease as it cools, last­ing many prints per ap­pli­ca­tion. **Tem­per­a­ture-ac­ti­vat­ed ad­he­sives** are a liq­uid sub-type whose grip rises with bed tem­per­a­ture, giv­ing strong hold on hot beds and easy re­lease once cool. Table 24.2 sur­veys the prod­ucts a pro­sumer user is like­ly to en­counter.
+Where Table 24.1 names an ad­he­sive or re­lease layer, the choice is rarely be­tween brands that be­have iden­ti­cal­ly. Build-plate ad­he­sives fall into four me­chan­i­cal class­es, and the class mat­ters more than the label. **Glue sticks** are water-soluble solid adhesives (typically PVP-based, some PVA): cheap, available anywhere, and adequate for PLA and basic PETG, but they wear after a handful of prints and apply unevenly. **Sprays** coat a large bed quick­ly and uni­form­ly — use­ful for big first lay­ers — at the cost of over­spray onto the ma­chine and a need for ven­ti­la­tion. **Liq­uid pen and brush ad­he­sives** are the pur­pose-built tier: for­mu­lat­ed to grip while the bed is hot and re­lease as it cools, last­ing many prints per ap­pli­ca­tion. **Tem­per­a­ture-ac­ti­vat­ed ad­he­sives** are a liq­uid sub-type whose grip rises with bed tem­per­a­ture, giv­ing strong hold on hot beds and easy re­lease once cool. Table 24.2 sur­veys the prod­ucts a pro­sumer user is like­ly to en­counter.
 
 | **Product** | **Type** | **Material range** | **Notes** |
 | --- | --- | --- | --- |
@@ -207,15 +207,17 @@ With­in these class­es, a few prod­uct fam­i­lies are com­mon enough on pr
 
 ### 25. Multi-material and dual-hotend printing
 
-Multi-ma­te­ri­al print­ing ex­tends FDM be­yond sin­gle-color, sin­gle-poly­mer parts to func­tion­al com­bi­na­tions: rigid bod­ies with flex­i­ble seals, struc­tural bod­ies with sol­u­ble sup­ports, color-coded me­chan­i­cal as­sem­blies, and cos­met­ic mod­els with mixed trans­paren­cy. The hard­ware ecosys­tems im­ple­ment­ing multi-ma­te­ri­al ca­pa­bil­i­ty split into three ar­chi­tec­tures, each with dis­tinct con­straints on what can be com­bined.
+Multi-ma­te­ri­al print­ing ex­tends FDM be­yond sin­gle-color, sin­gle-poly­mer parts to func­tion­al com­bi­na­tions: rigid bod­ies with flex­i­ble seals, struc­tural bod­ies with sol­u­ble sup­ports, color-coded me­chan­i­cal as­sem­blies, and cos­met­ic mod­els with mixed trans­paren­cy. The hard­ware ecosys­tems im­ple­ment­ing multi-ma­te­ri­al ca­pa­bil­i­ty split into four architectures, each with dis­tinct con­straints on what can be com­bined.
 
-#### 25.1 Three hardware architectures
+#### 25.1 Four hardware architectures
 
 **Sin­gle-ex­trud­er multi-ma­te­ri­al (MMU) sys­tems** share one noz­zle across mul­ti­ple fil­a­ment feeds via an up­stream switch­ing mech­a­nism. Fil­a­ments swap by re­tract­ing the ac­tive fil­a­ment, ad­vanc­ing the new fil­a­ment through the cut­ter or splicer, and purg­ing the melt zone be­fore re­sum­ing the print. The ar­chi­tec­ture is me­chan­i­cal­ly sim­ple and cost-ef­fec­tive but in­tro­duces a sub­stan­tial purge tax: typ­i­cal purge vol­umes per 3 swap are 50–200 mm , ac­cu­mu­lat­ing quick­ly across a multi-color print to vol­umes that may ex­ceed the model it­self. Cham­ber com­pat­i­bil­i­ty be­tween fil­a­ments is also a hard con­straint — every load­ed fil­a­ment must tol­er­ate the cham­ber tem­per­a­ture dic­tat­ed by the high­est-tem­per­a­ture ma­te­ri­al in the print.
 
 **Dual-ho­tend sys­tems** mount two in­de­pen­dent ho­tends on a shared tool­head. One ho­tend lifts out of the way while the other prints. Fil­a­ment swaps re­quire only switch­ing which ho­tend is ac­tive — no purge, no melt-zone con­tam­i­na­tion. The cost is me­chan­i­cal com­plex­i­ty and ad­di­tion­al cal­i­bra­tion: ho­tend off­set (XY and Z) must be char­ac­ter­ized for each ma­chine. Dual-ho­tend sys­tems sup­port com­bi­na­tions that MMU can­not, be­cause the two fil­a­ments never share a melt zone — dif­fer­ent tem­per­a­ture win­dows, dif­fer­ent filler sys­tems, even in­com­pat­i­ble ma­te­ri­als can be com­bined.
 
 **IDEX (In­de­pen­dent Dual EX­trud­er) sys­tems** mount two com­plete tool­heads on in­de­pen­dent gantries, en­abling true par­al­lel print­ing — two parts at once, or one part with si­mul­ta­ne­ous de­po­si­tion of two ma­te­ri­als. The cost-of-own­er­ship and foot­print are high­est in this tier; the through­put ad­van­tage is mean­ing­ful for batch pro­duc­tion.
+
+**Tool-changer systems** mount several complete, independently docked toolheads that a single motion system picks up and parks as needed (Prusa XL-class machines). Like dual-hotend systems they are purge-free — each filament keeps its own dedicated melt zone — and they scale to four or more materials; the cost is per-tool XY and Z offset calibration and the price of each additional complete toolhead.
 
 #### 25.2 Material compatibility groupings
 
@@ -239,7 +241,7 @@ Sup­port ma­te­ri­al is the most com­mon multi-ma­te­ri­al ap­pli­ca­
 
 **Break­away in­ter­face sup­ports** — ven­dor-spe­cif­ic prod­ucts like Poly­mak­er Poly­Sup­port or spe­cial­ty PPA-com­pat­i­ble break­away fil­a­ments — print as the sup­port body but with a de­lib­er­ate­ly weak bond to the model ma­te­ri­al. Snap apart on cool-down. The mid­dle ground: lower cost than sol­u­ble sup­ports, bet­ter sur­face fin­ish than same-ma­te­ri­al sup­ports.
 
-**Hy­brid strate­gies** are com­mon in pro­duc­tion work. A PC-blend model with PCTG-in­ter­face lay­ers on top of HIPS body sup­ports — the HIPS bulk car­ries the struc­tural sup­port load, the PCTG in­ter­face re­leas­es clean­ly from the PC body with­out limonene dis­so­lu­tion, and the sup­port vol­ume cost is HIPS rather than pre­mi­um PCTG.
+**Hy­brid strate­gies** are com­mon in pro­duc­tion work. A PC-blend model with HIPS body supports and HIPS interface layers — HIPS-on-PC is a verified weak pair, so the interface releases cleanly from the PC body without limonene dissolution, and the support volume cost is cheap HIPS. (A PCTG interface does not work here: PC and copolyesters bond strongly, so the interface welds rather than releases. For low-temperature work, the PETG/PLA pairing — either as model or as interface — is the analogous verified weak pair.)
 
 #### 25.4 Purge cost economics
 
@@ -262,8 +264,8 @@ Vapor smooth­ing and bath smooth­ing in com­pat­i­ble sol­vents pro­duce 
 | **ABS, ASA** | Acetone | Vapor smoothing in closed container with brief warm-vapor exposure | Flammable; ventilation required |
 | **HIPS** | Limonene; acetone | Bath dissolution; vapor smoothing also works | Skin sensitizer (limonene); flammable (acetone) |
 | **PVB** | Isopropyl alcohol | Vapor or bath; vendor-recommended workflow | Low; household-tier solvent |
-| **PLA** | No common workshop solvent works | Heat-gun gloss possible; mechanical only for matte | — |
-| **PETG, PCTG** | No effective vapor solvent | Mechanical only; XTC-3D / 2K epoxy for gloss | — |
+| **PLA** | No safe household-tier solvent; DCM and ethyl acetate work | Heat-gun gloss possible; mechanical only for matte | OSHA carcinogen (DCM); flammable (ethyl acetate) |
+| **PETG, PCTG** | No safe household-tier solvent; DCM works (same hazard tier as the PC row) | Mechanical preferred; XTC-3D / 2K epoxy for gloss | OSHA carcinogen (DCM); fume hood mandatory |
 | **PC, PC blend** | Dichloromethane (DCM) | Bath or vapor; produces strong solvent-weld bond | OSHA carcinogen; fume hood mandatory |
 | **Nylons (PA, PPA)** | No common workshop solvent works | Mechanical only; surface coatings for gloss | — |
 | **PP, PE** | No workshop solvent at room temp | Mechanical only; flame treatment for paint adhesion | — |
@@ -283,11 +285,11 @@ An­neal­ing serves dif­fer­ent pur­pos­es for amor­phous and semi-crys­t
 
 #### 26.5 Assembly: gluing, fastening, inserts
 
-**Sol­vent weld­ing** dis­solves both mat­ing sur­faces in a com­pat­i­ble sol­vent, then evap­o­rates to leave a poly­mer-con­tin­u­ous bond. Works for ABS (ace­tone), PC (DCM), and PMMA (DCM or spe­cial­ty acrylic sol­vents). **Ad­he­sive bond­ing** cov­ers ev­ery­thing else: cyanoacry­late (CA) for fast as­sem­bly of most polar poly­mers; epoxy (2K) for high-strength struc­tural bonds; polyurethane for elas­tomer-to-rigid bonds; spe­cial­ty poly­olefin ad­he­sives (Loc­tite Plas­tic Bon­der, 3M 4298UV-primer + CA) for PP and PE bond­ing. **Me­chan­i­cal fas­ten­ing** avoids the ad­he­sive prob­lem en­tire­ly: heat-set thread­ed in­serts (brass in­serts with a knurled ex­te­ri­or that en­gages the print­ed plas­tic) work on PLA, PETG, PCTG, ABS, ASA, PC, ny­lons — any poly­mer with a rea­son­able melt win­dow. Self-tap­ping screws work on fiber-re­in­forced fil­a­ments where the ma­trix grips threads re­li­ably. **Press-fit and snap-fit** as­sem­blies lever­age poly­mer-spe­cif­ic elas­tic­i­ty: PETG, PCTG, PP, and ny­lons hold snap-fits through many cy­cles; PLA and PC frac­ture rather than yield­ing.
+**Sol­vent weld­ing** dis­solves both mat­ing sur­faces in a com­pat­i­ble sol­vent, then evap­o­rates to leave a poly­mer-con­tin­u­ous bond. Works for ABS (ace­tone), PC (DCM), and PMMA (DCM or spe­cial­ty acrylic sol­vents). **Ad­he­sive bond­ing** cov­ers ev­ery­thing else: cyanoacry­late (CA) for fast as­sem­bly of most polar poly­mers; epoxy (2K) for high-strength struc­tural bonds; polyurethane for elas­tomer-to-rigid bonds; spe­cial­ty poly­olefin ad­he­sives (Loc­tite Plas­tic Bon­der, 3M 4298UV-primer + CA) for PP and PE bond­ing. **Me­chan­i­cal fas­ten­ing** avoids the ad­he­sive prob­lem en­tire­ly: heat-set thread­ed in­serts (brass in­serts with a knurled ex­te­ri­or that en­gages the print­ed plas­tic) work on PLA, PETG, PCTG, ABS, ASA, PC, ny­lons — any poly­mer with a rea­son­able melt win­dow. Self-tap­ping screws work on fiber-re­in­forced fil­a­ments where the ma­trix grips threads re­li­ably. **Press-fit and snap-fit** as­sem­blies lever­age poly­mer-spe­cif­ic elas­tic­i­ty: PETG, PCTG, PP, and ny­lons hold snap-fits through many cy­cles; PLA fractures, and printed PC snap-fits fail at layer lines and sharp internal corners despite the resin's ductility — radius the hinge root and orient the flexure in-plane.
 
 ### 27. Cost and procurement landscape
 
-Fil­a­ment cost spans four or­ders of mag­ni­tude across the poly­mers in this vol­ume — from $15/kg com­mod­i­ty PLA to $500/kg PEEK-CF. The cost tier drives pro­cure­ment strat­e­gy as much as the tech­ni­cal spec­i­fi­ca­tions do.
+Fil­a­ment cost spans a roughly 30× range across the poly­mers in this vol­ume — from $15/kg com­mod­i­ty PLA to $500/kg PEEK-CF. The cost tier drives pro­cure­ment strat­e­gy as much as the tech­ni­cal spec­i­fi­ca­tions do.
 
 #### 27.1 Price tiers (early 2026, 1 kg / 1.75 mm retail)
 
@@ -299,7 +301,7 @@ Fil­a­ment cost spans four or­ders of mag­ni­tude across the poly­mers in 
 | **Specialty** | 100–250 | PA-CF premium, PPA-CF (Bambu, 3DXTech), PPS-CF, ESD-PC, FR-PC, PEBA (3DXTech, Forward AM), PVDF specialty grades |
 | **Ultra** | 250–500+ | PEEK, PEKK, PEI 1010-CF, Prusament PC Space Grade Black, ThermaX PSU/PPSU, specialty industrial-grade products |
 
-_Table 27.1 — Fil­a­ment price tiers (early 2026 re­tail; ±20% drift typ­i­cal across re­gions and bulk quan­ti­ties). The cost step from com­mod­i­ty to mid-en­gi­neer­ing is rough­ly 2×; from mid-en­gi­neer­ing to en­gi­neer­ing is an­oth­er 2×; from en­gi­neer­ing to spe­cial­ty is 3–5×; from spe­cial­ty to ultra is an­oth­er 2–4×. Pro­cure­ment de­ci­sions should map the cost tier to the ap­pli­ca­tion's bind­ing con­straint._
+_Table 27.1 — Fil­a­ment price tiers (early 2026 re­tail; ±20% drift typ­i­cal across re­gions and bulk quan­ti­ties). The cost step from com­mod­i­ty to mid-en­gi­neer­ing is rough­ly 2×; from mid-en­gi­neer­ing to en­gi­neer­ing is an­oth­er 2×; from en­gi­neer­ing to spe­cial­ty is roughly 2–2.5×; from spe­cial­ty to ultra is an­oth­er 2–4×. Pro­cure­ment de­ci­sions should map the cost tier to the ap­pli­ca­tion's bind­ing con­straint._
 
 #### 27.2 Quality signals and vendor selection
 
@@ -309,7 +311,7 @@ Three ob­serv­able sig­nals dis­tin­guish qual­i­ty man­u­fac­tur­ers
 
 #### 27.3 Recycled-content programs
 
-A grow­ing set of ven­dors offer re­cy­cled-con­tent prod­ucts that the mak­ers po­si­tion as close to vir­gin ma­te­ri­al on the head­line en­gi­neer­ing met­rics, though in­de­pen­dent com­par­i­son is lim­it­ed and re­pro­cess­ing his­to­ry af­fects any given batch. **3D-Fuel Re­Fu­el** re­pro­cess­es post-in­dus­tri­al PCTG, with the ven­dor re­port­ing re­ten­tion of the ISO 527 ten­sile en­ve­lope of vir­gin Pro PCTG. **Fiber­l­ogy R PP** is 100% post-con­sumer/post-in­dus­tri­al polypropy­lene with ven­dor-doc­u­ment­ed me­chan­i­cal prop­er­ties match­ing vir­gin Fiber­l­ogy PP. **Braskem FL900PP-CF** uses 100% re­cy­cled car­bon fiber feed­stock in the PP ma­trix. **Poly­mak­er Poly­Ter­ra PLA** is car­bon-off­set PLA shipped on paper rather than plas­tic spools. **Fil­la­men­tum Porthcurno / Fishy Fil­a­ments** of­fers ocean-re­cov­ered PP-GF. These prod­ucts are real progress over straight vir­gin fil­a­ment; treat them as mar­gin­al im­prove­ments to main­stream pro­cure­ment rather than as li­cense to print waste­ful­ly.
+A grow­ing set of ven­dors offer re­cy­cled-con­tent prod­ucts that the mak­ers po­si­tion as close to vir­gin ma­te­ri­al on the head­line en­gi­neer­ing met­rics, though in­de­pen­dent com­par­i­son is lim­it­ed and re­pro­cess­ing his­to­ry af­fects any given batch. **3D-Fuel Re­Fu­el** re­pro­cess­es post-in­dus­tri­al PCTG, with the ven­dor re­port­ing re­ten­tion of the ISO 527 ten­sile en­ve­lope of vir­gin Pro PCTG. **Fiber­l­ogy R PP** is 100% post-con­sumer/post-in­dus­tri­al polypropy­lene with ven­dor-doc­u­ment­ed me­chan­i­cal prop­er­ties match­ing vir­gin Fiber­l­ogy PP. **Braskem FL900PP-CF** uses 100% re­cy­cled car­bon fiber feed­stock in the PP ma­trix. **Fishy Filaments Porthcurno** (sold in partnership with Fillamentum) is 100% ocean-recovered PA6 from end-of-life fishing nets (Ch. 13). An adjacent sustainability program — not a recycled-content product — is **Polymaker PolyTerra PLA**: virgin bio-based PLA with carbon offsetting, shipped on a cardboard rather than plastic spool. These prod­ucts are real progress over straight vir­gin fil­a­ment; treat them as mar­gin­al im­prove­ments to main­stream pro­cure­ment rather than as li­cense to print waste­ful­ly.
 
 #### 27.4 Procurement strategy by use case
 
