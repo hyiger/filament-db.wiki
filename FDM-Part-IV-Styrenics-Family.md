@@ -41,7 +41,7 @@ The fig­ures below are the au­thor's own cal­i­bra­tion val­ues for Prusa�
 | **Pressure advance** | calibration pending | to be tuned and stored in the filament profile |
 | **XY-shrinkage compensation** | calibration pending | to be measured on the standard test artifact |
 
-<sub><em>Table 10.1 — In-progress cal­i­bra­tion pro­file for Prusa­ment ASA (Core One, 0.4 mm PCD noz­zle). The set­tled val­ues fol­low the stan­dard cal­i­bra­tion work­flow; the pend­ing rows are noted hon­est­ly rather than filled with datasheet fig­ures. Treat this as a worked ex­am­ple of the cal­i­bra­tion method ap­plied to one ASA spool, not a por­ta­ble spec­i­fi­ca­tion.</em></sub>
+<div><sub><em>Table 10.1 — In-progress cal­i­bra­tion pro­file for Prusa­ment ASA (Core One, 0.4 mm PCD noz­zle). The set­tled val­ues fol­low the stan­dard cal­i­bra­tion work­flow; the pend­ing rows are noted hon­est­ly rather than filled with datasheet fig­ures. Treat this as a worked ex­am­ple of the cal­i­bra­tion method ap­plied to one ASA spool, not a por­ta­ble spec­i­fi­ca­tion.</em></sub></div>
 #### 10.4 HIPS
 
 HIPS has a glass tran­si­tion near 90–100 °C, ten­sile strength around 34 MPa, and mod­u­lus near 1.9 GPa — soft­er and less rigid than ABS, and with­out ABS's acry­loni­trile-de­rived chem­i­cal re­sis­tance. As a build ma­te­ri­al it is used for lighter-weight cos­met­ic parts, but this is a minor role and HIPS as a stand­alone model ma­te­ri­al is un­com­mon. Its more im­por­tant use is as a sol­u­ble sup­port: HIPS dis­solves in limonene while ABS and ASA do not, so a HIPS sup­port struc­ture can be re­moved from an ABS or ASA print by a limonene bath that leaves the model un­touched. HIPS prints at rough­ly 230–250 °C noz­zle and 100–110 °C bed, with the same en­clo­sure and warp con­sid­er­a­tions as the rest of the fam­i­ly.
@@ -66,7 +66,7 @@ The three ma­te­ri­als are close enough me­chan­i­cal­ly that a side-by-s
 | **Solvent smoothing** | acetone | acetone | limonene; acetone only with caution because it over-etches |
 | **Primary role** | cost-driven engineering parts | outdoor service parts | soluble support |
 
-<sub><em>Table 10.2 — Styrenic prop­er­ty en­ve­lope. ABS and ASA are me­chan­i­cal­ly near-equiv­a­lent; the col­umns that ac­tu­al­ly sep­a­rate the fam­i­ly are UV sta­bil­i­ty and the choice of smooth­ing sol­vent. HIPS trades rigid­i­ty and chem­i­cal re­sis­tance for limonene sol­u­bil­i­ty, which is what makes it use­ful as a sup­port.</em></sub>
+<div><sub><em>Table 10.2 — Styrenic prop­er­ty en­ve­lope. ABS and ASA are me­chan­i­cal­ly near-equiv­a­lent; the col­umns that ac­tu­al­ly sep­a­rate the fam­i­ly are UV sta­bil­i­ty and the choice of smooth­ing sol­vent. HIPS trades rigid­i­ty and chem­i­cal re­sis­tance for limonene sol­u­bil­i­ty, which is what makes it use­ful as a sup­port.</em></sub></div>
 #### 10.6 Print process and calibration
 
 The styrenic print process is, in essence, stress man­age­ment. The con­sol­i­dat­ed pa­ram­e­ters below are start­ing points; the rea­son­ing be­hind them is con­sis­tent across the fam­i­ly. Bed tem­per­a­ture is kept high to hold the first lay­ers above the point where they would begin to con­tract and lift. The cham­ber is en­closed so that the whole part cools slow­ly and even­ly, which lim­its the layer-to-layer stress that drives both warp­ing and in­ter­lay­er crack­ing. Part cool­ing is used spar­ing­ly or not at all — ag­gres­sive fan cool­ing freezes each layer be­fore it has bond­ed fully to the one below, weak­en­ing the part and wors­en­ing warp. A brim or raft is rou­tine on any­thing large. PEI grips all three ma­te­ri­als strong­ly, so ad­he­sion is rarely the fail­ure mode; warp-driv­en cor­ner lift is.
@@ -83,7 +83,7 @@ The styrenic print process is, in essence, stress man­age­ment. The con­sol­
 | **Bed surface** | PEI; brim for large parts | PEI; brim for large parts | PEI |
 | **Shrinkage** | ~0.4–0.8 % (linear) | similar to ABS | similar to ABS |
 
-<sub><em>Table 10.3 — Con­sol­i­dat­ed styrenic print pa­ram­e­ters. The ranges over­lap heav­i­ly be­cause the three ma­te­ri­als share a back­bone and a fail­ure mode; an en­clo­sure and re­strained part cool­ing mat­ter more than the exact tem­per­a­ture with­in these bands. Cal­i­brate the spe­cif­ic spool — the worked ASA ex­am­ple in Table 10.1 shows the method.</em></sub>
+<div><sub><em>Table 10.3 — Con­sol­i­dat­ed styrenic print pa­ram­e­ters. The ranges over­lap heav­i­ly be­cause the three ma­te­ri­als share a back­bone and a fail­ure mode; an en­clo­sure and re­strained part cool­ing mat­ter more than the exact tem­per­a­ture with­in these bands. Cal­i­brate the spe­cif­ic spool — the worked ASA ex­am­ple in Table 10.1 shows the method.</em></sub></div>
 #### 10.7 Post-processing: solvent vapor smoothing
 
 Sol­vent vapor smooth­ing is the styrenic fam­i­ly's sig­na­ture post-process and a gen­uine ad­van­tage over most other fil­a­ment fam­i­lies. Sus­pend­ing a part in the sol­vent vapor briefly liq­ue­fies the out­er­most sur­face layer; sur­face ten­sion then pulls that layer flat, eras­ing layer lines and pro­duc­ing a glossy, near-in­jec­tion-mould­ed fin­ish. The process also clos­es sur­face poros­i­ty, which im­proves the part's re­sis­tance to water ingress.

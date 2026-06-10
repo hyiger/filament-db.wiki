@@ -28,7 +28,7 @@ Most suc­cess­ful 3D print­ing PP grades are copoly­mers: 3DX­Tech Car­bon
 | **PP-Talc / mineral** | 20–40% talc/CaCO3 | Common in injection-molded grades, rarely compounded into filament; reduces shrinkage less effectively than fiber and adds little stiffness per loading |
 | **Recycled PP / R PP** | 100% PCR/PIR | Fiberlogy R PP; ocean-recovered PP-GF (Porthcurno); property envelope matches virgin |
 
-<sub><em>Table 11.1 — PP fil­a­ment vari­ants. Fiber re­in­force­ment is the prin­ci­pal lever for print­abil­i­ty; CF and GF each have ap­pli­ca­tion-driv­en trade-offs.</em></sub>
+<div><sub><em>Table 11.1 — PP fil­a­ment vari­ants. Fiber re­in­force­ment is the prin­ci­pal lever for print­abil­i­ty; CF and GF each have ap­pli­ca­tion-driv­en trade-offs.</em></sub></div>
 #### 11.3 Property envelope
 
 | **Property** | **Unfilled PP** | **PP-GF (15–30%)** | **PP-CF (15–30%)** |
@@ -48,7 +48,7 @@ Most suc­cess­ful 3D print­ing PP grades are copoly­mers: 3DX­Tech Car­bon
 | **Living-hinge capable** | yes | no | no |
 | **Hardened nozzle required** | no | yes | yes |
 
-<sub><em>Table 11.2 — PP prop­er­ty en­ve­lope by vari­ant. HDT fig­ures should be read cau­tious­ly: the 158 °C value quot­ed for some PP-CF grades at 0.45 MPa is con­sis­tent with the test method but does not mean the part is func­tion­al under sustained load at that tem­per­a­ture. Un­filled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound.</em></sub>
+<div><sub><em>Table 11.2 — PP prop­er­ty en­ve­lope by vari­ant. HDT fig­ures should be read cau­tious­ly: the 158 °C value quot­ed for some PP-CF grades at 0.45 MPa is con­sis­tent with the test method but does not mean the part is func­tion­al under sustained load at that tem­per­a­ture. Un­filled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound.</em></sub></div>
 **Chem­i­cal re­sis­tance is where PP gen­uine­ly ex­cels.** Across ven­dor data and the pub­lished lit­er­a­ture, PP demon­strates re­sis­tance to di­lute and con­cen­trat­ed acids (acetic, boric, hy­drochlo­ric, phos­phor­ic, sul­fu­ric), hy­drox­ide bases (am­mo­ni­um, sodi­um, potas­si­um, bar­i­um, mag­ne­sium, cal­ci­um), most alcohols, polar organic solvents (acetone, ethanol, methyl ethyl ketone), salt solutions, and water up to 80 °C. PP is degraded by strong oxidizers (concentrated nitric acid, chromic acid, hot sulfuric acid above 60%), and aromatic and chlorinated hydrocarbons swell PP, increasingly at elevated temperature.
 
 #### 11.4 The printability problem
@@ -119,7 +119,7 @@ Ger­many; polypropy­lene spe­cial­ist. P-fil­a­ment 721 ex­trudes at only
 | **Nozzle hardness** | brass OK | hardened | hardened |
 | **Drying** | no | per TDS | per TDS |
 
-<sub><em>Table 11.3 — PP start­ing print pa­ram­e­ters. *Un­filled-PP bed tem­per­a­ture is dic­tat­ed by the ad­he­sion strat­e­gy: PP pack­ing tape works at 80–100 °C; the cold-bed ap­proach uses a 20 °C steady-state bed; the his­tor­i­cal Recreus work­flow used 40 °C on PEI with PP glue. Drying guidance is formulation-specific for PP-GF and PP-CF: some brands specify 60–80 °C for 4–6 h, while others explicitly do not require drying.</em></sub>
+<div><sub><em>Table 11.3 — PP start­ing print pa­ram­e­ters. *Un­filled-PP bed tem­per­a­ture is dic­tat­ed by the ad­he­sion strat­e­gy: PP pack­ing tape works at 80–100 °C; the cold-bed ap­proach uses a 20 °C steady-state bed; the his­tor­i­cal Recreus work­flow used 40 °C on PEI with PP glue. Drying guidance is formulation-specific for PP-GF and PP-CF: some brands specify 60–80 °C for 4–6 h, while others explicitly do not require drying.</em></sub></div>
 Fan-off op­er­a­tion is es­sen­tial for layer ad­he­sion; PP's nar­row win­dow be­tween crys­tal­liza­tion onset and the tem­per­a­ture at which sub­se­quent lay­ers fuse means ag­gres­sive cool­ing pro­duces vis­i­ble layer sep­a­ra­tion. Walls 3–5 perime­ters to com­pen­sate for mod­est in­ter­lay­er strength (Prusa­ment PP-CF TDS: in­ter­lay­er ad­he­sion 13 ± 1 MPa vs bulk fil­a­ment ten­sile of 21 MPa). Top-sur­face dish­ing on sparse in­fill is a known fail­ure mode — switch from gy­roid to cubic at 20–25% den­si­ty and in­crease top lay­ers to 6–8.
 
 #### 11.7 Bed adhesion strategies (PP-specific)
@@ -160,7 +160,7 @@ Multi-ma­te­ri­al print­ers that share a sin­gle noz­zle (sin­gle-ex­tru
 | **Electrical insulation** | Unfilled PP | High dielectric strength; low water absorption; low cost |
 | **High-temperature structural (>90 °C)** | Not recommended | PP HDT misleading; creep above 70 °C; switch polymer family |
 
-<sub><em>Table 11.4 — PP ap­pli­ca­tion se­lec­tion. The right PP vari­ant de­pends pri­mar­i­ly on whether flex­i­bil­i­ty (forces un­filled) or di­men­sion­al sta­bil­i­ty (forces fiber-filled) is the bind­ing con­straint.</em></sub>
+<div><sub><em>Table 11.4 — PP ap­pli­ca­tion se­lec­tion. The right PP vari­ant de­pends pri­mar­i­ly on whether flex­i­bil­i­ty (forces un­filled) or di­men­sion­al sta­bil­i­ty (forces fiber-filled) is the bind­ing con­straint.</em></sub></div>
 ### 12. Polyethylene (PE) and other polyolefins
 
 Poly­eth­yl­ene as an FDM fil­a­ment is a much small­er mar­ket than polypropy­lene. The fun­da­men­tal is­sues are sim­i­lar — low sur­face en­er­gy, high crys­tal­liza­tion shrink­age — and the so­lu­tions are sim­i­lar (PE-on-PE build sur­faces, fiber re­in­force­ment) but the com­mer­cial fil­a­ment op­tions are sparse. HDPE in par­tic­u­lar has been his­tor­i­cal­ly dif­fi­cult in FFF due to warp­ing and void­ing; pub­lished work demon­strates pa­ram­e­ter strate­gies to im­prove me­chan­i­cal per­for­mance and sur­face qual­i­ty, but the prac­ti­cal re­al­i­ty is that PE is rarely the right an­swer when PP is also avail­able.
