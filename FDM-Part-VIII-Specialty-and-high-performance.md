@@ -4,15 +4,7 @@
 
 ## Part VIII — Specialty and high-performance
 
-_Elas­tomers, niche en­gi­neer­ing ther­mo­plas­tics, sul­fones and imides, the PAEK fam­i­ly, sup­port_
-
-_fil­a­ments, and biodegrad­able spe­cial­ty resins. The poly­mers in this Part span the widest hard­ware_
-
-_en­ve­lope in the vol­ume — from Tier 1 TPU on any heat­ed bed to Tier 4 PEEK that ex­ceeds the 350 °C_
-
-_/ 120 °C / 65 °C pro­sumer en­ve­lope this ref­er­ence cov­ers. Where a poly­mer is fun­da­men­tal­ly out of_
-
-_reach for con­sumer hard­ware, the chap­ter says so ex­plic­it­ly rather than pre­tend­ing oth­er­wise._
+_Elas­tomers, niche en­gi­neer­ing ther­mo­plas­tics, sul­fones and imides, the PAEK fam­i­ly, sup­port fil­a­ments, and biodegrad­able spe­cial­ty resins. The poly­mers in this Part span the widest hard­ware en­ve­lope in the vol­ume — from Tier 1 TPU on any heat­ed bed to Tier 4 PEEK that ex­ceeds the 350 °C / 120 °C / 65 °C pro­sumer en­ve­lope this ref­er­ence cov­ers. Where a poly­mer is fun­da­men­tal­ly out of reach for con­sumer hard­ware, the chap­ter says so ex­plic­it­ly rather than pre­tend­ing oth­er­wise._
 
 ### 16. TPU, TPEE, PEBA, and foaming elastomers
 
