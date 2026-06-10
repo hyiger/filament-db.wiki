@@ -72,9 +72,6 @@ The val­ues below are from the East­man TX1001 TDS. These are test-bar val­ue
 | **Specific gravity** | ASTM D792 | 1.18 |
 | **Tensile stress @ yield (MPa)** | ISO 527 | 43 |
 | **Tensile strength @ break (MPa)** | ISO 527 | 58 |
-
-| **Property** | **Method** | **Value** |
-| --- | --- | --- |
 | **Elongation @ break (%)** | ISO 527 | 185 |
 | **Tensile modulus (MPa)** | ISO 527 | 1,548 |
 | **Flexural modulus (MPa)** | ISO 178 | 1,495 |
@@ -91,6 +88,7 @@ The val­ues below are from the East­man TX1001 TDS. These are test-bar val­ue
 | **Melt processing range (°C)** | — | 260–282 |
 
 <sub><em>Table 8.2 — East­man Tri­tan TX1001 resin TDS. Note the gap be­tween resin HDT (99 °C) and typ­i­cal fil­a­ment HDT (~76 °C) — char­ac­ter­is­tic of ad­di­tive pack­ages that pri­or­i­tize print­abil­i­ty over peak heat per­for­mance.</em></sub>
+
 #### 8.3 Filament-form property envelope (representative brands)
 
 | **Property** | **Spectrum Premium** | **Fiberlogy PCTG** | **FormFutura AthenaX** | **Tritan TX1001 (resin)** |
