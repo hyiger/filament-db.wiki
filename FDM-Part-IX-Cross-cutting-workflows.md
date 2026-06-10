@@ -31,13 +31,11 @@ The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Evaluate 
 | **9** | Wear, friction, or sliding-contact applications? | POM, PC/PTFE, iglidur PA6 (Ch 17, 15, 13) | Continue to step 10 |
 | **10** | ESD-dissipative surface required? | ESD-PC (Ch 15) | Continue to step 11 |
 | **11** | Flame retardance (UL94 V-0) required? | FR-PC, PPS, PEI (Ch 15, 18) | Continue to step 12 |
-
-| **Step** | **Question** | **If yes** -> | **If no** -> |
-| --- | --- | --- | --- |
 | **12** | Optical clarity required? | PCTG (Ch 8), PETG clear, PMMA, PC clear (Ch 7, 17, 15) | Continue to step 13 |
 | **13** | None of the above special requirements apply? | PETG (cost), PLA (printability), PCTG (toughness step-up) | — |
 
 <sub><em>Table 22.1 — Ma­te­ri­al se­lec­tion de­ci­sion walk­through. The order of the steps reflects constraint dominance — the hardest-to-satisfy requirements come first — but real parts often answer yes to more than one row. Mark every applicable row, intersect the candidate sets, and then choose by cost, printability, and available hardware. Step 13 applies only when no special requirement dominates; it handles the bulk of hobbyist work.</em></sub>
+
 #### 22.3 Quick-reference: by application
 
 | **Application class** | **Default polymer** | **Step-up if budget allows** |
@@ -122,9 +120,6 @@ Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3:
 | **PC/PTFE** | smooth PEI | Magigoo PC | 90–120 | All-metal hotend required; chamber recommended |
 | **TPU / TPE** | textured PEI or CryoGrip Glacier (40–50 °C) | glue stick as release if smooth PEI used | 40–60 | Over-grips smooth PEI; release layer if smooth surface needed |
 | **TPEE** | textured PEI or CryoGrip Glacier | glue stick as release if smooth PEI used | 50–70 | Similar to TPU; higher bed than soft TPU |
-
-| **Polymer family** | **Best surface** | **Adhesive/release** | **Bed (°C)** | **Removal notes** |
-| --- | --- | --- | --- | --- |
 | **PEBA** | smooth PEI | none | 50–60 | Releases cleanly without adhesive; easier than TPU |
 | **PMMA** | smooth PEI | glue stick | 100–110 | Brittle; thermal stress dominates; cool fully |
 | **POM** | glass + glue stick or PA-class sheet | Magigoo PA | 100–115 | Low surface energy; brim mandatory; ventilation required |
@@ -137,6 +132,7 @@ Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3:
 | **PCL** | glass + glue stick | tape | 20–30 | Very low T<sub>m</sub>; minimal bed heating needed |
 
 <sub><em>Table 24.1 — Bed ad­he­sion strat­e­gy by poly­mer fam­i­ly (con­sol­i­dat­ed ref­er­ence). G10 garo­lite is the en­gi­neer­ing de­fault for any high-warp en­gi­neer­ing poly­mer where the print would dam­age a PEI spring-steel sheet on re­moval; Magi­goo's fam­i­ly of poly­mer-spe­cif­ic ad­he­sives han­dles most re­main­ing edge cases. Cold-bed ap­proach­es (PP, PCL, some PHA grades) use room-tem­per­a­ture bed dur­ing print­ing and el­e­vat­ed tem­per­a­ture only at end-of-print for re­lease.</em></sub>
+
 **Three prin­ci­ples cut across the table.** First, smooth PEI is the de­fault sur­face for most polar poly­mers; tex­tured PEI re­duces grip and is pre­ferred when over-grip dam­ages the sheet on re­moval. Sec­ond, G10 garo­lite is the right an­swer for high-warp en­gi­neer­ing poly­mers (PA6, PC, PPA, PPS) be­cause it grips re­li­ably dur­ing print­ing, re­leas­es clean­ly on cool-down, and tol­er­ates re­peat­ed ther­mal cy­cling with­out sur­face degra­da­tion. Third, poly­mer-spe­cif­ic ad­he­sives (Magi­goo PP, PA, PC) sub­stan­tial­ly out­per­form gener­ic glue stick on the hard­est fil­a­ments and are the en­gi­neer­ing choice when print suc­cess rate is the met­ric.
 
 #### 24.2 Build-plate adhesives: the product landscape
