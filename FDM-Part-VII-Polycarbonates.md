@@ -4,11 +4,7 @@
 
 ## Part VII — Polycarbonates
 
-_Poly­car­bon­ate (PC) is the highest-T<sub>g</sub> amor­phous poly­mer rou­tine­ly ac­ces­si­ble at the con­sumer FDM tier — and the poly­mer most like­ly to be sold under a name that doesn't de­scribe what's in the spool._
-
-_Al­most every "PC" fil­a­ment is an alloy or com­pos­ite, not pure poly­car­bon­ate; the en­gi­neer­ing en­ve­lope_
-
-_and the pro­cess­ing win­dow both de­pend on which._
+_Poly­car­bon­ate (PC) is the highest-T<sub>g</sub> amor­phous poly­mer rou­tine­ly ac­ces­si­ble at the con­sumer FDM tier — and the poly­mer most like­ly to be sold under a name that doesn't de­scribe what's in the spool. Al­most every "PC" fil­a­ment is an alloy or com­pos­ite, not pure poly­car­bon­ate; the en­gi­neer­ing en­ve­lope and the pro­cess­ing win­dow both de­pend on which._
 
 ### 15. PC and PC blends — deep dive
 
