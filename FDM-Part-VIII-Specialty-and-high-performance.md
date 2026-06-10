@@ -46,12 +46,10 @@ Elas­tomer me­chan­i­cal prop­er­ties are dom­i­nat­ed by Shore hard­n
 | **Continuous service (°C)** | 70–80 | 70–85 | 100–120 | 90–120 |
 | **Useful low-temp flex (°C)** | -20 | -20 | -30 | -40 |
 | **Compression set (%)** | 25–40 | 20–35 | 15–30 | 15–25 |
-
-| **Property** | **TPU 95A** | **TPU 64D** | **TPEE (~55D)** | **PEBA 40D / 55D** |
-| --- | --- | --- | --- | --- |
 | **Hydrolytic stability** | fair (polyester) / good (polyether) | fair (polyester) / good (polyether) | good | excellent |
 
 <sub><em>Table 16.2 — Elas­tomer prop­er­ty en­ve­lope by fam­i­ly. The PEBA col­umn is the high-per­for­mance ref­er­ence point: low den­si­ty, broad tem­per­a­ture range, ex­cep­tion­al dy­nam­ic flex, ex­cel­lent hy­drolyt­ic sta­bil­i­ty. For ap­pli­ca­tions where weight, dy­nam­ic-flex per­for­mance, or wet-ser­vice dura­bil­i­ty mat­ter, PEBA out­per­forms TPU enough to jus­ti­fy the cost pre­mi­um; for ev­ery­thing else, TPU is the prac­ti­cal de­fault.</em></sub>
+
 #### 16.4 Print process: the filament-buckling problem
 
 Flex­i­ble fil­a­ments push the lim­its of FDM hard­ware in a way that rigid ma­te­ri­als do not. The ex­trud­er gear ad­vances fil­a­ment into the ho­tend; the fil­a­ment must re­sist the back-pres­sure cre­at­ed by melt flow through the noz­zle. Rigid fil­a­ment does this eas­i­ly — the fil­a­ment col­umn is stiffer than the back-pres­sure. Flex­i­ble fil­a­ment does not: above some crit­i­cal back-pres­sure (which de­pends on the Shore hard­ness, the fil­a­ment path ge­om­e­try, the noz­zle re­stric­tion, and the print speed), the fil­a­ment buck­les in­side the fil­a­ment path be­tween the ex­trud­er gear and the ho­tend entry, pro­duc­ing under-ex­tru­sion or a jammed ex­trud­er.
