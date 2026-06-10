@@ -4,11 +4,7 @@
 
 ## Appendices
 
-_Cross-poly­mer prop­er­ty com­par­i­son ta­bles, the au­thor's bench-mea­sured cal­i­bra­tion pro­files for a_
-
-_rep­re­sen­ta­tive pro­sumer setup, an al­pha­bet­i­cal brand index keyed to chap­ter ref­er­ences, and the_
-
-_con­sol­i­dat­ed source list for data val­ues cited through­out the vol­ume._
+_Cross-poly­mer prop­er­ty com­par­i­son ta­bles, the au­thor's bench-mea­sured cal­i­bra­tion pro­files for a rep­re­sen­ta­tive pro­sumer setup, an al­pha­bet­i­cal brand index keyed to chap­ter ref­er­ences, and the con­sol­i­dat­ed source list for data val­ues cited through­out the vol­ume._
 
 ### Appendix A — Master cross-polymer property comparison
 
