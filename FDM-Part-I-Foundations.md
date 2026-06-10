@@ -122,7 +122,7 @@ Poly­mer mois­ture sen­si­tiv­i­ty in FDM has two dis­tinct con­se­quen
 | **PP, PE (unfilled)** | (not required) | — | Saturated absorption <0.05%; drying normally offers no benefit |
 | **PP-GF, PP-CF** | per spool TDS | per spool TDS | Base PP is low-uptake; some filled formulations specify 60–80 °C for 4–6 h, while others explicitly do not require drying |
 
-<div><sub><em>Table 3.1 — Dry­ing pro­to­cols by poly­mer fam­i­ly. Source: man­u­fac­tur­er TDS val­ues; PEEK/PEKK row re­flects gen­er­al guid­ance for high-tem­per­a­ture poly­mer print­ing. Con­ser­va­tive pro­to­col for en­gi­neer­ing work: dry be­fore every print; for pro­to­typ­ing and ca­su­al use, fol­low the “rarely re­quired” ex­cep­tions only when fil­a­ment has been in low-hu­mid­i­ty stor­age.</em></sub></div>
+<sub><em>Table 3.1 — Dry­ing pro­to­cols by poly­mer fam­i­ly. Source: man­u­fac­tur­er TDS val­ues; PEEK/PEKK row re­flects gen­er­al guid­ance for high-tem­per­a­ture poly­mer print­ing. Con­ser­va­tive pro­to­col for en­gi­neer­ing work: dry be­fore every print; for pro­to­typ­ing and ca­su­al use, fol­low the “rarely re­quired” ex­cep­tions only when fil­a­ment has been in low-hu­mid­i­ty stor­age.</em></sub>
 #### 3.6 Crystallinity and annealing
 
 For amor­phous poly­mers, an­neal­ing re­lieves resid­u­al stress but does not change crys­tallini­ty (there is none). Prac­ti­cal gains are mod­est: a small re­duc­tion in long-term creep, slight im­prove­ment in di­men­sion­al sta­bil­i­ty, no mean­ing­ful HDT shift. An­neal­ing tem­per­a­ture must stay below T<sub>g</sub> to avoid dis­tor­tion; for PCTG the safe range is 60–70 °C for 2–4 hours.
@@ -140,7 +140,7 @@ FDM print­er ca­pa­bil­i­ty de­fines which poly­mer fam­i­lies are ac­
 | **3 — Engineering with active chamber** | Nozzle to 350 °C, bed to 120 °C, active chamber to 65 °C, hardened/abrasive nozzles standard | Plus PA6, PA6-CF, PA66, PPA, PPA-CF, PPA-GF, PC-CF, PC-GF, PPS-CF | Thermostat-controlled chamber, sealed enclosure, integrated filament drying; upper bound of the prosumer envelope |
 | **4 — Ultra-high-temperature industrial** | Nozzle 380–450 °C, bed 140–155 °C, chamber >=85 °C, controlled atmosphere | Plus PEEK, PEEK-CF, PEKK, PEKK-CF, PEI/ULTEM, PSU, PPSU, PPS unfilled | Industrial-class: high-temp hotend, actively-controlled enclosure, vendor-supplied profiles |
 
-<div><sub><em>Table 4.1 — Hard­ware ca­pa­bil­i­ty tiers and poly­mer ac­ces­si­bil­i­ty. Tier cross­ings are not dis­crete: Tier 2 hard­ware will run Tier 3 ma­te­ri­als with de­grad­ed re­li­a­bil­i­ty for small parts; Tier 3 hard­ware will run Tier 4 ma­te­ri­als only on small parts with care­ful cham­ber man­age­ment.</em></sub></div>
+<sub><em>Table 4.1 — Hard­ware ca­pa­bil­i­ty tiers and poly­mer ac­ces­si­bil­i­ty. Tier cross­ings are not dis­crete: Tier 2 hard­ware will run Tier 3 ma­te­ri­als with de­grad­ed re­li­a­bil­i­ty for small parts; Tier 3 hard­ware will run Tier 4 ma­te­ri­als only on small parts with care­ful cham­ber man­age­ment.</em></sub>
 #### 4.1 Nozzle materials by polymer
 
 - **Brass:** the de­fault - fine for un­filled PLA, PETG, PCTG, ABS, ASA, HIPS, PC blends, un­filled ny­lons, and TPU;
