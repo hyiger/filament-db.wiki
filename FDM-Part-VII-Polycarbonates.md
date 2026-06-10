@@ -121,15 +121,13 @@ PC presents the op­po­site prob­lem from polypropy­lene: PC ad­heres too st
 | --- | --- | --- | --- |
 | **Smooth PEI** | Over-grips; sheet damage on removal | Glue stick, PVP coating, or Magigoo PC as release layer | Standard prosumer plate; release layer is non-negotiable for engineering parts |
 | **Textured PEI** | Acceptable; reduced grip | Bare for small parts; Magigoo PC for larger | Less likely to damage on removal; cosmetic surface texture transfers to first layer |
-
-| **Surface** | **PC compatibility** | **Adhesion strategy** | **Notes** |
-| --- | --- | --- | --- |
 | **G10 garolite** | Best long-term solution | Bare; bed 100–115 °C; cool fully before removal | Engineering default for repeated PC printing; zero adhesive residue; durable across many prints |
 | **CryoGrip Glacier** | Documented compatibility at moderate bed temps | Bare; bed 90–100 °C | Frost-effect engineered sheet; cold-release on cool-down; lower bed temperatures than PEI |
 | **Glass / borosilicate** | Marginal | Magigoo PC mandatory | Works but releases unpredictably; not the engineering choice |
 | **Polycarbonate sheet** | Over-grips catastrophically | Do not use | PC-on-PC bonding is mechanically inseparable on cool-down |
 
 <sub><em>Table 15.7 — Bed ad­he­sion strate­gies for PC fam­i­ly ma­te­ri­als. G10 garo­lite is the en­gi­neer­ing de­fault for pro­duc­tion PC work be­cause its sur­face chem­istry grips PC dur­ing print­ing and re­leas­es clean­ly on cool-down with­out con­sum­able ad­he­sives — a work­flow ad­van­tage that com­pounds over many prints.</em></sub>
+
 The cost case for garo­lite is con­crete. Stan­dard spring-steel PEI plates dam­aged by over-grip dur­ing PC re­moval can­not be re­paired; re­place­ment runs $30–60 per sheet and is the dom­i­nant on­go­ing cost of run­ning PC on PEI with­out a re­lease layer.
 
 #### 15.11 Annealing
