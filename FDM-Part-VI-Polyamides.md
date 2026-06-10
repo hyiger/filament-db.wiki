@@ -174,15 +174,13 @@ The table below con­sol­i­dates pub­lished TDS val­ues across the major bra
 | **Bambu Lab · PAHT-CF (PA12-based)** | 90 | ~4 | 194 | ~15% CF |
 | **3DXTech · CarbonX HTN+CF** | 130 | ~9 | ~195–240 | 15–20% CF |
 | **3DXTech · FibreX PPA+GF15** | 115 | ~7 | 260 | 15% GF |
-
-| **Brand · product** | **Tensile (MPa)** | **Flex mod. (GPa)** | **HDT (°C)** | **Reinforcement** |
-| --- | --- | --- | --- | --- |
 | **Raise3D · Industrial PPA CF** | 120 | ~7 | ~210 | 15% CF |
 | **Qidi · PAHT-CF** | 110 | 6.9 | ~200 | 15% CF |
 | **Qidi · PAHT-GF** | 85 | ~5 | ~180 | 15% GF |
 | **Flashforge · PPA-CF (LUVOCOM)** | — | ~6 | 220 | 10% CF |
 
 <sub><em>Table 14.5 — PPA fil­a­ment prop­er­ty en­ve­lope (2024–2026 TDS val­ues). HDT is load- and an­neal-state de­pen­dent and not re­port­ed on a sin­gle basis by every ven­dor; where a ven­dor pub­lish­es mul­ti­ple fig­ures the table gives the 0.45 MPa value with the an­neal state noted, and a brand's own datasheet should be con­sult­ed for the 1.80 MPa fig­ure. The Bambu Lab PPA-CF flex-mod­u­lus fig­ure of ~10 GPa is rough­ly twice the con­sumer-tier av­er­age, re­flect­ing both high­er fiber load­ing and process-tuned com­pound­ing; the price ratio of ~4× over equiv­a­lent-chem­istry Sir­aya Fi­bre­heart PPA-CF is real and ma­te­ri­al to pro­cure­ment. Wet-state val­ues vary sub­stan­tial­ly and are doc­u­ment­ed sep­a­rate­ly in §14.6 for prod­ucts where ven­dors pub­lish them.</em></sub>
+
 #### 14.6 Brand survey
 
 **Sir­aya Tech (Fi­bre­heart).** Sir­aya of­fers the broad­est PPA range ac­ces­si­ble to con­sumers. The line con­sists of Fi­bre­heart PPA (un­filled — orig­i­nal­ly sold as Fi­bre­heart PAHT), Fi­bre­heart PPA-CF (15% chopped CF, also orig­i­nal­ly PAHT-CF), and Fi­bre­heart PPA-CF Core (25% CF in a co-ex­trud­ed core with a pure-PPA shell, launched late 2024). The CF Core prod­uct specif­i­cal­ly tar­gets the high­er-priced tier with what Sir­aya ar­gues is su­pe­ri­or Z-axis layer ad­he­sion through its skin-core ar­chi­tec­ture. Pric­ing sits at rough­ly one-quar­ter the per-kilo­gram cost of the high­est-priced PPA-CF on the mar­ket for nom­i­nal­ly equiv­a­lent chem­istry. Fi­bre­heart PPA is the most ac­ces­si­ble un­filled true-PPA fil­a­ment in the con­sumer mar­ket.
