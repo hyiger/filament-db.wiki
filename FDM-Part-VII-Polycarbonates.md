@@ -64,7 +64,7 @@ PC in its na­tive form is elec­tri­cal­ly in­su­lat­ing, with surface res
 <sub><em>Table 15.3 — ESD-safe PC fil­a­ments ac­ces­si­ble to con­sumer users. CNT-load­ed fil­a­ments are mildly abrasive — less so than chopped-fiber grades — but hardened nozzles are still recommended for production volumes; PCD or ruby noz­zle tips ex­tend ser­vice life on these ma­te­ri­als. The Prusa­ment Space Grade price pre­mi­um (~$269/kg vs ~$50/kg for the stan­dard PC Blend) is a pro­cure­ment de­ci­sion rather than a per­for­mance one — buy it for the doc­u­ment­ed out­gassing data, not the HDT.</em></sub>
 #### 15.6 Flame-retardant PC and PC/ABS-FR
 
-For en­clo­sures near ig­ni­tion sources, elec­tron­ics hous­ings sub­ject to UL ap­proval, tran­sit and rail-ve­hi­cle ap­pli­ca­tions, and other safe­ty-crit­i­cal work. FR ad­di­tives — typ­i­cal­ly halo­gen-free phos­pho­rus-based or sul­fonate pack­ages — lower flamma­bil­i­ty rat­ings to UL94 V-0 (self-ex­tin­guish­ing with­in 10 sec­onds of flame re­moval, no flam­ing drips). The trade-off mat­ters: FR ad­di­tives often plas­ti­cize the poly­mer, low­er­ing T<sub>g</sub> and HDT by 30–50 °C com­pared to pure PC.
+For en­clo­sures near ig­ni­tion sources, elec­tron­ics hous­ings sub­ject to UL ap­proval, tran­sit and rail-ve­hi­cle ap­pli­ca­tions, and other safe­ty-crit­i­cal work. FR ad­di­tives — typ­i­cal­ly halo­gen-free phos­pho­rus-based or sul­fonate pack­ages — lower flamma­bil­i­ty rat­ings to UL94 V-0 (self-ex­tin­guish­ing with­in 10 sec­onds of flame re­moval, no flam­ing drips). The trade-off mat­ters: in PC/ABS-FR systems the phosphorus-based FR package plasticizes the alloy, lowering T<sub>g</sub> and HDT by 30–50 °C compared to pure PC, while straight-PC FR grades can hold T<sub>g</sub> essentially unchanged (Bambu PC FR, 145 °C — Table 15.4).
 
 | **Product** | **Class** | **FR rating** | **T<sub>g</sub>(°C)** | **HDT @ 0.45 MPa (°C)** | **Notes** |
 | --- | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@ Across the four prod­uct cat­e­gories above, the prop­er­ty en­ve­lope sp
 | **Category** | **T<sub>g</sub> range (°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile (MPa)** | **Nozzle (°C)** | **Best for** |
 | --- | --- | --- | --- | --- | --- |
 | **General-purpose PC blend** | 105–150 | 95–145 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
-| **PC-CF / PC-GF composite** | 142+ | 140 | 36–76 | 275–300 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
+| **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–300 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
 | **ESD-PC** | 143 | 135–138 | 55–70 | 270–300 | Electronics housings, IC handling, ESD-sensitive workspaces, space hardware |
 | **FR-PC / PC/ABS-FR** | 94–145 | 89–113 | 50–60 | 240–280 | Safety-critical enclosures, transit/rail-certified parts, UL-rated electronics |
 | **PC/PTFE** | — | 140 (annealed) | 55 | 265–295 | Low-friction bushings, guides, wear surfaces; all-metal hotend required |
@@ -100,7 +100,7 @@ PC fam­i­ly pa­ram­e­ters vary more by sub-cat­e­go­ry than with­in any
 
 | **Parameter** | **PC Blend** | **PC-CF / PC-GF** | **ESD-PC** | **FR-PC** | **PC/PTFE** |
 | --- | --- | --- | --- | --- | --- |
-| **Nozzle (°C)** | 270–290 | 275–300 | 270–300 | 240–280 | 265–295 |
+| **Nozzle (°C)** | 260–290 | 275–300 | 270–300 | 240–280 | 265–295 |
 | **Bed (°C)** | 100–115 | 100–115 | 110–120 | 90–110 | 90–120 |
 | **Chamber** | passive 40–50 °C | passive 40–50 °C | passive 45–60 °C | passive 40–50 °C | active 45–55 °C |
 | **Part cooling (%)** | 0–10 | 0 | 0 | 0–10 | 0 |

@@ -35,7 +35,7 @@ Most suc­cess­ful 3D print­ing PP grades are copoly­mers: 3DX­Tech Car­bon
 | --- | --- | --- | --- |
 | **Density (g/cm<sup>3</sup>)** | 0.90–0.91 | 1.05–1.15 | 0.91–1.00 |
 | **Tensile strength, XY (MPa)** | 15–25 | 30–50 | 25–45 |
-| **Tensile modulus, XY (GPa)** | 1.0–1.4 | 2.0–3.0 | 2.0–4.0 |
+| **Tensile modulus, XY (GPa)** | 1.0–1.4 | 2.0–3.0 | 2.0–6.5 |
 | **Elongation @ break (%)** | 100–600 | 3–10 | 3–6 |
 | **Flexural modulus (GPa)** | 0.8–1.2 | 2.0–3.0 | 1.8–3.5 |
 | **Charpy notched (kJ/m<sup>2</sup>)** | 5–15 | 7–12 | 10–15 |
@@ -48,7 +48,7 @@ Most suc­cess­ful 3D print­ing PP grades are copoly­mers: 3DX­Tech Car­bon
 | **Living-hinge capable** | yes | no | no |
 | **Hardened nozzle required** | no | yes | yes |
 
-<sub><em>Table 11.2 — PP prop­er­ty en­ve­lope by vari­ant. HDT fig­ures should be read cau­tious­ly: the 158 °C value quot­ed for some PP-CF grades at 0.45 MPa is con­sis­tent with the test method but does not mean the part is func­tion­al under sustained load at that tem­per­a­ture. Un­filled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound.</em></sub>
+<sub><em>Table 11.2 — PP prop­er­ty en­ve­lope by vari­ant. HDT fig­ures should be read cau­tious­ly: the 158 °C value quot­ed for some PP-CF grades at 0.45 MPa is con­sis­tent with the test method but does not mean the part is func­tion­al under sustained load at that tem­per­a­ture. Un­filled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound. The modulus upper bound reflects Braskem FL900PP-CF (~6.4 GPa printed); most 15–30% PP-CF grades sit at 2–4 GPa.</em></sub>
 
 **Chem­i­cal re­sis­tance is where PP gen­uine­ly ex­cels.** Across ven­dor data and the pub­lished lit­er­a­ture, PP demon­strates re­sis­tance to di­lute and con­cen­trat­ed acids (acetic, boric, hy­drochlo­ric, phos­phor­ic, sul­fu­ric), hy­drox­ide bases (am­mo­ni­um, sodi­um, potas­si­um, bar­i­um, mag­ne­sium, cal­ci­um), most alcohols, polar organic solvents (acetone, ethanol, methyl ethyl ketone), salt solutions, and water up to 80 °C. PP is degraded by strong oxidizers (concentrated nitric acid, chromic acid, hot sulfuric acid above 60%), and aromatic and chlorinated hydrocarbons swell PP, increasingly at elevated temperature.
 
@@ -137,7 +137,7 @@ Bed ad­he­sion is the sin­gle most im­por­tant vari­able in suc­cess­ful
 
 #### 11.8 Post-processing and chemical compatibility
 
-PP can­not be vapor-smoothed: ace­tone, MEK, ethyl ac­etate, DCM, IPA, ethanol, methanol, and toluene all leave PP un­af­fect­ed at room tem­per­a­ture. The chem­i­cal re­sis­tance that drives PP's ap­pli­ca­tions fore­clos­es most post-pro­cess­ing. Prac­ti­cal op­tions are me­chan­i­cal: wet sand­ing (220, 400, 600, 1000 grit) for matte fin­ish; razor and ro­tary tools for sup­port re­moval. Wet over dry to min­i­mize air­borne par­ti­cles (res­pirable glass and CF frag­ments are doc­u­ment­ed haz­ards). PP softens and smears readily under friction heat — it melts near 160 °C and conducts heat poorly, so the sanding interface heats fast; keep power-tool speeds low, use light pressure, and prefer wet sanding, the same gumming failure mode as PLA and PETG.
+PP can­not be vapor-smoothed: acetone, MEK, ethyl acetate, IPA, ethanol, and methanol leave PP unaffected at room temperature, while aromatic (toluene) and chlorinated (DCM) solvents merely swell it without dissolving it (§11.3). The chem­i­cal re­sis­tance that drives PP's ap­pli­ca­tions fore­clos­es most post-pro­cess­ing. Prac­ti­cal op­tions are me­chan­i­cal: wet sand­ing (220, 400, 600, 1000 grit) for matte fin­ish; razor and ro­tary tools for sup­port re­moval. Wet over dry to min­i­mize air­borne par­ti­cles (res­pirable glass and CF frag­ments are doc­u­ment­ed haz­ards). PP softens and smears readily under friction heat — it melts near 160 °C and conducts heat poorly, so the sanding interface heats fast; keep power-tool speeds low, use light pressure, and prefer wet sanding, the same gumming failure mode as PLA and PETG.
 
 Paint­ing and glu­ing are the prin­ci­pal lim­i­ta­tions. Stan­dard ad­he­sives (CA, epoxy, polyurethane) bond poor­ly be­cause they can­not wet the low-en­er­gy sur­face. So­lu­tions: flame treat­ment (propane torch pass­es ox­i­dize the sur­face and raise en­er­gy from 30 to 50–55 mN/m); coro­na treat­ment for pro­duc­tion vol­umes; PP-spe­cif­ic primers (3M 4298UV, Loc­tite 770) fol­lowed by cyanoacry­late. 2K epoxy and XTC-3D coat­ings ad­here mod­est­ly bet­ter than un­treat­ed di­rect ad­he­sives but still ben­e­fit from sur­face ac­ti­va­tion. Me­chan­i­cal in­ter­lock­ing (snap fits, dove­tails, thread­ed in­serts) is usu­al­ly more re­li­able than chem­i­cal bond­ing for PP as­sem­blies.
 

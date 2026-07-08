@@ -33,7 +33,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PPA (unfilled, filament)** | ~80 | ~230–260 | 75–85 | 70–90 (c) |
 | **PPA-CF (filament)** | ~80 | ~230–260 | 120–200 (c) | 130–150 (c) |
 | **PC blend (general)** | 105–150 | — | 95–145 | 100 |
-| **PC-CF** | 142+ | — | 140 | 130 |
+| **PC-CF** | ~113–142+ | — | 114–140 | 100–130 |
 | **ESD-PC** | 143 | — | 135–138 | 120 |
 | **PEI 9085-CF** | 186 | — | 180 | 170 |
 | **PEI 1010-CF** | 217 | — | 210 | 200 |

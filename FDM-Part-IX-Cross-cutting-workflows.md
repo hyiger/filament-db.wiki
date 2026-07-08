@@ -21,7 +21,7 @@ The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Evaluate 
 | **Step** | **Question** | **If yes** -> | **If no** -> |
 | --- | --- | --- | --- |
 | **1** | Does the part need to be flexible (Shore D < 70)? | TPU, TPEE, PEBA, foaming elastomer (Ch 16) | Continue to step 2 |
-| **2** | Does the part see continuous service above 180 °C? | PPS-CF up to ~180 °C; above 200 °C, PAEK or outsource (Ch 18–19) | Continue to step 3 |
+| **2** | Does the part see continuous service above 150 °C? | PPS-CF up to ~180 °C; above that, PAEK or outsource (Ch 18–19) | Continue to step 3 |
 | **3** | Does the part see continuous service above 100 °C? | PPA-CF, PC blend (high-PC), PPS-CF (Ch 14, 15, 18) | Continue to step 4 |
 | **4** | Outdoor UV exposure over months or years? | ASA, PMMA, PVDF (Ch 10, 17) | Continue to step 5 |
 | **5** | Aggressive chemical exposure (acids, bases, hydrocarbons, fuels)? | PP, PVDF, PPS, POM by chemistry (Ch 11, 17, 18) | Continue to step 6 |
@@ -111,7 +111,8 @@ Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3:
 | **HIPS** | smooth PEI | glue stick | 100–110 | Limonene-soluble; brim for large parts |
 | **PP (unfilled, CF, GF)** | PP-coated sheet or PP packing tape | Magigoo PP for difficult parts | 85–105 (PP sheet) / 80–100 (tape) / 20 (cold-bed) | PP-on-PP self-adhesion; cool fully for release |
 | **PE / HDPE** | PE-coated sheet or PP packing tape | Magigoo PP | 80–100 | Same principle as PP; sparse commercial PE-sheet availability |
-| **PA6 / PA66 / CoPA** | G10 garolite | PEI + PVP as alternative | 90–110 | The garolite plate grips strongly; cool fully; CryoGrip Glacier also documented |
+| **PA6 / PA66** | G10 garolite | PEI + PVP as alternative | 90–110 | The garolite plate grips strongly; cool fully; CryoGrip Glacier also documented |
+| **CoPA (PA6/66 copolymer)** | smooth PEI or CryoGrip Glacier | glue stick if over-gripping | 50–70 | Low-warp copolymer; the Appendix B bench profile runs the bed at 50 °C; garolite unnecessary |
 | **PA12 / PA612 / PA11** | smooth PEI | glue stick on demanding parts | 70–90 | Lower-shrinkage than PA6; PEI grips reliably |
 | **PA-CF / PA-GF** | G10 garolite | Magigoo PA on PEI as alternative | 90–110 | High warp tendency tames best on garolite |
 | **PPA / PPA-CF / PPA-GF** | smooth PEI + glue stick / PVP | Magigoo PC also works | 90–120 | G10 garolite acceptable; chamber temperature drives success more than surface |

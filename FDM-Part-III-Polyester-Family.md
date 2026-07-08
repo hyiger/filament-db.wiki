@@ -87,7 +87,7 @@ The val­ues below are from the East­man TX1001 TDS. These are test-bar val­ue
 | **Drying schedule** | — | 88 °C, 4–6 h |
 | **Melt processing range (°C)** | — | 260–282 |
 
-<sub><em>Table 8.2 — East­man Tri­tan TX1001 resin TDS. Note the gap be­tween resin HDT (99 °C) and typ­i­cal fil­a­ment HDT (~76 °C) — char­ac­ter­is­tic of ad­di­tive pack­ages that pri­or­i­tize print­abil­i­ty over peak heat per­for­mance.</em></sub>
+<sub><em>Table 8.2 — East­man Tri­tan TX1001 resin TDS. Note the gap be­tween resin HDT (99 °C) and typ­i­cal fil­a­ment HDT (~76 °C) — primarily a base-resin difference (generic CHDM-rich copolyester ~76 °C vs TMCD-containing Tritan 99 °C), compounded by printability-tuned additive packages; see Table 8.3.</em></sub>
 
 #### 8.3 Filament-form property envelope (representative brands)
 
@@ -156,7 +156,7 @@ PCTG is mod­er­ate­ly polar and re­sis­tant to most non-polar sol­vents, d
 
 | **Parameter** | **Range** | **Notes** |
 | --- | --- | --- |
-| **Nozzle (°C)** | 240–270 | Vendors split: Spectrum 250–270; 3D-Fuel 260–280; Fiberlogy 230–260 |
+| **Nozzle (°C)** | 230–280 | Vendors split: Spectrum 250–270; 3D-Fuel 260–280; Fiberlogy 230–260 |
 | **Bed (°C)** | 70–90 | PEI smooth/textured; glue stick on glass; PVP coating |
 | **Chamber** | open or passively warm | No active heating required |
 | **Part cooling fan (%)** | 30–60 | Lower than PLA, higher than ABS; 100% acceptable on small features |

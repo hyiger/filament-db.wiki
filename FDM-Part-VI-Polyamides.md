@@ -41,8 +41,8 @@ The table below col­lects typ­i­cal FDM-print­ed val­ues across the dom­i�
 | **PA6** | ~55 | ~155 | 70–85 dry / 40–55 wet | 2.0–3.0 / 0.8–1.5 | ~60% |
 | **PA66** | ~70 | ~190 | 75–90 dry / 50–60 wet | 2.5–3.5 / 1.5–2.0 | ~40% |
 | **PA12** | ~45 | ~145 | 45–55 dry / 40–50 wet | 1.1–1.5 / 1.0–1.3 | ~15% |
-| **PA612** | ~50 | ~150 | 50–60 dry / 45–55 wet | 1.4–1.8 / 1.2–1.6 | ~25% |
-| **PA11** | ~45 | ~150 | 50–65 dry / 45–55 wet | 1.0–1.4 / 0.9–1.3 | ~20% |
+| **PA612** | ~50 | ~150 | 50–60 dry / 45–55 wet | 1.4–1.8 / 1.05–1.35 | ~25% |
+| **PA11** | ~45 | ~150 | 50–65 dry / 45–55 wet | 1.0–1.4 / 0.8–1.1 | ~20% |
 | **CoPA (PA6/66)** | ~55 | ~150 | 55–70 dry / 35–50 wet | 1.6–2.4 / 0.8–1.4 | ~45% |
 
 <sub><em>Table 13.2 — Aliphat­ic nylon FDM prop­er­ty en­ve­lope. Dry val­ues are as-print­ed in a <=15% RH en­vi­ron­ment; wet val­ues are con­di­tioned to equi­lib­ri­um at ~23 °C, 50% RH (not full sat­u­ra­tion, which would be more se­vere). The dry-to-wet gap is the en­gi­neer­ing sig­nal: PA12 and PA11 are the right choic­es for parts that will see un­con­trolled hu­mid­i­ty in ser­vice. Con­fus­ing dry-only TDS val­ues with field per­for­mance is the most com­mon over-promis­ing error in nylon part de­sign.</em></sub>
