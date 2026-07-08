@@ -113,7 +113,7 @@ Poly­mer mois­ture sen­si­tiv­i­ty in FDM has two dis­tinct con­se­quen
 | **TPU, TPE** | 50–65 | 4–6 | Softer grades (60A–80A) use the lower end; do not exceed Vicat |
 | **PA12, PA612** | 70–80 | 8–12 | Mandatory before every serious print |
 | **PA6, PA66** | 80–90 | 10–16 | Mandatory; spool can deform above 90 °C |
-| **PPA, PPA-CF, PPA-GF** | 100–140 | 8–12 | Convection oven preferred; do not exceed 160 °C |
+| **PPA, PPA-CF, PPA-GF** | 80–140 (brand-dependent) | 4–12 | Follow the spool TDS: printability-modified grades (Siraya) 80–100 °C, 4–6 h; high-melting engineering grades (Bambu PPA-CF) 100–140 °C, 8–12 h in a convection oven; do not exceed 160 °C |
 | **PC, PC blends** | 80–100 | 6–8 | Stringing is the most common moisture symptom |
 | **PC-CF, PC-GF** | 90–110 | 8–10 | Fiber loading increases moisture pickup rate and capacity |
 | **PVA, BVOH** | 45–60 | 8–12 | Hygroscopic by design; print directly from a dryer |
@@ -135,9 +135,9 @@ FDM print­er ca­pa­bil­i­ty de­fines which poly­mer fam­i­lies are ac­
 
 | **Tier** | **Capability envelope** | **Accessible polymers** | **Distinguishing features** |
 | --- | --- | --- | --- |
-| **1 — Baseline desktop** | Nozzle <=250 °C, bed <=100 °C, open or passive enclosure | PLA, PETG, lower-temperature PCTG grades only (e.g., Fiberlogy 230–260 °C), HIPS, soft TPU, PVA, BVOH, PVB, PHA, basic PP | Brass nozzle, single-extruder, no chamber heat; entry-level price tier |
-| **2 — Engineering desktop** | Nozzle 260–300 °C, bed 100–120 °C, enclosed, no active chamber | Plus ABS, ASA, PA12, PA612, PC blends, PP-GF, PP-CF, ESD-PC, PVDF | Enclosed CoreXY or bedslinger with hardened-nozzle support and 250+ °C hotend |
-| **3 — Engineering with active chamber** | Nozzle to 350 °C, bed to 120 °C, active chamber to 65 °C, hardened/abrasive nozzles standard | Plus PA6, PA6-CF, PA66, PPA, PPA-CF, PPA-GF, PC-CF, PC-GF, PPS-CF | Thermostat-controlled chamber, sealed enclosure, integrated filament drying; upper bound of the prosumer envelope |
+| **1 — Baseline desktop** | Nozzle <=250 °C, bed <=100 °C, open or passive enclosure | PLA, PETG, lower-temperature PCTG grades only (e.g., Fiberlogy, whose 230–260 °C range fits under the ceiling at its low end), HIPS, soft TPU, PVA, BVOH, PVB, PHA, basic PP | Brass nozzle, single-extruder, no chamber heat; entry-level price tier |
+| **2 — Engineering desktop** | Nozzle 260–300 °C, bed 100–120 °C, enclosed, no active chamber | Plus ABS, ASA, PA12, PA612, PA6, PA66, PA-CF/GF (passive enclosure; active chamber helps large parts), PC blends, PP-GF, PP-CF, ESD-PC, PVDF | Enclosed CoreXY or bedslinger with hardened-nozzle support and 250+ °C hotend |
+| **3 — Engineering with active chamber** | Nozzle to 350 °C, bed to 120 °C, active chamber to 65 °C, hardened/abrasive nozzles standard | Plus large-format PA6 / PA66 / PA-CF, PPA, PPA-CF, PPA-GF, PC-CF, PC-GF, PPS-CF | Thermostat-controlled chamber, sealed enclosure, integrated filament drying; upper bound of the prosumer envelope |
 | **4 — Ultra-high-temperature industrial** | Nozzle 380–450 °C, bed 140–155 °C, chamber >=85 °C, controlled atmosphere | Plus PEEK, PEEK-CF, PEKK, PEKK-CF, PEI/ULTEM, PSU, PPSU, PPS unfilled | Industrial-class: high-temp hotend, actively-controlled enclosure, vendor-supplied profiles |
 
 <sub><em>Table 4.1 — Hard­ware ca­pa­bil­i­ty tiers and poly­mer ac­ces­si­bil­i­ty. Tier cross­ings are not dis­crete: Tier 2 hard­ware will run Tier 3 ma­te­ri­als with de­grad­ed re­li­a­bil­i­ty for small parts; Tier 3 hard­ware will run Tier 4 ma­te­ri­als only on small parts with care­ful cham­ber man­age­ment.</em></sub>

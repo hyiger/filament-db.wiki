@@ -215,7 +215,7 @@ Fil­a­ments in any multi-ma­te­ri­al print must share a com­pat­i­ble ch
 | --- | --- | --- |
 | **Low** | ambient – 35 °C | PLA, PVA, BVOH, PVB, PHA, PCL — and TPU/PEBA with care |
 | **Mid** | 35 – 50 °C | PETG, PCTG, ABS, ASA, HIPS, PA12, PA612, PP, PE — and PLA at the lower end |
-| **High** | 50 – 65 °C (active) | PC, PC-CF, PA6, PA6-CF, PPA-CF, PPS-CF, PEI-CF — and ABS/ASA at the lower end |
+| **High** | 50 – 65 °C (active) | PC, PC-CF, PA6, PA6-CF, PPA-CF, PPS-CF (PEI-CF only marginally; vendor spec is 85 °C+) — and ABS/ASA at the lower end |
 
 <sub><em>Table 25.1 — Ma­te­ri­al com­pat­i­bil­i­ty group­ings by cham­ber tem­per­a­ture. Mix­ing across tiers risks de­form­ing the lower-tem­per­a­ture ma­te­ri­al (TPU soft­ens above 50 °C; PLA soft­ens above 55 °C). Fil­a­ments at tier bound­aries may be mixed down­ward (run high-tier ma­te­ri­al at low-tier cham­ber if the ge­om­e­try per­mits) but not up­ward.</em></sub>
 

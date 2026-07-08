@@ -28,7 +28,7 @@ rather than an op­tion­al one, and is treat­ed in the emis­sions ma­te­ri�
 
 #### 10.3 ASA
 
-ASA has a glass tran­si­tion near 100 °C and ten­sile and stiff­ness fig­ures close to ABS; me­chan­i­cal­ly the two are near-equiv­a­lent. The dif­fer­ence that mat­ters is en­vi­ron­men­tal. ASA's sat­u­rat­ed acry­late rub­ber phase gives it a large UV-sta­bil­i­ty ad­van­tage — out­door ser­vice life mea­sured in years rather than the months an ABS part lasts be­fore it chalks and em­brit­tles — which makes ASA the canon­i­cal en­gi­neer­ing fil­a­ment for parts that live out­doors. ASA prints slight­ly hot­ter than ABS, typ­i­cal­ly 250–270 °C at the noz­zle with a 105–110 °C bed and an en­closed cham­ber, and it re­sponds to ace­tone smooth­ing in the same way ABS does.
+ASA has a glass tran­si­tion near 100 °C and ten­sile and stiff­ness fig­ures close to ABS; me­chan­i­cal­ly the two are near-equiv­a­lent. The dif­fer­ence that mat­ters is en­vi­ron­men­tal. ASA's sat­u­rat­ed acry­late rub­ber phase gives it a large UV-sta­bil­i­ty ad­van­tage — out­door ser­vice life mea­sured in years rather than the months an ABS part lasts be­fore it chalks and em­brit­tles — which makes ASA the canon­i­cal en­gi­neer­ing fil­a­ment for parts that live out­doors. ASA prints slight­ly hot­ter than ABS, typ­i­cal­ly 250–270 °C at the noz­zle with a 95–110 °C bed and an en­closed cham­ber, and it re­sponds to ace­tone smooth­ing in the same way ABS does.
 
 The fig­ures below are the au­thor's own cal­i­bra­tion val­ues for Prusa­ment ASA on a Core One with a 0.4 mm PCD (E3D Di­a­mond­back) noz­zle. The cal­i­bra­tion was in progress at the time of com­pi­la­tion: the noz­zle-tem­per­a­ture, vol­u­met­ric-flow, and ex­tru­sion-mul­ti­pli­er val­ues are set­tled, Z-shrink­age com­pen­sa­tion was in­ten­tion­al­ly skipped, and pres­sure-ad­vance and XY-shrink­age cal­i­bra­tion were still pend­ing. They are of­fered as a con­crete, re­pro­ducible start­ing point for one spe­cif­ic fil­a­ment-and-ma­chine com­bi­na­tion, not a uni­ver­sal ASA spec­i­fi­ca­tion — Ap­pen­dix B car­ries the full worked ex­am­ple.
 
@@ -74,11 +74,11 @@ The styrenic print process is, in essence, stress man­age­ment. The con­sol­
 | **Parameter** | **ABS** | **ASA** | **HIPS** |
 | --- | --- | --- | --- |
 | **Nozzle temperature** | 240–260 °C | 250–270 °C | 230–250 °C |
-| **Bed temperature** | 95–110 °C | 105–110 °C | 100–110 °C |
+| **Bed temperature** | 95–110 °C | 95–110 °C | 100–110 °C |
 | **Chamber** | enclosed, passive 40–50 °C | enclosed | enclosed |
 | **Part cooling** | minimal to none | minimal to none | minimal to none |
 | **Bed surface** | PEI; brim for large parts | PEI; brim for large parts | PEI |
-| **Shrinkage** | ~0.4–0.8 % (linear) | similar to ABS | similar to ABS |
+| **Shrinkage** | ~0.4–0.8 % (linear, bulk-material basis; converged in-print XY compensation runs lower, ~0.35–0.5 % — see §23.6) | similar to ABS | similar to ABS |
 
 <sub><em>Table 10.3 — Con­sol­i­dat­ed styrenic print pa­ram­e­ters. The ranges over­lap heav­i­ly be­cause the three ma­te­ri­als share a back­bone and a fail­ure mode; an en­clo­sure and re­strained part cool­ing mat­ter more than the exact tem­per­a­ture with­in these bands. Cal­i­brate the spe­cif­ic spool — the worked ASA ex­am­ple in Table 10.1 shows the method.</em></sub>
 
