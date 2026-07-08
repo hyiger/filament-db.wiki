@@ -23,18 +23,18 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
   - [6. PLA family](FDM-Part-II-PLA-Family#6-pla-family)
 - **[Part III — Polyester Family](FDM-Part-III-Polyester-Family)**
   - [7. PETG and the copolyester family](FDM-Part-III-Polyester-Family#7-petg-and-the-copolyester-family)
-  - [8. PCTG — deep dive](FDM-Part-III-Polyester-Family#8-pctg-deep-dive)
+  - [8. PCTG — deep dive](FDM-Part-III-Polyester-Family#8-pctg--deep-dive)
   - [9. PET and reinforced PET grades](FDM-Part-III-Polyester-Family#9-pet-and-reinforced-pet-grades)
 - **[Part IV — Styrenics Family](FDM-Part-IV-Styrenics-Family)**
   - [10. Styrenics: ABS, ASA, HIPS](FDM-Part-IV-Styrenics-Family#10-styrenics-abs-asa-hips)
 - **[Part V — Polyolefins](FDM-Part-V-Polyolefins)**
-  - [11. Polypropylene (PP) — deep dive](FDM-Part-V-Polyolefins#11-polypropylene-pp-deep-dive)
+  - [11. Polypropylene (PP) — deep dive](FDM-Part-V-Polyolefins#11-polypropylene-pp--deep-dive)
   - [12. Polyethylene (PE) and other polyolefins](FDM-Part-V-Polyolefins#12-polyethylene-pe-and-other-polyolefins)
 - **[Part VI — Polyamides](FDM-Part-VI-Polyamides)**
   - [13. Aliphatic nylons (PA6, PA66, PA12, PA612, PA11)](FDM-Part-VI-Polyamides#13-aliphatic-nylons-pa6-pa66-pa12-pa612-pa11)
-  - [14. PPA / semi-aromatic polyamides — deep dive](FDM-Part-VI-Polyamides#14-ppa-semi-aromatic-polyamides-deep-dive)
+  - [14. PPA / semi-aromatic polyamides — deep dive](FDM-Part-VI-Polyamides#14-ppa--semi-aromatic-polyamides--deep-dive)
 - **[Part VII — Polycarbonates](FDM-Part-VII-Polycarbonates)**
-  - [15. PC and PC blends — deep dive](FDM-Part-VII-Polycarbonates#15-pc-and-pc-blends-deep-dive)
+  - [15. PC and PC blends — deep dive](FDM-Part-VII-Polycarbonates#15-pc-and-pc-blends--deep-dive)
 - **[Part VIII — Specialty and high-performance](FDM-Part-VIII-Specialty-and-high-performance)**
   - [16. TPU, TPEE, PEBA, and foaming elastomers](FDM-Part-VIII-Specialty-and-high-performance#16-tpu-tpee-peba-and-foaming-elastomers)
   - [17. PMMA, POM, PVDF](FDM-Part-VIII-Specialty-and-high-performance#17-pmma-pom-pvdf)
