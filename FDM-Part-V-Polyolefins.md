@@ -49,6 +49,7 @@ Most suc­cess­ful 3D print­ing PP grades are copoly­mers: 3DX­Tech Car­bon
 | **Hardened nozzle required** | no | yes | yes |
 
 <sub><em>Table 11.2 — PP prop­er­ty en­ve­lope by vari­ant. HDT fig­ures should be read cau­tious­ly: the 158 °C value quot­ed for some PP-CF grades at 0.45 MPa is con­sis­tent with the test method but does not mean the part is func­tion­al under sustained load at that tem­per­a­ture. Un­filled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound.</em></sub>
+
 **Chem­i­cal re­sis­tance is where PP gen­uine­ly ex­cels.** Across ven­dor data and the pub­lished lit­er­a­ture, PP demon­strates re­sis­tance to di­lute and con­cen­trat­ed acids (acetic, boric, hy­drochlo­ric, phos­phor­ic, sul­fu­ric), hy­drox­ide bases (am­mo­ni­um, sodi­um, potas­si­um, bar­i­um, mag­ne­sium, cal­ci­um), most alcohols, polar organic solvents (acetone, ethanol, methyl ethyl ketone), salt solutions, and water up to 80 °C. PP is degraded by strong oxidizers (concentrated nitric acid, chromic acid, hot sulfuric acid above 60%), and aromatic and chlorinated hydrocarbons swell PP, increasingly at elevated temperature.
 
 #### 11.4 The printability problem
