@@ -8,7 +8,7 @@ _The polyester fam­i­ly in FDM: PETG and PCTG, the gly­col-mod­i­fied copol
 
 ### 7. PETG and the copolyester family
 
-PETG (poly­eth­yl­ene tereph­tha­late gly­col-mod­i­fied) is the work­horse func­tion­al fil­a­ment: eas­i­er to print than ABS, tougher than PLA, chem­i­cal­ly re­sis­tant to a wider range of sol­vents than ei­ther, and avail­able from es­sen­tial­ly every fil­a­ment man­u­fac­tur­er at $15–25/kg. The copolyester fam­i­ly ex­tends be­yond strict PETG into mar­ket­ed-as-CPE, nGen, AthenaX, and t-glase vari­ants · all chem­i­cal­ly re­lat­ed, all amor­phous, all CHDM-con­tain­ing.
+PETG (poly­eth­yl­ene tereph­tha­late gly­col-mod­i­fied) is the work­horse func­tion­al fil­a­ment: eas­i­er to print than ABS, tougher than PLA, chem­i­cal­ly re­sis­tant to a wider range of sol­vents than ei­ther, and avail­able from es­sen­tial­ly every fil­a­ment man­u­fac­tur­er at $15–25/kg. The copolyester fam­i­ly ex­tends be­yond strict PETG into mar­ket­ed-as-CPE, nGen, AthenaX, and t-glase vari­ants · all chemically related, all amorphous glycol-modified copolyesters.
 
 #### 7.1 Chemistry
 

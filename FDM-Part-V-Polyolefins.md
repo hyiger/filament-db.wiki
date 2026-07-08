@@ -26,7 +26,7 @@ Most suc­cess­ful 3D print­ing PP grades are copoly­mers: 3DX­Tech Car­bon
 | **PP-GF** | 15–30% glass fiber | Most common engineering grade; warp largely tamed; cost-effective |
 | **PP-CF** | 15–30% chopped CF (often recycled) | Highest stiffness and lowest dimensional change; matte black; abrasive |
 | **PP-Talc / mineral** | 20–40% talc/CaCO3 | Common in injection-molded grades, rarely compounded into filament; reduces shrinkage less effectively than fiber and adds little stiffness per loading |
-| **Recycled PP / R PP** | 100% PCR/PIR | Fiberlogy R PP; ocean-recovered PP-GF (Porthcurno); property envelope matches virgin |
+| **Recycled PP / R PP** | 100% PCR/PIR | Fiberlogy R PP; Braskem FL900PP-CF (100% recycled CF feedstock); property envelope matches virgin |
 
 <sub><em>Table 11.1 — PP fil­a­ment vari­ants. Fiber re­in­force­ment is the prin­ci­pal lever for print­abil­i­ty; CF and GF each have ap­pli­ca­tion-driv­en trade-offs.</em></sub>
 #### 11.3 Property envelope
@@ -137,7 +137,7 @@ Bed ad­he­sion is the sin­gle most im­por­tant vari­able in suc­cess­ful
 
 #### 11.8 Post-processing and chemical compatibility
 
-PP can­not be vapor-smoothed: ace­tone, MEK, ethyl ac­etate, DCM, IPA, ethanol, methanol, and toluene all leave PP un­af­fect­ed at room tem­per­a­ture. The chem­i­cal re­sis­tance that drives PP's ap­pli­ca­tions fore­clos­es most post-pro­cess­ing. Prac­ti­cal op­tions are me­chan­i­cal: wet sand­ing (220, 400, 600, 1000 grit) for matte fin­ish; razor and ro­tary tools for sup­port re­moval. Wet over dry to min­i­mize air­borne par­ti­cles (res­pirable glass and CF frag­ments are doc­u­ment­ed haz­ards). PP does not de­form under fric­tion heat, mak­ing power-tool sand­ing vi­able with­out the smear­ing that oc­curs with PLA or PETG.
+PP can­not be vapor-smoothed: ace­tone, MEK, ethyl ac­etate, DCM, IPA, ethanol, methanol, and toluene all leave PP un­af­fect­ed at room tem­per­a­ture. The chem­i­cal re­sis­tance that drives PP's ap­pli­ca­tions fore­clos­es most post-pro­cess­ing. Prac­ti­cal op­tions are me­chan­i­cal: wet sand­ing (220, 400, 600, 1000 grit) for matte fin­ish; razor and ro­tary tools for sup­port re­moval. Wet over dry to min­i­mize air­borne par­ti­cles (res­pirable glass and CF frag­ments are doc­u­ment­ed haz­ards). PP softens and smears readily under friction heat — it melts near 160 °C and conducts heat poorly, so the sanding interface heats fast; keep power-tool speeds low, use light pressure, and prefer wet sanding, the same gumming failure mode as PLA and PETG.
 
 Paint­ing and glu­ing are the prin­ci­pal lim­i­ta­tions. Stan­dard ad­he­sives (CA, epoxy, polyurethane) bond poor­ly be­cause they can­not wet the low-en­er­gy sur­face. So­lu­tions: flame treat­ment (propane torch pass­es ox­i­dize the sur­face and raise en­er­gy from 30 to 50–55 mN/m); coro­na treat­ment for pro­duc­tion vol­umes; PP-spe­cif­ic primers (3M 4298UV, Loc­tite 770) fol­lowed by cyanoacry­late. 2K epoxy and XTC-3D coat­ings ad­here mod­est­ly bet­ter than un­treat­ed di­rect ad­he­sives but still ben­e­fit from sur­face ac­ti­va­tion. Me­chan­i­cal in­ter­lock­ing (snap fits, dove­tails, thread­ed in­serts) is usu­al­ly more re­li­able than chem­i­cal bond­ing for PP as­sem­blies.
 

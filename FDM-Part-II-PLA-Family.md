@@ -31,7 +31,7 @@ PLA (poly­lac­tic acid) is the most-pro­duced biopoly­mer and the most-con­
 <sub><em>Table 6.1 — PLA fam­i­ly prop­er­ty en­ve­lope. *LW-PLA noz­zle tem­per­a­ture is the foam­ing-con­trol vari­able: 220 °C gives near-solid ex­tru­sion; 250 °C+ ac­ti­vates full foam­ing. Per-spool cal­i­bra­tion of foam­ing tem­per­a­ture is manda­to­ry.</em></sub>
 #### 6.3 Process and calibration
 
-PLA prints on es­sen­tial­ly any FDM hard­ware with min­i­mal tun­ing. Noz­zle 200–220 °C, bed 50–60 °C, fan 100% after layer 2 or 3, brass noz­zle ad­e­quate for un­filled grades. Glue stick or hair­spray on glass for ad­he­sion; smooth PEI grips with­out ad­he­sives. Wood-filled, metal-filled, and glow-in-the-dark PLA re­quire hard­ened noz­zles; LW-PLA tol­er­ates brass for typ­i­cal run times be­cause foam­ing re­duces solid con­tact with the noz­zle bore.
+PLA prints on es­sen­tial­ly any FDM hard­ware with min­i­mal tun­ing. Noz­zle 200–220 °C, bed 50–60 °C, fan 100% after layer 2 or 3, brass noz­zle ad­e­quate for un­filled grades. Glue stick or hair­spray on glass for ad­he­sion; smooth PEI grips with­out ad­he­sives. Wood-filled, metal-filled, and glow-in-the-dark PLA re­quire hard­ened noz­zles; LW-PLA is unfilled and no more abrasive than standard PLA, so brass nozzles are fine.
 
 Cal­i­bra­tion order match­es the gener­ic FDM work­flow: tem­per­a­ture tower 190–220 °C in 5 °C steps, max vol­u­met­ric flow (typ­i­cal­ly 12–18 mm<sup>3</sup>/s on stan­dard ho­tends, up to 30 mm<sup>3</sup>/s on high-flow set­ups like CHT or Bambu HF), ex­tru­sion mul­ti­pli­er via sin­gle-wall cube, pres­sure ad­vance brack­et (0.020–0.040 typ­i­cal), XY shrink­age com­pen­sa­tion (0.3% stan­dard). PLA is the cal­i­bra­tion base­line for most print­ers.
 

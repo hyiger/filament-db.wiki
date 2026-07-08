@@ -40,12 +40,12 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PEEK** | 143 | 343 | 160 / 240 annealed | 250 |
 | **PEKK-A (amorphous)** | ~165 | — | 160 | 150 |
 | **PPS-CF** | ~90 | ~280 | 200+ | 180 |
-| **PMMA** | 80–110 | — | 94 | 70 |
+| **PMMA** | 100–110 | — | 94 | 70 |
 | **POM** | -60 | 165–180 | 100–120 | 90 |
 | **PVDF** | -35 | 165–175 | 110 | 120 |
 | **TPU 95A** | — | ~200 | 50–70 | 70 |
 | **TPEE 55D** | — | ~200 | 90–110 | 110 |
-| **PEBA 40D** | — | ~200 | 80–95 | 90 |
+| **PEBA 40D** | — | ~160 | 80–95 | 90 |
 
 <sub><em>Table A.1 — Ther­mal en­ve­lope across the poly­mer fam­i­lies cov­ered in this vol­ume. Con­tin­u­ous ser­vice tem­per­a­ture is derived from RTI/HDT data and creep behavior per polymer — there is no reliable T-offset formula — and is not the ab­so­lute upper limit, which is clos­er to T<sub>g</sub> or HDT. Use this col­umn for ser­vice-life cal­cu­la­tions; use HDT for short-du­ra­tion ther­mal events. (a) PETG is an amor­phous copolyester with no true crys­talline melt­ing point; it is pro­cessed across a melt/pro­cess­ing range of rough­ly 230–250 °C rather than at a de­fined T<sub>m</sub>. (b) The PEKK row is the amor­phous grade (PEKK-A); semi-crys­talline PEKK runs a high­er con­tin­u­ous-ser­vice en­ve­lope of rough­ly 220–240 °C, as noted in §19.4. (c) The PPA rows give print­able fil­a­ment-grade val­ues: com­mer­cial PPA fil­a­ments are print­abil­i­ty-mod­i­fied semi-aro­mat­ic copoly­mers with a melt­ing point near 230–260 °C, well below the 290–320 °C of neat high-tem­per­a­ture PA6T/PA9T resins. PPA-CF HDT is strong­ly load- and an­neal-de­pen­dent — rough­ly 120 °C at 1.80 MPa ris­ing to ~200 °C at 0.45 MPa after an­neal­ing — so the fil­a­ment datasheet should be read with the test basis in mind. The continuous-service figures reflect RTI-class data adjusted for grade: the low-crystallinity printability-modified unfilled grades are creep-limited near their ~80 °C T<sub>g</sub>, while CF grades retain stiffness well above it; the 180–200 °C figures sometimes quoted for PPA-CF are short-term or annealed HDT values, not continuous service.</em></sub>
 
