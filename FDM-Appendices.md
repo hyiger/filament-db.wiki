@@ -31,7 +31,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PA612** | ~50 | 210–220 | 150–160 | 100 |
 | **PA11** | ~45 | 180–190 | 140–150 | 90 |
 | **PPA (unfilled, filament)** | ~80 | ~230–260 | 75–85 | 70–90 (c) |
-| **PPA-CF (filament)** | ~80 | ~230–260 | 120–200 (c) | 130–150 (c) |
+| **PPA-CF (filament)** | ~80 | ~230–260 | 120–230 (c) | 130–150 (c) |
 | **PC blend (general)** | 105–150 | — | 95–145 | 100 |
 | **PC-CF** | ~113–142+ | — | 114–140 | 100–130 |
 | **ESD-PC** | 143 | — | 135–138 | 120 |
@@ -47,7 +47,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **TPEE 55D** | — | ~200 | 90–110 | 110 |
 | **PEBA 40D** | — | ~160 | 80–95 | 90 |
 
-<sub><em>Table A.1 — Ther­mal en­ve­lope across the poly­mer fam­i­lies cov­ered in this vol­ume. Con­tin­u­ous ser­vice tem­per­a­ture is derived from RTI/HDT data and creep behavior per polymer — there is no reliable T-offset formula — and is not the ab­so­lute upper limit, which is clos­er to T<sub>g</sub> or HDT. Use this col­umn for ser­vice-life cal­cu­la­tions; use HDT for short-du­ra­tion ther­mal events. (a) PETG is an amor­phous copolyester with no true crys­talline melt­ing point; it is pro­cessed across a melt/pro­cess­ing range of rough­ly 230–250 °C rather than at a de­fined T<sub>m</sub>. (b) The PEKK row is the amor­phous grade (PEKK-A); semi-crys­talline PEKK runs a high­er con­tin­u­ous-ser­vice en­ve­lope of rough­ly 220–240 °C, as noted in §19.4. (c) The PPA rows give print­able fil­a­ment-grade val­ues: com­mer­cial PPA fil­a­ments are print­abil­i­ty-mod­i­fied semi-aro­mat­ic copoly­mers with a melt­ing point near 230–260 °C, well below the 290–320 °C of neat high-tem­per­a­ture PA6T/PA9T resins. PPA-CF HDT is strong­ly load- and an­neal-de­pen­dent — rough­ly 120 °C at 1.80 MPa ris­ing to ~200 °C at 0.45 MPa after an­neal­ing — so the fil­a­ment datasheet should be read with the test basis in mind. The continuous-service figures reflect RTI-class data adjusted for grade: the low-crystallinity printability-modified unfilled grades are creep-limited near their ~80 °C T<sub>g</sub>, while CF grades retain stiffness well above it; the 180–200 °C figures sometimes quoted for PPA-CF are short-term or annealed HDT values, not continuous service.</em></sub>
+<sub><em>Table A.1 — Ther­mal en­ve­lope across the poly­mer fam­i­lies cov­ered in this vol­ume. Con­tin­u­ous ser­vice tem­per­a­ture is derived from RTI/HDT data and creep behavior per polymer — there is no reliable T-offset formula — and is not the ab­so­lute upper limit, which is clos­er to T<sub>g</sub> or HDT. Use this col­umn for ser­vice-life cal­cu­la­tions; use HDT for short-du­ra­tion ther­mal events. (a) PETG is an amor­phous copolyester with no true crys­talline melt­ing point; it is pro­cessed across a melt/pro­cess­ing range of rough­ly 230–250 °C rather than at a de­fined T<sub>m</sub>. (b) The PEKK row is the amor­phous grade (PEKK-A); semi-crys­talline PEKK runs a high­er con­tin­u­ous-ser­vice en­ve­lope of rough­ly 220–240 °C, as noted in §19.4. (c) The PPA rows give print­able fil­a­ment-grade val­ues: com­mer­cial PPA fil­a­ments are print­abil­i­ty-mod­i­fied semi-aro­mat­ic copoly­mers with a melt­ing point near 230–260 °C, well below the 290–320 °C of neat high-tem­per­a­ture PA6T/PA9T resins. PPA-CF HDT is strong­ly load- and an­neal-de­pen­dent — roughly 120 °C at 1.80 MPa rising to ~190–230 °C at 0.45 MPa for annealed and process-tuned grades (vendor figures up to ~240 °C depending on test method; see Table 14.5) — so the fil­a­ment datasheet should be read with the test basis in mind. The continuous-service figures reflect RTI-class data adjusted for grade: the low-crystallinity printability-modified unfilled grades are creep-limited near their ~80 °C T<sub>g</sub>, while CF grades retain stiffness well above it; the 180–230 °C figures sometimes quoted for PPA-CF are short-term or annealed HDT values, not continuous service.</em></sub>
 
 **A.2 Me­chan­i­cal en­ve­lope (XY-di­rec­tion, dry as-print­ed)**
 
@@ -64,7 +64,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PA6 dry** | 1.13 | 70–85 | 2.0–3.0 | 30 / 5 (Z) | 5–8 |
 | **PA12** | 1.01 | 45–55 | 1.1–1.5 | 30–80 | 4–6 |
 | **PA6-CF (15–25%)** | 1.15 | 90–130 | 5–9 | 3–6 | 8–12 |
-| **PPA-CF (15–20%)** | ~1.20 | 120–170 | 6–10 | 2–5 | 6–10 |
+| **PPA-CF (15–20%)** | ~1.20 | 95–170 | 6–10 | 2–5 | 6–10 |
 | **PC blend** | ~1.20 | 40–65 | ~2.0–2.5 | 6–80 | 50–80 |
 | **PC-CF (10–15%)** | ~1.25 | 64–76 | ~5 | ~3 | 15–30 |
 | **PPS-CF (10–20%)** | ~1.30 | 90–110 | 5–12 | ~2 | ~5 |
