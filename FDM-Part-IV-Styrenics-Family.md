@@ -22,9 +22,7 @@ The shared amor­phous back­bone also ex­plains the fam­i­ly's defin­ing pr
 
 ABS is the orig­i­nal en­gi­neer­ing fil­a­ment and re­mains the ref­er­ence against which the fam­i­ly is judged. Its glass tran­si­tion near 105 °C, ten­sile strength of rough­ly 30–45 MPa, mod­u­lus near 2 GPa, and elon­ga­tion of 10–40 % de­scribe a stiff, mod­er­ate­ly tough ma­te­ri­al with us­able heat re­sis­tance well above PLA or PETG. Its head­line notched-Izod im­pact of rough­ly 15–25 kJ/m<sup>2</sup> re­flects the bu­ta­di­ene rub­ber phase doing its job.
 
-The cost of that prop­er­ty set is print­abil­i­ty. ABS shrinks roughly 0.4–0.8 % linearly on cooling — modest, but accumulated layer by layer — and on parts larger than about 100 mm in any dimension the resulting warp is severe without an enclosure. The prac­ti­cal con­se­quence is that ABS is an en­closed-print­er ma­te­ri­al: a pas­sive en­clo­sure hold­ing the cham­ber at 40–50 °C is the re­al­is­tic min­i­mum, and prints will still lift at the cor­ners with­out good first-layer ad­he­sion and a brim. ABS also emits styrene and fine par­tic­u­late dur­ing print­ing; ven­ti­la­tion or fil­tra­tion is a mean­ing­ful con­sid­er­a­tion
-
-rather than an op­tion­al one, and is treat­ed in the emis­sions ma­te­ri­al of Chap­ter 5. Where ABS earns its place is the com­bi­na­tion of low cost, ace­tone vapor smooth­ing, and mod­er­ate heat re­sis­tance — no other fil­a­ment fam­i­ly de­liv­ers all three at ABS's price.
+The cost of that prop­er­ty set is print­abil­i­ty. ABS shrinks roughly 0.4–0.8 % linearly on cooling — modest, but accumulated layer by layer — and on parts larger than about 100 mm in any dimension the resulting warp is severe without an enclosure. The prac­ti­cal con­se­quence is that ABS is an en­closed-print­er ma­te­ri­al: a pas­sive en­clo­sure hold­ing the cham­ber at 40–50 °C is the re­al­is­tic min­i­mum, and prints will still lift at the cor­ners with­out good first-layer ad­he­sion and a brim. ABS also emits styrene and fine par­tic­u­late dur­ing print­ing; ven­ti­la­tion or fil­tra­tion is a mean­ing­ful con­sid­er­a­tion rather than an op­tion­al one, and is treat­ed in the emis­sions ma­te­ri­al of Chap­ter 5. Where ABS earns its place is the com­bi­na­tion of low cost, ace­tone vapor smooth­ing, and mod­er­ate heat re­sis­tance — no other fil­a­ment fam­i­ly de­liv­ers all three at ABS's price.
 
 #### 10.3 ASA
 
@@ -46,9 +44,7 @@ The fig­ures below are the au­thor's own cal­i­bra­tion val­ues for Prusa�
 
 HIPS has a glass tran­si­tion near 90–100 °C, ten­sile strength around 34 MPa, and mod­u­lus near 1.9 GPa — soft­er and less rigid than ABS, and with­out ABS's acry­loni­trile-de­rived chem­i­cal re­sis­tance. As a build ma­te­ri­al it is used for lighter-weight cos­met­ic parts, but this is a minor role and HIPS as a stand­alone model ma­te­ri­al is un­com­mon. Its more im­por­tant use is as a sol­u­ble sup­port: HIPS dis­solves in limonene while ABS and ASA do not, so a HIPS sup­port struc­ture can be re­moved from an ABS or ASA print by a limonene bath that leaves the model un­touched. HIPS prints at rough­ly 230–250 °C noz­zle and 100–110 °C bed, with the same en­clo­sure and warp con­sid­er­a­tions as the rest of the fam­i­ly.
 
-Two cau­tions apply specif­i­cal­ly to HIPS. Limonene is a skin-sen­si­tiz­er and the bath process needs ap­pro­pri­ate han­dling and ven­ti­la­tion. And HIPS is more ag­gres­sive­ly at­tacked by ace­tone than ABS is — limonene smooth­ing works as a fin­ish­ing tech­nique for HIPS, but ace­tone, which smooths ABS clean­ly, will
-
-over-etch a HIPS sur­face.
+Two cau­tions apply specif­i­cal­ly to HIPS. Limonene is a skin-sen­si­tiz­er and the bath process needs ap­pro­pri­ate han­dling and ven­ti­la­tion. And HIPS is more ag­gres­sive­ly at­tacked by ace­tone than ABS is — limonene smooth­ing works as a fin­ish­ing tech­nique for HIPS, but ace­tone, which smooths ABS clean­ly, will over-etch a HIPS sur­face.
 
 #### 10.5 Property envelope
 

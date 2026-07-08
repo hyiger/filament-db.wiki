@@ -111,6 +111,7 @@ PC fam­i­ly pa­ram­e­ters vary more by sub-cat­e­go­ry than with­in any
 | **Hotend type** | all-metal | all-metal | all-metal | all-metal | all-metal only |
 
 <sub><em>Table 15.6 — PC fam­i­ly start­ing print pa­ram­e­ters. The ho­tend-type row is the most over­looked spec: PTFE-lined Bow­den-style ho­tends rated to 240 °C are ubiq­ui­tous on Tier 1 hard­ware and will out­gas or de­grade at PC pro­cess­ing tem­per­a­tures re­gard­less of noz­zle wear, be­fore any process tun­ing has a chance to mat­ter. Per-spool cal­i­bra­tion on the ac­tu­al ma­chine re­mains manda­to­ry; the val­ues above are poly­mer-chem­istry start­ing points.</em></sub>
+
 Mois­ture is the sec­ond-most-im­pact­ful vari­able. PC ab­sorbs 0.3–0.5% water at sat­u­ra­tion; PC-CF and PC-GF slightly less at saturation — carbon and glass fibers are non-hygroscopic, so equilibrium uptake scales with the matrix fraction — though uptake can be faster along fiber–matrix interfaces. Mois­ture symp­toms: string­ing de­spite tuned re­trac­tion, sur­face rough­ness, au­di­ble "siz­zle" or pop­ping in the melt zone, and com­pro­mised in­ter­lay­er bond­ing. Ac­tive dry­ing be­fore every se­ri­ous print is the stan­dard for en­gi­neer­ing work; the Part I §3.5 dry­ing table spec­i­fies PC at 80–100 °C for 6–8 h and the re­in­forced grades at 90–110 °C for 8–10 h. Dry-box stor­age dur­ing print­ing ex­tends the print­able win­dow for opened spools.
 
 #### 15.10 Bed adhesion strategy

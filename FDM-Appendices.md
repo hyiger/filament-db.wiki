@@ -38,7 +38,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PEI 9085-CF** | 186 | — | 180 | 170 |
 | **PEI 1010-CF** | 217 | — | 210 | 200 |
 | **PEEK** | 143 | 343 | 160 / 240 annealed | 250 |
-| **PEKK-A (amorphous)** | ~165 | — | 160 | 150 |
+| **PEKK-A (amorphous)** | ~165 | — | 160 | 150 (b) |
 | **PPS-CF** | ~90 | ~280 | 200+ | 180 |
 | **PMMA** | 100–110 | — | 94 | 70 |
 | **POM** | -60 | 165–180 | 100–120 | 90 |
@@ -131,6 +131,7 @@ Bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ments, cap�
 | **Siraya Tech TPU 64D** | 260 | 45 | 5 | 0.970 | tuned | — |
 
 <sub><em>Table B.1 — Bench-mea­sured cal­i­bra­tion pro­files on a 0.4 mm PCD-tipped or hard­ened-steel noz­zle. Bed sur­face varies by poly­mer fam­i­ly per §24; the val­ues above as­sume the bed sur­face from that chap­ter's rec­om­men­da­tion. The Prusa­ment ASA pro­file is in progress at com­pi­la­tion; pres­sure ad­vance and XY shrink­age are pend­ing.</em></sub>
+
 **B.3 Cal­i­brat­ed pro­files (0.6 mm high-flow noz­zle)**
 
 | **Filament** | **Nozzle (°C)** | **Bed (°C)** | **Chamber (°C)** | **Max vol. (mm<sup>3</sup>/s)** | **EM** | **PA** |
@@ -140,6 +141,7 @@ Bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ments, cap�
 | **Polymaker Fiberon PPS-CF10 (0.6 mm Diamondback)** | 350 | 120 | 55–65 | ~10 | tuned | tuned |
 
 <sub><em>Table B.2 — 0.6 mm high-flow pro­files where the larg­er noz­zle was used in­stead of the 0.4 mm de­fault. Over­hang fan set­tings: 40% for PET-GF15 (re­duces string­ing on the longer-melt high-flow setup); 0% for ASA and PPS-CF (in­ter­lay­er ad­he­sion sen­si­tive to cool­ing at this noz­zle scale).</em></sub>
+
 **B.4 Notes on work­flow** Pres­sure ad­vance is best stored per-fil­a­ment rather than as a sin­gle ma­chine-wide value, so the cor­rect com­pen­sa­tion trav­els with the ma­te­ri­al in­stead of re­quir­ing a man­u­al reset be­tween fil­a­ments. Most firmware im­ple­men­ta­tions ex­pose a way to do this: a per-fil­a­ment start-G-code com­mand (for ex­am­ple, `M900 K…` on Mar­lin, `M572 D0 S…` on RepRap­Firmware and Prusa Buddy firmware, or the `SET_PRESSURE_ADVANCE` macro on Klip­per), or a per-fil­a­ment field in the slicer pro­file on print­ers that man­age the value in firmware. The pro­files above were cap­tured with the value in the fil­a­ment start G-code; the read­er should use which­ever mech­a­nism their own firmware and slicer pro­vide. Skew cor­rec­tion, where the frame is mea­sured out of square, is ap­plied ei­ther in firmware or as a G-code post-pro­cess­ing step and val­i­dat­ed against a print­ed skew cal­i­bra­tion model; the resid­u­al after cor­rec­tion on the ref­er­ence setup was below 0.02°. Z-shrink­age com­pen­sa­tion was in­ten­tion­al­ly skipped on most pro­files where Z-axis di­men­sion­al pre­ci­sion was al­ready with­in the en­gi­neer­ing tol­er­ance for the in­tend­ed ap­pli­ca­tion; it is worth mea­sur­ing only where tall parts must hold a tight Z di­men­sion.
 
 ### Appendix C — Brand index
@@ -187,7 +189,9 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 
 Source list for the data val­ues, method­olo­gies, and ref­er­ences cited through­out the vol­ume. Per the ed­i­to­ri­al prin­ci­ple in §1.3, the ci­ta­tion hi­er­ar­chy is man­u­fac­tur­er fil­a­ment TDS first, resin man­u­fac­tur­er TDS sec­ond, peer-re­viewed lit­er­a­ture and in­de­pen­dent test­ing third, with ven­dor mar­ket­ing rel­e­gat­ed to the bot­tom of the source stack. Where a sta­ble canon­i­cal lo­ca­tion ex­ists, the URL is given below with the date it was last checked (May 2026). Fil­a­ment tech­ni­cal datasheets are ver­sioned and their doc­u­ment paths change with ven­dor web­site up­dates; for those, the man­u­fac­tur­er's of­fi­cial do­main is given as the sta­ble entry point rather than a deep link that will rot, and the read­er should ex­pect the live TDS to su­per­sede any fig­ure quot­ed here. This list does not claim per-claim ver­sion prove­nance: in­di­vid­u­al nu­mer­ic val­ues were drawn from which­ever TDS re­vi­sion was cur­rent dur­ing prepa­ra­tion, and that re­vi­sion is not al­ways re­cov­er­able. Values that drive material selection should be tied back to the relevant table note or current TDS, including method, specimen type, print orientation, dry/wet conditioning, and anneal state. Treat the vol­ume's fig­ures as start­ing points to be con­firmed against cur­rent ven­dor data, ex­act­ly as §1.3 and the Pref­ace state.
 
-**D.1 In­de­pen­dent test­ing datasets MyTech­Fun com­par­a­tive fil­a­ment test data­base.** An in­de­pen­dent­ly com­piled dataset of ten­sile, layer-ad­he­sion, and ther­mal mea­sure­ments for a large num­ber of fil­a­ments, test­ed on a sin­gle ref­er­ence ma­chine with a uni­form test ge­om­e­try. It is a use­ful cross-brand san­i­ty check on man­u­fac­tur­ers' TDS-pub­lished val­ues. The data­base is the prop­er­ty of its au­thor and is dis­trib­uted to the project's Pa­tre­on sup­port­ers; its spe­cif­ic mea­sured val­ues are not re­pro­duced in this vol­ume. Read­ers who want the un­der­ly­ing num­bers should ob­tain them di­rect­ly from the MyTech­Fun project (mytech­fun.com and the as­so­ci­at­ed Pa­tre­on), under that project's own terms. §13.7 and §14.11 dis­cuss, in gen­er­al terms, the pat­terns such in­de­pen­dent test­ing re­veals — datasheet stiff­ness over­stat­ing print­ed-part per­for­mance, and heat fig­ures di­verg­ing by test method — with­out cit­ing any of the data­base's fig­ures.
+**D.1 In­de­pen­dent test­ing datasets**
+
+**MyTech­Fun com­par­a­tive fil­a­ment test data­base.** An in­de­pen­dent­ly com­piled dataset of ten­sile, layer-ad­he­sion, and ther­mal mea­sure­ments for a large num­ber of fil­a­ments, test­ed on a sin­gle ref­er­ence ma­chine with a uni­form test ge­om­e­try. It is a use­ful cross-brand san­i­ty check on man­u­fac­tur­ers' TDS-pub­lished val­ues. The data­base is the prop­er­ty of its au­thor and is dis­trib­uted to the project's Pa­tre­on sup­port­ers; its spe­cif­ic mea­sured val­ues are not re­pro­duced in this vol­ume. Read­ers who want the un­der­ly­ing num­bers should ob­tain them di­rect­ly from the MyTech­Fun project (mytech­fun.com and the as­so­ci­at­ed Pa­tre­on), under that project's own terms. §13.7 and §14.11 dis­cuss, in gen­er­al terms, the pat­terns such in­de­pen­dent test­ing re­veals — datasheet stiff­ness over­stat­ing print­ed-part per­for­mance, and heat fig­ures di­verg­ing by test method — with­out cit­ing any of the data­base's fig­ures.
 
 **Pro­sumer-print­er com­mu­ni­ty trou­bleshoot­ing anal­y­sis.** The au­thor's sta­tis­ti­cal anal­y­sis of ~910 com­mu­ni­ty-re­port­ed trou­bleshoot­ing threads on a sin­gle pro­sumer print­er model, clas­si­fied into 15 issue cat­e­gories. Cited in the poly­mer chap­ters as the em­pir­i­cal basis for the rel­a­tive fre­quen­cy of fail­ure modes (VFA, layer ad­he­sion loss, bed ad­he­sion, warp) across poly­mer fam­i­lies. Method and clas­si­fi­er are doc­u­ment­ed in the au­thor's pub­lished write-up; see the re­vi­sion note in D.5 for where er­ra­ta and sup­port­ing ma­te­ri­al are tracked.
 
@@ -277,9 +281,7 @@ dis­trib­ute the mod­i­fied ma­te­ri­al. Share it as the com­plete orig�
 
 3D print­ing in­volves high tem­per­a­tures, mov­ing ma­chin­ery, elec­tri­cal equip­ment, sol­vents, and ma­te­ri­al emis­sions. The pro­cess­es, tem­per­a­tures, chem­i­cals, and set­tings de­scribed in this doc­u­ment carry real risk of per­son­al in­jury, prop­er­ty dam­age, and equip­ment dam­age. Ma­te­ri­al data is sum­ma­rized from man­u­fac­tur­er datasheets and other sources that change over time and may con­tain er­rors. **You are re­spon­si­ble for your own safe­ty and for ver­i­fy­ing any in­for­ma­tion be­fore you rely on it.** Fol­low the safe­ty data sheet and tech­ni­cal datasheet for your spe­cif­ic fil­a­ment, the doc­u­men­ta­tion for your spe­cif­ic hard­ware, and the chem­i­cal-han­dling and ven­ti­la­tion guid­ance ap­pro­pri­ate to your workspace.
 
-To the fullest ex­tent per­mit­ted by ap­pli­ca­ble law, the au­thor ("hyiger") ac­cepts no li­a­bil­i­ty for any loss, in­jury, or dam­age of any kind aris­ing from the use of, or re­liance on, this doc­u­ment or the in­for­ma­tion in it. Use of
-
-this doc­u­ment is en­tire­ly at your own risk.
+To the fullest ex­tent per­mit­ted by ap­pli­ca­ble law, the au­thor ("hyiger") ac­cepts no li­a­bil­i­ty for any loss, in­jury, or dam­age of any kind aris­ing from the use of, or re­liance on, this doc­u­ment or the in­for­ma­tion in it. Use of this doc­u­ment is en­tire­ly at your own risk.
 
 **E.4 Trade­marks and third-party ma­te­ri­al** Brand names, prod­uct names, com­pa­ny names, and stan­dards des­ig­na­tions in this doc­u­ment are the prop­er­ty of their re­spec­tive own­ers and are used for iden­ti­fi­ca­tion and de­scrip­tive pur­pos­es only. Their use does not imply any af­fil­i­a­tion with, spon­sor­ship by, or en­dorse­ment from those own­ers. This li­cense cov­ers the text and orig­i­nal ta­bles of this doc­u­ment; it does not grant any rights in third-party trade­marks, datasheets, stan­dards texts, or other ref­er­enced ma­te­ri­al, which re­main gov­erned by their own terms.
 

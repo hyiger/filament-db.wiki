@@ -37,7 +37,7 @@ Noz­zle 230–250 °C (some im­pact-mod­i­fied grades up to 260 °C), bed 80
 
 #### 7.4 Variants and the broader copolyester family
 
-**Tough PETG / PETG+ / co-PETG**: im­pact-mod­i­fied grades from Poly­mak­er (Poly­Max PETG), Fiber­l­ogy, and oth­ers; elon­ga­tion pushed to 100%+ at mod­est ten­sile sac­ri­fice. Poly­Max PETG in par­tic­u­lar is high-CHDM PETG and ap­proach­es PCTG be­hav­ior with­out being la­beled as such. nGen, CPE, CPE+, **Am­pho­ra-based**: East­man Am­pho­ra copolyester grades mar­ket­ed under var­i­ous pro­pri­etary names; func­tion­al­ly sim­i­lar to PETG with slight­ly high­er T<sub>g</sub> and tough­ness. t-glase, PETT Taul­man's high-clar­i­ty copolyester; sold as “100% re­cy­clable” though local in­fra­struc­ture rarely sup­ports it. **AthenaX** (Form­Fu­tu­ra): po­si­tioned in the Form­Fu­tu­ra X-line as a step above Apol­loX (ASA) and Ti­tanX (ABS); chem­istry not dis­closed but prop­er­ty en­ve­lope is PCTG-class.
+**Tough PETG / PETG+ / co-PETG**: im­pact-mod­i­fied grades from Poly­mak­er (Poly­Max PETG), Fiber­l­ogy, and oth­ers; elon­ga­tion pushed to 100%+ at mod­est ten­sile sac­ri­fice. Poly­Max PETG in par­tic­u­lar is high-CHDM PETG and ap­proach­es PCTG be­hav­ior with­out being la­beled as such. **nGen, CPE, CPE+ (Amphora-based)**: East­man Am­pho­ra copolyester grades mar­ket­ed under var­i­ous pro­pri­etary names; func­tion­al­ly sim­i­lar to PETG with slight­ly high­er T<sub>g</sub> and toughness. **t-glase, PETT**: Taulman's high-clarity copolyester; sold as “100% re­cy­clable” though local in­fra­struc­ture rarely sup­ports it. **AthenaX** (Form­Fu­tu­ra): po­si­tioned in the Form­Fu­tu­ra X-line as a step above Apol­loX (ASA) and Ti­tanX (ABS); chem­istry not dis­closed but prop­er­ty en­ve­lope is PCTG-class.
 
 #### 7.5 Application fit
 
@@ -45,9 +45,7 @@ PETG is the right choice for: func­tion­al pro­to­types that need tough­nes
 
 ### 8. PCTG — deep dive
 
-PCTG oc­cu­pies a use­ful niche be­tween PETG and PC. The head­line me­chan­i­cal sig­na­ture is a two-to-three-fold im­prove­ment in print­ed notched im­pact strength over PETG — typ­i­cal Izod val­ues of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while shar­ing the same pro­cess­ing en­ve­lope; the order-of-mag­ni­tude gap (≈93 vs ≈7 kJ/m<sup>2</sup>) is a mold­ed-resin fig­ure that print­ed parts do not re­al­ize. Where PETG loses
-
-en­er­gy to crack prop­a­ga­tion, PCTG ab­sorbs it in plas­tic de­for­ma­tion. The cost is a $10–15/kg pre­mi­um over PETG and (more im­por­tant­ly) the fact that not every spool mar­ket­ed as “PCTG” uses the same base resin.
+PCTG oc­cu­pies a use­ful niche be­tween PETG and PC. The head­line me­chan­i­cal sig­na­ture is a two-to-three-fold im­prove­ment in print­ed notched im­pact strength over PETG — typ­i­cal Izod val­ues of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while shar­ing the same pro­cess­ing en­ve­lope; the order-of-mag­ni­tude gap (≈93 vs ≈7 kJ/m<sup>2</sup>) is a mold­ed-resin fig­ure that print­ed parts do not re­al­ize. Where PETG loses en­er­gy to crack prop­a­ga­tion, PCTG ab­sorbs it in plas­tic de­for­ma­tion. The cost is a $10–15/kg pre­mi­um over PETG and (more im­por­tant­ly) the fact that not every spool mar­ket­ed as “PCTG” uses the same base resin.
 
 #### 8.1 Polymer chemistry: CHDM, TMCD, and the Tritan caveat
 
@@ -61,6 +59,7 @@ PCTG is built on the same TPA + gly­col-mix back­bone as PETG, but with CHDM a
 | **2,2,4,4-tetramethyl-1,3-cyclobutanediol (TMCD)** | Rigid cyclic diol; Tritan-specific | Further raises T<sub>g</sub>; improves hydrolytic stability |
 
 <sub><em>Table 8.1 — The com­po­si­tion­al build­ing blocks of the PETG–PCTG–Tri­tan fam­i­ly.</em></sub>
+
 East­man Tri­tan (the resin be­hind most pre­mi­um “PCTG” fil­a­ments) is tech­ni­cal­ly a ter­poly­mer of TPA + CHDM + TMCD — not strict­ly PCTG. The TMCD ring lifts T<sub>g</sub> and hy­drolyt­ic sta­bil­i­ty be­yond what TPA + CHDM alone pro­duces, which is why East­man mar­kets Tri­tan as a poly­car­bon­ate sub­sti­tute in dish­ware ap­pli­ca­tions. Fil­a­ments built on Tri­tan-class resins (3D-Fuel Pro PCTG, Es­sen­tium PCTG, some Spec­trum and Fiber­l­ogy grades) should be ex­pect­ed to out­per­form pure TPA-CHDM PCTG on the tem­per­a­ture and hy­drol­y­sis axes; the con­verse is that not every fil­a­ment sold as “PCTG” is the same poly­mer. The fil­a­ment TDS rarely iden­ti­fies the un­der­ly­ing resin grade.
 
 #### 8.2 Reference property envelope: Eastman Tritan TX1001 (resin)
@@ -77,7 +76,7 @@ The val­ues below are from the East­man TX1001 TDS. These are test-bar val­ue
 | **Flexural modulus (MPa)** | ISO 178 | 1,495 |
 | **Flexural strength (MPa)** | ISO 178 | 59 |
 | **Izod, notched @ 23 °C (kJ/m<sup>2</sup>)** | ISO 180 | 93 |
-| **Izod, notched @** -**40 °C (kJ/m** <sup>2</sup>**)** | ISO 180 | 20 |
+| **Izod, notched @ -40 °C (kJ/m<sup>2</sup>)** | ISO 180 | 20 |
 | **Rockwell hardness (R scale)** | ASTM D785 | 112 |
 | **Total light transmittance (%)** | ASTM D1003 | 90 |
 | **Haze (%)** | ASTM D1003 | <1 |
@@ -215,9 +214,7 @@ poor­ly to PLA — use­ful as a re­lease in­ter­face for PLA sup­ports, de
 
 **Food-con­tact com­pli­ance does not trans­fer to print­ed parts.** Resin cer­ti­fi­ca­tions (FDA 21 CFR, NSF 51, NSF 61) apply to the resin as mold­ed. FDM layer lines har­bor bac­te­ria and con­tam­i­na­tion from ho­tend residues; for re­peat­ed-use food con­tact, coat or seal. Fil­a­ment-level cer­ti­fi­ca­tions typ­i­cal­ly cover the resin plus ad­di­tives — not the print­ed sur­face.
 
-In­de­pen­dent third-party test cov­er­age of PCTG re­mains thin rel­a­tive to PLA and PETG. Cross-brand
-
-im­pact and ten­sile com­par­isons under uni­form print con­di­tions re­main the largest open em­pir­i­cal gap for this ma­te­ri­al.
+In­de­pen­dent third-party test cov­er­age of PCTG re­mains thin rel­a­tive to PLA and PETG. Cross-brand im­pact and ten­sile com­par­isons under uni­form print con­di­tions re­main the largest open em­pir­i­cal gap for this ma­te­ri­al.
 
 ### 9. PET and reinforced PET grades
 
@@ -266,6 +263,7 @@ The re­in­forced PET grades print hot­ter than PETG and de­mand the same dis
 | **Drying** | mandatory before printing | fiber interface accelerates moisture uptake |
 
 <sub><em>Table 9.2 — A cal­i­brat­ed PET-GF15 process pro­file (Core One, 0.4 mm hard­ened noz­zle). The ex­tru­sion-mul­ti­pli­er and pres­sure-ad­vance val­ues are the re­sult of the stan­dard cal­i­bra­tion work­flow — tem­per­a­ture tower, vol­u­met­ric-flow ceil­ing, ex­tru­sion mul­ti­pli­er by sin­gle-wall mea­sure­ment, then pres­sure ad­vance — not datasheet fig­ures. Fans-off is de­lib­er­ate: like the semi-crys­talline en­gi­neer­ing fil­a­ments, re­in­forced PET bonds lay­ers bet­ter and warps less with­out part cool­ing.</em></sub>
+
 Two process points carry over from the rest of Part III. Bed ad­he­sion is straight­for­ward — the polyester chem­istry grips PEI well, as it does for PETG and PCTG — but the high­er noz­zle tem­per­a­ture and the ab­sence of part cool­ing make a clean first layer and a sta­ble cham­ber more im­por­tant than they are for plain PETG. And the abra­sion cau­tion is not ne­go­tiable: a brass noz­zle will mea­sur­ably wear with­in a sin­gle large PET-CF or PET-GF print, after which ex­tru­sion con­sis­ten­cy de­grades.
 
 #### 9.5 Application fit
