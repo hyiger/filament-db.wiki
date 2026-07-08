@@ -12,7 +12,7 @@ Fused fil­a­ment fab­ri­ca­tion — re­ferred to in­ter­change­ably as 
 
 #### 1.1 Polymer families in scope
 
-- **PLA:** the de­fault com­mod­i­ty ma­te­ri­al; an aliphat­ic polyester (see Chap­ter 9 for why it is a fam­i­ly of its own).
+- **PLA:** the de­fault com­mod­i­ty ma­te­ri­al; an aliphat­ic polyester (see Chapter 6 for why it is a family of its own).
 - **Polyesters and copolyesters:** PETG, PET, PCTG, CPE, nGen, t-glase, AthenaX.
 - **Styren­ics:** ABS, ASA, HIPS.
 - **Poly­olefins:** PP and PE (un­filled, GF-re­in­forced, CF-re­in­forced).
@@ -193,7 +193,7 @@ Mul­ti­ple peer-re­viewed stud­ies and gov­ern­ment guid­ance doc­u­men
 
 **En­clo­sure with ac­tive ex­haust** is the most ef­fec­tive con­trol for Tier 3 and Tier 4 poly­mer print­ing. Many mod­ern en­closed print­ers in­clude HEPA plus ac­ti­vat­ed-car­bon fil­tra­tion as part of the cham­ber cycle; this is nec­es­sary but not suf­fi­cient for the high­est-emis­sion ma­te­ri­als. Vent the en­clo­sure ex­haust to out­doors for PEEK, PEI, PEKK, and PPS work.
 
-**Ma­te­ri­al-spe­cif­ic tim­ing**: high-emis­sion ma­te­ri­als should be print­ed dur­ing off-hours in oc­cu­pied spa­ces; the post-print fil­tra­tion cycle (a fea­ture of most en­closed print­ers) is most valu­able in the 5–15 min­utes after ex­tru­sion stops, when cham­ber con­cen­tra­tions are high­est. A ma­te­ri­al-con­di­tion­al Start/End G-code tem­plate can hold the fil­tra­tion cycle for longer du­ra­tions on the high­er-emis­sion ma­te­ri­als (typ­i­cal val­ues: 180 s for ABS/ASA/PA/PPA-CF, 300 s for PC, none for PLA/PETG/PCTG/stan­dard TPU) — see Ap­pen­dix B for the worked-ex­am­ple tem­plate.
+**Ma­te­ri­al-spe­cif­ic tim­ing**: high-emis­sion ma­te­ri­als should be print­ed dur­ing off-hours in oc­cu­pied spa­ces; the post-print fil­tra­tion cycle (a fea­ture of most en­closed print­ers) is most valu­able in the 5–15 min­utes after ex­tru­sion stops, when cham­ber con­cen­tra­tions are high­est. A ma­te­ri­al-con­di­tion­al Start/End G-code tem­plate can hold the fil­tra­tion cycle for longer du­ra­tions on the high­er-emis­sion ma­te­ri­als (typ­i­cal val­ues: 180 s for ABS/ASA/PA/PPA-CF, 300 s for PC, none for PLA/PETG/PCTG/standard TPU).
 
 #### 5.3 Material-specific hazards
 

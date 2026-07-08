@@ -176,8 +176,8 @@ de­posit­ing PCTG on the noz­zle until it even­tu­al­ly drops onto the par
 
 - **Dis­able avoid_cross­ing_perime­ters when it produces artifacts.** Some PCTG/PETG users have reported travel-path artifacts in recent slicer builds when this option is enabled; because the behavior is version- and model-specific, treat this as a troubleshooting switch rather than a universal rule.
 
-- **Watch top-sur­face dish­ing.** On low-den­si­ty sparse in­fill (≤15%) thin top sur­faces can pull down be­tween rafters
-as PCTG cools — same mech­a­nism as the PC Blend issue, just less se­vere. Use 6–8 top lay­ers, 20–25% cubic in­fill, or both.
+- **Watch top-sur­face dish­ing.** On low-den­si­ty sparse in­fill (≤15%) thin top surfaces can pull down between infill lines
+as PCTG cools — same mechanism as the PP-CF dishing issue in §11.6, just less severe. Use 6–8 top lay­ers, 20–25% cubic in­fill, or both.
 
 - **Multi-ma­te­ri­al with PETG and PLA.** PCTG bonds well to PETG; pair freely in multi-ma­te­ri­al prints. PCTG bonds
 poor­ly to PLA — use­ful as a re­lease in­ter­face for PLA sup­ports, de­lib­er­ate­ly. Purge vol­umes be­tween PCTG and PETG can be lower than the typ­i­cal slicer de­fault.
