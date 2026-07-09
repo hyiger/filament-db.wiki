@@ -151,8 +151,8 @@ CF loadings.
 - **Ruby and tungsten carbide:** extend life on heavy fiber loadings (PA-CF, PPA-CF, PPS-CF, PEEK-CF) and on
 metal-filled or ESD-conductive filaments.
 
-- **Polycrystalline diamond (PCD):** the E3D Diamondback family, the most wear-resistant option available and the
-consensus choice for fiber-filled production work. PCD tips are electrically non-conductive, so printers that locate the nozzle by electrical contact with the bed cannot detect the tip - use load-cell, mechanical, or camera-based offset calibration.
+- **Polycrystalline diamond (PCD):** the DiamondBack family (US Synthetic), the most wear-resistant option available and the
+consensus choice for fiber-filled production work. Contact-probe compatibility is not vendor-guaranteed for PCD tips (the sintered compact is cobalt-bound and bulk-conductive, but vendors do not document electrical-contact probing behavior) - confirm with the vendor, or use load-cell, mechanical, or camera-based offset calibration.
 
 - **Obxidian:** hardened steel with an embedded nano-coating; sits between hardened steel and PCD on the
 wear/cost curve.

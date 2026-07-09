@@ -49,7 +49,7 @@ The sequence below answers "which polymer" by elimination. Evaluate all constrai
 | **Lab equipment, chemical contact** | PP | PVDF for aggressive chemistry |
 | **Living hinges, snap-fits (high cycle)** | PP unfilled, PA12 | PEBA for dynamic flex |
 | **Gaskets, vibration dampers** | TPU 95A | TPEE for heat, PEBA for dynamic flex |
-| **Wear surfaces, low-friction bushings** | POM | PC/PTFE for chemistry, PEEK for heat |
+| **Wear surfaces, low-friction bushings** | POM | PC/PTFE for load-bearing stiffness and heat, PEEK for heat + chemistry |
 | **Structural brackets, fixtures** | PETG or PC blend | PA6-CF or PPA-CF for stiffness |
 | **Food contact (resin-level compliance)** | Copolyester (PCTG, or Tritan-based filament) | Verify per-filament certification |
 | **Athletic footwear, cushioning** | PEBA or foaming TPU | — |
@@ -112,7 +112,7 @@ Bed adhesion is the interfacial chemistry problem framed in §3.3: wetting and i
 | **HIPS** | smooth PEI | glue stick | 100–110 | Limonene-soluble; brim for large parts |
 | **PP (unfilled, CF, GF)** | PP-coated sheet or PP packing tape | Magigoo PP for difficult parts | 85–105 (PP sheet) / 80–100 (tape) / 20 (cold-bed) | PP-on-PP self-adhesion; cool fully for release |
 | **PE / HDPE** | PE-coated sheet or PP packing tape | Magigoo PP | 80–100 | Same principle as PP; sparse commercial PE-sheet availability |
-| **PA6 / PA66** | G10 garolite | PEI + PVP as alternative | 90–110 | The garolite plate grips strongly; cool fully; CryoGrip Glacier also documented |
+| **PA6 / PA66** | G10 garolite | PEI + PVP as alternative | 90–110 | The garolite plate grips strongly; cool fully |
 | **CoPA (PA6/66 copolymer)** | smooth PEI or CryoGrip Glacier | glue stick if over-gripping | 50–70 | Low-warp copolymer; the Appendix B bench profile runs the bed at 50 °C; garolite unnecessary |
 | **PA12 / PA612 / PA11** | smooth PEI | glue stick on demanding parts | 70–90 | Lower-shrinkage than PA6; PEI grips reliably |
 | **PA-CF / PA-GF** | G10 garolite | Magigoo PA on PEI as alternative | 90–110 | High warp tendency tames best on garolite |
@@ -124,7 +124,7 @@ Bed adhesion is the interfacial chemistry problem framed in §3.3: wetting and i
 | **TPEE** | textured PEI or CryoGrip Glacier | glue stick as release if smooth PEI used | 50–70 | Similar to TPU; higher bed than soft TPU |
 | **PEBA** | smooth PEI | none | 50–60 | Releases cleanly without adhesive; easier than TPU |
 | **PMMA** | smooth PEI | glue stick | 100–110 | Brittle; thermal stress dominates; cool fully |
-| **POM** | glass + glue stick or PA-class sheet | Magigoo PA | 100–115 | Low surface energy; brim mandatory; ventilation required |
+| **POM** | glass + glue stick or POM-coated sheet | Magigoo PA | 100–115 | Low surface energy; brim mandatory; ventilation required |
 | **PVDF** | smooth PEI | none for small parts; high-temp adhesive/release for large or warp-prone parts | 90–110 | All-metal hotend; chamber recommended for warp control |
 | **PPS-CF** | G10 garolite | Magigoo PA | 80–120 | Chamber product-dependent: Polymaker and Flashforge print without a heated chamber, Bambu specifies 60–90 °C; hardened nozzle mandatory |
 | **PEI / PEEK / PEKK** | industrial adhesive | beyond prosumer scope | 140–155 | Industrial chamber required; outside this volume's scope |
@@ -266,7 +266,7 @@ _Mechanical finishing and coatings (2K epoxy, XTC-3D) are the practical routes f
 
 #### 26.3 Coatings and paint
 
-Surface coatings cover three application classes: **gloss and fill** (XTC-3D, 2K epoxy clearcoats, plastic-bonding primers fill layer lines and produce smooth painted surfaces); **color and aesthetics** (automotive primers and topcoats over polymer-compatible bonding primers); **function** (conductive coatings for ESD, vapor barriers, anti-static treatments, UV protective clears for outdoor parts). Low-surface-energy polymers (PP, PE, POM) require flame treatment or polymer-specific primers (3M 4298UV, Loctite 770) before any coating will adhere reliably; standard automotive primers fail to wet these surfaces. Higher-surface-energy polymers (PLA, PETG, PCTG, ABS, ASA, PC) accept standard primer-topcoat workflows directly.
+Surface coatings cover three application classes: **gloss and fill** (XTC-3D, 2K epoxy clearcoats, plastic-bonding primers fill layer lines and produce smooth painted surfaces); **color and aesthetics** (automotive primers and topcoats over polymer-compatible bonding primers); **function** (conductive coatings for ESD, vapor barriers, anti-static treatments, UV protective clears for outdoor parts). Low-surface-energy polymers (PP, PE, POM) require flame or plasma treatment plus a plastics adhesion promoter (SEM- or Bulldog-class) before any coating will adhere reliably; standard automotive primers fail to wet these surfaces, and the 3M 4298UV / Loctite SF 770 primers are adhesive-bonding promoters (§26.5), not paint primers. Higher-surface-energy polymers (PLA, PETG, PCTG, ABS, ASA, PC) accept standard primer-topcoat workflows directly.
 
 #### 26.4 Heat treatment (annealing)
 
@@ -274,7 +274,7 @@ Annealing serves different purposes for amorphous and semi-crystalline polymers.
 
 #### 26.5 Assembly: gluing, fastening, inserts
 
-**Solvent welding** dissolves both mating surfaces in a compatible solvent, then evaporates to leave a polymer-continuous bond. Works for ABS (acetone), PC (DCM), and PMMA (DCM or specialty acrylic solvents) — noting that EPA's 2024 TSCA rule has ended lawful US consumer sale of DCM (see the Table 26.1 regulatory note). **Adhesive bonding** covers everything else: cyanoacrylate (CA) for fast assembly of most polar polymers; epoxy (2K) for high-strength structural bonds; polyurethane for elastomer-to-rigid bonds; specialty polyolefin adhesives (Loctite Plastic Bonder, 3M 4298UV-primer + CA) for PP and PE bonding. **Mechanical fastening** avoids the adhesive problem entirely: heat-set threaded inserts (brass inserts with a knurled exterior that engages the printed plastic) work on PLA, PETG, PCTG, ABS, ASA, PC, nylons — any polymer with a reasonable melt window. Self-tapping screws work on fiber-reinforced filaments where the matrix grips threads reliably. **Press-fit and snap-fit** assemblies leverage polymer-specific elasticity: PETG, PCTG, PP, and nylons hold snap-fits through many cycles; PLA fractures, and printed PC snap-fits fail at layer lines and sharp internal corners despite the resin's ductility — radius the hinge root and orient the flexure in-plane.
+**Solvent welding** dissolves both mating surfaces in a compatible solvent, then evaporates to leave a polymer-continuous bond. Works for ABS (acetone), PC (DCM), and PMMA (DCM or specialty acrylic solvents) — noting that EPA's 2024 TSCA rule has ended lawful US consumer sale of DCM (see the Table 26.1 regulatory note). **Adhesive bonding** covers everything else: cyanoacrylate (CA) for fast assembly of most polar polymers; epoxy (2K) for high-strength structural bonds; polyurethane for elastomer-to-rigid bonds; specialty polyolefin systems (Loctite Plastics Bonding System — SF 770 polyolefin primer + CA; 3M 4298UV primer + CA; 3M Scotch-Weld DP8010 structural acrylic) for PP and PE bonding. **Mechanical fastening** avoids the adhesive problem entirely: heat-set threaded inserts (brass inserts with a knurled exterior that engages the printed plastic) work on PLA, PETG, PCTG, ABS, ASA, PC, nylons — any polymer with a reasonable melt window. Self-tapping screws work on fiber-reinforced filaments where the matrix grips threads reliably. **Press-fit and snap-fit** assemblies leverage polymer-specific elasticity: PETG, PCTG, PP, and nylons hold snap-fits through many cycles; PLA fractures, and printed PC snap-fits fail at layer lines and sharp internal corners despite the resin's ductility — radius the hinge root and orient the flexure in-plane.
 
 ### 27. Cost and procurement landscape
 
@@ -286,7 +286,7 @@ Filament cost spans a roughly 30× range across the polymers in this volume — 
 | --- | --- | --- |
 | **Commodity** | 15–25 | PLA, PETG, generic ABS, generic ASA, HIPS, generic CoPA, eSun/Sunlu budget brands |
 | **Mid-engineering** | 25–50 | PCTG (Spectrum, 3D-Fuel, Fiberlogy), PolyMax PETG, PolyMax PC, Bambu PC, Prusament PETG, ASA premium brands, unfilled PA12 |
-| **Engineering** | 50–100 | Prusament PC Blend, PA-CF (Polymaker, Bambu), TPU 95A premium (NinjaTek, Polymaker), PVDF entry-tier |
+| **Engineering** | 50–100 | Prusament PC Blend, PA-CF (Polymaker, Bambu), TPU 95A premium (NinjaTek, Polymaker) |
 | **Specialty** | 100–250 | PA-CF premium, PPA-CF (Bambu, 3DXTech), PPS-CF, ESD-PC, FR-PC, PEBA (3DXTech 3DXLABS, Fillamentum), PVDF specialty grades |
 | **Ultra** | 250–500+ | PEEK, PEKK, PEI 1010-CF, Prusament PC Space Grade Black, ThermaX PSU/PPSU, specialty industrial-grade products |
 
@@ -300,7 +300,7 @@ Three observable signals distinguish quality manufacturers from budget-tier prod
 
 #### 27.3 Recycled-content programs
 
-A growing set of vendors offer recycled-content products that the makers position as close to virgin material on the headline engineering metrics, though independent comparison is limited and reprocessing history affects any given batch. **3D-Fuel ReFuel** reprocesses post-industrial PCTG, with the vendor reporting retention of the ISO 527 tensile envelope of virgin Pro PCTG. **Fiberlogy R PP** is 100% post-consumer/post-industrial polypropylene with vendor-documented mechanical properties matching virgin Fiberlogy PP. **Braskem FL900PP-CF** uses 100% recycled carbon fiber feedstock in the PP matrix. **Fishy Filaments Porthcurno** (sold in partnership with Fillamentum) is 100% ocean-recovered PA6 from end-of-life fishing nets (Ch. 13). An adjacent sustainability program — not a recycled-content product — is **Polymaker PolyTerra PLA**: virgin bio-based PLA with carbon offsetting, shipped on a cardboard rather than plastic spool. These products are real progress over straight virgin filament; treat them as marginal improvements to mainstream procurement rather than as license to print wastefully.
+A growing set of vendors offer recycled-content products that the makers position as close to virgin material on the headline engineering metrics, though independent comparison is limited and reprocessing history affects any given batch. **3D-Fuel ReFuel** reprocesses post-industrial PCTG, with the vendor reporting retention of the ISO 527 tensile envelope of virgin Pro PCTG. **Fiberlogy R PP** is 100% post-consumer/post-industrial polypropylene with vendor-documented mechanical properties matching virgin Fiberlogy PP. **Braskem FL900PP-CF** uses 100% recycled carbon fiber feedstock in the PP matrix. **Fishy Filaments Porthcurno** (sold in partnership with Fillamentum) is 100% ocean-recovered PA6 from end-of-life fishing nets (Part I §5.4). An adjacent sustainability program — not a recycled-content product — is **Polymaker PolyTerra PLA**: virgin bio-based PLA with carbon offsetting, shipped on a cardboard rather than plastic spool. These products are real progress over straight virgin filament; treat them as marginal improvements to mainstream procurement rather than as license to print wastefully.
 
 #### 27.4 Procurement strategy by use case
 

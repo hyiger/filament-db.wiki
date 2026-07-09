@@ -173,7 +173,7 @@ Spectrum Filaments offers HDPE specifically as a filament; Braskem FL300PE is an
 
 #### 12.2 PE filament applications
 
-Watertight containers, chemical bottles, fuel-resistant components (PE swells less than PP in aliphatic hydrocarbons), pipe fittings as functional prototypes. PE is the obvious choice where PP-grade chemistry is wanted but the application benefits from PE's specific resistance profile — typically food and water containers in cold-chain applications, parts needing low-temperature toughness, or specific media where PE's environmental-stress-cracking resistance is the better fit. For most applications where the user is considering PE, PP is the practical default; PE is a small-niche material.
+Watertight containers, chemical bottles, fuel-resistant components (PE swells less than PP in aliphatic hydrocarbons), pipe fittings as functional prototypes. PE is the obvious choice where PP-grade chemistry is wanted but the application benefits from PE's specific resistance profile — typically food and water containers in cold-chain applications, parts needing low-temperature toughness, or lower swelling in aliphatic hydrocarbons. (Environmental stress cracking is not among PE's advantages: ESC is the classic PE failure mode — surfactants and detergents crack stressed PE, which is why ESCR testing exists — and PP is the less ESC-prone of the two.) For most applications where the user is considering PE, PP is the practical default; PE is a small-niche material.
 
 #### 12.3 Other polyolefins: EVA, COC, COP
 

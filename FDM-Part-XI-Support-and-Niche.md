@@ -4,7 +4,7 @@
 
 ## Part XI — Support and niche polymers
 
-_Support filaments — the soluble PVA/BVOH pair and their proprietary alternatives — and the niche biodegradables PHA, PCL, and PVB: polymers chosen for what they enable (dissolvable interfaces, warm-water post-forming, IPA smoothing, industrial compostability) rather than for their mechanical envelope._
+_Support filaments — the soluble PVA/BVOH pair and their proprietary alternatives — and the niche polymers PHA, PCL, and PVB — two biodegradables and the IPA-smoothable PVB: polymers chosen for what they enable (dissolvable interfaces, warm-water post-forming, IPA smoothing, industrial compostability) rather than for their mechanical envelope._
 
 ### 20. Soluble support polymers (PVA, BVOH, proprietary)
 
@@ -12,7 +12,7 @@ Soluble support filaments enable internal geometries and overhangs that breakawa
 
 #### 20.1 PVA (polyvinyl alcohol)
 
-PVA is the original FDM soluble-support material. Water-soluble at room temperature, hydrophilic by design. The polymer dissolves slowly in cold water (hours for small parts, overnight for larger), faster in warm water (40–60 °C), and very fast with mechanical agitation. Print at 195–220 °C nozzle, 50–65 °C bed, very low part-cooling fan, brass nozzle acceptable. Compatible with PLA primarily (matched temperature window) and with PETG in some configurations.
+PVA is the original FDM soluble-support material. Water-soluble at room temperature, hydrophilic by design. The polymer dissolves slowly in cold water (hours for small parts, overnight for larger), faster in warm water (40–60 °C — mind the model polymer's T<sub>g</sub>; see §20.4), and very fast with mechanical agitation. Print at 195–220 °C nozzle, 50–65 °C bed, very low part-cooling fan, brass nozzle acceptable. Compatible with PLA primarily (matched temperature window) and with PETG in some configurations.
 
 **Hygroscopic by design and aggressive about it.** PVA absorbs moisture rapidly from ambient air — a spool stored at 50% relative humidity for a few days can pick up enough moisture to clog the nozzle on first use. The polymer's water-solubility translates directly to its moisture-uptake behavior. Active filament drying (45–60 °C for 8–12 h) before every print is mandatory; printing directly from a heated dry box is the standard production workflow. PVA stored in ambient air for weeks prints poorly until thoroughly dried — drying recovers much of the printability, but repeated wet/dry cycles progressively embrittle the filament; treat long-exposed spools as suspect.
 
@@ -38,9 +38,9 @@ BVOH is a more recent soluble support chemistry — a copolymer of butenediol an
 
 Soluble supports require dual-extruder, IDEX, or single-nozzle multi-material hardware. Single-nozzle systems that share the melt zone between model and support filaments introduce a purge requirement at every filament transition — typically 50–200 mm<sup>3</sup> of purge per swap. Soluble support workflows can generate purge-tower volumes that exceed the model volume on small parts, which is the principal cost-of-printing argument against soluble supports for casual users. Dual-hotend and IDEX systems do not have this purge tax but introduce mechanical complexity in the toolhead.
 
-**Dissolution workflow.** Submerge the printed part in warm tap water (40–60 °C) with gentle agitation. Small parts dissolve in 1–4 hours; large parts overnight. Mechanical removal of bulk support material before dissolution accelerates the process significantly — peel away accessible support, then submerge for the trapped interior. Small hobby quantities of PVA/BVOH dissolution water may often be drain-disposed, but local or institutional wastewater rules control the decision; check before disposing of large volumes, concentrated solutions, pigments/additives, or industrial print waste. Prolonged dissolution will load the water with polymer to the point that refresh is needed.
+**Dissolution workflow.** Submerge the printed part in water with gentle agitation — about 25–35 °C for PLA models, since hours-long soaks above ~40 °C relax residual stress and can warp PLA (T<sub>g</sub> 55–65 °C); the 40–60 °C bath that speeds dissolution is appropriate only for higher-T<sub>g</sub> models (PETG or ABS on BVOH supports). Small parts dissolve in 1–4 hours at the warm end, longer in PLA-safe cooler baths; large parts overnight either way. Mechanical removal of bulk support material before dissolution accelerates the process significantly — peel away accessible support, then submerge for the trapped interior. Small hobby quantities of PVA/BVOH dissolution water may often be drain-disposed, but local or institutional wastewater rules control the decision; check before disposing of large volumes, concentrated solutions, pigments/additives, or industrial print waste. Prolonged dissolution will load the water with polymer to the point that refresh is needed.
 
-### 21. Niche biodegradables (PHA, PCL, PVB)
+### 21. Niche polymers (PHA, PCL, PVB)
 
 Three polymers that share a positioning — biodegradable or solvent-finishable specialty filaments outside the commodity mainstream — without sharing chemistry, applications, or process windows. PHA (polyhydroxyalkanoate) is a bacterially fermented polyester used as a PLA toughness modifier and as a standalone biodegradable filament. PCL (polycaprolactone) is a low-melting polymer used in medical and orthotic applications because it can be post-formed in warm water. PVB (polyvinyl butyral) is an isopropyl alcohol-smoothable filament for cosmetic prints. None are mainstream; each has a specific application niche where it is the right answer.
 

@@ -32,7 +32,7 @@ PLA (polylactic acid) is the most-produced biopolymer and the most-consumed FDM 
 
 #### 6.3 Process and calibration
 
-PLA prints on essentially any FDM hardware with minimal tuning. Nozzle 200–220 °C, bed 50–60 °C, fan 100% after layer 2 or 3, brass nozzle adequate for unfilled grades. Glue stick or hairspray on glass for adhesion; smooth PEI grips without adhesives. Wood-filled, metal-filled, and glow-in-the-dark PLA require hardened nozzles; LW-PLA is unfilled and no more abrasive than standard PLA, so brass nozzles are fine.
+PLA prints on essentially any FDM hardware with minimal tuning. Nozzle 200–220 °C, bed 50–60 °C, fan 100% after layer 2 or 3, brass nozzle adequate for unfilled grades. Glue stick or hairspray on glass for adhesion; smooth PEI grips without adhesives. Metal-filled and glow-in-the-dark PLA require hardened nozzles (the fills are abrasive); wood-filled PLA is not abrasive — brass is fine — but wants a larger bore (≥0.5 mm) to resist clogging; LW-PLA is unfilled and no more abrasive than standard PLA, so brass nozzles are fine.
 
 Calibration order matches the generic FDM workflow: temperature tower 190–220 °C in 5 °C steps, max volumetric flow (typically 12–18 mm<sup>3</sup>/s on standard hotends, up to 30 mm<sup>3</sup>/s on high-flow setups like CHT or Bambu HF), extrusion multiplier via single-wall cube, pressure advance bracket (0.020–0.040 typical), XY shrinkage compensation (0.3% standard). PLA is the calibration baseline for most printers.
 

@@ -28,7 +28,7 @@ ISO 18064:2022 (_Thermoplastic elastomers — Nomenclature and abbreviated terms
 
 #### 16.2 Chemistry: hard segments and soft segments
 
-Every commercial flexible filament is a block copolymer of alternating hard and soft segments. The hard segments provide mechanical strength, dimensional stability, and the upper service temperature; the soft segments provide elasticity. The chemistry of the hard segment is what distinguishes the four polymer families covered here.
+The engineering elastomer families of this chapter — TPU, TPEE, PEBA — are segmented block copolymers of alternating hard and soft segments; the TPS and TPO compounds behind generic “TPE” spools are styrenic triblocks or physical blends instead (§16.1). The hard segments provide mechanical strength, dimensional stability, and the upper service temperature; the soft segments provide elasticity. The chemistry of the hard segment is what distinguishes the four polymer families covered here.
 
 **TPU** (ISO class TPU) uses aromatic diisocyanate (typically MDI) chain-extended with short diols to form urethane hard segments, and polyester or polyether polyols as soft segments. Polyester-based TPU has better mechanical envelope, abrasion resistance, and oil resistance; polyether-based TPU has better hydrolytic stability and low-temperature flexibility. Filament TDSs rarely disclose which soft-segment chemistry is in the product.
 
@@ -119,7 +119,7 @@ The flexible-filament market segments by Shore hardness, by base polymer chemist
 | --- | --- | --- |
 | **NinjaTek** | NinjaFlex 85A; Cheetah 95A; Armadillo 75D | US elastomer specialist; the 85A and softer grades are the consumer-tier benchmark; Armadillo bridges into rigid territory |
 | **Recreus** | FilaFlex 60A; FilaFlex 70A; FilaFlex 82A; FilaFlex 95A | Spanish specialist; the only commercial 60A elastomer with a developed retail channel; constrained-path extruders mandatory at the soft end |
-| **Polymaker** | PolyFlex TPU95; PolyMax TPU95; PolyFlex TPU90 | Mainstream consumer pricing; PolyMax adds impact-modified envelope; broad color availability |
+| **Polymaker** | PolyFlex TPU95; PolyFlex TPU95-HF; PolyFlex TPU90 | Mainstream consumer pricing; TPU95-HF is the high-flow variant; broad color availability |
 | **Bambu Lab** | TPU 95A; TPU for AMS | TPU for AMS is engineered specifically for constrained-path buffer-fed printing; standard 95A TPU is direct-drive only |
 | **Siraya Tech** | TPU 64D; Pro Flex 85A; Flex TPU Air, Roamr TPU Air HR, PEBA Air (foaming) | TPU 64D is the impact-modified rigid-elastomer offering for living hinges and snap-fits; the foaming-TPU products are the consumer-tier reference for midsole and cushioning applications |
 | **3DXTech** | 3DXLABS PEBA 90A; specialty TPU grades | US industrial line; the PEBA is an experimental R&D-line (3DXLABS) product, not a CarbonX SKU |

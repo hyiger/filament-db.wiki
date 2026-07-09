@@ -45,7 +45,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **PVDF** | -35 | 165–175 | 110 | 120 |
 | **TPU 95A** | — | ~200 | 50–70 | 70 |
 | **TPEE 55D** | — | ~200 | 90–110 | 110 |
-| **PEBA 40D** | — | ~160 | 80–95 | 90 |
+| **PEBA 40D** | — | ~160 | ~45–55 | grade-dependent — stiffer PEBA grades reach 100–120 (Ch 16); 40D substantially lower |
 | **PVA / BVOH** | n/p (d) | n/p | n/p | n/a — soluble supports, dissolved in service (Ch 20) |
 | **PVB** | n/p (d) | n/p | n/p | cosmetic tier; low layer adhesion limits structural use (Ch 21) |
 | **PHA / PLA-PHA** | n/p (d) | n/p | n/p | n/p — grade-dependent; see Ch 21 |
@@ -67,7 +67,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **PP-CF (15–30%)** | 0.91–1.00 | 25–45 | 2.0–4.0 | 3–6 | 10–15 |
 | **PA6 dry** | 1.13 | 70–85 | 2.0–3.0 | 30 / 5 (Z) | 5–8 |
 | **PA12** | 1.01 | 45–55 | 1.1–1.5 | 30–80 | 4–6 |
-| **PA6-CF (15–25%)** | 1.15 | 90–130 | 5–9 | 3–6 | 8–12 |
+| **PA6-CF (15–25%)** | 1.15–1.23 (≈1.20 at 20% CF) | 90–130 | 5–9 | 3–6 | 8–12 |
 | **PPA-CF (15–20%)** | ~1.20 | 95–170 | 6–10 | 2–5 | 6–10 |
 | **PC blend** | ~1.20 | 40–65 | ~2.0–2.5 | 6–80 | 50–80 |
 | **PC-CF (10–15%)** | ~1.25 | 64–76 | ~5 | ~3 | 15–30 |
@@ -162,24 +162,24 @@ Alphabetical index of filament brands cited in this volume, with their primary p
 | **American Filament** | PCTG, PETG (US food-contact focus) | 8 |
 | **AzureFilm** | PC-ABS, PETG, PLA, ABS (European budget tier) | 15 |
 | **Bambu Lab** | PC, PC FR, PPS-CF, PPA-CF, PAHT-CF, PA6-CF, PA6-GF, TPU 95A, TPU for AMS, Support W | 13, 14, 15, 16, 18, 20 |
-| **BCN3D** | PAHT CF15, BVOH; primarily for BCN3D printer ecosystem | 14, 20 |
+| **BCN3D** | PAHT CF15, BVOH; primarily for BCN3D printer ecosystem | 14 |
 | **Braskem** | FL900PP-CF (recycled CF), FL500PP-GF, FL100PP, FL105PP, FL300PE | 11, 12 |
 | **colorFabb** | LW-PLA, PLA/PHA, allPHA, nGen copolyester | 6, 7, 21 |
 | **Creality** | Generic "Nylon" SKUs (CoPA / PA6 base), budget engineering filaments | 13 |
 | **eSun** | PVA, eTPU-95A, generic Nylon (CoPA), generic engineering filaments (budget tier) | 13, 16, 20 |
 | **Essentium** | PCTG (Tritan) — legacy: exited filament production in the Nexa3D restructuring; PCTG line taken over by 3D-Fuel | 8 |
 | **Fiberlogy** | PCTG, Nylon PA12, PA12-GF, PP, R PP (recycled), Inox metal-filled | 7, 8, 11, 13 |
-| **Fillamentum** | PP 2320, Porthcurno (with Fishy Filaments; 100% ocean-recovered PA6 from fishing nets), NonOilen PLA/PHA, Flexfill PEBA 90A | 11, 13, 16, 21 |
+| **Fillamentum** | PP 2320, Porthcurno (with Fishy Filaments; 100% ocean-recovered PA6 from fishing nets), NonOilen PLA/PHA, Flexfill PEBA 90A | 11, 16, 21, 27 |
 | **Flashforge** | PPS-CF (LUVOCOM), PPA-CF, PEEK (limited) | 14, 18, 19 |
-| **FormFutura** | AthenaX (PCTG-class), ApolloX (ASA), TitanX (ABS), Centaur PP, Atlas Support | 7, 10, 11, 20 |
+| **FormFutura** | AthenaX (PCTG), ApolloX (ASA), TitanX (ABS), Centaur PP, Atlas Support | 7, 8, 10, 11, 20 |
 | **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU 64D/85A/95A | 15, 16 |
 | **Gizmo Dorks** | Acetal (POM) | 17 |
-| **Kexcelled** | K8 PC, K-class PLA and engineering grades | 15 |
+| **Kexcelled** | K8 PC, K-class PLA and engineering grades | Appendix B |
 | **Nanovia** | PC family (PC-CF and PC-ABS variants); French specialty | 15 |
 | **NinjaTek** | NinjaFlex 85A, Cheetah 95A, Armadillo 75D | 16 |
 | **Nobufil** | PCTG, color-focused European specialty | 8 |
 | **Overture** | Easy Nylon (CoPA), ASA, PETG, generic engineering | 10, 13 |
-| **Polymaker** | PolyMax PC, PolyLite PC, PC-ABS, PC-PBT, PolyMide CoPA, Fiberon PA6-CF20, PA612-CF15, PA6-GF25, PPS-CF10, PolyFlex TPU, PolyMax TPU, PolyDissolve S1, PolyTerra PLA, PolyMax PETG | 6, 7, 13, 15, 16, 18, 20 |
+| **Polymaker** | PolyMax PC, PolyLite PC, PC-ABS, PC-PBT, PolyMide CoPA, Fiberon PA6-CF20, PA612-CF15, PA6-GF25, PET-GF15, PPS-CF10, PolyFlex TPU (TPU90/95/95-HF), PolyDissolve S1, PolyTerra PLA, PolyMax PETG | 6, 7, 9, 13, 15, 16, 18, 20 |
 | **PPprint** | P-filament 721, P-support 279, P-surface 141 (PP system) | 11 |
 | **Prusament** | PC Blend, PC Blend CF, PC Space Grade Black, ASA, PETG, PVB, PA11-CF Carbon Fiber, PP CF, PP GF, PLA | 6, 7, 10, 11, 13, 15, 21 |
 | **Qidi** | PAHT-CF / PAHT-GF (PPA-based) | 14 |
@@ -187,7 +187,7 @@ Alphabetical index of filament brands cited in this volume, with their primary p
 | **Recreus** | FilaFlex 60A/70A/82A/95A, PP3D, PP-GF | 11, 16 |
 | **SainSmart** | TPU 95A, generic flexibles (budget tier) | 16 |
 | **Siraya Tech** | Fibreheart PPA, PPA-CF, PPA-CF Core, TPU 64D, Pro Flex 85A, foaming line (Flex TPU Air, Roamr TPU Air HR, PEBA Air) | 14, 16 |
-| **Spectrum** | Premium PCTG, PCTG CF10, PCTG GF, HDPE, PC CF, PC/PTFE, PC/ABS FR V0, ABS, ASA, PLA | 7, 8, 10, 12, 15 |
+| **Spectrum** | Premium PCTG, PCTG CF10, PCTG GF, HDPE, PC CF, PC/PTFE, PC/ABS FR V0, ABS, ASA, PLA | 7, 8, 12, 15 |
 | **Sunlu** | TPU 95A, PETG, PLA, generic Nylon (budget tier) | 7, 11, 13, 16 |
 | **Tangled Filament** | PCTG (aggressive pricing target) | 8 |
 | **Verbatim** | BVOH (soluble support) | 20 |
@@ -243,8 +243,9 @@ family).
 - **Solvay / Syensqo** — Radel PPSU, Ryton PPS, KetaSpire PEEK, AvaSpire PAEK (syensqo.com,
 formerly solvay.com specialty polymers).
 
-- **DuPont** — Zytel and Zytel HTN polyamides, Delrin POM (dupont.com; note Delrin and the HTN line
-have moved through divestitures and may appear under successor-company domains).
+- **Celanese (formerly DuPont)** — Zytel and Zytel HTN polyamides, acquired in the 2022 DuPont
+Mobility & Materials divestiture (celanese.com). Delrin POM sits with the Delrin successor entity
+after the 2023 majority sale to The Jordan Company (delrin.com).
 
 - **Victrex** — PEEK 450G and related grades (victrex.com).
 - **Kuraray** — Genestar PA9T (kuraray.com).

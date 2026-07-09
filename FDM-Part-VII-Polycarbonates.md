@@ -28,7 +28,7 @@ Filament TDSs typically disclose "PC blend" (alloy with partner unnamed) or "PC 
 
 #### 15.3 General-purpose PC blends
 
-This is the consumer default for "I need PC behavior on prosumer hardware." Mechanical envelope: tensile yield 55–65 MPa (lower than pure PC's 65–70), T<sub>g</sub> 109–145 °C depending on the alloy partner, HDT @ 0.45 MPa 95–145 °C. Print at 260–290 °C nozzle, 100–115 °C bed, enclosed chamber strongly recommended (passive 40–50 °C adequate for most parts up to ~150 mm; active chamber preferred above that). Brass nozzles wear acceptably on unfilled PC blends. The category includes:
+This is the consumer default for "I need PC behavior on prosumer hardware." Mechanical envelope: tensile yield ~40–65 MPa across the category — PC-dominant blends at the top, PC/ABS and PC/PBT alloys lower (Table 15.1) — below pure PC's 60–70, T<sub>g</sub> 109–145 °C depending on the alloy partner, HDT @ 0.45 MPa 95–145 °C. Print at 260–290 °C nozzle, 100–115 °C bed, enclosed chamber strongly recommended (passive 40–50 °C adequate for most parts up to ~150 mm; active chamber preferred above that). Brass nozzles wear acceptably on unfilled PC blends. The category includes:
 
 | **Product** | **Class** | **T<sub>g</sub>(°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile yield (MPa)** | **Notes** |
 | --- | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ Across the four product categories above, the property envelope spans a range wi
 | **General-purpose PC blend** | 109–145 | 95–145 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
 | **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–300 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
 | **ESD-PC** | 143 | 135–138 | 55–70 | 270–300 | Electronics housings, IC handling, ESD-sensitive workspaces, space hardware |
-| **FR-PC / PC/ABS-FR** | 94–145 | 89–113 | 50–60 | 240–280 | Safety-critical enclosures, transit/rail-certified parts, UL-rated electronics |
+| **FR-PC / PC/ABS-FR** | 94–145 | 86–113 | n/p (Table 15.4) | 240–280 | Safety-critical enclosures, transit/rail-certified parts, UL-rated electronics |
 | **PC/PTFE** | — | 140 (annealed) | 55 | 265–295 | Low-friction bushings, guides, wear surfaces; all-metal hotend required |
 
 <sub><em>Table 15.5 — PC family consolidated envelope. The T<sub>g</sub> range column captures the single most consequential procurement variable across the category: a 50 °C swing on T<sub>g</sub> reshapes the service-temperature envelope completely. Specifying "PC" without specifying which sub-category is the most common procurement error in this polymer family — easy to make on a parts BOM, hard to recover from in a production setting.</em></sub>

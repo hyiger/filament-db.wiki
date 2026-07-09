@@ -257,12 +257,12 @@ Adding chopped carbon fiber (PET-CF) or short glass fiber (PET-GF) to a PET matr
 
 #### 9.4 Print process
 
-The reinforced PET grades print hotter than PETG and demand the same discipline as any fiber-filled engineering filament: dry the spool, fit a hardened nozzle, and calibrate rather than trust the datasheet. The worked figures below are from a calibrated Fiberon PET-GF15 profile on a Core One with a 0.4 mm hardened (E3D Diamondback) nozzle, and are offered as a concrete, reproducible starting point rather than a universal specification — a different PET-GF spool, or a PET-CF grade, will need its own calibration pass.
+The reinforced PET grades print hotter than PETG and demand the same discipline as any fiber-filled engineering filament: dry the spool, fit a hardened nozzle, and calibrate rather than trust the datasheet. The worked figures below are from a calibrated Fiberon PET-GF15 profile on a Core One with a 0.4 mm wear-resistant PCD-tip (DiamondBack, US Synthetic) nozzle, and are offered as a concrete, reproducible starting point rather than a universal specification — a different PET-GF spool, or a PET-CF grade, will need its own calibration pass.
 
 | **Parameter** | **Fiberon PET-GF15 (calibrated)** | **Notes** |
 | --- | --- | --- |
 | **Nozzle temperature** | 290 °C | hotter than PETG; the glass loading raises melt viscosity |
-| **Nozzle** | 0.4 mm hardened (E3D Diamondback) | mandatory for any fiber-filled grade |
+| **Nozzle** | 0.4 mm PCD-tip (DiamondBack, US Synthetic) | mandatory for any fiber-filled grade |
 | **Part cooling** | fans off | cooling promotes uneven crystallization and weakens layer bonds |
 | **Extrusion multiplier** | ~0.96 | calibrated by single-wall measurement, not assumed |
 | **Pressure advance** | ~0.040 (starting value) | stored in the filament profile; tune per machine |
