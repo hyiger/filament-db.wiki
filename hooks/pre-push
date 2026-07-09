@@ -1,0 +1,4 @@
+#!/bin/sh
+# Wiki validation gate: refuse to push a state that fails `make check`.
+# Installed by `make install-hooks`.
+cd "$(git rev-parse --show-toplevel)" && exec make -s check

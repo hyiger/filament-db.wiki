@@ -14,3 +14,4 @@
 - [Part XII — Cross-cutting workflows](FDM-Part-XII-Cross-cutting-workflows)
 - [Appendices](FDM-Appendices)
 - [Changelog](Changelog)
+- [Source manifest](Source-Manifest)

@@ -66,6 +66,7 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
   - [F. Glossary and abbreviations](FDM-Appendices#appendix-f--glossary-and-abbreviations)
   - [G. License and terms of use](FDM-Appendices#appendix-g--license-and-terms-of-use)
 - **[Changelog](Changelog)**
+- **[Source manifest](Source-Manifest)**
 
 ---
 
