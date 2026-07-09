@@ -32,16 +32,16 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PA11** | ~45 | 180–190 | 140–150 | 90 |
 | **PPA (unfilled, filament)** | ~80 | ~230–260 | 75–85 | 70–90 (c) |
 | **PPA-CF (filament)** | ~80 | ~230–260 | 120–230 (c) | 130–150 (c) |
-| **PC blend (general)** | 105–150 | — | 95–145 | 100 |
+| **PC blend (general)** | 109–145 | — | 95–145 | 100 |
 | **PC-CF** | ~113–142+ | — | 114–140 | 100–130 |
 | **ESD-PC** | 143 | — | 135–138 | 120 |
 | **PEI 9085-CF** | 186 | — | 180 | 170 |
-| **PEI 1010-CF** | 217 | — | 210 | 200 |
+| **PEI 1010-CF** | 217 | — | 210 | ~170 (RTI) |
 | **PEEK** | 143 | 343 | 160 / 240 annealed | 250 |
 | **PEKK-A (amorphous)** | ~165 | — | 160 | 150 (b) |
 | **PPS-CF** | ~90 | ~280 | 200+ | 180 |
 | **PMMA** | 100–110 | — | 94 | 70 |
-| **POM** | -60 | 165–180 | 100–120 | 90 |
+| **POM** | -60 | 165–180 | 155–175 | 90 |
 | **PVDF** | -35 | 165–175 | 110 | 120 |
 | **TPU 95A** | — | ~200 | 50–70 | 70 |
 | **TPEE 55D** | — | ~200 | 90–110 | 110 |
@@ -84,7 +84,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | --- | --- | --- | --- | --- | --- |
 | **PLA** | 200–220 | 50–60 | none | 45–55 °C, 4–6 h (optional) | 1 |
 | **PETG** | 230–250 | 80–90 | optional | 60–70 °C, 4–6 h | 1 |
-| **PCTG** | 230–280 | 70–90 | optional | 65–70 °C, 4–6 h | 1–2 (e) |
+| **PCTG** | 250–280 | 70–90 | optional | 65–70 °C, 4–6 h | 2 (e) |
 | **ABS / ASA** | 240–270 | 95–110 | enclosed | 60–70 °C, 4–6 h | 2 |
 | **PP family** | 200–280 | 20–105 | optional | unfilled: not required; GF/CF: follow TDS (some specify none; some 60–80 °C, 4–6 h) | 1 (unfilled) / 2 (GF, CF) |
 | **PA12 / 612 / 11** | 245–275 | 60–90 | open OK; passive beneficial | 70–80 °C, 8–12 h | 2 |
@@ -96,7 +96,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PC-CF / GF** | 275–300 | 100–115 | passive 40–50 | 90–110 °C, 8–10 h | 3 |
 | **ESD-PC** | 270–300 | 110–120 | passive 45–60 | 80–100 °C, 6–8 h | 2 |
 | **FR-PC** | 240–280 | 90–110 | passive 40–50 | 60–80 °C, 4–16 h | 2 |
-| **PPS-CF** | 320–350 | 110–120 | active 55–65 | 80–110 °C, 6–8 h | 3 |
+| **PPS-CF** | 320–350 | 80–120 | product-dependent: none (Polymaker, Flashforge) to 60–90 (Bambu) | per TDS: Bambu 100–140 °C, 8–12 h; Flashforge 120 °C, ≥8 h | 3 |
 | **PEI-CF** | 350–390 | 140–155 | active 85+ (65 marginal) | 130–150 °C, 4–6 h | 3–4* |
 | **PEEK / PEKK** | 380–440 | 140–155 | active 85+ | 120–130 °C, >=4 h | 4 |
 | **PMMA** | 240–270 | 100–110 | enclosed | 90 °C, 4–6 h | 2 |
@@ -108,13 +108,13 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PVA / BVOH** | 195–225 | 50–65 | none | 45–60 °C, 8–12 h | 1 |
 | **PVB** | 215±10 | 70–80 | none | 45 °C, 8 h | 1 |
 
-<sub><em>Table A.3 — Process en­ve­lope and hard­ware tier across the poly­mer fam­i­lies. The tier col­umn maps to the §4 hard­ware def­i­ni­tions: Tier 1 base­line desk­top, Tier 2 en­gi­neer­ing desk­top, Tier 3 ac­tive-cham­ber en­gi­neer­ing, Tier 4 ultra-high-tem­per­a­ture in­dus­tri­al (be­yond pro­sumer scope). Fil­a­ment se­lec­tion out­side the hard­ware's tier ca­pa­bil­i­ty pro­duces un­re­li­able re­sults. *PEI-CF strad­dles the Tier 3/Tier 4 bound­ary: it has been run marginally in 65 °C Tier 3 active chambers, but its 140–155 °C bed and 350–390 °C noz­zle ex­ceed the Tier 3 en­ve­lope de­fined in §4 (bed <=120 °C) and re­quire Tier 4 ther­mal hard­ware. Treat it as bound­ary hard­ware, not stan­dard Tier 3. (d) PPA dry­ing guid­ance varies by brand: the upper end (~140 °C, 8–12 h) suits the high­er-melt­ing en­gi­neer­ing PPAs such as Bambu PPA-CF, while the print­abil­i­ty-mod­i­fied grades such as Sir­aya Fi­bre­heart PPA spec­i­fy a milder 80–100 °C for 4–6 h and treat dry­ing as need­ed only when mois­ture symp­toms ap­pear. Fol­low the spool's own datasheet rather than a sin­gle fam­i­ly sched­ule. (e) Tier 1 admits only the lower-temperature PCTG grades (nozzle ≤250 °C); Tritan-class grades running 260–280 °C need Tier 2 hotend capability, though no enclosure.</em></sub>
+<sub><em>Table A.3 — Process en­ve­lope and hard­ware tier across the poly­mer fam­i­lies. The tier col­umn maps to the §4 hard­ware def­i­ni­tions: Tier 1 base­line desk­top, Tier 2 en­gi­neer­ing desk­top, Tier 3 ac­tive-cham­ber en­gi­neer­ing, Tier 4 ultra-high-tem­per­a­ture in­dus­tri­al (be­yond pro­sumer scope). Fil­a­ment se­lec­tion out­side the hard­ware's tier ca­pa­bil­i­ty pro­duces un­re­li­able re­sults. *PEI-CF strad­dles the Tier 3/Tier 4 bound­ary: it has been run marginally in 65 °C Tier 3 active chambers, but its 140–155 °C bed and 350–390 °C noz­zle ex­ceed the Tier 3 en­ve­lope de­fined in §4 (bed <=120 °C) and re­quire Tier 4 ther­mal hard­ware. Treat it as bound­ary hard­ware, not stan­dard Tier 3. (d) PPA dry­ing guid­ance varies by brand: the upper end (~140 °C, 8–12 h) suits the high­er-melt­ing en­gi­neer­ing PPAs such as Bambu PPA-CF, while the print­abil­i­ty-mod­i­fied grades such as Sir­aya Fi­bre­heart PPA spec­i­fy a milder 80–100 °C for 4–6 h and treat dry­ing as need­ed only when mois­ture symp­toms ap­pear. Fol­low the spool's own datasheet rather than a sin­gle fam­i­ly sched­ule. (e) Mainstream PCTG grades specify 250–270 °C (Spectrum, Fiberlogy) up to 260–280 °C (Tritan-class 3D-Fuel) — above the Tier 1 nozzle ceiling, so Tier 2 hotend capability is required, though no enclosure.</em></sub>
 
 ### Appendix B — Example calibrated filament profiles
 
 Bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ments, cap­tured on a rep­re­sen­ta­tive pro­sumer setup as worked ex­am­ples of the §23 cal­i­bra­tion work­flow. These val­ues are **mea­sured**, not ven­dor-sup­plied; they should be treat­ed as start­ing points for re-cal­i­bra­tion on the read­er's ac­tu­al hard­ware rather than as uni­ver­sal val­ues. Spool-to-spool drift of 5–10% on EM and PA is nor­mal with­in the same brand and color.
 
-**B.1 Ref­er­ence hard­ware setup** All val­ues below were mea­sured on a sin­gle en­closed CoreXY pro­sumer print­er with a 0.4 mm hard­ened-tip noz­zle (PCD-tipped for the CF-load­ed and abra­sive grades, hard­ened steel for the un­filled en­gi­neer­ing poly­mers), in an ac­tive-cham­ber con­fig­u­ra­tion ca­pa­ble of 45–55 °C am­bi­ent. Per-spool dry­ing was per­formed to the §3.5 pro­to­col be­fore each cal­i­bra­tion. The cal­i­bra­tions re­port­ed here used the Cal­iflow­er Mk2 XY-shrink­age method­ol­o­gy and the 12-sam­ple wall mea­sure­ment EM method de­scribed in §23.4. Where a dif­fer­ent noz­zle size was used (0.6 mm high-flow), it is noted in the per-pro­file entry.
+**B.1 Ref­er­ence hard­ware setup** All val­ues below were mea­sured on a sin­gle en­closed CoreXY pro­sumer print­er with a 0.4 mm hard­ened-tip noz­zle (PCD-tipped for the CF-load­ed and abra­sive grades, hard­ened steel for the un­filled en­gi­neer­ing poly­mers), in an active-chamber configuration capable of 45–65 °C ambient. Per-spool dry­ing was per­formed to the §3.5 pro­to­col be­fore each cal­i­bra­tion. The cal­i­bra­tions re­port­ed here used the Cal­iflow­er Mk2 XY-shrink­age method­ol­o­gy and the 12-sam­ple wall mea­sure­ment EM method de­scribed in §23.4. Where a dif­fer­ent noz­zle size was used (0.6 mm high-flow), it is noted in the per-pro­file entry.
 
 **B.2 Cal­i­brat­ed pro­files (en­gi­neer­ing poly­mers)**
 
@@ -127,7 +127,7 @@ Bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ments, cap�
 | **Spectrum PCTG Matte Black CF (0.4 mm)** | 245 | 85 | 11 | 0.960 | tuned | 0.20 |
 | **Overture Easy Nylon (CoPA)** | 245 | 50 | 11 | 1.000 | 0.030 | 0.25 |
 | **Polymaker Fiberon PA6-CF20** | 290 | 95 | ~9 | 0.898 | tuned | 0.20 |
-| **iglidur I150-PF (PA6 tribological)** | 245 | 60 | 4 | 1.030 | geometry-dependent (not converged) | — |
+| **iglidur I150-PF (tribological; base polymer undisclosed)** | 245 | 60 | 4 | 1.030 | geometry-dependent (not converged) | — |
 | **Siraya Tech TPU 64D** | 260 | 45 | 5 | 0.970 | tuned | — |
 
 <sub><em>Table B.1 — Bench-mea­sured cal­i­bra­tion pro­files on a 0.4 mm PCD-tipped or hard­ened-steel noz­zle. Bed sur­face varies by poly­mer fam­i­ly per §24; the val­ues above as­sume the bed sur­face from that chap­ter's rec­om­men­da­tion. The Prusa­ment ASA pro­file is in progress at com­pi­la­tion; pres­sure ad­vance and XY shrink­age are pend­ing.</em></sub>
@@ -151,7 +151,7 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **Brand** | **Primary product families** | **Chapters** |
 | --- | --- | --- |
 | **3D-Fuel** | Pro PCTG (Tritan), ReFuel PCTG, PETG, PLA | 6, 7, 8 |
-| **3DXTech** | CarbonX (PEEK, PEKK, PEBA, PA6-CF, PC-CF, PPS-CF, HTN, PETG-CF); ThermaX (PEEK, PEKK, PEI 9085-CF, PEI 1010-CF, PSU, PPSU); FluorX PVDF; 3DXSTAT ESD-Safe PC; FibreX PPA+GF15 | 13, 14, 15, 16, 17, 18, 19 |
+| **3DXTech** | CarbonX (CF-filled: PEEK+CF, PEKK-A+CF15, PEI 9085+CF, PA6-CF, PC-CF, PPS+CF, HTN+CF, PETG-CF); ThermaX (unfilled: PEEK, PEKK-A, PEI 9085, PSU, PPSU); 3DXLABS PEBA 90A; FluorX PVDF; 3DXSTAT ESD-Safe PC; FibreX PPA+GF15 | 13, 14, 15, 16, 17, 18, 19 |
 | **American Filament** | PCTG, PETG (US food-contact focus) | 8 |
 | **AzureFilm** | PC-ABS, PETG, PLA, ABS (European budget tier) | 15 |
 | **Bambu Lab** | PC, PC FR, PPS-CF, PPA-CF, PAHT-CF, PA6-CF, PA6-GF, TPU 95A, TPU for AMS, Support W | 13, 14, 15, 16, 18, 20 |
@@ -160,12 +160,12 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **colorFabb** | LW-PLA, PLA/PHA, allPHA, nGen copolyester | 6, 7, 21 |
 | **Creality** | Generic "Nylon" SKUs (CoPA / PA6 base), budget engineering filaments | 13 |
 | **eSun** | PVA, eTPU-95A, generic Nylon (CoPA), generic engineering filaments (budget tier) | 13, 16, 20 |
-| **Essentium** | PCTG (Tritan) | 8 |
+| **Essentium** | PCTG (Tritan) — legacy: exited filament production in the Nexa3D restructuring; PCTG line taken over by 3D-Fuel | 8 |
 | **Fiberlogy** | PCTG, Nylon PA12, PA12-GF, PP, R PP (recycled), Inox metal-filled | 7, 8, 11, 13 |
-| **Fillamentum** | PP 2320, Porthcurno (with Fishy Filaments; 100% ocean-recovered PA6 from fishing nets), NonOilen PLA/PHA, PMMA | 11, 13, 17, 21 |
+| **Fillamentum** | PP 2320, Porthcurno (with Fishy Filaments; 100% ocean-recovered PA6 from fishing nets), NonOilen PLA/PHA | 11, 13, 21 |
 | **Flashforge** | PPS-CF (LUVOCOM), PPA-CF, PEEK (limited) | 14, 18, 19 |
 | **FormFutura** | AthenaX (PCTG-class), ApolloX (ASA), TitanX (ABS), Centaur PP, Atlas Support | 7, 10, 11, 20 |
-| **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU 64D/85A/95A, PEBA | 15, 16 |
+| **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU 64D/85A/95A | 15, 16 |
 | **Gizmo Dorks** | Acetal (POM) | 17 |
 | **Kexcelled** | K8 PC, K-class PLA and engineering grades | 15 |
 | **Nanovia** | PC family (PC-CF and PC-ABS variants); French specialty | 15 |
@@ -179,8 +179,8 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **Raise3D** | Industrial PPA CF, PPA GF, breakaway PPA support | 14 |
 | **Recreus** | FilaFlex 60A/70A/82A/95A, PP3D, PP-GF | 11, 16 |
 | **SainSmart** | TPU 95A, generic flexibles (budget tier) | 16 |
-| **Siraya Tech** | Fibreheart PPA, PPA-CF, PPA-CF Core, Mecha PA6-CF, NylonPro CoPA, TPU 64D, Pro Flex 85A, foaming TPU line, Mushroom foaming PLA | 13, 14, 16 |
-| **Spectrum** | Premium PCTG, PCTG CF10, PCTG GF, HDPE, PC CF, PC/PTFE, PC/ABS FR V0, PMMA, ABS, ASA, PLA | 7, 8, 10, 12, 15, 17 |
+| **Siraya Tech** | Fibreheart PPA, PPA-CF, PPA-CF Core, TPU 64D, Pro Flex 85A, foaming line (Flex TPU Air, Roamr TPU Air HR, PEBA Air) | 14, 16 |
+| **Spectrum** | Premium PCTG, PCTG CF10, PCTG GF, HDPE, PC CF, PC/PTFE, PC/ABS FR V0, ABS, ASA, PLA | 7, 8, 10, 12, 15 |
 | **Sunlu** | TPU 95A, PETG, PLA, generic Nylon (budget tier) | 7, 11, 13, 16 |
 | **Tangled Filament** | PCTG (aggressive pricing target) | 8 |
 | **Verbatim** | BVOH (soluble support); Primalloy (TPE flexible) | 20, 16 |
@@ -206,17 +206,17 @@ Source list for the data val­ues, method­olo­gies, and ref­er­ences cited t
 | **AzureFilm** | PC-ABS |
 | **Bambu Lab** | PC, PC FR, PPA-CF, PAHT-CF, PA6-CF, PA6-GF, TPU 95A |
 | **Braskem** | FL900PP-CF, FL500PP-GF, FL100PP, FL105PP, FL300PE |
-| **Eastman** | Tritan TX1001 resin TDS (foundational PCTG reference) |
+| **Eastman** | Tritan TX1001 resin TDS (foundational reference for “PCTG”-marketed filaments; strictly, Tritan is a TMCD-containing terpolymer, chemically distinct from CHDM-based PCTG — see §8.1) |
 | **Fiberlogy** | PCTG, PA12, PP, R PP |
 | **Fillamentum** | PP 2320, PLA-PHA NonOilen |
-| **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU, PEBA |
+| **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU |
 | **NinjaTek** | NinjaFlex, Cheetah, Armadillo |
 | **Polymaker** | PolyMax PC, PC-ABS, PC-PBT, Fiberon PA, PolyDissolve, PolyTerra, PolyMax PETG |
 | **PPprint** | P-filament 721, P-support 279 |
 | **Prusament** | PC Blend, PC Blend CF, PC Space Grade, ASA, PETG, PVB, PA11-CF, PP CF, PP GF, PLA |
 | **Recreus** | FilaFlex product line |
 | **Siraya Tech** | Fibreheart PPA/PPA-CF/PPA-CF Core, TPU 64D, foaming product line |
-| **Spectrum** | PCTG, PC CF, PC/PTFE, PC/ABS FR V0, HDPE, PMMA |
+| **Spectrum** | PCTG, PC CF, PC/PTFE, PC/ABS FR V0, HDPE |
 
 <sub><em>Table D.1 — Man­u­fac­tur­er TDS sources by fil­a­ment fam­i­ly. Each man­u­fac­tur­er pub­lish­es cur­rent tech­ni­cal datasheets on its of­fi­cial do­main (e.g. bam­bu­lab.com, prusa3d.com, poly­mak­er.com, 3dx­tech.com, fiber­l­ogy.com, spec­trum­fil­a­ments.com, basf-for­ward-am.com, east­man.com); those do­mains are the sta­ble entry point and were the live source checked May 2026. Deep links to in­di­vid­u­al TDS PDFs are de­lib­er­ate­ly not list­ed be­cause ven­dors re­vise doc­u­ment paths fre­quent­ly — but, un­like a prior re­vi­sion of this ap­pen­dix, the of­fi­cial do­mains above are given so the source is lo­cat­able. Where a datasheet states a ver­sion, the vol­ume cites it in­line (for ex­am­ple Table 14.6 cites the Bambu Lab PPA-CF TDS V1.0); where it does not, the fig­ure should be treat­ed as the re­vi­sion cur­rent at the time of writ­ing and re­con­firmed against the live TDS.</em></sub>
 
@@ -245,7 +245,7 @@ Resin TDS and SDS doc­u­ments on these do­mains are ver­sioned; cite the ver
 
 **D.4 Stan­dards bod­ies and oc­cu­pa­tion­al safe­ty** Test-method stan­dards are cited by their stan­dard num­ber, which is the sta­ble iden­ti­fi­er; full texts are ob­tained from the is­su­ing body's cat­a­log. **Me­chan­i­cal test­ing:** ISO 527 (ten­sile), ISO 178 (flex­u­ral), ISO 179 / ISO 180 (Charpy / Izod im­pact); ASTM D638 (ten­sile), ASTM D790 (flex­u­ral), ASTM D256 (Izod) — ISO stan­dards via iso.org, ASTM stan­dards via astm.org. **Ther­mal test­ing:** ISO 75 / ASTM D648 (HDT), ISO 306 / ASTM D1525 (Vicat), ASTM D3418 (DSC), ASTM D955 (mold shrink­age). **Op­ti­cal and sur­face:** ASTM D1003 (haze and trans­mit­tance), ASTM D785 (Rock­well hard­ness). **Flamma­bil­i­ty:** UL94 (flame test, via ulse.org), EN45545 (rail-ve­hi­cle fire-safe­ty, via cen.eu / na­tion­al stan­dards bod­ies).
 
-**In­door air and emis­sions.** ANSI/CAN/UL 2904, "Stan­dard Method for Test­ing and As­sess­ing Par­ti­cle and Chem­i­cal Emis­sions from 3D Print­ers" (first edi­tion, 2019) — UL Stan­dards & En­gage­ment, ulse.org; back­ground and the un­der­ly­ing UL Chem­i­cal Safe­ty / Geor­gia Tech re­search at chem­i­calin­sights.ul.org. NIOSH, "Ap­proach­es to Safe 3D Print­ing: A Guide for Mak­erspace Users, Schools, Li­braries, and Small Busi­ness­es," DHHS (NIOSH) Pub­li­ca­tion No. 2024-103, at cdc.gov/niosh/docs/2024-103/. NIOSH Health Haz­ard Eval­u­a­tion Re­port 2017-0059-3291, "Eval­u­a­tion of 3-D print­er emis­sions and per­son­al ex­po­sures at a man­u­fac­tur­ing fa­cil­i­ty," at cdc.gov/niosh/hhe/ (re­ports/pdfs/2017-0059-3291.pdf). All ac­cessed May 2026.
+**In­door air and emis­sions.** ANSI/CAN/UL 2904, "Stan­dard Method for Test­ing and As­sess­ing Par­ti­cle and Chem­i­cal Emis­sions from 3D Print­ers" (first edi­tion, 2019) — UL Stan­dards & En­gage­ment, ulse.org; back­ground and the un­der­ly­ing UL Chem­i­cal Safe­ty / Geor­gia Tech re­search at chem­i­calin­sights.ul.org. NIOSH, "Ap­proach­es to Safe 3D Print­ing: A Guide for Mak­erspace Users, Schools, Li­braries, and Small Busi­ness­es," DHHS (NIOSH) Pub­li­ca­tion No. 2024-103, at cdc.gov/niosh/docs/2024-103/. NIOSH Health Haz­ard Eval­u­a­tion Re­port 2017-0059-3291, "Evaluation of 3-D Printer Emissions and Personal Exposures at a Manufacturing Workplace," at cdc.gov/niosh/hhe/ (re­ports/pdfs/2017-0059-3291.pdf). All ac­cessed May 2026.
 
 **Food con­tact and bio­com­pat­i­bil­i­ty.** U.S. FDA food-con­tact reg­u­la­tions under 21 CFR Part 177 (poly­mer-spe­cif­ic sub­parts), via ecfr.gov; NSF/ANSI 51 (food-equip­ment ma­te­ri­als) and NSF/ANSI/CAN 61 (drink­ing-water sys­tem com­po­nents), via nsf.org. FDA, "Tech­ni­cal Con­sid­er­a­tions for Ad­di­tive Man­u­fac­tured Med­i­cal De­vices — Guid­ance for In­dus­try and Food and Drug Ad­min­is­tra­tion Staff" (fi­nal­ized 5 De­cem­ber 2017; dock­et FDA-2016-D-1210), via fda.gov. ISO 10993-1, "Bi­o­log­i­cal eval­u­a­tion of med­i­cal de­vices — Part 1: Eval­u­a­tion and test­ing with­in a risk man­age­ment process," via iso.org. All ac­cessed May 2026. As §8.9 and §19.4 stress, food-con­tact and bio­com­pat­i­bil­i­ty cer­ti­fi­ca­tions at­tach to a resin grade or a cleared de­vice and val­i­dat­ed process — not to fil­a­ment gener­i­cal­ly.
 

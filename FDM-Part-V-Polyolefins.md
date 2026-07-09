@@ -102,11 +102,11 @@ Ger­many; polypropy­lene spe­cial­ist. P-fil­a­ment 721 ex­trudes at only
 
 | **Parameter** | **Unfilled PP** | **PP-GF** | **PP-CF** |
 | --- | --- | --- | --- |
-| **Nozzle (°C)** | 200–245 | 230–260 | 260–280 |
+| **Nozzle (°C)** | 200–245 | 230–260 | 240–280 (Braskem 240–260; Prusament 260–280) |
 | **Bed (°C)** | 20–100* | 85–105 | 75–95 |
 | **Print speed (mm/s)** | 20–50 | 30–60 | 30–50 |
 | **First-layer speed (mm/s)** | 10–20 | 15–25 | 15–25 |
-| **Part cooling fan (%)** | 0–30 | 0 | 0 (bridges 100) |
+| **Part cooling fan (%)** | 0–50 (UltiMaker: 50) | 0 | brand-split: Prusament 0 (bridges 100); Braskem 50–100 |
 | **Layer height (mm)** | 0.15–0.30 | 0.20–0.32 | 0.25–0.32 |
 | **Wall count** | 3–5 | 3–4 | 3–4 |
 | **Extrusion multiplier** | 1.00–1.05 | 1.00–1.05 | 1.05–1.10 |
@@ -120,7 +120,7 @@ Ger­many; polypropy­lene spe­cial­ist. P-fil­a­ment 721 ex­trudes at only
 
 <sub><em>Table 11.3 — PP start­ing print pa­ram­e­ters. *Un­filled-PP bed tem­per­a­ture is dic­tat­ed by the ad­he­sion strat­e­gy: PP pack­ing tape works at 80–100 °C; the cold-bed ap­proach uses a 20 °C steady-state bed; the his­tor­i­cal Recreus work­flow used 40 °C on PEI with PP glue. Drying guidance is formulation-specific for PP-GF and PP-CF: some brands specify 60–80 °C for 4–6 h, while others explicitly do not require drying.</em></sub>
 
-Fan-off op­er­a­tion is es­sen­tial for layer ad­he­sion; PP's nar­row win­dow be­tween crys­tal­liza­tion onset and the tem­per­a­ture at which sub­se­quent lay­ers fuse means ag­gres­sive cool­ing pro­duces vis­i­ble layer sep­a­ra­tion. Walls 3–5 perime­ters to com­pen­sate for mod­est in­ter­lay­er strength (Prusa­ment PP-CF TDS: in­ter­lay­er ad­he­sion 13 ± 1 MPa vs bulk fil­a­ment ten­sile of 21 MPa). Top-sur­face dish­ing on sparse in­fill is a known fail­ure mode — switch from gy­roid to cubic at 20–25% den­si­ty and in­crease top lay­ers to 6–8.
+Fan strategy is brand-split rather than universal: Prusament PP-CF specifies fan off — PP's narrow window between crystallization onset and the temperature at which subsequent layers fuse means aggressive cooling produces visible layer separation — while Braskem FL900PP-CF specifies 50–100% fan and UltiMaker PP runs 50%; follow the spool TDS. Walls 3–5 perime­ters to com­pen­sate for mod­est in­ter­lay­er strength (Prusa­ment PP-CF TDS: in­ter­lay­er ad­he­sion 13 ± 1 MPa vs bulk fil­a­ment ten­sile of 21 MPa). Top-sur­face dish­ing on sparse in­fill is a known fail­ure mode — switch from gy­roid to cubic at 20–25% den­si­ty and in­crease top lay­ers to 6–8.
 
 #### 11.7 Bed adhesion strategies (PP-specific)
 

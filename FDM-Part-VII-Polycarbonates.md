@@ -28,18 +28,18 @@ Fil­a­ment TDSs typ­i­cal­ly dis­close "PC blend" (alloy with part­ner un
 
 #### 15.3 General-purpose PC blends
 
-This is the con­sumer de­fault for "I need PC be­hav­ior on pro­sumer hard­ware." Me­chan­i­cal en­ve­lope: ten­sile yield 55–65 MPa (lower than pure PC's 65–70), T<sub>g</sub> 105–150 °C de­pend­ing on the alloy part­ner, HDT @ 0.45 MPa 95–145 °C. Print at 260–290 °C noz­zle, 100–115 °C bed, en­closed cham­ber strong­ly rec­om­mend­ed (pas­sive 40–50 °C ad­e­quate for most parts up to ~150 mm; ac­tive cham­ber pre­ferred above that). Brass noz­zles wear ac­cept­ably on un­filled PC blends. The cat­e­go­ry in­cludes:
+This is the con­sumer de­fault for "I need PC be­hav­ior on pro­sumer hard­ware." Me­chan­i­cal en­ve­lope: ten­sile yield 55–65 MPa (lower than pure PC's 65–70), T<sub>g</sub> 109–145 °C depending on the alloy partner, HDT @ 0.45 MPa 95–145 °C. Print at 260–290 °C noz­zle, 100–115 °C bed, en­closed cham­ber strong­ly rec­om­mend­ed (pas­sive 40–50 °C ad­e­quate for most parts up to ~150 mm; ac­tive cham­ber pre­ferred above that). Brass noz­zles wear ac­cept­ably on un­filled PC blends. The cat­e­go­ry in­cludes:
 
 | **Product** | **Class** | **T<sub>g</sub>(°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile yield (MPa)** | **Notes** |
 | --- | --- | --- | --- | --- | --- |
 | **Prusament PC Blend** | PC alloy (partner not disclosed) | — | 113 | 63 | Most widely-documented consumer PC; published printed-specimen data |
 | **Bambu PC** | PC (alloy-tuned for lower shrinkage) | 145 | 112 | 55 | Active chamber 45–60 °C specified; glue plate; dry before printing |
-| **PolyMax PC** | Engineered PC alloy (partner not disclosed) | 113 | — | 60 | Anneal recommended at 100 °C for 2 h to lock in HDT |
+| **PolyMax PC** | Engineered PC alloy (partner not disclosed) | 113 | — | 53.4 | Anneal recommended at 90 °C for 2 h for stress relief |
 | **Polymaker PC-ABS** | PC/ABS alloy (explicit) | 109 | — | 40 | Vicat 135 °C; entry-level toughness; lowest cost in family |
 | **Polymaker PC-PBT** | PC/PBT alloy (explicit) | 140 | — | 42 | Crystallizing alloy; T<sub>m</sub> 223 °C on TDS; chemical resistance step-up |
 | **AzureFilm PC-ABS** | PC/ABS alloy | — | 120 | — | Automotive-positioning; budget tier |
 
-<sub><em>Table 15.1 — Gen­er­al-pur­pose con­sumer PC blends. The T<sub>g</sub> spread from 109 °C (Poly­mak­er PC-ABS) to 145 °C (Bambu PC) re­flects the alloy-part­ner choice di­rect­ly: more ABS low­ers T<sub>g</sub>, more PC rais­es it. Pro­cure­ment note: ten­sile val­ues from Poly­mak­er prod­ucts are XY print­ed-coupon yield, while Prusa­ment and Bambu val­ues are XY ten­sile strength — not di­rect­ly com­pa­ra­ble as writ­ten. Al­ways cross-check the TDS test method be­fore rank­ing prod­ucts on ten­sile.</em></sub>
+<sub><em>Table 15.1 — Gen­er­al-pur­pose con­sumer PC blends. The T<sub>g</sub> spread from 109 °C (Poly­mak­er PC-ABS) to 145 °C (Bambu PC) re­flects the alloy-part­ner choice di­rect­ly: more ABS low­ers T<sub>g</sub>, more PC rais­es it. Procurement note: tensile values from Polymaker products and Prusament (63 MPa, published as tensile yield per ISO 527-1) are XY printed-coupon yield figures, while Bambu values are XY tensile strength — not directly comparable as written. Al­ways cross-check the TDS test method be­fore rank­ing prod­ucts on ten­sile.</em></sub>
 #### 15.4 PC-CF and PC-GF composites
 
 Fiber-re­in­forced PC rais­es stiff­ness, HDT, and di­men­sion­al sta­bil­i­ty — and low­ers warp ten­den­cy on long flat parts where un­filled PC's ther­mal-con­trac­tion stress dom­i­nates — at the cost of brit­tle­ness, abra­sion, and sub­stan­tial­ly com­pro­mised Z-strength. Load­ing is typ­i­cal­ly 10–30 wt%.
@@ -48,7 +48,7 @@ Fiber-re­in­forced PC rais­es stiff­ness, HDT, and di­men­sion­al sta­bi
 | --- | --- | --- | --- | --- |
 | **Prusament PC Blend CF** | ~10–15% CF (loading not disclosed) | 114 | 64 | Hardened nozzle advised; matches Prusament PC Blend on T<sub>g</sub> with stiffness gain |
 | **Spectrum PC CF** | 10% CF | 140 | 76 | Vicat 150 °C; dry box yes; hardened nozzle |
-| **Ultrafuse PC GF30** | 30% glass fiber | 140 | 36 | T<sub>g</sub> 142 °C; very stiff; lower elongation; abrasive; drying 100 °C / 4–16 h |
+| **Ultrafuse PC GF30** | 30% glass fiber | 134 | 36 | T<sub>g</sub> 142 °C; very stiff; lower elongation; abrasive; drying 100 °C / 4–16 h; vendor nozzle window 280–330 °C exceeds the Table 15.6 family range |
 | **3DXTech CarbonX PC-CF** | ~15% CF | ~140 | — | US industrial line; ISO 9001; hardened nozzle mandatory |
 
 <sub><em>Table 15.2 — Re­in­forced PC com­pos­ites. The Ul­tra­fuse PC GF30 ten­sile-yield value of 36 MPa is no­table: it ap­pears lower than the un­filled PC Blend (~60 MPa) be­cause FDM-specific voids and weak inter-bead interfaces initiate failure before the material can yield — molded PC-GF30 is far stronger than unfilled PC — so the re­port­ed "yield" is ef­fec­tive­ly a printed break-strength value. Mod­u­lus and HDT are the rel­e­vant en­gi­neer­ing num­bers for these grades, not yield strength. Pick­ing GF30 for ten­sile ap­pli­ca­tions mis­reads the data.</em></sub>
@@ -58,7 +58,7 @@ PC in its na­tive form is elec­tri­cal­ly in­su­lat­ing, with surface res
 
 | **Product** | **Conductive additive** | **Surface resistivity** | **HDT @ 0.45 MPa (°C)** | **Notes** |
 | --- | --- | --- | --- | --- |
-| **3DXTech 3DXSTAT ESD-Safe PC** | Conductive carbon (CNT-class) | 10<sup>4</sup>–10<sup>9</sup> Ohm/sq | 135 | T<sub>g</sub> 143 °C; hardened nozzle mandatory; the consumer-tier ESD-PC default |
+| **3DXTech 3DXSTAT ESD-Safe PC** | Conductive carbon (CNT-class) | >10<sup>6</sup>–10<sup>9</sup> Ohm/sq (IEC 60093) | 135 | T<sub>g</sub> 143 °C; hardened nozzle mandatory; the consumer-tier ESD-PC default |
 | **Prusament PC Space Grade Black** | Carbon-based additives (CNT-class) | ESD-dissipative range (TDS-published) | 137.6 | Specialty tier; published low-outgassing metrics; hardened nozzle required; price premium reflects qualification testing rather than performance step-up |
 
 <sub><em>Table 15.3 — ESD-safe PC fil­a­ments ac­ces­si­ble to con­sumer users. CNT-load­ed fil­a­ments are mildly abrasive — less so than chopped-fiber grades — but hardened nozzles are still recommended for production volumes; PCD or ruby noz­zle tips ex­tend ser­vice life on these ma­te­ri­als. The Prusa­ment Space Grade price pre­mi­um (~$269/kg vs ~$50/kg for the stan­dard PC Blend) is a pro­cure­ment de­ci­sion rather than a per­for­mance one — buy it for the doc­u­ment­ed out­gassing data, not the HDT.</em></sub>
@@ -68,7 +68,7 @@ For en­clo­sures near ig­ni­tion sources, elec­tron­ics hous­ings sub­je
 
 | **Product** | **Class** | **FR rating** | **T<sub>g</sub>(°C)** | **HDT @ 0.45 MPa (°C)** | **Notes** |
 | --- | --- | --- | --- | --- | --- |
-| **Forward AM Ultrafuse PC/ABS FR Black** | PC/ABS + halogen-free FR | UL94 V-0; EN45545-2 R22/R23 | 94 | 89 | Rail-vehicle certifications make this the procurement default for transit work |
+| **Forward AM Ultrafuse PC/ABS FR Black** | PC/ABS + halogen-free FR | UL94 V-0; EN 45545-2:2016 R26 (EL10), HL1–HL3 at 1.5/3.0 mm | 94 | 86 | Rail-vehicle certifications make this the procurement default for transit work; verify the R-set against the application's requirement |
 | **Spectrum PC/ABS FR V0** | PC/ABS + halogen-free FR | UL94 V-0 | — | — (HDT @ 1.8 MPa: 90) | Vicat 104 °C; print 240–265 °C; enclosure recommended for larger parts |
 | **Bambu PC FR** | PC + FR (halogen content not disclosed) | UL94 V-0 (claim) | 145 | 113 | Highest T<sub>g</sub> in the FR-PC category; FR additive package not detailed in TDS |
 
@@ -87,7 +87,7 @@ Across the four prod­uct cat­e­gories above, the prop­er­ty en­ve­lope sp
 
 | **Category** | **T<sub>g</sub> range (°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile (MPa)** | **Nozzle (°C)** | **Best for** |
 | --- | --- | --- | --- | --- | --- |
-| **General-purpose PC blend** | 105–150 | 95–145 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
+| **General-purpose PC blend** | 109–145 | 95–145 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
 | **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–300 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
 | **ESD-PC** | 143 | 135–138 | 55–70 | 270–300 | Electronics housings, IC handling, ESD-sensitive workspaces, space hardware |
 | **FR-PC / PC/ABS-FR** | 94–145 | 89–113 | 50–60 | 240–280 | Safety-critical enclosures, transit/rail-certified parts, UL-rated electronics |
@@ -123,7 +123,7 @@ PC presents the op­po­site prob­lem from polypropy­lene: PC ad­heres too st
 | **Smooth PEI** | Over-grips; sheet damage on removal | Glue stick, PVP coating, or Magigoo PC as release layer | Standard prosumer plate; release layer is non-negotiable for engineering parts |
 | **Textured PEI** | Acceptable; reduced grip | Bare for small parts; Magigoo PC for larger | Less likely to damage on removal; cosmetic surface texture transfers to first layer |
 | **G10 garolite** | Best long-term solution | Bare; bed 100–115 °C; cool fully before removal | Engineering default for repeated PC printing; zero adhesive residue; durable across many prints |
-| **CryoGrip Glacier** | Documented compatibility at moderate bed temps | Bare; bed 90–100 °C | Frost-effect engineered sheet; cold-release on cool-down; lower bed temperatures than PEI |
+| **CryoGrip Glacier** | Unverified for PC — BIQU does not list PC compatibility | Community-reported bare at bed 90–100 °C, near the plate's rated limit | Frost-effect engineered sheet; cold-release on cool-down; treat as experimental for PC |
 | **Glass / borosilicate** | Marginal | Magigoo PC mandatory | Works but releases unpredictably; not the engineering choice |
 | **Polycarbonate sheet** | Over-grips catastrophically | Do not use | PC-on-PC bonding is mechanically inseparable on cool-down |
 
@@ -135,7 +135,7 @@ The cost case for garo­lite is con­crete. Stan­dard spring-steel PEI plates d
 
 PC is amor­phous; an­neal­ing does not change crys­tallini­ty (there is none). What an­neal­ing does for PC is re­lieve resid­u­al stress from rapid layer cool­ing — use­ful for parts with thick walls, sharp cor­ners, or geo­met­ric stress con­cen­tra­tors where as-print­ed resid­u­al stress would oth­er­wise cause de­layed crack­ing. The di­men­sion­al cost is mod­est: typ­i­cal PC parts shrink 0.3–0.5% dur­ing a stress-re­lief an­neal.
 
-Com­mon ven­dor sched­ules: Poly­Max PC 100 °C for 2 h; Bambu PC and PC FR 85–100 °C for 6–12 h. The tem­per­a­ture must stay below T<sub>g</sub> by ~10–15 °C to avoid dis­tor­tion in thin walls — 100 °C is the prac­ti­cal upper bound for most con­sumer PC blends de­spite the T<sub>g</sub> being 110–145 °C. Cool slow­ly (switch oven off, leave the part in­side until am­bi­ent) to avoid trap­ping new stress. The PC/PBT alloy (Poly­mak­er PC-PBT) is the ex­cep­tion: the PBT phase is semi-crys­talline and re­sponds to an­neal­ing sim­i­lar­ly to other semi-crys­talline poly­mers, with HDT and stiff­ness gains be­yond sim­ple stress re­lief. Sched­ule per the ven­dor TDS for that prod­uct specif­i­cal­ly.
+Common vendor schedules: PolyMax PC 90 °C for 2 h (stress relief); Bambu PC and PC FR 85–100 °C for 6–12 h. The tem­per­a­ture must stay below T<sub>g</sub> by ~10–15 °C to avoid dis­tor­tion in thin walls — 100 °C is the prac­ti­cal upper bound for most con­sumer PC blends despite the T<sub>g</sub> being 109–145 °C. Cool slow­ly (switch oven off, leave the part in­side until am­bi­ent) to avoid trap­ping new stress. The PC/PBT alloy (Poly­mak­er PC-PBT) is the ex­cep­tion: the PBT phase is semi-crys­talline and re­sponds to an­neal­ing sim­i­lar­ly to other semi-crys­talline poly­mers, with HDT and stiff­ness gains be­yond sim­ple stress re­lief. Sched­ule per the ven­dor TDS for that prod­uct specif­i­cal­ly.
 
 #### 15.12 Brand landscape (consumer-accessible)
 
@@ -147,7 +147,7 @@ The con­sumer-ac­ces­si­ble PC mar­ket clus­ters around eight ven­dors wi
 | **Bambu Lab** | PC; PC FR | Tuned for reduced shrinkage; specifies chamber 45–60 °C; FR variant carries UL94 V-0 claim; mainstream consumer pricing |
 | **Polymaker** | PolyMax PC; PolyLite PC; PC-ABS; PC-PBT | Engineered alloys with partner polymers named on the TDS for PC-ABS and PC-PBT; PolyMax PC is the unnamed alloy in the consumer tier |
 | **Forward AM (BASF)** | Ultrafuse PC/ABS FR Black; Ultrafuse PC GF30 | Rail-vehicle FR certification (EN45545-2) on the FR product; GF30 is the stiffest commonly-available PC composite at the consumer tier |
-| **3DXTech** | 3DXSTAT ESD-Safe PC; CarbonX PC-CF; ECO-PC FR (limited) | US industrial line; ISO 9001 manufacturing; ESD product is the consumer-tier ESD-PC default; price 1.5–2× consumer equivalents |
+| **3DXTech** | 3DXSTAT ESD-Safe PC; CarbonX PC-CF | US industrial line; ISO 9001 manufacturing; ESD product is the consumer-tier ESD-PC default; price 1.5–2× consumer equivalents |
 | **Spectrum Filaments** | PC CF; PC/PTFE; PC/ABS FR V0 | European industrial line; the only consumer-accessible PC/PTFE product; halogen-free FR formulation |
 | **AzureFilm** | PC-ABS | Budget tier; automotive positioning; published HDT 120 °C |
 | **Nanovia** | PC family (PC-CF and PC-ABS variants) | French specialty manufacturer; product documentation requires distributor access; mechanical envelope places products in the engineering tier |

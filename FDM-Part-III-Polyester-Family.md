@@ -37,7 +37,7 @@ Noz­zle 230–250 °C (some im­pact-mod­i­fied grades up to 260 °C), bed 80
 
 #### 7.4 Variants and the broader copolyester family
 
-**Tough PETG / PETG+ / co-PETG**: im­pact-mod­i­fied grades from Poly­mak­er (Poly­Max PETG), Fiber­l­ogy, and oth­ers; elon­ga­tion pushed to 100%+ at mod­est ten­sile sac­ri­fice. Poly­Max PETG in par­tic­u­lar is high-CHDM PETG and ap­proach­es PCTG be­hav­ior with­out being la­beled as such. **nGen, CPE, CPE+ (Amphora-based)**: East­man Am­pho­ra copolyester grades mar­ket­ed under var­i­ous pro­pri­etary names; func­tion­al­ly sim­i­lar to PETG with slight­ly high­er T<sub>g</sub> and toughness. **t-glase, PETT**: Taulman's high-clarity copolyester; sold as “100% re­cy­clable” though local in­fra­struc­ture rarely sup­ports it. **AthenaX** (Form­Fu­tu­ra): po­si­tioned in the Form­Fu­tu­ra X-line as a step above Apol­loX (ASA) and Ti­tanX (ABS); chem­istry not dis­closed but prop­er­ty en­ve­lope is PCTG-class.
+**Tough PETG / PETG+ / co-PETG**: im­pact-mod­i­fied grades from Poly­mak­er (Poly­Max PETG), Fiber­l­ogy, and oth­ers; elon­ga­tion pushed to 100%+ at mod­est ten­sile sac­ri­fice. PolyMax PETG in particular approaches PCTG behavior without being labeled as such; the high-CHDM characterization is an inference from its property envelope, as Polymaker's current public documentation does not disclose the CHDM content. **nGen, CPE, CPE+ (Amphora-based)**: East­man Am­pho­ra copolyester grades mar­ket­ed under var­i­ous pro­pri­etary names; func­tion­al­ly sim­i­lar to PETG with slight­ly high­er T<sub>g</sub> and toughness. **t-glase, PETT**: Taulman's high-clarity copolyester; sold as “100% re­cy­clable” though local in­fra­struc­ture rarely sup­ports it. **AthenaX** (FormFutura): positioned in the FormFutura X-line as a step above ApolloX (ASA) and TitanX (ABS); FormFutura identifies it as PCTG (AthenaX GF10 is PCTG + 10% glass fiber), and the property envelope matches.
 
 #### 7.5 Application fit
 
@@ -60,7 +60,7 @@ PCTG is built on the same TPA + gly­col-mix back­bone as PETG, but with CHDM a
 
 <sub><em>Table 8.1 — The com­po­si­tion­al build­ing blocks of the PETG–PCTG–Tri­tan fam­i­ly.</em></sub>
 
-East­man Tri­tan (the resin be­hind most pre­mi­um “PCTG” fil­a­ments) is tech­ni­cal­ly a ter­poly­mer of TPA + CHDM + TMCD — not strict­ly PCTG. The TMCD ring lifts T<sub>g</sub> and hy­drolyt­ic sta­bil­i­ty be­yond what TPA + CHDM alone pro­duces, which is why East­man mar­kets Tri­tan as a poly­car­bon­ate sub­sti­tute in dish­ware ap­pli­ca­tions. Fil­a­ments built on Tri­tan-class resins (3D-Fuel Pro PCTG, Es­sen­tium PCTG, some Spec­trum and Fiber­l­ogy grades) should be ex­pect­ed to out­per­form pure TPA-CHDM PCTG on the tem­per­a­ture and hy­drol­y­sis axes; the con­verse is that not every fil­a­ment sold as “PCTG” is the same poly­mer. The fil­a­ment TDS rarely iden­ti­fies the un­der­ly­ing resin grade.
+East­man Tri­tan (the resin be­hind most pre­mi­um “PCTG” fil­a­ments) is tech­ni­cal­ly a ter­poly­mer of TPA + CHDM + TMCD — not strict­ly PCTG. The TMCD ring lifts T<sub>g</sub> and hy­drolyt­ic sta­bil­i­ty be­yond what TPA + CHDM alone pro­duces, which is why East­man mar­kets Tri­tan as a poly­car­bon­ate sub­sti­tute in dish­ware ap­pli­ca­tions. Fil­a­ments built on Tri­tan-class resins (3D-Fuel Pro PCTG, the legacy Essentium PCTG, some Spectrum and Fiberlogy grades) should be ex­pect­ed to out­per­form pure TPA-CHDM PCTG on the tem­per­a­ture and hy­drol­y­sis axes; the con­verse is that not every fil­a­ment sold as “PCTG” is the same poly­mer. The fil­a­ment TDS rarely iden­ti­fies the un­der­ly­ing resin grade.
 
 #### 8.2 Reference property envelope: Eastman Tritan TX1001 (resin)
 
@@ -133,13 +133,13 @@ PCTG is mod­er­ate­ly polar and re­sis­tant to most non-polar sol­vents, d
 | **Spectrum** | Premium PCTG | ~25 | Well-documented TDS; full CF and GF variants |
 | **Fiberlogy** | PCTG | ~30 | Pure TR (food-contact) clear; CF and GF variants |
 | **FormFutura** | AthenaX | ~30 | Positioned in X-line alongside ApolloX (ASA), TitanX (ABS) |
-| **Essentium / Vision Miner** | PCTG | ~45 | US; commonly built on Tritan TX1001 |
+| **Essentium / Vision Miner** | PCTG | ~45 | Legacy listing: Essentium exited filament production in the Nexa3D restructuring; 3D-Fuel took over its PCTG line |
 | **American Filament** | PCTG | ~25 | US; food-contact clear and basic colors |
 | **Nobufil** | PCTG | ~30 | Austrian; smaller catalog; color-focused |
 | **Tangled Filament** | PCTG (preorder) | ~22 | Aggressive price target ($13/kg eventual) |
-| **Polymaker** | PolyMax PETG | ~22 | _Marketed as PETG;_ chemically high-CHDM PETG, near PCTG |
+| **Polymaker** | PolyMax PETG | ~22 | _Marketed as PETG;_ property envelope near PCTG; CHDM content undisclosed |
 
-<sub><em>Table 8.5 — PCTG brand land­scape (early 2026). Prices are typ­i­cal 1 kg / 1.75 mm re­tail, ex­pect ±15% drift. Poly­mak­er Poly­Max PETG is in­clud­ed be­cause Poly­mak­er's wiki iden­ti­fies it as high-CHDM PETG, which puts it chem­i­cal­ly ad­ja­cent to PCTG; nom­i­nal­ly still PETG.</em></sub>
+<sub><em>Table 8.5 — PCTG brand land­scape (early 2026). Prices are typ­i­cal 1 kg / 1.75 mm re­tail, ex­pect ±15% drift. Polymaker PolyMax PETG is included because its property envelope sits adjacent to PCTG; the high-CHDM reading is inference from behavior rather than a Polymaker disclosure, and the product is nominally still PETG.</em></sub>
 
 #### 8.6 Reinforced and specialty grades
 
@@ -149,13 +149,13 @@ PCTG is mod­er­ate­ly polar and re­sis­tant to most non-polar sol­vents, d
 
 **Tri­tan-based grades.** Where a ven­dor spec­i­fies Tri­tan resin (or the prop­er­ty en­ve­lope strong­ly im­plies it: notched Izod >15 kJ/m<sup>2</sup>, HDT >80 °C, <1% haze), ex­pect bet­ter dish­wash­er/hot-fluid be­hav­ior, marginal­ly bet­ter UV, and a small ($3-7/kg) price pre­mi­um. For re­peat­able food-con­tact or med­i­cal-ad­ja­cent work, Tri­tan-based PCTG is the de­fen­si­ble choice.
 
-**Re­cy­cled / Re­Fu­el.** 3D-Fuel's Re­Fu­el Pro PCTG is built from re­grind. Me­chan­i­cal en­ve­lope is es­sen­tial­ly in­dis­tin­guish­able from vir­gin Pro PCTG on ten­sile and im­pact; color is re­strict­ed (nat­u­ral, black) and di­am­e­ter tol­er­ance is the same ±0.02 mm. Use­ful for jigs and pro­to­typ­ing where the re­cy­cled story mat­ters and color flex­i­bil­i­ty doesn't.
+**Re­cy­cled / Re­Fu­el.** 3D-Fuel's Re­Fu­el Pro PCTG is built from re­grind. Me­chan­i­cal en­ve­lope is es­sen­tial­ly in­dis­tin­guish­able from vir­gin Pro PCTG on ten­sile and im­pact; color is not selectable — the mixed reclaim feedstock yields a variable tone from gray-white to near-black that shifts batch to batch — and diameter tolerance is the same ±0.02 mm. Use­ful for jigs and pro­to­typ­ing where the re­cy­cled story mat­ters and color flex­i­bil­i­ty doesn't.
 
 #### 8.7 Print process and calibration
 
 | **Parameter** | **Range** | **Notes** |
 | --- | --- | --- |
-| **Nozzle (°C)** | 230–280 | Vendors split: Spectrum 250–270; 3D-Fuel 260–280; Fiberlogy 230–260 |
+| **Nozzle (°C)** | 250–280 | Vendors split: Spectrum 250–270; 3D-Fuel 260–280; Fiberlogy 250–270 |
 | **Bed (°C)** | 70–90 | PEI smooth/textured; glue stick on glass; PVP coating |
 | **Chamber** | open or passively warm | No active heating required |
 | **Part cooling fan (%)** | 30–60 | Lower than PLA, higher than ABS; 100% acceptable on small features |
