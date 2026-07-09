@@ -35,21 +35,24 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
   - [14. PPA / semi-aromatic polyamides — deep dive](FDM-Part-VI-Polyamides#14-ppa--semi-aromatic-polyamides--deep-dive)
 - **[Part VII — Polycarbonates](FDM-Part-VII-Polycarbonates)**
   - [15. PC and PC blends — deep dive](FDM-Part-VII-Polycarbonates#15-pc-and-pc-blends--deep-dive)
-- **[Part VIII — Specialty and high-performance](FDM-Part-VIII-Specialty-and-high-performance)**
-  - [16. TPU, TPEE, PEBA, and foaming elastomers](FDM-Part-VIII-Specialty-and-high-performance#16-tpu-tpee-peba-and-foaming-elastomers)
-  - [17. PMMA, POM, PVDF](FDM-Part-VIII-Specialty-and-high-performance#17-pmma-pom-pvdf)
-  - [18. PPS, PSU, PPSU, PEI](FDM-Part-VIII-Specialty-and-high-performance#18-pps-psu-ppsu-pei)
-  - [19. PAEK family (PEEK, PEKK)](FDM-Part-VIII-Specialty-and-high-performance#19-paek-family-peek-pekk)
-  - [20. Soluble support polymers (PVA, BVOH, proprietary)](FDM-Part-VIII-Specialty-and-high-performance#20-soluble-support-polymers-pva-bvoh-proprietary)
-  - [21. Niche biodegradables (PHA, PCL, PVB)](FDM-Part-VIII-Specialty-and-high-performance#21-niche-biodegradables-pha-pcl-pvb)
-- **[Part IX — Cross-cutting workflows](FDM-Part-IX-Cross-cutting-workflows)**
-  - [22. Material selection decision framework](FDM-Part-IX-Cross-cutting-workflows#22-material-selection-decision-framework)
-  - [23. Calibration workflow (unified)](FDM-Part-IX-Cross-cutting-workflows#23-calibration-workflow-unified)
-  - [24. Bed adhesion strategy by polymer family](FDM-Part-IX-Cross-cutting-workflows#24-bed-adhesion-strategy-by-polymer-family)
-  - [25. Multi-material and dual-hotend printing](FDM-Part-IX-Cross-cutting-workflows#25-multi-material-and-dual-hotend-printing)
-  - [26. Post-processing strategies](FDM-Part-IX-Cross-cutting-workflows#26-post-processing-strategies)
-  - [27. Cost and procurement landscape](FDM-Part-IX-Cross-cutting-workflows#27-cost-and-procurement-landscape)
-  - [28. Tribological filaments](FDM-Part-IX-Cross-cutting-workflows#28-tribological-filaments)
+- **[Part VIII — Thermoplastic elastomers](FDM-Part-VIII-Thermoplastic-Elastomers)**
+  - [16. TPU, TPEE, PEBA, and foaming elastomers](FDM-Part-VIII-Thermoplastic-Elastomers#16-tpu-tpee-peba-and-foaming-elastomers)
+- **[Part IX — Specialty engineering thermoplastics](FDM-Part-IX-Specialty-Engineering)**
+  - [17. PMMA, POM, PVDF](FDM-Part-IX-Specialty-Engineering#17-pmma-pom-pvdf)
+- **[Part X — High-temperature polymers](FDM-Part-X-High-Temperature-Polymers)**
+  - [18. PPS, PSU, PPSU, PEI](FDM-Part-X-High-Temperature-Polymers#18-pps-psu-ppsu-pei)
+  - [19. PAEK family (PEEK, PEKK)](FDM-Part-X-High-Temperature-Polymers#19-paek-family-peek-pekk)
+- **[Part XI — Support and niche polymers](FDM-Part-XI-Support-and-Niche)**
+  - [20. Soluble support polymers (PVA, BVOH, proprietary)](FDM-Part-XI-Support-and-Niche#20-soluble-support-polymers-pva-bvoh-proprietary)
+  - [21. Niche biodegradables (PHA, PCL, PVB)](FDM-Part-XI-Support-and-Niche#21-niche-biodegradables-pha-pcl-pvb)
+- **[Part XII — Cross-cutting workflows](FDM-Part-XII-Cross-cutting-workflows)**
+  - [22. Material selection decision framework](FDM-Part-XII-Cross-cutting-workflows#22-material-selection-decision-framework)
+  - [23. Calibration workflow (unified)](FDM-Part-XII-Cross-cutting-workflows#23-calibration-workflow-unified)
+  - [24. Bed adhesion strategy by polymer family](FDM-Part-XII-Cross-cutting-workflows#24-bed-adhesion-strategy-by-polymer-family)
+  - [25. Multi-material and dual-hotend printing](FDM-Part-XII-Cross-cutting-workflows#25-multi-material-and-dual-hotend-printing)
+  - [26. Post-processing strategies](FDM-Part-XII-Cross-cutting-workflows#26-post-processing-strategies)
+  - [27. Cost and procurement landscape](FDM-Part-XII-Cross-cutting-workflows#27-cost-and-procurement-landscape)
+  - [28. Tribological filaments](FDM-Part-XII-Cross-cutting-workflows#28-tribological-filaments)
 - **[Appendices](FDM-Appendices)**
 
 ---
@@ -58,9 +61,9 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
 
 ### Preface
 
-This vol­ume is a sin­gle tech­ni­cal ref­er­ence on the poly­mers used in en­gi­neer­ing-grade FFF/FDM 3D print­ing, cov­er­ing the com­mod­i­ty, en­gi­neer­ing, and high-per­for­mance fam­i­lies a prac­ti­tion­er is like­ly to en­counter. It uses one num­ber­ing scheme, one ter­mi­nol­o­gy set, and one bib­li­og­ra­phy through­out. Ma­te­ri­al com­mon across poly­mer fam­i­lies - process physics, hard­ware tiers, and emis­sions safe­ty - is con­sol­i­dat­ed into Part I (Foun­da­tions) and Part IX (Cross-cut­ting work­flows) so it is stat­ed once rather than re­peat­ed. The poly­mer-fam­i­ly-spe­cif­ic con­tent is or­ga­nized into Parts II-VIII, with each chap­ter fol­low­ing the same out­line (chem­istry → prop­er­ty en­ve­lope → brand land­scape → print process → ap­pli­ca­tion fit → post-pro­cess­ing) where the un­der­ly­ing ma­te­ri­al sup­ports it.
+This vol­ume is a sin­gle tech­ni­cal ref­er­ence on the poly­mers used in en­gi­neer­ing-grade FFF/FDM 3D print­ing, cov­er­ing the com­mod­i­ty, en­gi­neer­ing, and high-per­for­mance fam­i­lies a prac­ti­tion­er is like­ly to en­counter. It uses one num­ber­ing scheme, one ter­mi­nol­o­gy set, and one bib­li­og­ra­phy through­out. Ma­te­ri­al com­mon across poly­mer fam­i­lies - process physics, hard­ware tiers, and emis­sions safe­ty - is consolidated into Part I (Foundations) and Part XII (Cross-cutting workflows) so it is stat­ed once rather than re­peat­ed. The polymer-family-specific content is organized into Parts II-XI, with each chap­ter fol­low­ing the same out­line (chem­istry → prop­er­ty en­ve­lope → brand land­scape → print process → ap­pli­ca­tion fit → post-pro­cess­ing) where the un­der­ly­ing ma­te­ri­al sup­ports it.
 
-The poly­mer-fam­i­ly or­der­ing fol­lows the rough com­mod­i­ty-to-spe­cial­ty axis that prac­ti­tion­ers ac­tu­al­ly tra­verse: com­mod­i­ty poly­mers (PLA, PETG, PCTG) and styren­ics (ABS, ASA, HIPS) first, then en­gi­neer­ing poly­olefins (PP), polyamides (aliphat­ic ny­lons and PPA), and poly­car­bon­ate blends, then the high-per­for­mance spe­cial­ty tier (PPS, PSU/PPSU/PEI, PAEK), and fi­nal­ly the elas­tomer, sup­port, and biodegrad­able nich­es. This is not a rank­ing by per­for­mance — it is a rank­ing by how a typ­i­cal en­gi­neer­ing build pro­gress­es from pro­to­typ­ing to func­tion­al ser­vice.
+The poly­mer-fam­i­ly or­der­ing fol­lows the rough com­mod­i­ty-to-spe­cial­ty axis that prac­ti­tion­ers ac­tu­al­ly tra­verse: com­mod­i­ty poly­mers (PLA, PETG, PCTG) and styren­ics (ABS, ASA, HIPS) first, then en­gi­neer­ing poly­olefins (PP), polyamides (aliphat­ic ny­lons and PPA), and poly­car­bon­ate blends, then the elastomer family, the specialty engineering trio (PMMA, POM, PVDF), and the high-temperature tier (PPS, PSU/PPSU/PEI, PAEK), and finally the support and biodegradable niches. This is not a rank­ing by per­for­mance — it is a rank­ing by how a typ­i­cal en­gi­neer­ing build pro­gress­es from pro­to­typ­ing to func­tion­al ser­vice.
 
 Three ed­i­to­ri­al prin­ci­ples apply through­out. First, data val­ues are from man­u­fac­tur­er tech­ni­cal datasheets un­less ex­plic­it­ly la­beled oth­er­wise; print­ed-spec­i­men val­ues are pre­ferred to resin-pel­let val­ues where ven­dors dis­close both, and resin-grade data points are flagged when used. **Sec­ond,** ven­dor mar­ket­ing claims (es­pe­cial­ly around heat-re­sis­tance ceil­ings, food-con­tact com­pli­ance, and emis­sions) are re­port­ed as such and qual­i­fied where the em­pir­i­cal case is weak. **Third,** the au­thor's own bench-mea­sured cal­i­bra­tion val­ues for spe­cif­ic fil­a­ment + noz­zle com­bi­na­tions are in­clud­ed in Ap­pen­dix B as worked ex­am­ples on a rep­re­sen­ta­tive pro­sumer setup — these are marked as mea­sured rather than ven­dor-sup­plied and should be treat­ed as start­ing points rather than uni­ver­sal val­ues.
 

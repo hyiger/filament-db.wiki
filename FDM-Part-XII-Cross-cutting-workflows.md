@@ -2,9 +2,9 @@
 
 <div align="justify">
 
-## Part IX — Cross-cutting workflows
+## Part XII — Cross-cutting workflows
 
-_Ma­te­ri­al se­lec­tion, cal­i­bra­tion, bed ad­he­sion, multi-ma­te­ri­al print­ing, post-pro­cess­ing, cost/pro­cure­ment, and tri­bo­log­i­cal fil­a­ments — seven syn­the­sis chap­ters that con­sol­i­date the per-poly­mer guid­ance scat­tered through Parts II–VIII into sin­gle-pur­pose ref­er­ences. Read these once after the poly­mer chap­ters; re­turn to them as work­flow ques­tions arise._
+_Ma­te­ri­al se­lec­tion, cal­i­bra­tion, bed ad­he­sion, multi-ma­te­ri­al print­ing, post-pro­cess­ing, cost/pro­cure­ment, and tri­bo­log­i­cal fil­a­ments — seven syn­the­sis chap­ters that con­sol­i­date the per-poly­mer guid­ance scat­tered through Parts II–XI into sin­gle-pur­pose ref­er­ences. Read these once after the poly­mer chap­ters; re­turn to them as work­flow ques­tions arise._
 
 ### 22. Material selection decision framework
 
@@ -55,7 +55,7 @@ The se­quence below an­swers "which poly­mer" by elim­i­na­tion. Evaluate 
 | **Athletic footwear, cushioning** | PEBA or foaming TPU | — |
 | **Aerospace, FR-rated electronics** | FR-PC | PEI if hardware tier supports it |
 
-<sub><em>Table 22.2 — Ap­pli­ca­tion-to-poly­mer quick ref­er­ence. Use as a start­ing point for pro­cure­ment de­ci­sions; the per-poly­mer chap­ters in Parts II–VIII carry the en­gi­neer­ing de­tail need­ed to con­firm fit and the brand sur­veys need­ed for pur­chas­ing.</em></sub>
+<sub><em>Table 22.2 — Ap­pli­ca­tion-to-poly­mer quick ref­er­ence. Use as a start­ing point for pro­cure­ment de­ci­sions; the per-poly­mer chap­ters in Parts II–XI carry the en­gi­neer­ing de­tail need­ed to con­firm fit and the brand sur­veys need­ed for pur­chas­ing.</em></sub>
 ### 23. Calibration workflow (unified)
 
 Every new fil­a­ment — even a re-order of a pre­vi­ous­ly cal­i­brat­ed brand and color — re­quires per-spool cal­i­bra­tion on the ac­tu­al ma­chine be­fore en­gi­neer­ing-grade work. Resin batch­es drift, ad­di­tive pack­ages change be­tween re­vi­sions, and print­er state shifts with noz­zle wear, ex­trud­er gear wear, and am­bi­ent con­di­tions. The work­flow below is the con­sol­i­dat­ed se­quence the rest of this vol­ume ref­er­ences; the se­quence is order-sen­si­tive — each step's out­put is the input to the next.
@@ -98,7 +98,7 @@ Cal­i­brat­ed val­ues be­long in the fil­a­ment pro­file, not in the pri
 
 ### 24. Bed adhesion strategy by polymer family
 
-Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3: wet­ting and in­ter­molec­u­lar at­trac­tion be­tween the molten first-layer poly­mer and the build sur­face. Polar poly­mers grip polar sur­faces (PEI, glass, pow­der-coat­ed steel); non-polar poly­mers (PP, PE) re­quire non-polar com­pat­i­ble sur­faces. The per-fam­i­ly chap­ters in Parts II–VIII cover the specifics; this chap­ter con­sol­i­dates the choic­es into one table.
+Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3: wet­ting and in­ter­molec­u­lar at­trac­tion be­tween the molten first-layer poly­mer and the build sur­face. Polar poly­mers grip polar sur­faces (PEI, glass, pow­der-coat­ed steel); non-polar poly­mers (PP, PE) re­quire non-polar com­pat­i­ble sur­faces. The per-fam­i­ly chap­ters in Parts II–XI cover the specifics; this chap­ter con­sol­i­dates the choic­es into one table.
 
 #### 24.1 Consolidated bed-adhesion reference
 
@@ -357,4 +357,4 @@ Cross-ref­er­ences: iglidur cal­i­bra­tion val­ues ap­pear in Ap­pen­di
 
 ---
 
-[← Contents](FDM-Polymers-Technical-Reference)  ·  [‹ Part VIII — Specialty and high-performance](FDM-Part-VIII-Specialty-and-high-performance)  ·  [Appendices ›](FDM-Appendices)
+[← Contents](FDM-Polymers-Technical-Reference)  ·  [‹ Part XI — Support and niche polymers](FDM-Part-XI-Support-and-Niche)  ·  [Appendices ›](FDM-Appendices)

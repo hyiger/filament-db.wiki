@@ -102,7 +102,7 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PMMA** | 240–270 | 100–110 | enclosed | 90 °C, 4–6 h | 2 |
 | **POM** | 210–230 | 100–115 | optional + ventilation | 80 °C, 4–6 h | 2 |
 | **PVDF** | 230–250 | 90–110 | optional | 80 °C, 4–6 h | 2 |
-| **TPU / TPE** | 220–250 | 40–70 | optional | 50–65 °C, 4–6 h | 1 |
+| **TPU / TPE** | 220–260 | 40–70 | optional | 50–65 °C, 4–6 h | 1 |
 | **TPEE** | 230–250 | 50–70 | optional | 65–75 °C, 6–8 h | 1 |
 | **PEBA** | 225–250 | 50–60 | optional | 70–80 °C, 6–8 h | 2 |
 | **PVA / BVOH** | 195–225 | 50–65 | none | 45–60 °C, 8–12 h | 1 |
@@ -289,4 +289,4 @@ To the fullest ex­tent per­mit­ted by ap­pli­ca­ble law, the au­thor ("hy
 
 ---
 
-[← Contents](FDM-Polymers-Technical-Reference)  ·  [‹ Part IX — Cross-cutting workflows](FDM-Part-IX-Cross-cutting-workflows)
+[← Contents](FDM-Polymers-Technical-Reference)  ·  [‹ Part XII — Cross-cutting workflows](FDM-Part-XII-Cross-cutting-workflows)

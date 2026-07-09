@@ -170,4 +170,4 @@ The con­sumer-ac­ces­si­ble PC mar­ket clus­ters around eight ven­dors wi
 
 ---
 
-[← Contents](FDM-Polymers-Technical-Reference)  ·  [‹ Part VI — Polyamides](FDM-Part-VI-Polyamides)  ·  [Part VIII — Specialty and high-performance ›](FDM-Part-VIII-Specialty-and-high-performance)
+[← Contents](FDM-Polymers-Technical-Reference)  ·  [‹ Part VI — Polyamides](FDM-Part-VI-Polyamides)  ·  [Part VIII — Thermoplastic elastomers ›](FDM-Part-VIII-Thermoplastic-Elastomers)

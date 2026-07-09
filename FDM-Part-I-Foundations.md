@@ -18,7 +18,7 @@ Fused fil­a­ment fab­ri­ca­tion — re­ferred to in­ter­change­ably as 
 - **Poly­olefins:** PP and PE (un­filled, GF-re­in­forced, CF-re­in­forced).
 - **Polyamides:** aliphat­ic ny­lons (PA6, PA66, PA12, PA612, PA11) and the PPA fam­i­ly.
 - **Poly­car­bon­ate and PC blends:** PC/ABS, PC/PBT, PC-CF, PC-GF, PC-PTFE, ESD-PC, FR-PC.
-- **Elas­tomers:** TPU, TPE, TPEE.
+- **Elastomers (TPE — the ISO 18064 umbrella term):** TPU, TPEE (ISO class TPC), PEBA (TPA), and the soft styrenic/olefinic blends (TPS, TPO) sold generically as “TPE”; see §16.1.
 - **High-per­for­mance spe­cial­ty:** PMMA, POM, PVDF, PPS, PSU, PPSU, PEI, PAEK (PEEK, PEKK).
 - **Sup­port and niche:** PVA, BVOH, PVB, PHA, PCL.
 #### 1.2 What is intentionally out of scope
