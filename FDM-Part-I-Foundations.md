@@ -6,6 +6,8 @@
 
 _Scope and methodology, polymer taxonomy, process physics that applies to every FDM polymer, hardware requirement tiers, and safety/emissions context — written once, referenced throughout._
 
+_Chapters: [1 Scope and methodology](#1-scope-methodology-and-data-caveats) · [2 Taxonomy and labeling](#2-fdm-polymer-taxonomy-and-the-labeling-problem) · [3 Process physics](#3-process-physics-common-to-all-fdm-polymers) · [4 Hardware tiers](#4-hardware-requirement-tiers) · [5 Safety and emissions](#5-safety-emissions-and-sustainability)_
+
 ### 1. Scope, methodology, and data caveats
 
 Fused filament fabrication — referred to interchangeably as FFF or FDM — is overwhelmingly a thermoplastic process: a polymer is melted, extruded through a nozzle, and resolidifies as a welded bead bonded to the previous layer. Almost any thermoplastic that can be drawn into stable filament and re-melted within a printer's thermal envelope can be used; in practice, the commercial filament market clusters into nine polymer families covered in this volume.
@@ -26,13 +28,15 @@ Fused filament fabrication — referred to interchangeably as FFF or FDM — is 
 
 Resin-based processes (SLA, DLP, LCD, MSLA), powder-bed processes (SLS, MJF, MJ), metal AM, and pellet-fed industrial FGF are not covered. The technical content here applies to the desktop and prosumer FFF/FDM hardware tier (typical maximum nozzle 350 °C, bed 120 °C, optional heated chamber to 65 °C). The ultra-high-temperature PAEK and PEI sections in Chapters 18–19 reach beyond this envelope and identify the hardware required.
 
+Two scope boundaries within FDM itself deserve explicit statement. **Continuous-fiber reinforcement systems** (Markforged-class hardware that embeds continuous carbon, glass, or aramid strand inside an FFF shell) are a different process with different mechanics and are not covered; every fiber-reinforced filament in this volume is a chopped-short-fiber compound, whose physics Chapter 29 consolidates. **Additive-defined functional categories** are covered where they intersect the family chapters — ESD and flame-retardant grades in the polycarbonate family (Chapter 15), foaming grades in the PLA and elastomer families (Chapters 6 and 16), tribological compounds (Chapter 28), and aesthetic composites (wood-, metal-, and glow-filled PLA, §6.2) — but the volume does not attempt exhaustive coverage of every base polymer's functional variants: ESD-PETG, ESD-ABS, FR-ABS, and FR-PA grades exist on the market and follow the same additive logic described in §15.5–15.6, applied to their own base chemistry and its process window.
+
 #### 1.3 Data hierarchy and citation discipline
 
 Property data in this volume follow a strict source hierarchy. **Tier 1** is manufacturer technical datasheets (TDS) for filaments specifically (not pellet/resin), with printed-specimen values where the TDS explicitly identifies them. **Tier 2** is the resin manufacturer's TDS for the underlying base polymer (Eastman, BASF, Covestro, DuPont, Solvay), used when the filament TDS is silent on a property of interest and the filament is clearly built on that resin. Tier 3 is peer-reviewed literature and independent third-party testing of printed specimens. Where vendor marketing language conflicts with TDS values, the TDS wins; where TDS values conflict with independent testing, both are reported and the discrepancy noted.
 
 #### 1.4 Key caveats the reader should internalize
 
-**Anisotropy is structural.** FFF parts are mechanically anisotropic. Reported tensile and impact strengths refer to XY-direction loading (the strongest direction) unless explicitly stated as Z-direction. Z-direction values are commonly 60–85% of XY for unfilled polymers, and 40–60% of XY for fiber-reinforced grades. Engineering design that loads the print in Z without bracket testing on the actual machine is design by hope.
+**Anisotropy is structural.** FFF parts are mechanically anisotropic. Reported tensile and impact strengths refer to XY-direction loading (the strongest direction) unless explicitly stated as Z-direction. Z-direction values are commonly 60–85% of XY for unfilled polymers, and 40–60% of XY for fiber-reinforced grades. Engineering design that loads the print in Z without bracket testing on the actual machine is design by hope; Chapter 31 turns that bracket-test advice into a procedure.
 
 **Resin TDS values overstate printed performance.** A polymer's injection-molded tensile strength is typically 10–30% above the same polymer's FDM-printed tensile strength under good conditions, and a larger margin under typical conditions. The notched impact gap is wider: layer-bonded FDM parts can lose 50–70% of resin-grade notched Izod values. When a filament TDS quotes the resin value rather than a printed-coupon value, this is usually obvious from the cited test method (ISO 527 on “test bars” rather than printed specimens) and is flagged in the polymer chapters.
 
@@ -64,11 +68,11 @@ Pure unmodified polycarbonate is rare in commercial filament. The PC market in F
 
 #### 2.5 Filler designations and content disclosure
 
-Carbon-fiber and glass-fiber reinforcement levels are usually quoted as weight percent but are rarely confirmed: a “PC-CF” spool may contain anywhere from 10% to 25% chopped carbon fiber, and the mechanical envelope shifts substantially across that range. Spectrum, Prusament, Fiberlogy, 3DXTech, and Polymaker typically disclose the fiber loading (e.g., Spectrum PCTG-CF10 means 10% CF; Polymaker PA6-CF20 means 20% CF). Bambu and several Asian-market brands do not disclose. When the loading is undisclosed, the practical rule is that printed-specimen modulus values in the range of 5–7 GPa indicate roughly 15–20% CF; modulus above 9 GPa indicates 20% or higher CF; modulus below 4 GPa indicates less than 15% CF (or significant fiber breakage during compounding).
+Carbon-fiber and glass-fiber reinforcement levels are usually quoted as weight percent but are rarely confirmed: a “PC-CF” spool may contain anywhere from 10% to 25% chopped carbon fiber, and the mechanical envelope shifts substantially across that range. Spectrum, Prusament, Fiberlogy, 3DXTech, and Polymaker typically disclose the fiber loading (e.g., Spectrum PCTG-CF10 means 10% CF; Polymaker PA6-CF20 means 20% CF). Bambu and several Asian-market brands do not disclose. When the loading is undisclosed, the practical rule is that printed-specimen modulus values in the range of 5–7 GPa indicate roughly 15–20% CF; modulus above 9 GPa indicates 20% or higher CF; modulus below 4 GPa indicates less than 15% CF (or significant fiber breakage during compounding). Chapter 29 consolidates the fiber physics behind these rules — critical fiber length, orientation, sizing chemistry, and the loading plateau — that disclosure practices tend to obscure.
 
 ### 3. Process physics common to all FDM polymers
 
-Every FDM print encounters the same handful of underlying physics problems regardless of polymer family. Understanding them once makes the polymer-specific chapters readable as variations on shared themes rather than five disconnected sets of rules.
+Every FDM print encounters the same handful of underlying physics problems regardless of polymer family. Understanding them once makes the polymer-specific chapters readable as variations on shared themes rather than ten disconnected sets of rules.
 
 #### 3.1 Interlayer welding and anisotropy
 
@@ -82,7 +86,7 @@ Practical implications: design load-bearing parts so the principal stress aligns
 
 Warping has two distinct mechanisms that get conflated. **Thermal contraction** happens to every polymer as it cools from melt to room temperature; the dimensional change is small (0.4–1% for amorphous polymers) and reversible if the part is heated again. **Crystallization shrinkage** happens only in semi-crystalline polymers (PP, PE, PA, PPS, PEEK) as ordered crystalline regions form during cooling; it is irreversible (the polymer chains lock in place) and the linear shrinkage is large — 1.5–2.5% for polypropylene, 2–3% for some nylons. When this shrinkage is accumulated layer-by-layer in an FFF print, the in-plane component pulls inward on every layer and concentrates stress at the part edges.
 
-This explains why amorphous polymers (ABS, PC, ASA) warp from thermal contraction alone — their absolute shrinkage is modest but the stress concentrates over large flat areas — while semi-crystalline polymers (PP, PA) warp far more aggressively for any given part size. It also explains why fiber reinforcement reduces warp so effectively: glass and carbon fibers do not crystallize, do not shrink thermally to the same degree, and physically constrain matrix shrinkage. A 30% glass-loaded PP exhibits roughly one-third the linear shrinkage of unfilled PP in the print direction; the warp tendency is correspondingly reduced from “effectively unprintable on parts larger than a few centimeters” to “routinely printable on a 250 mm bed.”
+This explains why amorphous polymers (ABS, PC, ASA) warp from thermal contraction alone — their absolute shrinkage is modest but the stress concentrates over large flat areas — while semi-crystalline polymers (PP, PA) warp far more aggressively for any given part size. It also explains why fiber reinforcement reduces warp so effectively: glass and carbon fibers do not crystallize, do not shrink thermally to the same degree, and physically constrain matrix shrinkage. A 30% glass-loaded PP exhibits roughly one-third the linear shrinkage of unfilled PP in the print direction; the warp tendency is correspondingly reduced from “effectively unprintable on parts larger than a few centimeters” to “routinely printable on a 250 mm bed.” Chapter 29 treats the reinforcement mechanics systematically.
 
 #### 3.3 Bed adhesion as an interfacial chemistry problem
 
@@ -120,6 +124,8 @@ Polymer moisture sensitivity in FDM has two distinct consequences: print-quality
 | **PP-GF, PP-CF** | per spool TDS | per spool TDS | Base PP is low-uptake; some filled formulations specify 60–80 °C for 4–6 h, while others explicitly do not require drying |
 
 <sub><em>Table 3.1 — Drying protocols by polymer family. Source: manufacturer TDS values; PEEK/PEKK row reflects general guidance for high-temperature polymer printing. Conservative protocol for engineering work: dry before every print; for prototyping and casual use, follow the “rarely required” exceptions only when filament has been in low-humidity storage.</em></sub>
+
+The protocols above assume the hardware to execute them. Chapter 30 covers that hardware as a workflow of its own: filament-dryer classes and their real-world temperature ceilings, convection ovens for the 100 °C+ schedules, dry boxes and desiccants, hygrometer verification, and print-from-dryer setups.
 
 #### 3.6 Crystallinity and annealing
 
@@ -178,7 +184,7 @@ parts also adhere with PP packing tape or Magigoo PP.
 
 A passive enclosure (just walls and a top) raises ambient air temperature around the print to roughly 40–50 °C and reduces convective heat loss; sufficient for ABS, ASA, PC blends, unfilled nylons, and most everything in Tier 2. An active heated chamber (thermostatically controlled heating element) is required for PPA, PPS, PEEK, and PEKK because their print-process temperature windows are narrow enough that even passive convection drops the upper-layer temperature below crystallization onset, ruining layer adhesion. Amorphous PEI also requires an active chamber, but for a different reason: adequate weld diffusion near its ~217 °C T<sub>g</sub> and control of thermal-stress warping.
 
-Active chamber temperature is itself a constraint on filament storage in multi-material buffer systems: moisture-sensitive filaments in a chamber above 45 °C will dry passively but other filaments in the same enclosure may soften (TPU, PLA), and spool deformation can occur in extreme cases. Newer thermally-isolated buffer systems separate the storage compartment from the printer enclosure to mitigate this.
+Active chamber temperature is itself a constraint on filament storage in multi-material buffer systems: moisture-sensitive filaments in a chamber above 45 °C will dry passively but other filaments in the same enclosure may soften (TPU, PLA), and spool deformation can occur in extreme cases. Newer thermally-isolated buffer systems separate the storage compartment from the printer enclosure to mitigate this; filament storage and drying hardware is treated in its own right in Chapter 30.
 
 ### 5. Safety, emissions, and sustainability
 
@@ -198,13 +204,29 @@ Multiple peer-reviewed studies and government guidance documents (NIOSH 2024-103
 
 **POM/acetal** can release formaldehyde when overheated; multiple SDS documents specifically warn of heavy formaldehyde fuming above 230 °C, and POM should be printed only with active ventilation. **Polypropylene combustion** in failed prints produces standard hydrocarbon combustion products (CO, CO<sub>2</sub>, water); not uniquely hazardous but a normal fire risk in an enclosed printer. **PC pyrolysis** can produce phenol-like compounds with characteristic odor; if you smell phenol while printing PC, the nozzle is overheated. **Fluoropolymers** (PVDF, PTFE-filled PC) can release hydrogen fluoride at extreme temperatures (>=315 °C for PVDF; PTFE itself decomposes above 350 °C); keep PTFE tubing out of hotend hot zones for any filament processed above ~250 °C — PTFE's rated continuous service limit is ~260 °C, and liners soften and outgas well before acute decomposition (see the PTFE-liner note in §15.7).
 
+| **Polymer family** | **UFP tier (§5.1)** | **Principal reported VOC / thermal hazard** | **Engineering control** | **Post-print filtration (§5.2)** |
+| --- | --- | --- | --- | --- |
+| **PLA, PETG, PCTG** | low | lactide (PLA); low VOC emitters overall | general room ventilation | none |
+| **TPU (standard grades)** | low–moderate | low VOC emitter | general room ventilation | none |
+| **ABS, ASA** | moderate–high | styrene — the most consistent VOC association in the literature | enclosure; HEPA + activated-carbon filtration | 180 s |
+| **HIPS** | moderate | styrene (polystyrene backbone) | enclosure; filtration | 180 s |
+| **PA / PA-CF (nylons)** | moderate | caprolactam (PA6-class grades) | enclosure; filtration | 180 s |
+| **PPA-CF** | moderate–high | amide-class volatiles; UFP rises with the 280–320 °C nozzle | enclosure; filtration | 180 s |
+| **PC and PC blends** | moderate–high | phenol-like compounds signal an overheated nozzle (below) | enclosure; filtration | 300 s |
+| **POM** | high (per-print-time UFP above most engineering polymers, §17.2) | formaldehyde above ~230 °C (below) | active ventilation to outdoors, without exception | continuous vent, not a timed cycle |
+| **PVDF** | low at process temperature | HF only on overheat or decomposition (≥ ~315 °C, below) | reliable thermal-runaway protection; ventilation | — |
+| **PPS-CF** | high (320–350 °C nozzle) | sulfur-bearing decomposition species (§18.1) | vented enclosure; outdoor exhaust preferred | vent to outdoors |
+| **PEEK, PEKK, PEI** | very high (400 °C-class printing, §5.1) | temperature-driven UFP dominates | vented enclosure exhausted outdoors | vent to outdoors |
+
+<sub><em>Table 5.1 — Per-polymer emissions quick reference, consolidating §5.1–5.3. The UFP tier tracks nozzle temperature per §5.1 and is a relative ranking, not a measured emission rate; VOC identities are the associations reported in the UL 2904 / NIOSH literature cited in §5.1 and Appendix D.4 (styrene for the styrenics, caprolactam for PA6-class nylons, lactide for PLA), and additive packages — CNT, FR, metal fills — shift the profile per §5.1. Filtration-cycle durations are the §5.2 material-conditional G-code template values.</em></sub>
+
 **Solvent post-processing** introduces a separate hazard class. Acetone (the normal ABS/ASA smoothing solvent, and an aggressive HIPS surface-finishing solvent when used with care) is highly flammable with a low flash point; limonene (HIPS dissolution and finishing) is a skin sensitizer; dichloromethane (PCTG and PC dissolution) is toxic, regulated by OSHA as a potential occupational carcinogen (29 CFR 1910.1052), classified IARC 2A, and — under EPA's 2024 TSCA final rule — banned from US consumer sale (see Table 26.1). Treat solvent post-processing as a chemical handling operation: PPE, ventilation, ignition source control, secondary containment.
 
 #### 5.4 End-of-life and recyclability
 
 “Recyclable thermoplastic” in chemistry does not mean “recycled in practice.” PLA carries a credible composting story under industrial conditions; PETG and PCTG are polyesters — under the ASTM D7611 resin identification codes they typically fall under code 7 (“Other”), though some PETG products are marked code 1 — and are theoretically recyclable but curbside infrastructure rarely accepts them. ABS and PC are technically recyclable but practically downcycled. Filled grades (CF, GF, FR, ESD) are essentially non-recyclable because the additives prevent clean melt reprocessing.
 
-Vendors with active recycled-content programs: 3D-Fuel ReFuel (regrind PCTG, mechanical envelope indistinguishable from virgin), Fiberlogy R PP (100% post-consumer/post-industrial PP), Braskem FL900PP-CF (100% recycled CF feedstock), Fishy Filaments Porthcurno (100% recycled PA6 from end-of-life fishing nets; OrCA adds 10% CF). These are real progress; treat them as marginal improvements over virgin material rather than as license to print recklessly.
+A handful of vendors run genuine recycled-content programs — regrind PCTG, post-consumer polypropylene, recycled carbon-fiber feedstock, ocean-recovered PA6 — surveyed in procurement terms in §27.3. These are real progress; treat them as marginal improvements over virgin material rather than as license to print recklessly.
 
 </div>
 

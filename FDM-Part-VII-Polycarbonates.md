@@ -87,7 +87,7 @@ Spectrum PC/PTFE is the most widely available commercial product in this niche, 
 
 #### 15.8 Consolidated property envelope
 
-Across the four product categories above, the property envelope spans a range wide enough that "PC" as a generic spec is operationally meaningless. The table below collects the headline numbers from each category for direct comparison.
+Across the four product categories above, the property envelope spans a range wide enough that "PC" as a generic spec is operationally meaningless. The table below collects the headline numbers from each category for direct comparison. Every figure inherits the datasheet-reading caveats consolidated in §22.4 — printed-part stiffness lands below TDS values, heat figures depend on the test behind them, and the brand variance documented in Table 15.8's caption dominates the category labels.
 
 | **Category** | **T<sub>g</sub> range (°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile (MPa)** | **Nozzle (°C)** | **Best for** |
 | --- | --- | --- | --- | --- | --- |

@@ -4,7 +4,9 @@
 
 ## Part XII — Cross-cutting workflows
 
-_Material selection, calibration, bed adhesion, multi-material printing, post-processing, cost/procurement, and tribological filaments — seven synthesis chapters that consolidate the per-polymer guidance scattered through Parts II–XI into single-purpose references. Read these once after the polymer chapters; return to them as workflow questions arise._
+_Material selection, calibration, bed adhesion, multi-material printing, post-processing, cost/procurement, tribological filaments, fiber-reinforcement fundamentals, moisture management, testing and qualification, and design for FDM — eleven synthesis chapters that consolidate the per-polymer guidance scattered through Parts II–XI into single-purpose references. Read these once after the polymer chapters; return to them as workflow questions arise._
+
+_Chapters: [22 Material selection](#22-material-selection-decision-framework) · [23 Calibration](#23-calibration-workflow-unified) · [24 Bed adhesion](#24-bed-adhesion-strategy-by-polymer-family) · [25 Multi-material](#25-multi-material-and-dual-hotend-printing) · [26 Post-processing](#26-post-processing-strategies) · [27 Cost and procurement](#27-cost-and-procurement-landscape) · [28 Tribological filaments](#28-tribological-filaments) · [29 Fiber fundamentals](#29-fiber-reinforcement-fundamentals) · [30 Moisture management](#30-moisture-management-and-drying-hardware) · [31 Testing and qualification](#31-testing-and-qualification-workflow) · [32 Design for FDM](#32-design-for-fdm-by-material)_
 
 ### 22. Material selection decision framework
 
@@ -57,11 +59,21 @@ The sequence below answers "which polymer" by elimination. Evaluate all constrai
 
 <sub><em>Table 22.2 — Application-to-polymer quick reference. Use as a starting point for procurement decisions; the per-polymer chapters in Parts II–XI carry the engineering detail needed to confirm fit and the brand surveys needed for purchasing.</em></sub>
 
+#### 22.4 Reading datasheet figures critically: the general case
+
+Every selection this chapter's framework produces ultimately rests on datasheet values, so the ways datasheets mislead belong here. Three failure patterns recur across every filled and engineering polymer family; the family chapters carry only the deltas — §13.7 for the nylons (moisture compounds the gap toward a factor of two), §14.11 for the PPA family (the gap widens on the highest claims, and fiber loading plateaus above ~20%) — and the same cautions apply unmodified to the PC family (Chapter 15) and PPS (Chapter 18).
+
+**Published stiffness is a ceiling, not an expectation.** TDS modulus is derived from optimally printed or molded, fully dense specimens; a real part carries layer-line porosity and imperfect fiber alignment, and printed-part stiffness lands below the datasheet figure across brands and families. Plan around a 20–30% reduction for design, more for moisture-sensitive matrices, then confirm against a specimen printed and conditioned the way the real part will be (Chapter 31). And compare like with like before comparing at all: vendors publish both a tensile (Young's) modulus and a flexural (bending) modulus and headline whichever is larger — an honest comparison holds method (ISO 527 vs ISO 178), orientation, and dry/conditioned state constant. Mixing them manufactures agreements and scandals that are really units mismatches.
+
+**Heat figures diverge by test method, and not consistently in one direction.** HDT at 0.45 MPa, HDT at 1.8 MPa, Vicat, and the deformation tests used by independent reviewers load the specimen differently and are not expected to agree (§1.4); a product can measure above its TDS heat figure on one test and below on another without either number being wrong. A lone heat number means little without the method behind it, and none of them is a continuous-service rating — the continuous-service column in Appendix A.1, built from RTI-class data and creep behavior, is the design basis.
+
+**Brand moves the result more than the category label does.** Two filaments sold under the same nominal class can rank one way on their datasheets and the opposite way once printed and measured: fiber loading, matrix grade, and sizing chemistry (§29.4) shift the printed envelope by 10–25%. Datasheet figures therefore cannot reliably rank products from different makers; where a vendor reports a property honestly as an orientation-dependent range rather than a single number, that range is the most accurate thing on the sheet. Independent test datasets (Appendix D.1) are most useful as a cross-check on relative rankings; your own machine (§23, Chapter 31) is the final authority on absolutes.
+
 ### 23. Calibration workflow (unified)
 
 Every new filament — even a re-order of a previously calibrated brand and color — requires per-spool calibration on the actual machine before engineering-grade work. Resin batches drift, additive packages change between revisions, and printer state shifts with nozzle wear, extruder gear wear, and ambient conditions. The workflow below is the consolidated sequence the rest of this volume references; the sequence is order-sensitive — each step's output is the input to the next.
 
-**A word on scope before the workflow.** Full calibration is worth the time when the print is functional — a part that bears load, mates with other parts to a tolerance, seals, runs hot, or will be tested or certified. For those prints the dimensional accuracy, mechanical strength, and repeatability the workflow buys are the whole point. For purely decorative or cosmetic prints — display models, figurines, visual prototypes — most of this sequence is overkill. A model that only has to look right does not need a measured extrusion multiplier or a tuned pressure-advance value; the vendor's generic profile, perhaps with a quick temperature check for surface finish, is sufficient, and the hours spent on flow and shrinkage calibration return nothing visible. The judgment is simply whether the print has a job to do beyond being looked at. The rest of this chapter assumes the answer is yes; if it is not, drying (Step 1) and a temperature check (Step 2) are the only steps that meaningfully affect a cosmetic result, and the remainder can be skipped without consequence.
+**A word on scope before the workflow.** Full calibration is worth the time when the print is functional — a part that bears load, mates with other parts to a tolerance, seals, runs hot, or will be tested or certified. For those prints the dimensional accuracy, mechanical strength, and repeatability the workflow buys are the whole point. For purely decorative or cosmetic prints — display models, figurines, visual prototypes — most of this sequence is overkill. A model that only has to look right does not need a measured extrusion multiplier or a tuned pressure-advance value; the vendor's generic profile, perhaps with a quick temperature check for surface finish, is sufficient, and the hours spent on flow and shrinkage calibration return nothing visible. The judgment is simply whether the print has a job to do beyond being looked at. The rest of this chapter assumes the answer is yes; if it is not, drying (Step 1) and a temperature check (Step 2) are the only steps that meaningfully affect a cosmetic result, and the remainder can be skipped without consequence. Calibration proves the process; Chapter 31 covers proving the part.
 
 #### 23.1 Step 1 — Dry the filament
 
@@ -148,7 +160,7 @@ Where Table 24.1 names an adhesive or release layer, the choice is rarely betwee
 | **Vision Miner Nano Polymer** | Liquid brush | High-temp: PEEK, PEI, PPSU, PC, nylon; also PLA, PETG, ABS, HIPS, PVDF | The engineering-tier choice. 120 mL brush bottle, formulated for high-temperature materials, works on glass, PEI, and carbon surfaces; a single coat lasts many prints on lower-temp filaments. |
 | **Layerneer Bed Weld Original** | Liquid | PLA, PETG, ABS, ASA, PVA, CPE — not nylon or PP | An aggressive adhesive aimed at stubborn corner-lift on large flat parts. The vendor explicitly does not recommend it for nylon or polypropylene. |
 | **Bambu Lab Liquid Glue** | Liquid | PETG, TPU, and other common filaments | A clean liquid alternative to the glue stick; beginner-friendly, lower residue. Often used as a release layer on over-gripping plates. |
-| **TH3D Bed Cement** | Liquid | Broad; works on PEI, flex plates, glass, garolite | 100 mL bottle with an applicator tip, priced near half the leading brands. Grip is good for roughly three to four prints before reapplication. |
+| **TH3D Bed Cement** | Liquid | Broad; works on PEI, flex plates, glass, garolite | 100 mL bottle with an applicator tip, priced near half the leading brands. Vendor guidance: reapply roughly every five to ten prints. |
 | **Dimafix** | Temp-activated pen | ABS, ASA, PC, PP, nylon and other high-warp materials | Grip increases with bed temperature and falls away as the bed cools. Pen format; favored for warp-prone engineering filaments. |
 | **3DLAC (and similar sprays)** | Spray | PLA, PETG, ABS, ASA; nylon-specific variant available | Fast, uniform coverage on large beds. Overspray and ventilation are the trade-off; on very grippy stock plates it functions more as a release layer than an adhesive. |
 | **PVA glue stick (generic)** | Solid stick | PLA, basic PETG; release layer for many materials | The budget baseline — washable, universally available, reapplied every few prints. A purple-tint stick shows coverage. Adequate for undemanding work and as a sacrificial release layer on PEI. |
@@ -218,7 +230,7 @@ Filaments in any multi-material print must share a compatible chamber temperatur
 | **Mid** | 35 – 50 °C | PETG, PCTG, ABS, ASA, HIPS, PA12, PA612, PP, PE — and PLA at the lower end |
 | **High** | 50 – 65 °C (active) | PC, PC-CF, PA6, PA6-CF, PPA-CF, PPS-CF (PEI-CF only marginally; vendor spec is 85 °C+) — and ABS/ASA at the lower end |
 
-<sub><em>Table 25.1 — Material compatibility groupings by chamber temperature. Mixing across tiers risks deforming the lower-temperature material (TPU softens above 50 °C; PLA softens above 55 °C). Filaments at tier boundaries may be mixed downward (run high-tier material at low-tier chamber if the geometry permits) but not upward.</em></sub>
+<sub><em>Table 25.1 — Material compatibility groupings by chamber temperature. Mixing across tiers risks deforming the lower-temperature material (TPU softens above 50 °C; PLA softens above 55 °C). Filaments at tier boundaries may be mixed downward (run high-tier material at low-tier chamber if the geometry permits) but not upward. Note that vendor slicer compatibility schemes draw their tier lines differently — §11.9 reports schemes that class PETG and PCTG as "low-temperature" where this table's chamber bands place them in Mid; each taxonomy is internally consistent, and this table is the volume's own reference.</em></sub>
 
 #### 25.3 Support filament strategies
 
@@ -272,9 +284,25 @@ Surface coatings cover three application classes: **gloss and fill** (XTC-3D, 2K
 
 Annealing serves different purposes for amorphous and semi-crystalline polymers. For amorphous polymers (PETG, PCTG, ABS, ASA, PC), annealing relieves residual stress from rapid layer cooling — modest improvement to dimensional stability and creep resistance, no change to HDT. Temperature must stay below T<sub>g</sub> by 10–15 °C to avoid distortion; typical schedules run 60–80 °C for the copolyesters and styrenics and 85–100 °C for PC blends (vendor PC schedules sit well below the theoretical T<sub>g</sub>−10–15 ceiling of ~130 °C — see §15.11), for 2–4 hours. For semi-crystalline polymers (PLA, PA, PP, PPA, PEEK), annealing develops crystallinity — substantial gains in HDT and stiffness, dimensional change of 1–3% as the polymer chains pack into ordered regions. Schedule must stay above T<sub>g</sub> but below T<sub>m</sub>. Per-polymer detail in §3.6 and the polymer chapters; unfilled PPA anneals per its vendor protocol (§14.9), but without fiber reinforcement the warp risk during the heat soak is higher — support the part and follow the vendor schedule.
 
+The volume's annealing schedules, collected from the polymer chapters and the vendor protocols they cite:
+
+| **Polymer** | **Purpose** | **Temperature (°C)** | **Time (h)** | **Support medium** | **Dimensional change** | **Expected gain** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **PLA / HTPLA** | Crystallinity | 90–110 (HTPLA); 80–100 (standard PLA) | 0.5–2 | Flat plate; packed salt/sand for critical geometry | 1–3% shrink, anisotropic (§6.6) | HDT ~55 → ~120 °C (§3.6) |
+| **PETG / PCTG** | Stress relief | 60–70 | 2–4 | Flat plate | minimal | Small creep/stability gain; no HDT change (§3.6) |
+| **ABS / ASA** | Stress relief | 60–80 | 2–4 | Flat plate | minimal | Reduced delayed cracking at stress concentrators |
+| **PC blends** | Stress relief | 85–100 (PolyMax 90 for 2 h; Bambu 85–100 for 6–12 h) | 2–12, per vendor | Flat plate | 0.3–0.5% shrink | Delayed-crack resistance (§15.11) |
+| **PC-PBT** | Crystallinity (PBT phase) | per vendor TDS | per vendor TDS | Flat plate | grade-dependent | HDT and stiffness beyond stress relief (§15.11) |
+| **PPA-CF / GF (consumer)** | Crystallinity | 100–120 (Bambu PPA-CF: 120–140) | 4–6 (Bambu: 6–12) | Packed salt/sand | grade-dependent; measure | HDT and Z-strength gains (§14.9) |
+| **PPA unfilled (Siraya)** | Crystallinity | 80–100, natural cool-down | 4–8 | Packed salt/sand; robust geometry | higher warp risk than CF grades | HDT, mechanical, stability gains (§14.9) |
+| **PPS-CF** | Crystallinity | 200 | 2–4 | Packed sand | grade-dependent; measure | Holds the 180–200 °C heat envelope (§18.1) |
+| **PEEK** | Crystallinity | 140–200 | 2–4 | Packed sand | 1–3% shrink; thin-wall warp | Develops full crystallinity below industrial chamber temps (§19.1) |
+
+<sub><em>Table 26.2 — Consolidated annealing schedules, gathered from §3.6, §6.6, §14.9, §15.11, §18.1, and §19.1. The semi-crystalline rows change the part's engineering envelope; the amorphous rows only relax it. Always anneal a dimensional test piece before production parts — shrinkage is geometry-, infill-, and orientation-dependent — and cool slowly (switched-off oven) to avoid trading old stress for new.</em></sub>
+
 #### 26.5 Assembly: gluing, fastening, inserts
 
-**Solvent welding** dissolves both mating surfaces in a compatible solvent, then evaporates to leave a polymer-continuous bond. Works for ABS (acetone), PC (DCM), and PMMA (DCM or specialty acrylic solvents) — noting that EPA's 2024 TSCA rule has ended lawful US consumer sale of DCM (see the Table 26.1 regulatory note). **Adhesive bonding** covers everything else: cyanoacrylate (CA) for fast assembly of most polar polymers; epoxy (2K) for high-strength structural bonds; polyurethane for elastomer-to-rigid bonds; specialty polyolefin systems (Loctite Plastics Bonding System — SF 770 polyolefin primer + CA; 3M 4298UV primer + CA; 3M Scotch-Weld DP8010 structural acrylic) for PP and PE bonding. **Mechanical fastening** avoids the adhesive problem entirely: heat-set threaded inserts (brass inserts with a knurled exterior that engages the printed plastic) work on PLA, PETG, PCTG, ABS, ASA, PC, nylons — any polymer with a reasonable melt window. Self-tapping screws work on fiber-reinforced filaments where the matrix grips threads reliably. **Press-fit and snap-fit** assemblies leverage polymer-specific elasticity: PETG, PCTG, PP, and nylons hold snap-fits through many cycles; PLA fractures, and printed PC snap-fits fail at layer lines and sharp internal corners despite the resin's ductility — radius the hinge root and orient the flexure in-plane.
+**Solvent welding** dissolves both mating surfaces in a compatible solvent, then evaporates to leave a polymer-continuous bond. Works for ABS (acetone), PC (DCM), and PMMA (DCM or specialty acrylic solvents) — noting that EPA's 2024 TSCA rule has ended lawful US consumer sale of DCM (see the Table 26.1 regulatory note). **Adhesive bonding** covers everything else: cyanoacrylate (CA) for fast assembly of most polar polymers; epoxy (2K) for high-strength structural bonds; polyurethane for elastomer-to-rigid bonds; specialty polyolefin systems (Loctite Plastics Bonding System — SF 770 polyolefin primer + CA; 3M 4298UV primer + CA; 3M Scotch-Weld DP8010 structural acrylic) for PP and PE bonding. **Mechanical fastening** avoids the adhesive problem entirely: heat-set threaded inserts (brass inserts with a knurled exterior that engages the printed plastic) work on PLA, PETG, PCTG, ABS, ASA, PC, nylons — any polymer with a reasonable melt window. Self-tapping screws work on fiber-reinforced filaments where the matrix grips threads reliably. **Press-fit and snap-fit** assemblies leverage polymer-specific elasticity: PETG, PCTG, PP, and nylons hold snap-fits through many cycles; PLA fractures, and printed PC snap-fits fail at layer lines and sharp internal corners despite the resin's ductility — radius the hinge root and orient the flexure in-plane. Chapter 32 consolidates these design rules — fits, inserts, compliant features, and orientation — by material.
 
 ### 27. Cost and procurement landscape
 
@@ -353,7 +381,153 @@ Match the material to the dominant duty. **For gears and cams** — cyclic tooth
 
 Three design practices materially extend printed wear-part life. **Print the wear surface from perimeter walls, not layer banding** — orient the part so the sliding face is formed by smooth perimeter extrusion, which gives a more uniform surface and a lower steady-state wear rate. **Use high wall and infill density at the contact zone** — internal porosity beneath a wear surface reduces both load capacity and thermal conduction, pushing the part toward its PV limit sooner; solid or near-solid infill under bearing surfaces is worth the material. **Allow for break-in** — printed wear surfaces shed high asperities during the first hours of service before reaching steady-state wear, so size clearances expecting a small initial dimensional change, and where the application is critical, run a deliberate low-load break-in before putting the part into full service.
 
-Cross-references: iglidur calibration values appear in Appendix B and the PA-family process guidance in §13.5; PC/PTFE process and the mandatory all-metal-hotend requirement are in §15.7; POM bed adhesion, the formaldehyde-emission hazard, and ventilation requirements are in §17.2 and §5.3.
+Cross-references: iglidur calibration values appear in Appendix B and the PA-family process guidance in §13.5; PC/PTFE process and the mandatory all-metal-hotend requirement are in §15.7; POM bed adhesion, the formaldehyde-emission hazard, and ventilation requirements are in §17.2 and §5.3. The design practices above generalize beyond wear parts in Chapter 32.
+
+### 29. Fiber reinforcement fundamentals
+
+Fiber reinforcement is the volume's most-repeated theme — it appears in the disclosure discussion of §2.5, the warp physics of §3.2, the nylon and PPA chapters (§13.4, §14.11), and nearly every reinforced-grade survey in between. This chapter consolidates the underlying mechanics so those sections can stay application-focused. One scope statement up front, restating §1.2: everything here concerns **chopped short fiber** compounded into filament. Continuous-fiber systems (Markforged-class hardware that lays unbroken carbon, glass, or aramid strand inside an FFF shell) are a different process in a different stiffness class with different design rules, and chopped-fiber intuition does not transfer to them; they are out of this volume's scope.
+
+#### 29.1 What a chopped fiber actually does
+
+A short fiber stiffens a polymer by carrying load the matrix hands to it: stress transfers into the fiber through shear along the fiber–matrix interface. That transfer needs length to act on — below a **critical fiber length** (a property of the fiber, the matrix, and the interface strength), the fiber pulls out or simply rides along rather than carrying its share. This is the quiet limitation of every chopped-fiber filament: fibers enter the compounder as millimeters and leave the nozzle as fragments commonly in the tenths-of-a-millimeter class, shortened at every processing step — compounding, filament extrusion, and the final trip through a 0.4 mm nozzle — so much of the fiber content in a printed part works below full efficiency. It is one reason printed composite stiffness lands so far below what hand-calculated fiber fractions would predict, and why two products with identical stated loadings can perform differently (fiber length distributions are never disclosed).
+
+Orientation is the second governing fact. Shear flow in the nozzle aligns fibers with the extrusion direction, so the stiffness gain concentrates along the printed bead path — this is why fiber-filled parts are even more anisotropic than unfilled prints (§3.1: Z at 40–60% of XY), and why slicer wall/infill direction choices matter more for composites. The fibers contribute essentially nothing across the layer interface. Voids complete the picture: fiber ends and fiber–matrix debonds nucleate micro-porosity that no slicer setting fully removes.
+
+#### 29.2 What fiber does to the process
+
+The process effects follow from the mechanics, and most of them are favorable — which is why fiber grades exist for polymers that barely print unfilled. **Shrinkage suppression** is the headline (§3.2): fibers neither crystallize nor contract like the matrix, and they mechanically restrain it, cutting in-print shrinkage by half to two-thirds at common loadings — the entire printability story of PP-GF (§11.4), PET-CF (§9.3), and PPA-CF (§14.4). **Melt viscosity rises**, so fiber grades print hotter and hit volumetric-flow ceilings sooner than their unfilled bases; there is also a floor — fiber-loaded melt back-pressure jams at very thin layer heights (3DXTech documents a 0.25 mm floor for PP+CF, §11.5). **The stiffer bead bridges and tolerates fan-off printing better**, which suits the layer-adhesion-sensitive engineering families. **Surfaces come out matte**, hiding layer lines — a real cosmetic advantage that also hides the stringing and micro-roughness moisture causes, so do not let the finish substitute for drying discipline.
+
+#### 29.3 Carbon versus glass
+
+| **Axis** | **Chopped carbon fiber (CF)** | **Chopped glass fiber (GF)** |
+| --- | --- | --- |
+| **Stiffness per loading** | Highest; the specific-stiffness leader | Roughly half CF's gain at the same wt% |
+| **Density penalty** | Small (CF ~1.8 g/cm<sup>3</sup>) | Larger (glass ~2.5–2.6 g/cm<sup>3</sup>) |
+| **Impact retention** | Poor — brittle composite behavior | Substantially better than CF |
+| **Color** | Black only, matte | Colorable; natural/white available |
+| **Nozzle wear** | Hardened mandatory | Hardened mandatory |
+| **Electrical** | Conductive fragments — a consideration around exposed electronics and for ESD behavior | Insulating |
+| **Cost** | Comparable to GF at consumer tier | Comparable; historically cheaper |
+
+<sub><em>Table 29.1 — CF vs GF selection axes, generalizing the §13.4 nylon discussion to every matrix in the volume. The selection logic is stable across families: stiffness-to-weight as the binding constraint favors CF (drone frames, end-effector tooling); impact retention, color, or cost favors GF (brackets, housings, snap-fit adjacent parts). Neither is safe on a brass nozzle (§4.1).</em></sub>
+
+#### 29.4 Sizing: the interface you cannot see
+
+Every commercial reinforcement fiber is coated at manufacture with a **sizing** — a proprietary surface treatment (epoxy-, urethane-, or silane-class chemistries) that protects the fiber in handling and, critically, couples it to a specific matrix family so interfacial shear can transfer load. Sizing is invisible on a TDS and never disclosed, but it is a first-order variable: the same nominal fiber loading in the same nominal matrix performs differently across brands partly because the fiber–matrix interface differs (§13.6, §22.4). Recycled-CF feedstocks (Prusament PP-CF, Braskem FL900PP-CF, §11.5) add another layer of variance — reclaimed fiber arrives with varied length distributions and legacy sizing. None of this is readable from a datasheet; printed-coupon testing (Chapter 31) is the only proxy available to a practitioner.
+
+#### 29.5 The loading plateau and the brittleness trade
+
+Measured stiffness rises with fiber loading only up to a point: past roughly 20 wt%, printed-part stiffness tends to plateau while brittleness keeps rising (§14.11). Packing density, fiber–fiber interaction, and breakage during compounding all work against the marginal fiber. Meanwhile the trade is monotonic: elongation collapses to a few percent, unnotched impact drops sharply (notched values may hold — the fiber blunts crack initiation while embrittling everything else, §13.4), and cyclic flexural loading finds the fiber-aligned planes and fails along them (§14.4). The practical rules: a higher headline loading is not by itself a reason to prefer one product; never specify a fiber-filled grade for a flexure, hinge, or snap-fit; and treat the composite as a stiffness-and-stability material, not a toughness material.
+
+#### 29.6 Wear, hardware, and handling
+
+Fiber-filled melt is an abrasive slurry. It erodes the nozzle bore — rounding the orifice until extrusion width drifts and calibration silently rots — and a brass nozzle wears measurably within a single large print (§9.4). Hardened steel is the practical minimum; ruby, tungsten carbide, and PCD tips extend life from hundreds toward thousands of hours under heavy loading (§4.1). Wear does not stop at the nozzle: extruder gears, PTFE path liners, and multi-material buffer internals all see it, and buffer systems not rated for abrasives should not feed CF/GF filament (§11.9). Handling adds one more failure mode: high-loading filaments are brittle on the spool, and bent filament paths can snap them inside PTFE tubes — §14.10 documents the PPA-CF case and its mitigations, which apply in degree to every high-loading composite.
+
+#### 29.7 Safety
+
+Two exposure paths matter. **Machining and sanding** printed composites liberates respirable fiber fragments — wet sanding and low-speed technique are the controls (§26.1). **Printing** fiber grades shifts the emission profile relative to the base polymer (§5.1, Table 5.1); enclosure and filtration recommendations follow the matrix polymer's row. End-of-life is the third, slower problem: filled grades are essentially non-recyclable because the fiber prevents clean melt reprocessing (§5.4).
+
+### 30. Moisture management and drying hardware
+
+Part I established which polymers care about moisture and why (§3.4) and set the drying protocols (§3.5, Table 3.1). This chapter covers the other half of what is arguably the most-used workflow in engineering FDM: the hardware that executes those protocols — dryers, ovens, dry boxes, desiccants, and the verification that closes the loop. The polymer chapters lean on this constantly (§13.5's "skipping the drying row is where most first-time nylon prints fail"; §14.8's dryer-ceiling caveat; §20.1's print-from-dryer requirement); here it is stated once.
+
+#### 30.1 Dryer classes and their real ceilings
+
+| **Class** | **Realistic ceiling** | **Right for** | **Limits** |
+| --- | --- | --- | --- |
+| **Consumer filament dryers** (single/dual-spool heated enclosures) | ~80–90 °C in practice (§14.8), many models lower | PLA-class through PA12/PA612 protocols; holding a spool dry while printing | Often run below setpoint; limited air exchange — moisture must leave the enclosure, and vented models dry faster than sealed ones; soft TPU deforms near the top of the range (§16.7) |
+| **Food dehydrators** | ~70 °C | Budget multi-spool drying at the PETG/TPU/PA12 tier | Spool diameter fit; no nylon-6/PPA-class temperatures |
+| **Convection ovens** | 150 °C+ | The 100–140 °C schedules: PA6 at the top of its range, PPA-CF, PPS-CF, PEI (§3.5, §18.1) | Setpoint overshoot and hot spots — verify with an independent thermometer before trusting a spool to it; spool substrate limits (§30.4) |
+| **Vacuum and industrial dryers** | per spec | Production throughput; fastest dry times | Cost; industrial tier |
+| **Heated chamber, passively** (§4.3) | chamber temp | Opportunistic top-up during long prints | Not a substitute for a real dry; other spools in the same enclosure may soften |
+
+<sub><em>Table 30.1 — Drying hardware classes. The single most common mismatch: a consumer filament dryer nominally set to 90 °C executing a 100–140 °C PPA or PPS protocol — it cannot (§14.8), and the under-dried spool then fails in exactly the ways §14.8 describes. Match the hardware class to the protocol temperature in Table 3.1 before matching anything else.</em></sub>
+
+#### 30.2 Dry boxes and storage
+
+Storage is cheaper than re-drying. The standard tiers: **sealed dry boxes** (gasketed containers with bulk desiccant) hold opened spools at low humidity between prints and, fitted with PTFE pass-throughs, feed the printer directly; **vacuum bags** with desiccant archive spools that will not be used for months; **as-shipped packaging** with the vendor desiccant is fine only until first opening. Practical humidity targets, from community and vendor practice: under ~20% RH for the nylon/PVA class, under ~30% for general engineering storage. Multi-spool buffer systems (AMS-style enclosures) occupy a middle ground — most include desiccant bays and stay usefully dry for the forgiving materials, but they are storage, not drying, and the moisture-critical polymers still want an active dry before a serious print (§3.5). Thermally, chamber-adjacent storage cuts both ways (§4.3): spools above 45 °C dry passively, but soft materials can deform.
+
+#### 30.3 Desiccants
+
+**Indicating silica gel** is the workhorse: cheap in bulk, safe, regenerable in a ~100–120 °C oven for one to two hours (follow the packaging — microwave regeneration risks hot spots that melt beads), and the orange indicating variants show their state at a glance. Avoid legacy cobalt-chloride blue-indicating gel; the indicator is a regulated toxicity concern and the orange chemistry replaced it for good reason. **Molecular sieve** pulls humidity far lower than silica gel and holds it at elevated temperature — better equilibrium for bone-dry nylon storage — but regeneration needs 200 °C+, beyond practical kitchen-oven cycling, and it gives no visual state. **Calcium-chloride tubs** (DampRid-class) absorb into liquid brine: effective for cabinets, wrong for print-adjacent boxes — brine near spools and electronics is its own hazard. The practical default is bulk indicating silica gel on a regeneration rotation, with molecular sieve reserved for the driest long-term storage.
+
+#### 30.4 Spool substrates and temperature limits
+
+The ceiling on drying temperature is usually the spool, not the polymer (§3.5's PA6 note, §14.8). Ordinary plastic spools deform above roughly 80–90 °C; vendors specifying 100–140 °C protocols ship on heat-rated cardboard (Bambu's are rated to 145 °C) or expect the user to re-spool onto metal for oven cycles. Cardboard tolerates the heat but sheds edge debris that wears feeders and buffer systems (§14.8) — a real trade, not a free upgrade. For oven schedules above ~90 °C on a plastic spool, re-spooling is the honest options list.
+
+#### 30.5 Verifying dryness
+
+Three verification layers, cheapest first. **Hygrometers** in the dry box: place the sensor at spool level rather than the lid, expect ±5% RH from the inexpensive units, and read the trend over hours rather than the instant value — a freshly closed box takes time to equilibrate. **Weighing** is the most direct evidence a home workflow can produce: weigh the spool before and after drying on a 0.1 g-resolution scale; the mass lost is water driven off, and a spool that stops losing mass between cycles is as dry as that protocol will get it. Cardboard spools confound both methods — the spool itself absorbs and releases water. **The print is the final arbiter**: the symptom cluster of §14.8 (fine stringing through tuned retraction, surface roughness, audible popping, micro-bubbled beads) means wet, whatever the hygrometer said.
+
+#### 30.6 Print-from-dryer workflows
+
+For the polymers that reabsorb faster than a print finishes — PVA and BVOH by design (§20.1), PA6-class nylons and PPA in humid shops, hygroscopic elastomers — drying before the print is necessary but not sufficient: the spool must stay dry while it feeds. The standard arrangement runs PTFE from a heated dryer or desiccant dry box straight to the extruder. Two frictions to plan around: the added path length and bends raise drag, which flexible filaments tolerate poorly (§16.5), and abrasive filaments wear pass-through fittings and buffer internals not rated for them (§11.9). For multi-day engineering prints, a dryer running at holding temperature (50–70 °C) with the print feeding from it is the difference between the first layer's material state and the last layer's.
+
+### 31. Testing and qualification workflow
+
+"Bracket-test on the actual machine" is this volume's most repeated advice — it closes §1.4's anisotropy warning, §8.11's Z-strength caveat, §13.7's datasheet critique, and the §23 calibration workflow. This chapter turns it into a procedure. The scope is practitioner-grade qualification: producing defensible numbers for *your* machine, spool, and geometry. It is not accredited-laboratory testing, and nothing here substitutes for the certification pathways regulated applications require (Appendix E).
+
+#### 31.1 What testing answers that datasheets cannot
+
+A datasheet value is a ceiling measured on someone else's best-case specimen (§22.4). The design question is different: does *this part*, printed *this way*, survive *this load* in *this environment*, with margin. Between the two sit every variable the TDS holds constant and a print shop does not: orientation and anisotropy (§3.1), layer-line porosity, moisture state (§13.2), anneal state, per-spool drift (§23), and the geometry's own stress concentrations. Testing collapses all of them into one observable.
+
+#### 31.2 Coupons answer relative questions
+
+Printed test coupons — ISO 527-2 / ASTM D638-style tensile bars, ISO 178 flexural bars — are cheap and standard, but printed coupons are not molded coupons, and their absolute numbers inherit every process variable above. Use them where they are strong: **relative comparisons under controlled change.** Brand A vs brand B, dry vs conditioned, 240 °C vs 260 °C, annealed vs not, three walls vs five — printed on the same machine in the same session, coupons rank these reliably even when their absolute values would not survive an audit. When an absolute number is the requirement, test the part itself (§31.4).
+
+#### 31.3 Z-strength deserves its own test
+
+Upright-printed tensile bars under-read — layer steps and grip-zone stress concentrations initiate failure early — so treat any Z coupon number as a lower bound, or use geometries designed for the question: waisted (dog-boned in the round) cylinders, or printed hooks loaded to failure. Report Z strength as a fraction of XY from the same print session and compare against the §3.1 bands (60–85% unfilled, 40–60% fiber-filled): a healthy process lands in-band, and a low outlier is a process problem — temperature, cooling, moisture — before it is a material property. Z response to nozzle temperature and fan is steep, which makes it the single most valuable axis to bracket during §23.2's temperature-tower step for load-bearing work.
+
+#### 31.4 Bracket-testing the real part
+
+The procedure the volume keeps pointing at, in full: print **3–5 replicates** of the actual geometry at the candidate settings; mount each in a fixture that reproduces the service load path and direction; load progressively to failure — dead weights, a luggage/crane scale in a pull rig, or an inexpensive digital force gauge all produce a number; **record failure load and failure mode** (layer separation vs bulk fracture vs feature pull-out — the mode tells you what to fix); change one variable at a time and repeat. The pass criterion is stated up front: the *worst* specimen carries at least the safety factor times the service load. Scatter is the diagnostic: a spread wider than ~20–30% of the mean means the process, not the design, is the problem — go back to drying (§30), adhesion (§24), and calibration (§23) before trusting any average.
+
+#### 31.5 Condition like service
+
+Test specimens in the state the part will serve in, because state moves the answer more than most design changes. **Moisture:** nylons tested dry-as-printed overstate wet service badly (Table 13.2's dry→wet gaps; Table 14.6's 61% PA6-CF stiffness loss) — condition coupons to service humidity, by weeks at ambient or an accelerated warm-water soak, and expect conditioned nylon parts to have grown slightly (§13.2). **Anneal state:** test what production will ship — annealed if annealed, as-printed if not (§26.4). **Temperature:** if the part serves warm, test warm (§31.6). A part qualified in the wrong state is qualified for a different application.
+
+#### 31.6 Creep and temperature screening
+
+HDT is a minutes-long test; service is not (§1.4, §22.4). The practitioner's creep screen: fix a printed bar as a cantilever (or in three-point bending) under a service-representative stress, hold it in an oven at service temperature, and measure deflection at 1 hour, 24 hours, and a week. Amorphous polymers loaded near T<sub>g</sub> fail this screen quickly and visibly — exactly the §1.4 warning made observable — while a part that holds deflection through a week at temperature has earned real confidence no datasheet line provides. For hot, load-bearing applications the week of oven time is the cheapest insurance in this chapter.
+
+#### 31.7 Minimal statistics and the qualification record
+
+Print-to-print variance is real, so single specimens prove nothing. Working rules: **n ≥ 5** for anything load-bearing; report the minimum and the spread, not just the mean; design against the lower bound. A coefficient of variation around 5–10% on XY tensile indicates a healthy process (Z runs higher); a CV well beyond that is a process alarm (§31.4). Safety factors are the designer's call, but common practice for printed parts runs ~2× on static ultimate for non-critical duty and substantially higher under fatigue, impact, or moisture cycling — treat these as conventions, not standards. Finally, a qualification is only as durable as its record: log spool brand and batch code, drying state, the full calibrated profile (the Appendix B pattern), calibration date, print orientation, and conditioning — and re-verify on each new spool per §23.8, because batch drift of 5–10% is normal.
+
+### 32. Design for FDM by material
+
+Calibration (Chapter 23) makes the machine dimensionally honest; this chapter makes the geometry live with what the polymer does anyway. It is not a general design-for-additive tutorial — the preface excludes that — but the material-dependent design deltas the polymer chapters keep gesturing at, consolidated: fits by shrinkage class, fastening by family, compliant features by family, and load-path orientation.
+
+#### 32.1 Fits, clearances, and shrinkage class
+
+| **Shrinkage class** | **Polymers** | **Typical XY compensation (§23.6)** | **Design consequence** |
+| --- | --- | --- | --- |
+| **Low — amorphous** | PETG, PCTG, ABS, ASA, PC blends; PLA (slow-crystallizing, §6.1) | 0.2–0.5% | Sliding fits of 0.15–0.3 mm per side are achievable on a calibrated machine; tight bores stay round |
+| **High — semi-crystalline, unfilled** | PP, PE, PA6, PA66 | 1–2%+ | Design generous clearances (0.3–0.5 mm+); avoid long tight bores and large precise flats; expect §32.6 warp geometry rules to apply |
+| **Fiber-tamed semi-crystalline** | PP-GF/CF, PA-CF/GF, PPA-CF, PET-CF, PPS-CF | 0.2–0.5% | Near-amorphous dimensional behavior (§3.2); the composite premium buys precision as much as stiffness |
+
+<sub><em>Table 32.1 — Fit design by shrinkage class. Compensation values are the §23.6 calibration outputs; the classes, not the exact numbers, are the design input. Two universal FDM effects sit on top: holes print undersized (bead rounding plus shrinkage — compensate in the slicer or design holes 0.1–0.3 mm over, and prefer teardrop profiles for horizontal holes), and first layers flare outward (elephant foot — chamfer bottom edges 0.3–0.5 mm). One material-specific effect: nylon parts grow measurably as they condition toward service humidity (§13.2), so dimension-critical nylon assemblies should be measured at equilibrium, not off the plate (§31.5).</em></sub>
+
+#### 32.2 Walls, infill, and where strength lives
+
+Perimeters carry load; infill mostly stabilizes them. Engineering parts default to 3–5 walls (§3.1) with infill chosen for the failure mode: solid or near-solid under inserts, bearing faces, and wear surfaces (§28.3); 20–25% cubic elsewhere, remembering the top-surface dishing failure on sparse infill that §8.8 and §11.6 document. Where Z-loading is unavoidable, more walls help more than more infill.
+
+#### 32.3 Fastening by family
+
+**Heat-set inserts** are the default engineering fastener: size the boss at roughly twice the insert OD, give it the insert's length plus 2 mm of depth, and back it with local solid infill and at least two perimeters. PLA, PETG, PCTG, ABS, ASA, PC, and the nylons all take inserts well (§26.5); PLA is the easiest install of all (§6.8). **PP and PE take neither adhesives nor inserts well** — the low-energy surface defeats glue and the creep-prone matrix relaxes around inserts, so design through-bolts and mechanical interlocks instead (§11.8). **Printed threads** work from roughly M8 and coarser; below that, tap or insert. **Tapped threads** hold best in the ductile and high-crystallinity materials — PCTG (Table 8.7) and POM (§17.2) — and worst in brittle PLA. **Sustained bolt preload** relaxes by creep in every printed polymer, worst in PLA (§6.8): re-torque schedules, shoulder screws, or through-bolted metal stacks are the fixes for joints that must stay tight.
+
+#### 32.4 Compliant features by family
+
+Snap-fits, clips, and latches: PETG, PCTG, PP, and the nylons survive many cycles; PLA fractures on early cycles; printed PC fails at layer lines and sharp internal corners despite the resin's ductility — radius the flexure root and orient the flexure in-plane (§26.5). Living hinges: unfilled PP copolymer is the only fully credible printed living hinge (§11.10), with PA12/PA612 serviceable at lower cycle counts and TPU/PEBA covering the soft end (§16.11). The absolute rule from §29.5: no fiber-filled grade in any flexure, hinge, or snap-fit — the fibers create the fatigue planes the feature will fail along (§14.4).
+
+#### 32.5 Orientation and load path
+
+Orient so principal stress runs in XY (§3.1); where a feature must load in Z, redesign rather than hope — dovetails, through-bolts, or splitting the part and bonding across the joint move the load off the layer interface. Wear and sliding faces belong on perimeter walls, not stepped top/bottom surfaces (§28.3). Overhang planning interacts with material: fiber-filled beads bridge better (§29.2), elastomers droop early, and the fan-restricted engineering polymers (§10.6, §15.9) cannot buy overhang quality with cooling the way PLA can — design the overhangs out instead.
+
+#### 32.6 Warp-aware geometry
+
+For the high-shrink families (§3.2, Chapters 10–11): radius external corners generously — shrinkage stress concentrates at sharp corners and starts the lift there; break up large uninterrupted flat slabs with ribs, cutouts, or crowned surfaces rather than fighting them with adhesive alone; keep first-layer contact area high where grip is needed and design brim or mouse-ear allowances into the part's finish expectations; and favor several smaller bonded parts over one warp-prone monolith when the geometry allows. The bed-adhesion chapter (§24) supplies the process half of this contract; the geometry half is cheaper.
 
 </div>
 

@@ -9,7 +9,7 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
 - **Hardware envelope:** Prosumer FFF: nozzle to ~350 °C, bed to ~120 °C, chamber to ~65 °C, hardened nozzle (abrasive-rated)
 - **Scope:** Polyesters, polyolefins, polyamides, polycarbonate blends, styrenics, elastomers, high-performance specialty polymers
 - **Reading level:** Engineering practitioner; assumes FDM basics
-- **License:** CC BY-NC-ND 4.0 - free, non-commercial use; see Appendix E
+- **License:** CC BY-NC-ND 4.0 - free, non-commercial use; see Appendix G
 
 ## Contents
 
@@ -53,7 +53,19 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
   - [26. Post-processing strategies](FDM-Part-XII-Cross-cutting-workflows#26-post-processing-strategies)
   - [27. Cost and procurement landscape](FDM-Part-XII-Cross-cutting-workflows#27-cost-and-procurement-landscape)
   - [28. Tribological filaments](FDM-Part-XII-Cross-cutting-workflows#28-tribological-filaments)
+  - [29. Fiber reinforcement fundamentals](FDM-Part-XII-Cross-cutting-workflows#29-fiber-reinforcement-fundamentals)
+  - [30. Moisture management and drying hardware](FDM-Part-XII-Cross-cutting-workflows#30-moisture-management-and-drying-hardware)
+  - [31. Testing and qualification workflow](FDM-Part-XII-Cross-cutting-workflows#31-testing-and-qualification-workflow)
+  - [32. Design for FDM by material](FDM-Part-XII-Cross-cutting-workflows#32-design-for-fdm-by-material)
 - **[Appendices](FDM-Appendices)**
+  - [A. Master cross-polymer property comparison](FDM-Appendices#appendix-a--master-cross-polymer-property-comparison)
+  - [B. Example calibrated filament profiles](FDM-Appendices#appendix-b--example-calibrated-filament-profiles)
+  - [C. Brand index](FDM-Appendices#appendix-c--brand-index)
+  - [D. Consolidated references](FDM-Appendices#appendix-d--consolidated-references)
+  - [E. Regulatory and compliance quick reference](FDM-Appendices#appendix-e--regulatory-and-compliance-quick-reference)
+  - [F. Glossary and abbreviations](FDM-Appendices#appendix-f--glossary-and-abbreviations)
+  - [G. License and terms of use](FDM-Appendices#appendix-g--license-and-terms-of-use)
+- **[Changelog](Changelog)**
 
 ---
 

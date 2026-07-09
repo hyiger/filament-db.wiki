@@ -6,6 +6,8 @@
 
 _Support filaments — the soluble PVA/BVOH pair and their proprietary alternatives — and the niche polymers PHA, PCL, and PVB — two biodegradables and the IPA-smoothable PVB: polymers chosen for what they enable (dissolvable interfaces, warm-water post-forming, IPA smoothing, industrial compostability) rather than for their mechanical envelope._
 
+_Chapters: [20 Soluble support polymers](#20-soluble-support-polymers-pva-bvoh-proprietary) · [21 Niche polymers](#21-niche-polymers-pha-pcl-pvb)_
+
 ### 20. Soluble support polymers (PVA, BVOH, proprietary)
 
 Soluble support filaments enable internal geometries and overhangs that breakaway supports cannot reach: enclosed cavities, undercut features, trapped overhangs, and parts where surface finish in the support-contact area must be smooth. The supports are printed alongside the model in dual-extruder or single-extruder multi-material configurations, then dissolved away in a water bath after printing. Two principal chemistries dominate the consumer market — PVA (polyvinyl alcohol) and BVOH (butenediol vinyl alcohol copolymer) — with several proprietary alternatives for specific applications.

@@ -6,6 +6,8 @@
 
 _The polyester family in FDM: PETG and PCTG, the glycol-modified copolyesters that dominate functional printing, and PET with its reinforced PET-CF and PET-GF grades._
 
+_Chapters: [7 PETG and the copolyesters](#7-petg-and-the-copolyester-family) · [8 PCTG deep dive](#8-pctg--deep-dive) · [9 PET and reinforced PET](#9-pet-and-reinforced-pet-grades)_
+
 ### 7. PETG and the copolyester family
 
 PETG (polyethylene terephthalate glycol-modified) is the workhorse functional filament: easier to print than ABS, tougher than PLA, chemically resistant to a wider range of solvents than either, and available from essentially every filament manufacturer at $15–25/kg. The copolyester family extends beyond strict PETG into marketed-as-CPE, nGen, AthenaX, and t-glase variants · all chemically related, all amorphous glycol-modified copolyesters.
@@ -43,6 +45,34 @@ Nozzle 230–250 °C (some impact-modified grades up to 260 °C), bed 80–90 °
 #### 7.5 Application fit
 
 PETG is the right choice for: functional prototypes that need toughness PLA lacks, parts that see occasional bumps but not sustained impact, transparent enclosures (in clear grades), indoor mechanical parts that see service up to 60 °C, parts requiring food-contact compatibility at the resin level (not the printed surface). It is _not_ the right choice for: parts that see repeated drops or impact loading (use PCTG or PC blend), parts above 70 °C service (T<sub>g</sub> ceiling), outdoor UV exposure exceeding a few months (use ASA), or precision-fit assemblies where the higher moisture sensitivity and shrinkage variability matter.
+
+#### 7.6 Reinforced PETG (PETG-CF, PETG-GF)
+
+Reinforced PETG is among the most-sold consumer engineering filaments, and it earns that position by a different route than the reinforced PET of Chapter 9. Chopped carbon fiber at the typical 10–20 wt% roughly doubles PETG's modulus (from ~2 GPa into the 4–6 GPa class, brand- and loading-dependent), suppresses the already-modest shrinkage, gives the matte surface that hides layer lines, and makes large flat parts noticeably more dimensionally stable. What it does _not_ do is raise the service-temperature ceiling in any useful way: the matrix stays amorphous, so the part still creeps above PETG's ~75–80 °C glass transition no matter how stiff the fibers make it below that ceiling. This is the operative difference from PET-CF (§9.3), whose semi-crystalline matrix — printed hot, cooled slow, or annealed — carries load meaningfully higher. Choose PETG-CF for stiff, stable, easy-printing fixtures at room-to-warm temperatures; step up to PET-CF when the temperature axis matters.
+
+The rest is the standard chopped-fiber contract (Chapter 29): elongation collapses from PETG's 8–25% to a few percent, unnotched toughness drops, a hardened nozzle is mandatory, and drying matters more than for unfilled PETG because the fiber–matrix interface accelerates moisture uptake (§9.3). Print 10–20 °C hotter than the same vendor's unfilled PETG, with reduced or zero part cooling for strength-critical parts. Bambu PETG-CF and 3DXTech CarbonX PETG+CF are representative of the documented tier, and much of the budget market now carries a PETG-CF SKU; glass-fiber PETG-GF grades exist but are much rarer, occupying the same tougher-but-less-stiff position relative to CF that §13.4 describes for the nylons. As with every fiber-filled category, loading disclosure varies by vendor (§2.5), and cross-brand "PETG-CF" is not one material.
+
+#### 7.7 Brand landscape
+
+PETG is a commodity: essentially every manufacturer sells one at $15–25/kg, and the §7.2 envelope with its ±15% tensile and ±50% elongation spread is the honest summary of what that market delivers. The survey below is by selection axis rather than exhaustive roster.
+
+| **Brand** | **Product** | **$/kg** | **Notable** |
+| --- | --- | --- | --- |
+| **Prusament** | PETG | ~30 | Published printed-specimen TDS; ±0.02 mm; the documentation benchmark for the category |
+| **Polymaker** | PolyLite PETG; PolyMax PETG | ~20 / ~22 | PolyMax is the impact-modified outlier whose envelope sits near PCTG (§7.4, Table 8.5) |
+| **Bambu Lab** | PETG HF; PETG-CF | ~20 / ~30 | HF grade is rheology-tuned for high-flow ecosystem printing; CF grade per §7.6 |
+| **Spectrum** | PET-G Premium | ~20–25 | Large color catalog; consistent European mid-tier with published TDS |
+| **Fiberlogy** | Easy PET-G | ~25 | ±0.02 mm tolerance; sibling to its PCTG line |
+| **FormFutura** | HDglass | ~30 | High-clarity positioning within the copolyester X-line family |
+| **Overture, eSUN, Sunlu** | PETG | ~13–18 | The budget default; adequate for prototyping, variable on elongation and moisture packaging |
+
+<sub><em>Table 7.2 — PETG brand landscape (early 2026). Prices are typical 1 kg / 1.75 mm retail; expect ±15% drift. The named-resin copolyester variants (nGen, CPE, t-glase, AthenaX) are covered in §7.4 rather than here. Selection guidance: for parts with a job to do, a documented-TDS brand costs $5–10 more per spool and removes the largest source of variance in the category; for cosmetic and prototype work the budget tier is fine. The brand-variance warning of §1.4 applies with full force — "PETG" spans a wider real property range than any other commodity label.</em></sub>
+
+#### 7.8 Post-processing
+
+PETG's post-processing profile is defined by what its chemical resistance forecloses: there is no household-tier solvent-smoothing route. Acetone does not smooth PETG (it attacks without flowing, leaving a degraded matte surface); ethyl acetate is marginal and inconsistent; dichloromethane dissolves PETG but sits behind the Table 26.1 regulatory wall and a fume hood. The practical finishing routes are mechanical and coating-based: wet sanding through progressive grits (PETG smears under friction heat like PLA — keep it wet and slow, §26.1), 2K epoxy or XTC-3D for gloss, and standard painting after a 320-grit key and a plastic-bonding primer. Brief heat-gun passes gloss small areas but overshoot easily into distortion.
+
+Assembly is a strength. PETG glues well with CA and structural epoxies, holds heat-set inserts cleanly (§26.5), taps and threads acceptably (PCTG holds threads better — Table 8.7), and snap-fits survive many cycles thanks to the 8–25% elongation. Annealing is a stress-relief operation only — amorphous, no crystallinity to develop — worth 60–70 °C for 2–4 hours on parts with thick sections or machining ahead of them, with no HDT gain (§26.4). For transparent parts, wet-sand to 2000 grit and polish, or coat; clear PETG rewards the effort with near-window results on flat faces.
 
 ### 8. PCTG — deep dive
 
@@ -213,7 +243,7 @@ poorly to PLA — useful as a release interface for PLA supports, deliberately. 
 
 **Resin identity is rarely disclosed.** Most filament TDSs identify the material as “PCTG” without naming the resin. Whether any given spool is Tritan, generic Eastman PCTG (Eastar series), SK Skygreen or a Chinese copolyester materially affects performance — and is generally only inferable from price and property envelope.
 
-**Z-direction values are largely unpublished.** Vendors publish XY tensile and Izod; Z values can be 15–40% lower. Engineering design requires bracket testing on the actual machine.
+**Z-direction values are largely unpublished.** Vendors publish XY tensile and Izod; Z values can be 15–40% lower. Engineering design requires bracket testing on the actual machine — Chapter 31 gives the procedure.
 
 **UV field-life data is sparse.** “UV resistant” on a TDS rarely comes with hours of QUV exposure or color-shift data. Outdoor service life claims should be tested, not trusted.
 
