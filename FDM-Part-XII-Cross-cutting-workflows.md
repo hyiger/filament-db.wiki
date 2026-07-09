@@ -119,7 +119,7 @@ Bed ad­he­sion is the in­ter­fa­cial chem­istry prob­lem framed in §3.3:
 | **PC / PC blend** | G10 garolite (long-term) | glue stick / PVP on PEI | 100–115 | Over-grips PEI catastrophically; release layer non-negotiable |
 | **PC-CF / PC-GF / ESD-PC** | G10 garolite | Magigoo PC | 100–120 | Hardened nozzle mandatory; bed temperature near upper bound |
 | **PC/PTFE** | smooth PEI | Magigoo PC | 90–120 | All-metal hotend required; chamber recommended |
-| **TPU / TPE** | textured PEI or CryoGrip Glacier (40–50 °C) | glue stick as release if smooth PEI used | 40–60 | Over-grips smooth PEI; release layer if smooth surface needed |
+| **TPU / TPE** | textured PEI or CryoGrip Glacier (40–50 °C) | glue stick as release if smooth PEI used | 40–70 (64D+ hard grades at the top end) | Over-grips smooth PEI; release layer if smooth surface needed |
 | **TPEE** | textured PEI or CryoGrip Glacier | glue stick as release if smooth PEI used | 50–70 | Similar to TPU; higher bed than soft TPU |
 | **PEBA** | smooth PEI | none | 50–60 | Releases cleanly without adhesive; easier than TPU |
 | **PMMA** | smooth PEI | glue stick | 100–110 | Brittle; thermal stress dominates; cool fully |
@@ -286,7 +286,7 @@ Fil­a­ment cost spans a roughly 30× range across the poly­mers in this vol­
 | **Commodity** | 15–25 | PLA, PETG, generic ABS, generic ASA, HIPS, generic CoPA, eSun/Sunlu budget brands |
 | **Mid-engineering** | 25–50 | PCTG (Spectrum, 3D-Fuel, Fiberlogy), PolyMax PETG, PolyMax PC, Bambu PC, Prusament PETG, ASA premium brands, unfilled PA12 |
 | **Engineering** | 50–100 | Prusament PC Blend, PA-CF (Polymaker, Bambu), TPU 95A premium (NinjaTek, Polymaker), PVDF entry-tier |
-| **Specialty** | 100–250 | PA-CF premium, PPA-CF (Bambu, 3DXTech), PPS-CF, ESD-PC, FR-PC, PEBA (3DXTech, Forward AM), PVDF specialty grades |
+| **Specialty** | 100–250 | PA-CF premium, PPA-CF (Bambu, 3DXTech), PPS-CF, ESD-PC, FR-PC, PEBA (3DXTech 3DXLABS, Fillamentum), PVDF specialty grades |
 | **Ultra** | 250–500+ | PEEK, PEKK, PEI 1010-CF, Prusament PC Space Grade Black, ThermaX PSU/PPSU, specialty industrial-grade products |
 
 <sub><em>Table 27.1 — Fil­a­ment price tiers (early 2026 re­tail; ±20% drift typ­i­cal across re­gions and bulk quan­ti­ties). The cost step from com­mod­i­ty to mid-en­gi­neer­ing is rough­ly 2×; from mid-en­gi­neer­ing to en­gi­neer­ing is an­oth­er 2×; from en­gi­neer­ing to spe­cial­ty is roughly 2–2.5×; from spe­cial­ty to ultra is an­oth­er 2–4×. Pro­cure­ment de­ci­sions should map the cost tier to the ap­pli­ca­tion's bind­ing con­straint.</em></sub>

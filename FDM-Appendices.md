@@ -102,13 +102,13 @@ Con­sol­i­dat­ed prop­er­ty ta­bles across the poly­mer fam­i­lies in 
 | **PMMA** | 240–270 | 100–110 | enclosed | 90 °C, 4–6 h | 2 |
 | **POM** | 210–230 | 100–115 | optional + ventilation | 80 °C, 4–6 h | 2 |
 | **PVDF** | 230–250 | 90–110 | optional | 80 °C, 4–6 h | 2 |
-| **TPU / TPE** | 220–260 | 40–70 | optional | 50–65 °C, 4–6 h | 1 |
+| **TPU / TPE** | 220–260 | 40–70 | optional | 50–65 °C, 4–6 h | 1 (f) |
 | **TPEE** | 230–250 | 50–70 | optional | 65–75 °C, 6–8 h | 1 |
 | **PEBA** | 225–250 | 50–60 | optional | 70–80 °C, 6–8 h | 2 |
 | **PVA / BVOH** | 195–225 | 50–65 | none | 45–60 °C, 8–12 h | 1 |
 | **PVB** | 215±10 | 70–80 | none | 45 °C, 8 h | 1 |
 
-<sub><em>Table A.3 — Process en­ve­lope and hard­ware tier across the poly­mer fam­i­lies. The tier col­umn maps to the §4 hard­ware def­i­ni­tions: Tier 1 base­line desk­top, Tier 2 en­gi­neer­ing desk­top, Tier 3 ac­tive-cham­ber en­gi­neer­ing, Tier 4 ultra-high-tem­per­a­ture in­dus­tri­al (be­yond pro­sumer scope). Fil­a­ment se­lec­tion out­side the hard­ware's tier ca­pa­bil­i­ty pro­duces un­re­li­able re­sults. *PEI-CF strad­dles the Tier 3/Tier 4 bound­ary: it has been run marginally in 65 °C Tier 3 active chambers, but its 140–155 °C bed and 350–390 °C noz­zle ex­ceed the Tier 3 en­ve­lope de­fined in §4 (bed <=120 °C) and re­quire Tier 4 ther­mal hard­ware. Treat it as bound­ary hard­ware, not stan­dard Tier 3. (d) PPA dry­ing guid­ance varies by brand: the upper end (~140 °C, 8–12 h) suits the high­er-melt­ing en­gi­neer­ing PPAs such as Bambu PPA-CF, while the print­abil­i­ty-mod­i­fied grades such as Sir­aya Fi­bre­heart PPA spec­i­fy a milder 80–100 °C for 4–6 h and treat dry­ing as need­ed only when mois­ture symp­toms ap­pear. Fol­low the spool's own datasheet rather than a sin­gle fam­i­ly sched­ule. (e) Mainstream PCTG grades specify 250–270 °C (Spectrum, Fiberlogy) up to 260–280 °C (Tritan-class 3D-Fuel) — above the Tier 1 nozzle ceiling, so Tier 2 hotend capability is required, though no enclosure.</em></sub>
+<sub><em>Table A.3 — Process en­ve­lope and hard­ware tier across the poly­mer fam­i­lies. The tier col­umn maps to the §4 hard­ware def­i­ni­tions: Tier 1 base­line desk­top, Tier 2 en­gi­neer­ing desk­top, Tier 3 ac­tive-cham­ber en­gi­neer­ing, Tier 4 ultra-high-tem­per­a­ture in­dus­tri­al (be­yond pro­sumer scope). Fil­a­ment se­lec­tion out­side the hard­ware's tier ca­pa­bil­i­ty pro­duces un­re­li­able re­sults. *PEI-CF strad­dles the Tier 3/Tier 4 bound­ary: it has been run marginally in 65 °C Tier 3 active chambers, but its 140–155 °C bed and 350–390 °C noz­zle ex­ceed the Tier 3 en­ve­lope de­fined in §4 (bed <=120 °C) and re­quire Tier 4 ther­mal hard­ware. Treat it as bound­ary hard­ware, not stan­dard Tier 3. (d) PPA dry­ing guid­ance varies by brand: the upper end (~140 °C, 8–12 h) suits the high­er-melt­ing en­gi­neer­ing PPAs such as Bambu PPA-CF, while the print­abil­i­ty-mod­i­fied grades such as Sir­aya Fi­bre­heart PPA spec­i­fy a milder 80–100 °C for 4–6 h and treat dry­ing as need­ed only when mois­ture symp­toms ap­pear. Fol­low the spool's own datasheet rather than a sin­gle fam­i­ly sched­ule. (e) Mainstream PCTG grades specify 250–270 °C (Spectrum, Fiberlogy) up to 260–280 °C (Tritan-class 3D-Fuel) — above the Tier 1 nozzle ceiling, so Tier 2 hotend capability is required, though no enclosure. (f) The TPU/TPE window spans hardness grades: soft through 95A grades stay within the Tier 1 nozzle ceiling, while the 64D+ hard grades run up to 260 °C (Appendix B.2) and need Tier 2 hotend capability.</em></sub>
 
 ### Appendix B — Example calibrated filament profiles
 
@@ -162,7 +162,7 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **eSun** | PVA, eTPU-95A, generic Nylon (CoPA), generic engineering filaments (budget tier) | 13, 16, 20 |
 | **Essentium** | PCTG (Tritan) — legacy: exited filament production in the Nexa3D restructuring; PCTG line taken over by 3D-Fuel | 8 |
 | **Fiberlogy** | PCTG, Nylon PA12, PA12-GF, PP, R PP (recycled), Inox metal-filled | 7, 8, 11, 13 |
-| **Fillamentum** | PP 2320, Porthcurno (with Fishy Filaments; 100% ocean-recovered PA6 from fishing nets), NonOilen PLA/PHA | 11, 13, 21 |
+| **Fillamentum** | PP 2320, Porthcurno (with Fishy Filaments; 100% ocean-recovered PA6 from fishing nets), NonOilen PLA/PHA, Flexfill PEBA 90A | 11, 13, 16, 21 |
 | **Flashforge** | PPS-CF (LUVOCOM), PPA-CF, PEEK (limited) | 14, 18, 19 |
 | **FormFutura** | AthenaX (PCTG-class), ApolloX (ASA), TitanX (ABS), Centaur PP, Atlas Support | 7, 10, 11, 20 |
 | **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU 64D/85A/95A | 15, 16 |
@@ -183,7 +183,7 @@ Al­pha­bet­i­cal index of fil­a­ment brands cited in this vol­ume, with t
 | **Spectrum** | Premium PCTG, PCTG CF10, PCTG GF, HDPE, PC CF, PC/PTFE, PC/ABS FR V0, ABS, ASA, PLA | 7, 8, 10, 12, 15 |
 | **Sunlu** | TPU 95A, PETG, PLA, generic Nylon (budget tier) | 7, 11, 13, 16 |
 | **Tangled Filament** | PCTG (aggressive pricing target) | 8 |
-| **Verbatim** | BVOH (soluble support); Primalloy (TPE flexible) | 20, 16 |
+| **Verbatim** | BVOH (soluble support) | 20 |
 
 ### Appendix D — Consolidated references
 

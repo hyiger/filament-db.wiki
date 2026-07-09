@@ -175,7 +175,7 @@ Wa­ter­tight con­tain­ers, chem­i­cal bot­tles, fuel-re­sis­tant com­p
 
 #### 12.3 Other polyolefins: EVA, COC, COP
 
-**EVA** (eth­yl­ene-vinyl ac­etate) ap­pears in some flex­i­ble-foam fil­a­ment nich­es; it bridges into TPU ter­ri­to­ry and is treat­ed in Chap­ter 16. **Cyclic olefin copoly­mer (COC)** and **cyclic olefin poly­mer (COP)** are clear, low-mois­ture-ab­sorp­tion poly­mers used in med­i­cal and op­ti­cal ap­pli­ca­tions; avail­able as fil­a­ment from a few spe­cial­ty ven­dors but es­sen­tial­ly ab­sent from the con­sumer mar­ket. Both are amor­phous, print at 240–280 °C, and re­quire PEI or poly­olefin-com­pat­i­ble bed strate­gies de­pend­ing on the spe­cif­ic grade.
+**EVA** (eth­yl­ene-vinyl ac­etate) ap­pears in some flex­i­ble-foam fil­a­ment nich­es; it bridges into TPU territory; Chapter 16 mentions it only in passing, and no mainstream FDM EVA filament exists. **Cyclic olefin copoly­mer (COC)** and **cyclic olefin poly­mer (COP)** are clear, low-mois­ture-ab­sorp­tion poly­mers used in med­i­cal and op­ti­cal ap­pli­ca­tions; avail­able as fil­a­ment from a few spe­cial­ty ven­dors but es­sen­tial­ly ab­sent from the con­sumer mar­ket. Both are amor­phous, print at 240–280 °C, and re­quire PEI or poly­olefin-com­pat­i­ble bed strate­gies de­pend­ing on the spe­cif­ic grade.
 
 </div>
 

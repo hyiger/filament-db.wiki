@@ -4,7 +4,7 @@
 
 ## Part IX — Specialty engineering thermoplastics
 
-_Three specialty engineering thermoplastics — PMMA, POM, PVDF — that share a hardware tier (Tier 2 to low Tier 3) while addressing three unrelated application axes: optical clarity and outdoor UV endurance, low-friction wear, and near-universal chemical resistance. Small markets, specialty vendors, and — for POM — a genuine processing hazard._
+_Three specialty engineering thermoplastics — PMMA, POM, PVDF — that share a hardware tier (Tier 2 to low Tier 3) while addressing three unrelated application axes: optical clarity and outdoor UV endurance, low-friction wear, and broad chemical resistance. Small markets, specialty vendors, and — for POM — a genuine processing hazard._
 
 ### 17. PMMA, POM, PVDF
 
