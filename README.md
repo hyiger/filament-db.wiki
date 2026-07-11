@@ -35,5 +35,5 @@ installs `hooks/pre-push` into `.git/hooks/`, so `git push` refuses to publish a
 ### Layout notes
 
 - Every `.md` file is a wiki page except `_Sidebar.md` (navigation) — keep non-page tooling in non-Markdown files.
-- `FDM-Wiki-Review-Report.md` is a review artifact excluded by name from all three checks.
+- Review/audit report artifacts (`FDM-Wiki-Review-Report.md`, `Accuracy-Audit-*.md`, `Documentation-Accuracy-Fix-Report.md`) are not wiki source: the hygiene check skips them by name, the reference checks read only wiki source pages, and the files are deliberately left untracked.
 - Scripts assume the repo root as the working directory.

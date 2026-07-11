@@ -65,7 +65,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **ABS** | 1.0–1.1 | 30–45 | ~2 | 10–40 | 15–25 |
 | **ASA** | 1.05–1.1 | 30–45 | ~2 | 10–35 | 15–25 |
 | **HIPS** | 1.03–1.05 | ~34 | ~1.9 | — (d) | — (d) |
-| **PP unfilled** | 0.90–0.91 | 15–25 | 1.0–1.4 | 100–600 | 5–15 (f) |
+| **PP unfilled** | 0.90–0.91 | 10–25 | 0.25–1.4 | 100–800+ | 5–15 (f) |
 | **PP-GF (15–30%)** | 1.05–1.15 | 30–50 | 2.0–3.0 | 3–10 | 7–12 (f) |
 | **PP-CF (15–30%)** | 0.91–1.00 | 25–45 | 2.0–4.0 (to ~6.5, FL900PP-CF) | 3–6 | 10–15 (f) |
 | **PA6 dry** | 1.13 | 70–85 | 2.0–3.0 | 30 / 5 (Z) | 5–8 |
@@ -96,7 +96,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **ABS / ASA** | 240–270 | 95–110 | enclosed | 60–70 °C, 4–6 h | 2 |
 | **HIPS** | 230–250 | 100–110 | enclosed | 60–70 °C, 4–6 h | 1–2 (g) |
 | **PP family** | 200–280 | 20–105 | optional | unfilled: not required; GF/CF: follow TDS (some specify none; some 60–80 °C, 4–6 h) | 1 (unfilled) / 2 (GF, CF) |
-| **PE / HDPE** | 210–230 (Braskem); 260–290 (Spectrum Low-Warp) | — | — | — | — |
+| **PE / HDPE** | 210–230 (Braskem); 260–290 (Spectrum Low-Warp) | 80–100 (Spectrum) | optional; recommended for larger prints (Spectrum) | not required (Spectrum) | 2 |
 | **PA12 / 612 / 11** | 245–275 | 60–90 | open OK; passive beneficial | 70–80 °C, 8–12 h | 2 |
 | **PA6** | 260–280 | 90–110 | passive 40–50 | 80–90 °C, 10–16 h | 2 |
 | **PA66** | 280–300 | 90–110 | passive 40–50 | 80–90 °C, 10–16 h | 2 |
@@ -104,7 +104,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **PPA (unfilled)** | 275–310 | 70–110 | passive 40–60 | 80–140 °C, 4–12 h (d) | 3 |
 | **PPA-CF / GF** | 280–320 | 90–120 | active 55–65 | 80–140 °C, 4–12 h (d) | 3 |
 | **PC blend** | 260–290 | 100–115 | passive 40–50 | 80–100 °C, 6–8 h | 2 |
-| **PC-CF / GF** | 275–300 | 100–115 | passive 40–50 | 90–110 °C, 8–10 h | 3 |
+| **PC-CF / GF** | 275–330 (Ultrafuse PC GF30: 280–330) | 100–115 | passive 40–50 | 90–110 °C, 8–10 h | 3 |
 | **ESD-PC** | 270–300 | 110–120 | passive 45–60 | 80–100 °C, 6–8 h | 2 |
 | **FR-PC** | 240–280 | 90–110 | passive 40–50 | 60–80 °C, 4–16 h | 2 |
 | **PPS-CF** | 320–350 | 80–120 | product-dependent: none (Polymaker, Flashforge) to 60–90 (Bambu) | per TDS: Bambu 100–140 °C, 8–12 h; Flashforge 120 °C, ≥8 h | 3 |
@@ -112,14 +112,14 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **PEEK / PEKK** | 380–440 | 140–155 | active 85+ | 120–130 °C, >=4 h | 4 |
 | **PMMA** | 240–270 | 100–110 | enclosed | 90 °C, 4–6 h | 2 |
 | **POM** | 210–230 | 100–115 | optional + ventilation | 80 °C, 4–6 h | 2 |
-| **PVDF** | 230–250 | 90–110 | optional | 80 °C, 4–6 h | 2 |
+| **PVDF** | 235–265 (FluorX 245–265) | 90–110 | optional | 80 °C, 4–6 h | 2 |
 | **TPU / TPE** | 220–260 | 40–70 | optional | 50–65 °C, 4–6 h | 1 (f) |
 | **TPEE** | 230–250 | 50–70 | optional | 65–75 °C, 6–8 h | 1 |
 | **PEBA** | 225–250 | 50–90 | optional | 70–80 °C, 6–8 h | 1 |
 | **PVA / BVOH** | 195–225 | 50–65 | none | 45–60 °C, 8–12 h | 1 |
 | **PVB** | 215±10 | 70–80 | none | 45 °C, 8 h | 1 |
-| **PHA / PLA-PHA** | 200–220 (blends print PLA-like; pure PHA per vendor) | 0–60 (some grades cold-bed) | none | per vendor TDS | 1 |
-| **PCL** | 85–95 | 20–30 | none | rarely needed; keep well below T<sub>m</sub> ~60 °C | 1 |
+| **PHA / PLA-PHA** | 200–220 (blends print PLA-like; pure PHA per vendor) | 20 (cold-bed)–60 | none | per vendor TDS | 1 |
+| **PCL** | 100–140 by grade (3D-pen grades 80–100) | 20–30 | none | rarely needed; keep well below T<sub>m</sub> ~60 °C | 1 |
 
 <sub><em>Table A.3 — Process envelope and hardware tier across the polymer families. The tier column maps to the §4 hardware definitions: Tier 1 baseline desktop, Tier 2 engineering desktop, Tier 3 active-chamber engineering, Tier 4 ultra-high-temperature industrial (beyond prosumer scope). Filament selection outside the hardware's tier capability produces unreliable results. *PEI-CF straddles the Tier 3/Tier 4 boundary: it has been run marginally in 65 °C Tier 3 active chambers, but its 140–155 °C bed and 350–390 °C nozzle exceed the Tier 3 envelope defined in §4 (bed <=120 °C) and require Tier 4 thermal hardware. Treat it as boundary hardware, not standard Tier 3. (d) PPA drying guidance varies by brand: the upper end (~140 °C, 8–12 h) suits the higher-melting engineering PPAs such as Bambu PPA-CF, while the printability-modified grades such as Siraya Fibreheart PPA specify a milder 80–100 °C for 4–6 h and treat drying as needed only when moisture symptoms appear. Follow the spool's own datasheet rather than a single family schedule. (e) Mainstream PCTG grades specify 250–270 °C (Spectrum, Fiberlogy) up to 260–280 °C (Tritan-class 3D-Fuel) — above the Tier 1 nozzle ceiling, so Tier 2 hotend capability is required, though no enclosure. (f) The TPU/TPE window spans hardness grades: soft through 95A grades stay within the Tier 1 nozzle ceiling, while the 64D+ hard grades run up to 260 °C (Appendix B.2) and need Tier 2 hotend capability; the TPEE and PEBA windows top out at 250 °C and sit within Tier 1, PEBA's more demanding drying notwithstanding. (g) HIPS spans the tier boundary: Table 4.1 lists it as Tier-1-accessible for smaller parts (bed ≤100 °C), while the enclosed 100–110 °C practice of Table 10.3 is Tier 2 discipline for warp-prone parts — the enclosure, not the nozzle, is the binding constraint.</em></sub>
 
@@ -178,7 +178,7 @@ Alphabetical index of filament brands cited in this volume, with their primary p
 | **eSun** | PLA+, PETG, PVA, eTPU-95A, generic Nylon (CoPA) (budget tier) | 6, 7, 13, 16, 20, 27 |
 | **Essentium** | PCTG (Tritan) — legacy: exited filament production in the Nexa3D restructuring; PCTG line taken over by 3D-Fuel | 8 |
 | **Fiberlogy** | PCTG, Easy PET-G, ASA, Nylon PA12, PA12-GF, PP, R PP (recycled), BVOH | 7, 8, 10, 11, 13, 20, 27 |
-| **Fillamentum** | Extrafill PLA, PP 2320, Porthcurno (with Fishy Filaments), NonOilen PLA/PHA, Flexfill PEBA 90A | 6, 11, 16, 17, 21, 27 |
+| **Fillamentum** | Extrafill PLA, PP 2320, Porthcurno (with Fishy Filaments), NonOilen PLA/PHA, Flexfill PEBA 90A | 6, 11, 16, 17, 21, 24, 27 |
 | **Fishy Filaments** | Porthcurno (100% ocean-recovered PA6, sold with Fillamentum), OrCA (adds 10% CF) | 27 |
 | **Flashforge** | PPS-CF (LUVOCOM), PPA-CF, PEEK (limited) | 14, 18, 19, 24 |
 | **FormFutura** | AthenaX (PCTG), ApolloX (ASA), TitanX (ABS), HDglass (PETG), Centaur PP, Atlas Support | 7, 8, 10, 11, 20 |
@@ -276,7 +276,7 @@ Resin TDS and SDS documents on these domains are versioned; cite the version sho
 
 **D.5 Editorial scope and revision context** This volume was compiled May 2026, with brand surveys current to early 2026 and calibration profiles measured on the author's prosumer hardware in 2025–2026. The polymer-chemistry foundations and process-physics principles will remain accurate; the brand surveys, price ranges, and specific product availability will drift and should be verified against current vendor data for procurement decisions. Errata and updates are tracked on the author's GitHub repository alongside the supporting calibration methodology and the associated slicer calibration-edition fork.
 
-**Revision and verification policy.** The volatile content classes — brand surveys, prices, product availability, and regulatory notes — should be re-verified against live sources on a roughly six-month cadence, with the check date recorded in the affected table note; the chemistry and process-physics content does not drift. Verification history: compiled May 2026; four independent accuracy passes in July 2026 corrected 173 findings (pass 4, July 10, was a full-content audit of every content page against primary sources, itemized finding-by-finding in its pass commit), and a full external review of accuracy, organization, and coverage was implemented in July 2026 (Chapters 29–32 and Appendices E–F date from that pass). The itemized changes are tracked in the repository commit history; regulatory notes last checked July 2026.
+**Revision and verification policy.** The volatile content classes — brand surveys, prices, product availability, and regulatory notes — should be re-verified against live sources on a roughly six-month cadence, with the check date recorded in the affected table note; the chemistry and process-physics content does not drift. Verification history: compiled May 2026; five independent accuracy passes in July 2026 corrected 183 findings (pass 4 was a full-content audit of every content page against primary sources, pass 5 a consolidation-drift follow-up — each itemized finding-by-finding in its pass commit), and a full external review of accuracy, organization, and coverage was implemented in July 2026 (Chapters 29–32 and Appendices E–F date from that pass). The itemized changes are tracked in the repository commit history; regulatory notes last checked July 2026.
 
 **D.6 Source ledger** Where a specific document version, revision, or docket number is known, it is recorded here so a numeric claim can be audited against the exact source revision. Values without a versioned entry are traceable only to the vendor domain and retrieval window per D.2; extend this ledger when adding or re-verifying values. The table→source direction is mapped on the [Source manifest](Source-Manifest) page, which `check-cross-references.py` keeps synchronized with the volume's table inventory.
 
@@ -296,6 +296,8 @@ Resin TDS and SDS documents on these domains are versioned; cite the version sho
 | Eastman Tritan TX1001 TDS | revision current at compilation | Table 8.2 | May 2026 |
 | Siraya Tech Fibreheart PPA user manual | vendor page | §3.6, §14.9 annealing protocol | July 2026 |
 | 3DXTech FibreX PPA+GF15 product page | vendor page | §14.6 and Table 14.7 hardware note | July 2026 |
+| 3DXTech FluorX PVDF product page | vendor page (process window 245–265 °C; 290 °C degradation ceiling) | §17.3; Table A.3 PVDF row | July 2026 |
+| Spectrum HDPE product page | vendor page (filled "Low Warp": nozzle 260–290 °C, bed 80–100 °C, enclosure recommended for larger prints, no drying requirement, density 1.1) | §12.1; Table A.3 PE/HDPE row | July 2026 |
 | igus iglidur i151 product page | vendor page | Table 28.1 food-contact note | July 2026 |
 | Arkema Kynar 740 material data sheet (distributor copy, Professional Plastics) | HDT 135 °C @ 0.46 MPa / 105 °C @ 1.8 MPa; T<sub>m</sub> 168 °C; UL94 V-0 | Table A.1 PVDF HDT re-basis (note e) | July 2026 |
 | TH3D Bed Cement product page | vendor page (reapplication every 5–10 prints) | Table 24.2 | July 2026 |

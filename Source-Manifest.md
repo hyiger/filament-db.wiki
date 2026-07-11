@@ -48,11 +48,11 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 | **14.6** | Ch 14 §14.6 | Bambu PPA-CF dry/wet data | Bambu Lab PPA-CF TDS V1.0 (dry values) + Bambu product page (wet/comparison columns) — both D.6 | versioned + ledgered | process | July 2026 |
 | **14.7** | Ch 14 §14.7 | PPA print parameters | Vendor TDS windows; FibreX exemption page ledgered (D.6) | domain+window + ledgered | process | July 2026 |
 | **15.1** | Ch 15 §15.3 | General-purpose PC blends | Vendor TDS; PolyMax PC V5.4 versioned (D.6) | domain+window, partly versioned | process | July 2026 |
-| **15.2** | Ch 15 §15.4 | PC-CF / PC-GF composites | Vendor TDS (Prusament, Spectrum, Ultrafuse, 3DXTech) | domain+window | process | May 2026 |
+| **15.2** | Ch 15 §15.4 | PC-CF / PC-GF composites | Vendor TDS (Prusament, Spectrum, Ultrafuse, 3DXTech) | domain+window | process | July 2026 |
 | **15.3** | Ch 15 §15.5 | ESD-PC filaments | Vendor TDS (3DXTech, Prusament) | domain+window | process | May 2026 |
 | **15.4** | Ch 15 §15.6 | FR-PC filaments | Ultrafuse PC/ABS FR TDS v1.2 (D.6); Bambu PC FR TDS | versioned + domain+window | process | July 2026 |
 | **15.5** | Ch 15 §15.8 | PC family consolidated envelope | Synthesis of Tables 15.1–15.4 | synthesis | process | July 2026 |
-| **15.6** | Ch 15 §15.9 | PC print parameters | Vendor TDS windows | domain+window | process | May 2026 |
+| **15.6** | Ch 15 §15.9 | PC print parameters | Vendor TDS windows | domain+window | process | July 2026 |
 | **15.7** | Ch 15 §15.10 | PC bed-adhesion strategies | Vendor guidance + community practice | synthesis | stable | May 2026 |
 | **15.8** | Ch 15 §15.12 | PC brand landscape | Vendor catalogs | domain+window | market | July 2026 |
 | **16.1** | Ch 16 §16.1 | ISO 18064 TPE classes | ISO 18064:2022 (D.6 — clause-verified, incl. the §6.4 TPS subclass restructuring) | versioned | stable | July 2026 |

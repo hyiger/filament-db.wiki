@@ -171,7 +171,7 @@ Polyethylene as an FDM filament is a much smaller market than polypropylene. The
 
 #### 12.1 HDPE (high-density polyethylene)
 
-Spectrum Filaments offers HDPE specifically as a filament; Braskem FL300PE is another documented option. The two are not interchangeable: Braskem FL300PE is a conventional HDPE — density ~0.95 g/cm<sup>3</sup>, T<sub>m</sub> ~130 °C, Vicat ~125 °C — printed at 210–230 °C, while Spectrum HDPE is a filled "Low Warp" formulation with density 1.1 g/cm<sup>3</sup> and a 260–290 °C nozzle window. Bed adhesion follows PP-class strategies: PE-coated sheet, packing tape, or specialty adhesive. Chemical resistance is excellent (similar envelope to PP); UV resistance is poor without carbon-black loading; food contact compliance depends on the specific grade.
+Spectrum Filaments offers HDPE specifically as a filament; Braskem FL300PE is another documented option. The two are not interchangeable: Braskem FL300PE is a conventional HDPE — density ~0.95 g/cm<sup>3</sup>, T<sub>m</sub> ~130 °C, Vicat ~125 °C — printed at 210–230 °C, while Spectrum HDPE is a filled "Low Warp" formulation with density 1.1 g/cm<sup>3</sup> and a 260–290 °C nozzle window (Spectrum's guidance: 80–100 °C bed, enclosure recommended for larger prints, no drying requirement). Bed adhesion follows PP-class strategies: PE-coated sheet, packing tape, or specialty adhesive. Chemical resistance is excellent (similar envelope to PP); UV resistance is poor without carbon-black loading; food contact compliance depends on the specific grade.
 
 #### 12.2 PE filament applications
 

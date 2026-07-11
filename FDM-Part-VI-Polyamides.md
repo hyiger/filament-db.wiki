@@ -134,7 +134,7 @@ Compared head-to-head with the aliphatic nylons of Chapter 13, PPA wins on heat 
 | **T<sub>g</sub>(°C)** | ~55 | ~45 | ~50 | ~80–125 |
 | **HDT @ 0.45 MPa (°C)** | 150–170 | 140–150 | 150–160 | 80–230 |
 | **Saturated moisture (%)** | ~8–10 | ~1.5 | ~3 | ~1–2.6 |
-| **Stiffness loss dry**->**wet** | 60% | 15% | 25% | ~2–3% |
+| **Stiffness loss dry**->**wet** | 60% | 15% | 25% | grade-dependent (Bambu PPA-CF ~2–3%) |
 | **Print temp (°C)** | 260–280 | 245–275 | 245–275 | 280–320 |
 | **Active chamber** | optional | optional | optional | recommended (55–65 °C) |
 | **Relative filament cost** | $ | $$ | $$ | $$$ |

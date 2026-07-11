@@ -3,7 +3,10 @@
 # or a heading directly follows a non-blank line. Run from the repo root.
 status=0
 for f in *.md; do
-  [ "$f" = "FDM-Wiki-Review-Report.md" ] && continue
+  # Review/audit report artifacts are not wiki source; skip them all.
+  case "$f" in
+    FDM-Wiki-Review-Report.md|Accuracy-Audit-*.md|Documentation-Accuracy-Fix-Report.md) continue ;;
+  esac
   if grep -q "$(printf '\302\255')" "$f"; then
     echo "FAIL: U+00AD soft hyphen(s) in $f"; status=1
   fi

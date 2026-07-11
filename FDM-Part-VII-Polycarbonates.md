@@ -49,7 +49,7 @@ Fiber-reinforced PC raises stiffness, HDT, and dimensional stability — and low
 | --- | --- | --- | --- | --- |
 | **Prusament PC Blend CF** | ~10–15% CF (loading not disclosed) | 114 | 64 | Hardened nozzle advised; matches Prusament PC Blend on T<sub>g</sub> with stiffness gain |
 | **Spectrum PC CF** | 10% CF | 140 | 76 | Vicat 150 °C; dry box yes; hardened nozzle |
-| **Ultrafuse PC GF30** | 30% glass fiber | 134 | 36 | T<sub>g</sub> 142 °C; very stiff; lower elongation; abrasive; drying 100 °C / 4–16 h; vendor nozzle window 280–330 °C exceeds the Table 15.6 family range |
+| **Ultrafuse PC GF30** | 30% glass fiber | 134 | 36 | T<sub>g</sub> 142 °C; very stiff; lower elongation; abrasive; drying 100 °C / 4–16 h; vendor nozzle window 280–330 °C sets the top of the Table 15.6 family range |
 | **3DXTech CarbonX PC-CF** | ~15% CF | ~140 | — | US industrial line; ISO 9001; hardened nozzle mandatory |
 
 <sub><em>Table 15.2 — Reinforced PC composites. The Ultrafuse PC GF30 tensile-yield value of 36 MPa is notable: it appears lower than the unfilled PC Blend (~60 MPa) because FDM-specific voids and weak inter-bead interfaces initiate failure before the material can yield — molded PC-GF30 is far stronger than unfilled PC — so the reported "yield" is effectively a printed break-strength value. Modulus and HDT are the relevant engineering numbers for these grades, not yield strength. Picking GF30 for tensile applications misreads the data.</em></sub>
@@ -92,7 +92,7 @@ Across the four product categories above, the property envelope spans a range wi
 | **Category** | **T<sub>g</sub> range (°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile (MPa)** | **Nozzle (°C)** | **Best for** |
 | --- | --- | --- | --- | --- | --- |
 | **General-purpose PC blend** | 109–145 | 105–120 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
-| **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–300 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
+| **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–330 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
 | **ESD-PC** | 143 | 135–138 | ~68–75 (printed) | 270–300 | Electronics housings, IC handling, ESD-sensitive workspaces, space hardware |
 | **FR-PC / PC/ABS-FR** | 94–145 | 86–113 | n/p (Table 15.4) | 240–280 | Safety-critical enclosures, transit/rail-certified parts, UL-rated electronics |
 | **PC/PTFE** | — | 140 (annealed) | 55 | 265–295 | Low-friction bushings, guides, wear surfaces; all-metal hotend required |
@@ -105,7 +105,7 @@ PC family parameters vary more by sub-category than within any single one. The s
 
 | **Parameter** | **PC Blend** | **PC-CF / PC-GF** | **ESD-PC** | **FR-PC** | **PC/PTFE** |
 | --- | --- | --- | --- | --- | --- |
-| **Nozzle (°C)** | 260–290 | 275–300 | 270–300 | 240–280 | 265–295 |
+| **Nozzle (°C)** | 260–290 | 275–300 (Ultrafuse PC GF30: 280–330) | 270–300 | 240–280 | 265–295 |
 | **Bed (°C)** | 100–115 | 100–115 | 110–120 | 90–110 | 90–120 |
 | **Chamber** | passive 40–50 °C | passive 40–50 °C | passive 45–60 °C | passive 40–50 °C | active 45–55 °C |
 | **Part cooling (%)** | 0–10 | 0 | 0 | 0–10 | 0 |

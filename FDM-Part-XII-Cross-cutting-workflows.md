@@ -134,7 +134,7 @@ Bed adhesion is the interfacial chemistry problem framed in §3.3: wetting and i
 | **PC/PTFE** | smooth PEI | Magigoo PC | 90–120 | All-metal hotend required; chamber recommended |
 | **TPU / TPE** | textured PEI or CryoGrip Glacier (40–50 °C) | glue stick as release if smooth PEI used | 40–70 (64D+ hard grades at the top end) | Over-grips smooth PEI; release layer if smooth surface needed |
 | **TPEE** | textured PEI or CryoGrip Glacier | glue stick as release if smooth PEI used | 50–70 | Similar to TPU; higher bed than soft TPU |
-| **PEBA** | smooth PEI | none | 50–60 | Releases cleanly without adhesive; easier than TPU |
+| **PEBA** | smooth PEI | none | 50–90 | Releases cleanly without adhesive; easier than TPU; Flexfill PEBA 90A specifies 70–90 |
 | **PMMA** | smooth PEI | glue stick | 100–110 | Brittle; thermal stress dominates; cool fully |
 | **POM** | glass + glue stick or POM-coated sheet | Magigoo PA | 100–115 | Low surface energy; brim mandatory; ventilation required |
 | **PVDF** | smooth PEI | none for small parts; high-temp adhesive/release for large or warp-prone parts | 90–110 | All-metal hotend; chamber recommended for warp control |
@@ -437,7 +437,7 @@ Part I established which polymers care about moisture and why (§3.4) and set th
 | --- | --- | --- | --- |
 | **Consumer filament dryers** (single/dual-spool heated enclosures) | ~80–90 °C in practice (§14.8), many models lower | PLA-class through PA12/PA612 protocols; holding a spool dry while printing | Often run below setpoint; limited air exchange — moisture must leave the enclosure, and vented models dry faster than sealed ones; soft TPU deforms near the top of the range (§16.7) |
 | **Food dehydrators** | ~70 °C | Budget multi-spool drying at the PETG/TPU/PA12 tier | Spool diameter fit; no nylon-6/PPA-class temperatures |
-| **Convection ovens** | 150 °C+ | The 100–140 °C schedules: PA6 at the top of its range, PPA-CF, PPS-CF, PEI (§3.5, §18.1) | Setpoint overshoot and hot spots — verify with an independent thermometer before trusting a spool to it; spool substrate limits (§30.4) |
+| **Convection ovens** | 150 °C+ | The 100–140 °C schedules: PPA-CF, PPS-CF, PEI (§3.5, §18.1) — PA6/PA66 stay in the 80–90 °C dryer class (spools deform above 90 °C) | Setpoint overshoot and hot spots — verify with an independent thermometer before trusting a spool to it; spool substrate limits (§30.4) |
 | **Vacuum and industrial dryers** | per spec | Production throughput; fastest dry times | Cost; industrial tier |
 | **Heated chamber, passively** (§4.3) | chamber temp | Opportunistic top-up during long prints | Not a substitute for a real dry; other spools in the same enclosure may soften |
 
