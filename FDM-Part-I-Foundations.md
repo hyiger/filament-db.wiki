@@ -48,7 +48,7 @@ Property data in this volume follow a strict source hierarchy. **Tier 1** is man
 
 ### 2. FDM polymer taxonomy and the labeling problem
 
-Filament marketing names are not chemistry. Three persistent confusions dominate the FDM materials landscape and create the most reliable source of bad purchasing decisions.
+Filament marketing names are not chemistry. Four persistent confusions dominate the FDM materials landscape and create the most reliable source of bad purchasing decisions.
 
 #### 2.1 The PETG / PCTG / PCT continuum
 
@@ -69,6 +69,10 @@ Pure unmodified polycarbonate is rare in commercial filament. The PC market in F
 #### 2.5 Filler designations and content disclosure
 
 Carbon-fiber and glass-fiber reinforcement levels are usually quoted as weight percent but are rarely confirmed: a “PC-CF” spool may contain anywhere from 10% to 25% chopped carbon fiber, and the mechanical envelope shifts substantially across that range. Spectrum, Prusament, Fiberlogy, 3DXTech, and Polymaker typically disclose the fiber loading (e.g., Spectrum PCTG-CF10 means 10% CF; Polymaker PA6-CF20 means 20% CF). Bambu and several Asian-market brands do not disclose. When the loading is undisclosed, the practical rule is that printed-specimen modulus values in the range of 5–7 GPa indicate roughly 15–20% CF; modulus above 9 GPa indicates 20% or higher CF; modulus below 4 GPa indicates less than 15% CF (or significant fiber breakage during compounding). Chapter 29 consolidates the fiber physics behind these rules — critical fiber length, orientation, sizing chemistry, and the loading plateau — that disclosure practices tend to obscure.
+
+#### 2.6 "TPE" vs "TPU" — the umbrella sold as a sibling
+
+Vendor catalogs present "TPE" and "TPU" as sibling materials — two flexible filaments to choose between. ISO 18064:2022 (_Thermoplastic elastomers — Nomenclature and abbreviated terms_) defines the vocabulary the other way around: **TPE is the umbrella term for every thermoplastic elastomer**, subdivided by hard-segment chemistry into named classes — TPU (polyurethane) is one class alongside TPS (styrenic block copolymers), TPC (copolyester — the TPEE chemistry), TPA (polyamide block — the PEBA chemistry), TPO (olefinic), and TPV (vulcanizates) — so every TPU spool is a TPE by definition, and "TPE vs TPU" is a category error, not a chemistry comparison. What a spool labeled bare "TPE" actually contains is usually a styrenic (TPS, typically SEBS-based) or olefinic (TPO) soft compound the vendor did not identify further — chemistries whose drying behavior, chemical resistance, and bed-adhesion character differ from TPU's. The bare label communicates only "flexible"; as with the PAHT story of §2.3, the technical datasheet, not the marketing name, identifies the class. Chapter 16 (§16.1, Table 16.1) maps the full ISO class system onto the FDM market.
 
 ### 3. Process physics common to all FDM polymers
 
