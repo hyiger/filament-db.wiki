@@ -13,5 +13,4 @@
 - [Part XI — Support and niche polymers](FDM-Part-XI-Support-and-Niche)
 - [Part XII — Cross-cutting workflows](FDM-Part-XII-Cross-cutting-workflows)
 - [Appendices](FDM-Appendices)
-- [Changelog](Changelog)
 - [Source manifest](Source-Manifest)

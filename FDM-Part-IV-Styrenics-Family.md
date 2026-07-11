@@ -26,13 +26,13 @@ The cost of that property set is printability. ABS shrinks roughly 0.4–0.8 % l
 
 #### 10.3 ASA
 
-ASA has a glass transition near 100 °C and tensile and stiffness figures close to ABS; mechanically the two are near-equivalent. The difference that matters is environmental. ASA's saturated acrylate rubber phase gives it a large UV-stability advantage — outdoor service life measured in years rather than the months an ABS part lasts before it chalks and embrittles — which makes ASA the canonical engineering filament for parts that live outdoors. ASA prints slightly hotter than ABS, typically 250–270 °C at the nozzle with a 95–110 °C bed and an enclosed chamber, and it responds to acetone smoothing in the same way ABS does.
+ASA has a glass transition near 100 °C and tensile and stiffness figures close to ABS; mechanically the two are near-equivalent. The difference that matters is environmental. ASA's saturated acrylate rubber phase gives it a large UV-stability advantage — outdoor service life measured in years rather than the months an ABS part lasts before it chalks and embrittles — which makes ASA the canonical engineering filament for parts that live outdoors. ASA prints in a window that overlaps ABS's and extends slightly hotter, typically 240–270 °C at the nozzle with a 75–110 °C bed and an enclosed chamber, and it responds to acetone smoothing in the same way ABS does.
 
 The figures below are the author's own calibration values for Prusament ASA on a Core One with a 0.4 mm PCD (DiamondBack, US Synthetic) nozzle. The calibration was in progress at the time of compilation: the nozzle-temperature, volumetric-flow, and extrusion-multiplier values are settled, Z-shrinkage compensation was intentionally skipped, and pressure-advance and XY-shrinkage calibration were still pending. They are offered as a concrete, reproducible starting point for one specific filament-and-machine combination, not a universal ASA specification — Appendix B carries the full worked example.
 
 | **Parameter** | **Prusament ASA (calibrated)** | **Notes** |
 | --- | --- | --- |
-| **Nozzle temperature** | 260 °C | settled; within the 250–270 °C ASA range |
+| **Nozzle temperature** | 260 °C | settled; within the 240–270 °C ASA range |
 | **Max volumetric flow** | 9.5 mm<sup>3</sup>/s | ceiling from the volumetric-flow calibration step |
 | **Extrusion multiplier** | 1.03 | calibrated by single-wall measurement |
 | **Z-shrinkage compensation** | intentionally skipped | not pursued for this profile |
@@ -71,8 +71,8 @@ The styrenic print process is, in essence, stress management. The consolidated p
 
 | **Parameter** | **ABS** | **ASA** | **HIPS** |
 | --- | --- | --- | --- |
-| **Nozzle temperature** | 240–260 °C | 250–270 °C | 230–250 °C |
-| **Bed temperature** | 95–110 °C | 95–110 °C | 100–110 °C |
+| **Nozzle temperature** | 240–260 °C | 240–270 °C | 230–250 °C |
+| **Bed temperature** | 95–110 °C | 75–110 °C | 100–110 °C |
 | **Chamber** | enclosed, passive 40–50 °C | enclosed | enclosed |
 | **Part cooling** | minimal to none | minimal to none | minimal to none |
 | **Bed surface** | PEI; brim for large parts | PEI; brim for large parts | PEI |

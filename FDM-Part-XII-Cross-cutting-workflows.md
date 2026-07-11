@@ -81,7 +81,7 @@ Drying is the first step because moisture confounds every measurement that follo
 
 #### 23.2 Step 2 — Temperature tower
 
-A temperature tower prints a single tall geometry with the nozzle temperature stepped down by 5 °C per 30 mm band, spanning the vendor's recommended range plus 5 °C above and below. Score each band on three axes: surface finish (smooth and consistent), bridging (no sag), and stringing (no fine filaments between features). For cosmetic parts, the optimal temperature is the lowest band that scores well on all three; for functional parts, use the highest band that still bridges without stringing — interlayer adhesion rises with melt temperature, and the tower does not test it. Stock temperature-tower model files exist on community model repositories; the specific tower geometry is less important than scoring the bands consistently.
+A temperature tower prints a single tall geometry with the nozzle temperature stepped down by 5 °C per ~10 mm band, spanning the vendor's recommended range plus 5 °C above and below. Score each band on three axes: surface finish (smooth and consistent), bridging (no sag), and stringing (no fine filaments between features). For cosmetic parts, the optimal temperature is the lowest band that scores well on all three; for functional parts, use the highest band that still bridges without stringing — interlayer adhesion rises with melt temperature, and the tower does not test it. Stock temperature-tower model files exist on community model repositories; the specific tower geometry is less important than scoring the bands consistently.
 
 #### 23.3 Step 3 — Max volumetric flow
 
@@ -89,7 +89,7 @@ Max volumetric flow (mm<sup>3</sup>/s) is the rate at which the hotend can melt 
 
 #### 23.4 Step 4 — Extrusion multiplier (12-sample wall measurement)
 
-Extrusion multiplier (EM, also called flow or flow ratio depending on the slicer) is the scaling factor applied to the slicer's calculated extrusion volume. The default value of 1.0 assumes perfect filament diameter, perfect extrusion stepper calibration, and zero melt-shrinkage during cooling — rarely all true simultaneously. The 12-sample wall measurement method: print a single-wall hollow cube at a known wall-width slicer setting (typical 0.45 mm for a 0.4 mm nozzle). After cooling, measure the actual wall thickness with calipers at 12 points distributed around the cube. Compute the average; divide the slicer's target wall width by the measured average to get the EM correction. Apply, re-print, re-measure to verify within ±0.5%. Typical converged EM values: 0.93 for high-fiber-loaded grades, 0.97–1.00 for unfilled engineering polymers (some unfilled copolyesters converge lower, near 0.94), 1.03–1.05 for softer elastomers and PC blends.
+Extrusion multiplier (EM, also called flow or flow ratio depending on the slicer) is the scaling factor applied to the slicer's calculated extrusion volume. The default value of 1.0 assumes perfect filament diameter, perfect extrusion stepper calibration, and zero melt-shrinkage during cooling — rarely all true simultaneously. The 12-sample wall measurement method: print a single-wall hollow cube at a known wall-width slicer setting (typical 0.45 mm for a 0.4 mm nozzle). After cooling, measure the actual wall thickness with calipers at 12 points distributed around the cube. Compute the average; divide the slicer's target wall width by the measured average to get the EM correction. Apply, re-print, re-measure to verify within ±2%. Typical converged EM values: 0.93 for high-fiber-loaded grades, 0.97–1.00 for unfilled engineering polymers (some unfilled copolyesters converge lower, near 0.94), 1.03–1.05 for softer elastomers and PC blends.
 
 **The YOLO method — a faster alternative for many users.** The wall-measurement method has one real weakness: a caliper reading on a single ~0.45 mm wall is at the edge of what hand calipers resolve reliably, and the vase-mode print itself can vary in width with cooling and seam placement. The YOLO flow-rate test, built into OrcaSlicer (and available as community test models for other slicers), sidesteps the caliper entirely. It prints a single plate of small blocks, each sliced at a slightly different flow modifier — typically a range of -0.05 to +0.05 in steps of 0.01 — and the user picks the block with the cleanest top surface: the smoothest fill, no gaps between the surface-pattern arcs, and no raised or sunken seam between the inner and outer regions. The chosen modifier is applied as `new = old ± modifier` in a single pass. Because surface quality is judged rather than measured, YOLO is often the better choice for unfilled polymers on a well-behaved machine: it is faster, needs no calipers, and judging "is this surface smooth" is a more forgiving task than resolving hundredths of a millimetre on a thin wall. The wall-measurement method still earns its place where an _absolute, traceable_ number is wanted — qualifying a new material, documenting a profile for publication, or calibrating fiber-filled and elastomeric grades whose top surfaces are textured enough that the visual judgment becomes ambiguous. A reasonable default: YOLO for routine per-spool tuning, the 12-sample measurement when the value has to be defensible.
 
@@ -99,7 +99,7 @@ Pressure advance (PA, sometimes Linear Advance) compensates for the elastic lag 
 
 #### 23.6 Step 6 — XY shrinkage compensation
 
-Amorphous polymers shrink 0.3–0.5% in the print plane on cooling; semi-crystalline polymers can shrink 1.5–3% depending on crystallization behavior. The XY compensation factor in the slicer scales the model outward to compensate, producing dimensionally accurate parts on cool-down. The Califlower Mk2 model — a multi-feature shrinkage test with both external and internal dimensional checks — is the practical community-standard reference. Print, measure key dimensions, compute the average shrinkage as a percentage, set the slicer compensation. Typical converged values: 0.20% for PCTG, 0.25% for nylons (CoPA and CF-filled grades), 0.35% for ABS, 0.45% for ASA, 0.5% for filled PP; unfilled PA6 and unfilled PP can run ~1–2%, consistent with the semi-crystalline range above.
+Amorphous polymers shrink 0.2–0.5% in the print plane on cooling; semi-crystalline polymers can shrink 1.5–3% depending on crystallization behavior. The XY compensation factor in the slicer scales the model outward to compensate, producing dimensionally accurate parts on cool-down. The Califlower Mk2 model — a multi-feature shrinkage test with both external and internal dimensional checks — is the practical community-standard reference. Print, measure key dimensions, compute the average shrinkage as a percentage, set the slicer compensation. Typical converged values: 0.20% for PCTG, 0.25% for nylons (CoPA and CF-filled grades), 0.35% for ABS, 0.45% for ASA, 0.5% for filled PP; unfilled PA6 and unfilled PP can run ~1–2%, consistent with the semi-crystalline range above.
 
 #### 23.7 Step 7 — Z shrinkage
 
@@ -142,7 +142,7 @@ Bed adhesion is the interfacial chemistry problem framed in §3.3: wetting and i
 | **PEI / PEEK / PEKK** | industrial adhesive | beyond prosumer scope | 140–155 | Industrial chamber required; outside this volume's scope |
 | **PVA / BVOH** | smooth PEI | none | 50–65 | Print directly from a dryer; ambient air degrades quickly |
 | **PVB** | smooth PEI | glue stick | 70–80 | Hygroscopic; dry before printing; IPA-smoothable after |
-| **PHA / PLA-PHA** | smooth PEI | glue stick if cold-bed | 0–60 | PHA prints cooler than PLA; some products require unheated bed |
+| **PHA / PLA-PHA** | smooth PEI | glue stick if cold-bed | 20 (cold-bed)–60 | PHA prints cooler than PLA; some products require unheated bed |
 | **PCL** | glass + glue stick | tape | 20–30 | Very low T<sub>m</sub>; minimal bed heating needed |
 
 <sub><em>Table 24.1 — Bed adhesion strategy by polymer family (consolidated reference). G10 garolite is the engineering default for any high-warp engineering polymer where the print would damage a PEI spring-steel sheet on removal; Magigoo's family of polymer-specific adhesives handles most remaining edge cases. Cold-bed approaches (PP, PCL, some PHA grades) use room-temperature bed during printing and elevated temperature only at end-of-print for release.</em></sub>
@@ -162,7 +162,7 @@ Where Table 24.1 names an adhesive or release layer, the choice is rarely betwee
 | **Bambu Lab Liquid Glue** | Liquid | PETG, TPU, and other common filaments | A clean liquid alternative to the glue stick; beginner-friendly, lower residue. Often used as a release layer on over-gripping plates. |
 | **TH3D Bed Cement** | Liquid | Broad; works on PEI, flex plates, glass, garolite | 100 mL bottle with an applicator tip, priced near half the leading brands. Vendor guidance: reapply roughly every five to ten prints. |
 | **Dimafix** | Temp-activated pen | ABS, ASA, PC, PP, nylon and other high-warp materials | Grip increases with bed temperature and falls away as the bed cools. Pen format; favored for warp-prone engineering filaments. |
-| **3DLAC (and similar sprays)** | Spray | PLA, PETG, ABS, ASA; nylon-specific variant available | Fast, uniform coverage on large beds. Overspray and ventilation are the trade-off; on very grippy stock plates it functions more as a release layer than an adhesive. |
+| **3DLAC (and similar sprays)** | Spray | PLA, PETG, ABS, ASA; nylon-specific liquid (brush applicator) available | Fast, uniform coverage on large beds. Overspray and ventilation are the trade-off; on very grippy stock plates it functions more as a release layer than an adhesive. |
 | **PVA glue stick (generic)** | Solid stick | PLA, basic PETG; release layer for many materials | The budget baseline — washable, universally available, reapplied every few prints. A purple-tint stick shows coverage. Adequate for undemanding work and as a sacrificial release layer on PEI. |
 
 <sub><em>Table 24.2 — Build-plate adhesives accessible to prosumer users. Material ranges are as stated by each manufacturer; treat them as starting guidance, since adhesion also depends on bed surface, temperature, and first-layer settings. Sealed-ecosystem and industrial-only products are out of scope. Prices and formulations drift — Appendix D frames the brand landscape as point-in-time.</em></sub>
@@ -216,7 +216,7 @@ Multi-material printing extends FDM beyond single-color, single-polymer parts to
 
 **Dual-hotend systems** mount two independent hotends on a shared toolhead. One hotend lifts out of the way while the other prints. Filament swaps require only switching which hotend is active — no purge, no melt-zone contamination. The cost is mechanical complexity and additional calibration: hotend offset (XY and Z) must be characterized for each machine. Dual-hotend systems support combinations that MMU cannot, because the two filaments never share a melt zone — different temperature windows, different filler systems, even incompatible materials can be combined.
 
-**IDEX (Independent Dual EXtruder) systems** mount two complete toolheads on independent gantries, enabling true parallel printing — two parts at once, or one part with simultaneous deposition of two materials. The cost-of-ownership and footprint are highest in this tier; the throughput advantage is meaningful for batch production.
+**IDEX (Independent Dual EXtruder) systems** mount two complete toolheads on independent carriages sharing a gantry, enabling true parallel printing — two parts at once (duplication/mirror), or one part with two materials via alternating heads. The cost-of-ownership and footprint are highest in this tier; the throughput advantage is meaningful for batch production.
 
 **Tool-changer systems** mount several complete, independently docked toolheads that a single motion system picks up and parks as needed (Prusa XL-class machines). Like dual-hotend systems they are purge-free — each filament keeps its own dedicated melt zone — and they scale to four or more materials; the cost is per-tool XY and Z offset calibration and the price of each additional complete toolhead.
 
@@ -228,7 +228,7 @@ Filaments in any multi-material print must share a compatible chamber temperatur
 | --- | --- | --- |
 | **Low** | ambient – 35 °C | PLA, PVA, BVOH, PVB, PHA, PCL — and TPU/PEBA with care |
 | **Mid** | 35 – 50 °C | PETG, PCTG, ABS, ASA, HIPS, PA12, PA612, PP, PE — and PLA at the lower end |
-| **High** | 50 – 65 °C (active) | PC, PC-CF, PA6, PA6-CF, PPA-CF, PPS-CF (PEI-CF only marginally; vendor spec is 85 °C+) — and ABS/ASA at the lower end |
+| **High** | 50 – 65 °C (active) | PC, PC-CF, PA6, PA6-CF, PPA-CF, PPS-CF (product-dependent — see Table 24.1) (PEI-CF only marginally; vendor spec is 85 °C+) — and ABS/ASA at the lower end |
 
 <sub><em>Table 25.1 — Material compatibility groupings by chamber temperature. Mixing across tiers risks deforming the lower-temperature material (TPU softens above 50 °C; PLA softens above 55 °C). Filaments at tier boundaries may be mixed downward (run high-tier material at low-tier chamber if the geometry permits) but not upward. Note that vendor slicer compatibility schemes draw their tier lines differently — §11.9 reports schemes that class PETG and PCTG as "low-temperature" where this table's chamber bands place them in Mid; each taxonomy is internally consistent, and this table is the volume's own reference.</em></sub>
 
@@ -288,7 +288,7 @@ The volume's annealing schedules, collected from the polymer chapters and the ve
 
 | **Polymer** | **Purpose** | **Temperature (°C)** | **Time (h)** | **Support medium** | **Dimensional change** | **Expected gain** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **PLA / HTPLA** | Crystallinity | 90–110 (HTPLA); 80–100 (standard PLA) | 0.5–2 | Flat plate; packed salt/sand for critical geometry | 1–3% shrink, anisotropic (§6.6) | HDT ~55 → ~120 °C (§3.6) |
+| **PLA / HTPLA** | Crystallinity | 90–110 (HTPLA); 80–100 (standard PLA) | 0.5–2 | Flat plate; packed salt/sand for critical geometry | 1–3% shrink, anisotropic (§6.6) | HDT ~55 → ~110–120 °C (nucleated/HTPLA-class), ~85–110 °C (commodity PLA); high-D grades respond little (§3.6) |
 | **PETG / PCTG** | Stress relief | 60–70 | 2–4 | Flat plate | minimal | Small creep/stability gain; no HDT change (§3.6) |
 | **ABS / ASA** | Stress relief | 60–80 | 2–4 | Flat plate | minimal | Reduced delayed cracking at stress concentrators |
 | **PC blends** | Stress relief | 85–100 (PolyMax 90 for 2 h; Bambu 85–100 for 6–12 h) | 2–12, per vendor | Flat plate | 0.3–0.5% shrink | Delayed-crack resistance (§15.11) |
@@ -296,7 +296,7 @@ The volume's annealing schedules, collected from the polymer chapters and the ve
 | **PPA-CF / GF (consumer)** | Crystallinity | 100–120 (Bambu PPA-CF: 120–140) | 4–6 (Bambu: 6–12) | Packed salt/sand | grade-dependent; measure | HDT and Z-strength gains (§14.9) |
 | **PPA unfilled (Siraya)** | Crystallinity | 80–100, natural cool-down | 4–8 | Packed salt/sand; robust geometry | higher warp risk than CF grades | HDT, mechanical, stability gains (§14.9) |
 | **PPS-CF** | Crystallinity | 200 | 2–4 | Packed sand | grade-dependent; measure | Holds the 180–200 °C heat envelope (§18.1) |
-| **PEEK** | Crystallinity | 140–200 | 2–4 | Packed sand | 1–3% shrink; thin-wall warp | Develops full crystallinity below industrial chamber temps (§19.1) |
+| **PEEK** | Crystallinity | 160–200 (typical: 200) | 2–4 | Packed sand | 1–3% shrink; thin-wall warp | Develops full crystallinity below industrial chamber temps (§19.1) |
 
 <sub><em>Table 26.2 — Consolidated annealing schedules, gathered from §3.6, §6.6, §14.9, §15.11, §18.1, and §19.1. The semi-crystalline rows change the part's engineering envelope; the amorphous rows only relax it. Always anneal a dimensional test piece before production parts — shrinkage is geometry-, infill-, and orientation-dependent — and cool slowly (switched-off oven) to avoid trading old stress for new.</em></sub>
 

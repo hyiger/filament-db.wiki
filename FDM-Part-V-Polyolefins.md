@@ -4,7 +4,7 @@
 
 ## Part V — Polyolefins
 
-_Polypropylene — the second-most-produced commodity plastic in the world and the hardest commodity polymer to print on consumer FDM hardware — and the smaller polyethylene niche. The defining challenges are low-surface-energy bed adhesion and high crystallization shrinkage; the fixes are dedicated PP-coated build sheets and fiber reinforcement._
+_Polypropylene — the second-most-produced commodity plastic in the world and the hardest widely available commodity filament to print on consumer FDM hardware — and the smaller polyethylene niche. The defining challenges are low-surface-energy bed adhesion and high crystallization shrinkage; the fixes are dedicated PP-coated build sheets and fiber reinforcement._
 
 _Chapters: [11 Polypropylene deep dive](#11-polypropylene-pp--deep-dive) · [12 Polyethylene and other polyolefins](#12-polyethylene-pe-and-other-polyolefins)_
 
@@ -18,7 +18,7 @@ Three constraints dominate PP process design regardless of brand. First, neither
 
 Commercial PP falls into two broad categories. **Homopolymer PP** is pure propylene chains; stiffer, higher tensile strength, more crystalline, brittle at low temperatures, warps aggressively. **Copolymer PP** — either random copolymer with a few percent ethylene distributed along the chain, or impact copolymer (block or heterophasic) with a discrete ethylene-propylene rubber phase — trades some stiffness and crystallinity for greatly improved impact performance (especially below 0 °C) and somewhat better printability.
 
-Most successful 3D printing PP grades are copolymers: 3DXTech CarbonX PP+CF, Braskem FL900PP, and the engineering-grade Fiberlogy and Recreus products are all explicitly built on PP copolymer matrices. Pure homopolymer PP is rare in the consumer FFF market because the elevated warp tendency makes large parts effectively unprintable on most hardware.
+Most successful 3D printing PP grades are copolymers: 3DXTech CarbonX PP+CF, Braskem FL900PP-CF, and the engineering-grade Fiberlogy and Recreus products are largely built on PP copolymer matrices. Pure homopolymer PP is rare in the consumer FFF market because the elevated warp tendency makes large parts effectively unprintable on most hardware.
 
 #### 11.2 Filament variants
 
@@ -26,9 +26,9 @@ Most successful 3D printing PP grades are copolymers: 3DXTech CarbonX PP+CF, Bra
 | --- | --- | --- |
 | **Unfilled PP** | 0% | Highest elongation (>100%); living hinges, watertight containers; hardest to print |
 | **PP-GF** | 15–30% glass fiber | Most common engineering grade; warp largely tamed; cost-effective |
-| **PP-CF** | 15–30% chopped CF (often recycled) | Highest stiffness and lowest dimensional change; matte black; abrasive |
+| **PP-CF** | 15–30% chopped CF (often recycled) | Highest stiffness and lowest dimensional change; matte black; abrasive; Braskem FL900PP-CF uses 100% recycled CF feedstock |
 | **PP-Talc / mineral** | 20–40% talc/CaCO3 | Common in injection-molded grades, rarely compounded into filament; reduces shrinkage less effectively than fiber and adds little stiffness per loading |
-| **Recycled PP / R PP** | 100% PCR/PIR | Fiberlogy R PP; Braskem FL900PP-CF (100% recycled CF feedstock); property envelope matches virgin |
+| **Recycled PP / R PP** | 100% PCR/PIR | Fiberlogy R PP; property envelope matches virgin |
 
 <sub><em>Table 11.1 — PP filament variants. Fiber reinforcement is the principal lever for printability; CF and GF each have application-driven trade-offs.</em></sub>
 
@@ -37,21 +37,21 @@ Most successful 3D printing PP grades are copolymers: 3DXTech CarbonX PP+CF, Bra
 | **Property** | **Unfilled PP** | **PP-GF (15–30%)** | **PP-CF (15–30%)** |
 | --- | --- | --- | --- |
 | **Density (g/cm<sup>3</sup>)** | 0.90–0.91 | 1.05–1.15 | 0.91–1.00 |
-| **Tensile strength, XY (MPa)** | 15–25 | 30–50 | 25–45 |
-| **Tensile modulus, XY (GPa)** | 1.0–1.4 | 2.0–3.0 | 2.0–6.5 |
-| **Elongation @ break (%)** | 100–600 | 3–10 | 3–6 |
+| **Tensile strength, XY (MPa)** | 10–25 | 30–50 | 25–45 |
+| **Tensile modulus, XY (GPa)** | 0.25–1.4 | 2.0–3.0 | 2.0–6.5 |
+| **Elongation @ break (%)** | 100–800+ | 3–10 | 3–6 |
 | **Flexural modulus (GPa)** | 0.8–1.2 | 2.0–3.0 | 1.8–3.5 |
 | **Charpy notched (kJ/m<sup>2</sup>)** | 5–15 | 7–12 | 10–15 |
-| **HDT @ 0.45 MPa (°C)** | 85–100 | 115–140 | 115–160 |
+| **HDT @ 0.45 MPa (°C)** | 51–100 | 115–140 | 115–160 |
 | **HDT @ 1.80 MPa (°C)** | 55–75 | 90–115 | 95–120 |
-| **Shore D** | 65–72 | 67–72 | 60–65 |
+| **Shore D** | 42–72 | 67–72 | 60–65 |
 | **Moisture absorption (%)** | <0.05 | 0.05–0.15 | <0.05 |
 | **Interlayer adhesion (MPa)** | 10–15 | 15–20 | 10–15 |
 | **Volumetric shrinkage tendency** | high (warps) | low | very low |
 | **Living-hinge capable** | yes | no | no |
 | **Hardened nozzle required** | no | yes | yes |
 
-<sub><em>Table 11.2 — PP property envelope by variant. HDT figures should be read cautiously: the 158 °C value quoted for some PP-CF grades at 0.45 MPa is consistent with the test method but does not mean the part is functional under sustained load at that temperature. Unfilled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound. The modulus upper bound reflects Braskem FL900PP-CF (~6.4 GPa printed); most 15–30% PP-CF grades sit at 2–4 GPa.</em></sub>
+<sub><em>Table 11.2 — PP property envelope by variant. HDT figures should be read cautiously: the 158 °C value quoted for some PP-CF grades at 0.45 MPa is consistent with the test method but does not mean the part is functional under sustained load at that temperature. Unfilled PP is creep-limited near 60–70 °C; fiber-filled PP can retain short-term stiffness at higher HDT test temperatures, but continuous service still depends on load, time, fiber orientation, and the specific compound. The modulus upper bound reflects Braskem FL900PP-CF (~6.4 GPa printed); most 15–30% PP-CF grades sit at 2–4 GPa. The unfilled-PP lower bounds reflect the soft copolymer grades in the surveyed brand set (UltiMaker PP: 0.25 GPa modulus, Shore D 42, >800% elongation; Fiberlogy PP: 51 °C HDT); stiffer grades such as Fillamentum PP 2320 define the upper ends.</em></sub>
 
 **Chemical resistance is where PP genuinely excels.** Across vendor data and the published literature, PP demonstrates resistance to dilute and concentrated acids (acetic, boric, hydrochloric, phosphoric, sulfuric), hydroxide bases (ammonium, sodium, potassium, barium, magnesium, calcium), most alcohols, polar organic solvents (acetone, ethanol, methyl ethyl ketone), salt solutions, and water up to 80 °C. PP is degraded by strong oxidizers (concentrated nitric acid, chromic acid, hot sulfuric acid above 60%), and aromatic and chlorinated hydrocarbons swell PP, increasingly at elevated temperature.
 
@@ -59,7 +59,7 @@ Most successful 3D printing PP grades are copolymers: 3DXTech CarbonX PP+CF, Bra
 
 **Why PP warps.** PP is semi-crystalline with a melting transition near 160 °C and crystallization onset between 110 and 130 °C on cooling. Linear shrinkage from melt to room temperature is on the order of 1.5–2.5%, compared with about 0.4% for amorphous polymers like PETG. Layer-by-layer accumulation in an FFF print concentrates this in-plane shrinkage at part edges. The problem compounds with part dimension: a 20 mm cube prints fine; the same geometry scaled to 200 mm exhibits enough cumulative shrinkage force at the corners to overcome any standard bed adhesion. Glass and carbon fiber reduce in-plane shrinkage by one-half to two-thirds, which is the structural reason fiber-filled PP prints without an enclosure while unfilled PP often cannot.
 
-**Why PP doesn't stick to PEI.** Bed adhesion is interfacial wetting plus intermolecular attraction. PEI has surface energy ~40 mN/m and depends on polar interactions to grip amorphous polymers; PP is a non-polar polyolefin with surface energy ~30 mN/m and cannot present polar groups for those interactions. The interface develops essentially no adhesive bond. Practical adhesion solutions all use PP-on-PP self-adhesion: a polypropylene surface on the bed, bed temperature soft enough to fuse the surface PP into the print's first layer, then cooling for release.
+**Why PP doesn't stick to PEI.** Bed adhesion is interfacial wetting plus intermolecular attraction. PEI has surface energy ~40 mN/m and depends on polar interactions to grip amorphous polymers; PP is a non-polar polyolefin with surface energy ~30 mN/m and cannot present polar groups for those interactions. The interface develops essentially no adhesive bond. Practical adhesion solutions mostly use PP-on-PP self-adhesion: a polypropylene surface on the bed, bed temperature soft enough to fuse the surface PP into the print's first layer, then cooling for release; the exception is PP-specific adhesives (§11.7).
 
 **How reinforcement fixes the shrinkage problem.** Fibers don't crystallize, so they reduce volumetric shrinkage proportional to loading. Fibers align with extrusion direction during printing and physically constrain matrix shrinkage anisotropically — less in the print direction, more perpendicular. A 30% glass-loaded PP exhibits perhaps one-third the linear shrinkage of unfilled PP in the print direction. Sufficient for enclosure-free printing of moderate-size parts. Does not change surface energy: bed adhesion strategy is identical to unfilled PP.
 
@@ -71,7 +71,7 @@ Manufactured by Prusa Polymers, Czech Republic; carbon fiber recycled from manuf
 
 **Prusament PP Glass Fiber**
 
-Glass-fiber sibling of PP-CF. Density 1.12 g/cm<sup>3</sup>, MFR 14.7 g/10 min, HDT 138.3 / 112.6 °C, tensile yield 40.3 / 48.8 MPa horizontal/vertical, modulus 2.1 / 2.5 GPa, Charpy unnotched 17.6 / 26.9 kJ/m<sup>2</sup>. 850 g spools, natural color only. Print at 245 ± 10 °C, 95 ± 10 °C bed, <=50 mm/s, extrusion multiplier 1.03, infill/perimeter overlap 15% (notably lower than the 40% used for PP-CF). PP sheet, hardened nozzle. PP-GF is the stiffer, higher-HDT, lower-cost choice within the Prusament PP family.
+Glass-fiber sibling of PP-CF. Density 1.12 g/cm<sup>3</sup>, MFR 14.7 g/10 min, HDT 138.3 / 112.6 °C, tensile yield 40.3 / 48.8 MPa horizontal/vertical, modulus 2.1 / 2.5 GPa, Charpy unnotched 17.6 / 26.9 kJ/m<sup>2</sup>. 850 g spools, natural color only. Print at 245 ± 10 °C, 95 ± 10 °C bed, <=50 mm/s, extrusion multiplier 1.03, infill/perimeter overlap 15% (notably lower than the 40% used for PP-CF). PP sheet, hardened nozzle. PP-GF is the stronger, lower-cost-per-kg choice within the Prusament PP family; PP-CF holds the higher HDT.
 
 **Braskem FL900PP family**
 
@@ -91,7 +91,7 @@ Virgin Fiberlogy PP and 100% recycled R PP using PCR/PIR feedstock. Density 1.05
 
 **FormFutura Centaur PP**
 
-Natural variant is food-contact compliant, dishwasher safe, microwaveable. Density 0.9 g/cm<sup>3</sup>, elongation >600% (one of the highest published for any PP filament). Watertight single-wall printing explicitly supported. 500 g spools, 1.75 and 2.85 mm. Recommended 200–240 °C nozzle. The unusual elongation makes Centaur a strong choice for living hinges and vase-mode containers where wall flexibility is a design feature.
+Natural variant is food-contact compliant, dishwasher safe, microwaveable. Density 0.9 g/cm<sup>3</sup>, elongation >600% (one of the highest published for any PP filament). Watertight single-wall printing explicitly supported. 500 g spools, 1.75 and 2.85 mm. Recommended 245–270 °C nozzle. The unusual elongation makes Centaur a strong choice for living hinges and vase-mode containers where wall flexibility is a design feature.
 
 **PPprint P-filament 721**
 
@@ -99,17 +99,17 @@ Germany; polypropylene specialist. P-filament 721 extrudes at only 200–220 °C
 
 **UltiMaker PP, Recreus PP3D / PP-GF, generic / Sunlu / Yousu**
 
-**UltiMaker PP**: 500 g spools, 2.85 mm only, natural color, designed primarily for the UltiMaker printer ecosystem. Print 220–240 °C / 80–100 °C, fan 50%. NFC verification and pre-built slicer profiles are the ecosystem value; price-per-kg unfavorable outside that ecosystem. **Recreus PP3D and PP-GF** (Spain): PP-GF developed with Repsol; standard PP-GF envelope. 0.4–0.6 mm nozzles, hardened steel minimum, 0.2 mm layer height optimal. Historical Recreus PP shipped with a dedicated PP adhesive for PEI bed use as low as 40 °C — the cold-bed approach later refined by PPprint. **Generic / Sunlu / Yousu / Eryone / Iemai**: Chinese unfilled PP at roughly half the named-brand price points. Sunlu PP community-reported calibration: nozzle 220 °C, bed 60 °C, EM 1.04, PP sheet mandatory, fan off, brim, avoid_crossing_perimeters disabled. Adequate for prototyping; not for documented mechanical performance or batch consistency.
+**UltiMaker PP**: 500 g spools, 2.85 mm only, natural color, designed primarily for the UltiMaker printer ecosystem. Print 205–220 °C / 85–100 °C. NFC verification and pre-built slicer profiles are the ecosystem value; price-per-kg unfavorable outside that ecosystem. **Recreus PP3D and PP-GF** (Spain): PP-GF developed with Repsol; standard PP-GF envelope. 0.4–0.6 mm nozzles, hardened steel minimum, 0.2 mm layer height optimal. Recreus PP3D ships with a dedicated PP adhesive for glass-bed use as low as 40 °C. **Generic / Sunlu / Yousu / Eryone / Iemai**: Chinese unfilled PP at roughly half the named-brand price points. Sunlu PP community-reported calibration: nozzle 220 °C, bed 60 °C, EM 1.04, PP sheet mandatory, fan off, brim, avoid_crossing_perimeters disabled. Adequate for prototyping; not for documented mechanical performance or batch consistency.
 
 #### 11.6 Print parameters (consolidated)
 
 | **Parameter** | **Unfilled PP** | **PP-GF** | **PP-CF** |
 | --- | --- | --- | --- |
-| **Nozzle (°C)** | 200–245 | 230–260 | 240–280 (Braskem 240–260; Prusament 260–280) |
-| **Bed (°C)** | 20–100* | 85–105 | 75–95 |
+| **Nozzle (°C)** | 200–270 | 230–260 | 240–280 (Braskem 240–260; Prusament 260–280) |
+| **Bed (°C)** | 20–105* | 85–105 | 75–95 |
 | **Print speed (mm/s)** | 20–50 | 30–60 | 30–50 |
 | **First-layer speed (mm/s)** | 10–20 | 15–25 | 15–25 |
-| **Part cooling fan (%)** | 0–50 (UltiMaker: 50) | 0 | brand-split: Prusament 0 (bridges 100); Braskem 50–100 |
+| **Part cooling fan (%)** | 0–50 | 0 | brand-split: Prusament 0 (bridges 100); Braskem 50–100 |
 | **Layer height (mm)** | 0.15–0.30 | 0.20–0.32 | 0.25–0.32 |
 | **Wall count** | 3–5 | 3–4 | 3–4 |
 | **Extrusion multiplier** | 1.00–1.05 | 1.00–1.05 | 1.05–1.10 |
@@ -121,9 +121,9 @@ Germany; polypropylene specialist. P-filament 721 extrudes at only 200–220 °C
 | **Nozzle hardness** | brass OK | hardened | hardened |
 | **Drying** | no | per TDS | per TDS |
 
-<sub><em>Table 11.3 — PP starting print parameters. *Unfilled-PP bed temperature is dictated by the adhesion strategy: PP packing tape works at 80–100 °C; the cold-bed approach uses a 20 °C steady-state bed; the historical Recreus workflow used 40 °C on PEI with PP glue. Drying guidance is formulation-specific for PP-GF and PP-CF: some brands specify 60–80 °C for 4–6 h, while others explicitly do not require drying.</em></sub>
+<sub><em>Table 11.3 — PP starting print parameters. *Unfilled-PP bed temperature is dictated by the adhesion strategy: PP packing tape works at 80–100 °C; the cold-bed approach uses a 20 °C steady-state bed; the Recreus workflow uses 40 °C on glass with PP glue. Drying guidance is formulation-specific for PP-GF and PP-CF: some brands specify 60–80 °C for 4–6 h, while others explicitly do not require drying.</em></sub>
 
-Fan strategy is brand-split rather than universal: Prusament PP-CF specifies fan off — PP's narrow window between crystallization onset and the temperature at which subsequent layers fuse means aggressive cooling produces visible layer separation — while Braskem FL900PP-CF specifies 50–100% fan and UltiMaker PP runs 50%; follow the spool TDS. Walls 3–5 perimeters to compensate for modest interlayer strength (Prusament PP-CF TDS: interlayer adhesion 13 ± 1 MPa vs bulk filament tensile of 21 MPa). Top-surface dishing on sparse infill is a known failure mode — switch from gyroid to cubic at 20–25% density and increase top layers to 6–8.
+Fan strategy is brand-split rather than universal: Prusament PP-CF specifies fan off — PP's narrow window between crystallization onset and the temperature at which subsequent layers fuse means aggressive cooling produces visible layer separation — while Braskem FL900PP-CF specifies 50–100% fan; follow the spool TDS. Walls 3–5 perimeters to compensate for modest interlayer strength (Prusament PP-CF TDS: interlayer adhesion 13 ± 1 MPa vs bulk filament tensile of 21 MPa). Top-surface dishing on sparse infill is a known failure mode — switch from gyroid to cubic at 20–25% density and increase top layers to 6–8.
 
 #### 11.7 Bed adhesion strategies (PP-specific)
 
@@ -139,7 +139,7 @@ Bed adhesion is the single most important variable in successful PP printing. Ev
 
 #### 11.8 Post-processing and chemical compatibility
 
-PP cannot be vapor-smoothed: acetone, MEK, ethyl acetate, IPA, ethanol, and methanol leave PP unaffected at room temperature, while aromatic (toluene) and chlorinated (DCM) solvents merely swell it without dissolving it (§11.3). The chemical resistance that drives PP's applications forecloses most post-processing. Practical options are mechanical: wet sanding (220, 400, 600, 1000 grit) for matte finish; razor and rotary tools for support removal. Wet over dry to minimize airborne particles (respirable glass and CF fragments are documented hazards). PP softens and smears readily under friction heat — it melts near 160 °C and conducts heat poorly, so the sanding interface heats fast; keep power-tool speeds low, use light pressure, and prefer wet sanding, the same gumming failure mode as PLA and PETG.
+PP cannot be vapor-smoothed: acetone, MEK, ethyl acetate, IPA, ethanol, and methanol leave PP unaffected at room temperature, while aromatic (toluene) and chlorinated (DCM) solvents merely swell it without dissolving it (§11.3). The chemical resistance that drives PP's applications forecloses most post-processing. Practical options are mechanical: wet sanding (220, 400, 600, 1000 grit) for matte finish; razor and rotary tools for support removal. Wet over dry to minimize airborne particles (respirable glass and CF fragments are documented hazards). PP itself does not deform under hand-sanding friction heat, but it melts near 160 °C and conducts heat poorly, so sustained power-tool contact can still overheat the interface; keep power-tool speeds low, use light pressure, and prefer wet sanding for dust control.
 
 Painting and gluing are the principal limitations. Standard adhesives (CA, epoxy, polyurethane) bond poorly because they cannot wet the low-energy surface. Solutions: flame treatment (propane torch passes oxidize the surface and raise energy from 30 to 50–55 mN/m); corona treatment for production volumes; PP-specific primers (3M 4298UV, Loctite 770) followed by cyanoacrylate. 2K epoxy and XTC-3D coatings adhere modestly better than untreated direct adhesives but still benefit from surface activation. Mechanical interlocking (snap fits, dovetails, threaded inserts) is usually more reliable than chemical bonding for PP assemblies.
 
@@ -155,8 +155,8 @@ Multi-material printers that share a single nozzle (single-extruder MMU systems)
 | --- | --- | --- |
 | **Living hinges, snap-fit lids** | Unfilled PP copolymer | Only unfilled PP retains >100% elongation for repeated flex |
 | **Chemical containers, lab equipment** | PP-GF or PP-CF | Chemical resistance from base; fiber for dimensional stability |
-| **Drone airframes, RC aircraft** | PP-CF | Lowest density of any structural FFF filament; impact-resistant |
-| **Watertight bottles, single-wall** | Unfilled PP (Centaur, UltiMaker, Fillamentum) | Translucency and food contact possible; single-wall vase mode reliably watertight |
+| **Drone airframes, RC aircraft** | PP-CF | Lowest-density fiber-reinforced structural filament; impact-resistant |
+| **Watertight bottles, single-wall** | Unfilled PP (Centaur, UltiMaker, Fillamentum) | Translucency; food contact possible with Centaur (natural) and Fillamentum, not UltiMaker; single-wall vase mode reliably watertight |
 | **Automotive trim, under-hood (non-engine)** | PP-GF or PP-CF | Thermal stability adequate; chemical resistance to oils, fuels, cleaners |
 | **Orthotics, prosthetics** | PPprint 721, Fillamentum 2320 | Biocompatible (PPprint), food-contact (Fillamentum); flexibility for wearable |
 | **Tooling, fixtures, jigs** | PP-CF or PP-GF | Cost-effective alternative to PA-CF or PC; lighter than ABS/PETG fixtures |
@@ -171,7 +171,7 @@ Polyethylene as an FDM filament is a much smaller market than polypropylene. The
 
 #### 12.1 HDPE (high-density polyethylene)
 
-Spectrum Filaments offers HDPE specifically as a filament; Braskem FL300PE is another documented option. Density ~0.95 g/cm<sup>3</sup>, T<sub>m</sub> ~130 °C, Vicat ~125 °C. Print at 210–230 °C extrusion temperature. Bed adhesion follows PP-class strategies: PE-coated sheet, packing tape, or specialty adhesive. Chemical resistance is excellent (similar envelope to PP); UV resistance is poor without carbon-black loading; food contact compliance depends on the specific grade.
+Spectrum Filaments offers HDPE specifically as a filament; Braskem FL300PE is another documented option. The two are not interchangeable: Braskem FL300PE is a conventional HDPE — density ~0.95 g/cm<sup>3</sup>, T<sub>m</sub> ~130 °C, Vicat ~125 °C — printed at 210–230 °C, while Spectrum HDPE is a filled "Low Warp" formulation with density 1.1 g/cm<sup>3</sup> and a 260–290 °C nozzle window. Bed adhesion follows PP-class strategies: PE-coated sheet, packing tape, or specialty adhesive. Chemical resistance is excellent (similar envelope to PP); UV resistance is poor without carbon-black loading; food contact compliance depends on the specific grade.
 
 #### 12.2 PE filament applications
 

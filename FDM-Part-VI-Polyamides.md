@@ -25,7 +25,7 @@ Co-polyamides (CoPA) — random copolymers blending two or more nylon chemistrie
 | **PA12** | laurolactam (C12 amide) | 175–180 | ~1.5 | Dimensional-stability default; lower mechanical envelope than PA6 |
 | **PA612** | HMDA + DDDA (C6+C12) | 210–220 | ~3 | Balance: PA12-like moisture; stiffness intermediate, closer to PA12 than PA66 |
 | **PA11** | 11-aminoundecanoic acid (C11) | 180–190 | ~1.9 | Toughness-leading; bio-sourced; rare in unfilled filament |
-| **CoPA** | PA6/PA66 random copolymer | 195–215 | ~5–8 | Entry-level; most generic "Nylon" filaments; cosmetic and prototyping |
+| **CoPA** | PA6/PA66 random copolymer | 195–215 | ~8–10 | Entry-level; most generic "Nylon" filaments; cosmetic and prototyping |
 
 <sub><em>Table 13.1 — Aliphatic nylon subtypes in commercial FDM filament. The moisture column reports saturation uptake (full immersion / 100% RH equilibrium) per resin TDS data, not printed-part data and not the much lower 50% RH equilibrium value — for PA6 the two differ by roughly 3–4× (saturation ~8–10% vs ~2.5–3% at 50% RH). Printed specimens pick up moisture faster (more surface area, layer-line porosity) but reach similar saturation levels. Skip this table at your peril: matching the wrong subtype to a humid service environment is the most common failure mode in nylon FDM, well ahead of any print-parameter mistake.</em></sub>
 
@@ -58,7 +58,7 @@ CF and GF are not interchangeable. Carbon fiber gives the highest specific stiff
 
 #### 13.5 Print process and calibration
 
-Aliphatic nylons share a process envelope at the upper end of Tier 2 hardware (see §4): nozzles 240–290 °C, beds 60–110 °C, passive enclosure beneficial, active chamber not strictly required for the dimensionally stable grades (PA12, PA612, PA11) but recommended for PA6 and PA66 on parts over ~80 mm. Bed adhesion strategy is the second-most-important variable after drying.
+Aliphatic nylons share a process envelope at the upper end of Tier 2 hardware (see §4): nozzles 240–300 °C, beds 60–110 °C, passive enclosure beneficial, active chamber not strictly required for the dimensionally stable grades (PA12, PA612, PA11) but recommended for PA6 and PA66 on parts over ~80 mm. Bed adhesion strategy is the second-most-important variable after drying.
 
 | **Parameter** | **PA6 / PA66** | **PA12 / PA612** | **PA11** | **PA-CF / PA-GF** |
 | --- | --- | --- | --- | --- |
@@ -119,7 +119,7 @@ Polyphthalamide (PPA) is a semi-crystalline, semi-aromatic polyamide: the same a
 | **Subtype** | **Monomers** | **T<sub>m</sub>(°C)** | **Saturated moisture (%)** | **Commercial position** |
 | --- | --- | --- | --- | --- |
 | **PA6T/X** | hexamethylenediamine + TPA, copolymerized (e.g. PA6T/66, PA6T/6I, PA6T/DT) | ~290–320 | ~2–3 | Dominant industrial PPA chemistry; underlies Zytel HTN (Celanese, ex-DuPont) and many compounded filaments. Pure PA6T melts above its decomposition temperature so it always ships as a copolymer. |
-| **PA9T** | nonanediamine + TPA | ~306 | ~2.5–3.2 (24-h uptake 0.17) | Kuraray Genestar® flagship, marketed on its very low 24-hour water uptake; rare in third-party filament. |
+| **PA9T** | nonanediamine + TPA | ~306 | ~1.2–2 (24-h uptake 0.17) | Kuraray Genestar® flagship, marketed on its very low 24-hour water uptake; rare in third-party filament. |
 | **PA10T** | decanediamine + TPA | ~316 | ~1.2–1.8 (24-h uptake 0.4) | Partly bio-sourced (decanediamine from castor oil); the lowest saturated uptake in the family. |
 | **PA4T** | butanediamine + TPA | ~325 | n/p (C4 diamine raises amide density) | Newer chemistry, industrialized by DSM; high T<sub>m</sub> pushes processing to the very top of Tier 3 hardware. |
 
@@ -131,7 +131,7 @@ Compared head-to-head with the aliphatic nylons of Chapter 13, PPA wins on heat 
 
 | **Property** | **PA6** | **PA12** | **PA612** | **PPA filament (a)** |
 | --- | --- | --- | --- | --- |
-| **T<sub>g</sub>(°C)** | ~55 | ~45 | ~50 | ~80 |
+| **T<sub>g</sub>(°C)** | ~55 | ~45 | ~50 | ~80–125 |
 | **HDT @ 0.45 MPa (°C)** | 150–170 | 140–150 | 150–160 | 80–230 |
 | **Saturated moisture (%)** | ~8–10 | ~1.5 | ~3 | ~1–2.6 |
 | **Stiffness loss dry**->**wet** | 60% | 15% | 25% | ~2–3% |
@@ -139,7 +139,7 @@ Compared head-to-head with the aliphatic nylons of Chapter 13, PPA wins on heat 
 | **Active chamber** | optional | optional | optional | recommended (55–65 °C) |
 | **Relative filament cost** | $ | $$ | $$ | $$$ |
 
-<sub><em>Table 14.2 — PPA vs aliphatic nylons. (a) The PPA column gives FDM filament-grade values: the printable PPA filaments surveyed in this chapter are printability-modified semi-aromatic copolymers with a glass transition near 80 °C, not the neat high-temperature PA6T/PA9T resins of Table 14.1, whose T<sub>m</sub> sits at 290–325 °C. The HDT range spans unfilled PPA (~80 °C at 0.45 MPa) through the highest-HDT PPA-CF grades (~210–230 °C at 0.45 MPa; annealed consumer CF grades sit near 190–200 °C, and one GF grade reports 260 °C); see Table 14.5 and Appendix A. The single most consequential row is the fourth: PPA-CF retains the large majority of its dry-state stiffness in humid service, where PA6-CF loses about three-fifths of its bending modulus. The exact wet-retention figure is grade-specific — the near-total retention seen in the Table 14.6 measurements is a Bambu PPA-CF result, not a family constant — but the direction holds across PPA grades. For automotive under-hood parts, outdoor enclosures, and any structural application with uncontrolled humidity, this gap becomes the engineering case for paying the PPA cost premium.</em></sub>
+<sub><em>Table 14.2 — PPA vs aliphatic nylons. (a) The PPA column gives FDM filament-grade values: the printable PPA filaments surveyed in this chapter are printability-modified semi-aromatic copolymers with grade-dependent glass transitions of ~80–125 °C, not the neat high-temperature PA6T/PA9T resins of Table 14.1, whose T<sub>m</sub> sits at 290–325 °C. The HDT range spans unfilled PPA (~80 °C at 0.45 MPa) through the highest-HDT PPA-CF grades (~210–230 °C at 0.45 MPa; annealed consumer CF grades sit near 190–200 °C, and one GF grade reports 260 °C); see Table 14.5 and Appendix A. The single most consequential row is the fourth: PPA-CF retains the large majority of its dry-state stiffness in humid service, where PA6-CF loses about three-fifths of its bending modulus. The exact wet-retention figure is grade-specific — the near-total retention seen in the Table 14.6 measurements is a Bambu PPA-CF result, not a family constant — but the direction holds across PPA grades. For automotive under-hood parts, outdoor enclosures, and any structural application with uncontrolled humidity, this gap becomes the engineering case for paying the PPA cost premium.</em></sub>
 
 #### 14.3 The PAHT / HTN / PPA labeling problem
 
@@ -179,12 +179,12 @@ The table below consolidates published TDS values across the major brands for di
 | **Siraya · Fibreheart PPA-CF Core** | 121 | 9.5 | 199 (0.45 MPa, anneal) | 25% CF (core) |
 | **Bambu Lab · PPA-CF** | 168 | ~10 | 227 | ~15–20% CF |
 | **Bambu Lab · PAHT-CF (PA12-based)** | 90 | ~4 | 194 | ~15% CF |
-| **3DXTech · CarbonX HTN+CF** | 106 | ~7.5–8 | ~195–240 | 15–20% CF |
+| **3DXTech · CarbonX HTN+CF** | 106 | ~9.5 | ~195–240 | 15–20% CF |
 | **3DXTech · FibreX PPA+GF15** | 115 | ~7 | 260 | 15% GF |
 | **Raise3D · Industrial PPA CF** | 120 | ~7 | ~210 | 15% CF |
 | **Qidi · PAHT-CF** | 110 | 6.9 | ~200 | 15% CF |
 | **Qidi · PAHT-GF** | 85 | ~5 | ~180 | 15% GF |
-| **Flashforge · PPA-CF (LUVOCOM)** | — | ~6 | 220 | 10% CF |
+| **Flashforge · PPA-CF (LUVOCOM)** | 108–112 | 6.5–7 | 220 | 10% CF |
 
 <sub><em>Table 14.5 — PPA filament property envelope (2024–2026 TDS values). HDT is load- and anneal-state dependent and not reported on a single basis by every vendor; where a vendor publishes multiple figures the table gives the 0.45 MPa value with the anneal state noted, and a brand's own datasheet should be consulted for the 1.80 MPa figure. The Bambu Lab PPA-CF flex-modulus figure of ~10 GPa is roughly 1.3× the consumer PPA-CF average in this table — and roughly twice the consumer PA6-CF/PAHT-CF class of Table 14.6 — reflecting both higher fiber loading and process-tuned compounding; the price ratio of ~4× over equivalent-chemistry Siraya Fibreheart PPA-CF is real and material to procurement. Wet-state values vary substantially and are documented separately in §14.6 for products where vendors publish them.</em></sub>
 
@@ -192,7 +192,7 @@ The table below consolidates published TDS values across the major brands for di
 
 **Siraya Tech (Fibreheart).** Siraya offers the broadest PPA range accessible to consumers. The line consists of Fibreheart PPA (unfilled — originally sold as Fibreheart PAHT), Fibreheart PPA-CF (15% chopped CF, also originally PAHT-CF), and Fibreheart PPA-CF Core (25% CF in a co-extruded core with a pure-PPA shell, launched late 2024). The CF Core product specifically targets the higher-priced tier with what Siraya argues is superior Z-axis layer adhesion through its skin-core architecture. Pricing sits at roughly one-quarter the per-kilogram cost of the highest-priced PPA-CF on the market for nominally equivalent chemistry. Fibreheart PPA is the most accessible unfilled true-PPA filament in the consumer market.
 
-**Bambu Lab.** Bambu launched its PPA-CF in mid-2024 at a price premium positioned for industrial qualification work. The product TDS publishes the dry/wet property comparison that quantifies PPA's headline value proposition — Table 14.6 below — and is one of the few PPA TDS to do so explicitly. A companion PPA-GF was added in late 2025 / early 2026. Note that Bambu sells two distinct products with similar names: Bambu PAHT-CF (PA12-based) and Bambu PPA-CF (true polyphthalamide); they are not the same filament. PAHT-CF remains in the lineup as a budget option roughly half the cost of true PPA-CF.
+**Bambu Lab.** Bambu launched its PPA-CF in mid-2024 at a price premium positioned for industrial qualification work. Bambu publishes the dry/wet property comparison that quantifies PPA's headline value proposition — Table 14.6 below — on its product page, one of the few PPA vendors to document it explicitly; the product TDS carries the dry-state values. Note that Bambu sells two distinct products with similar names: Bambu PAHT-CF (PA12-based) and Bambu PPA-CF (true polyphthalamide); they are not the same filament. PAHT-CF remains in the lineup as a budget option roughly a third the cost of true PPA-CF.
 
 | **Property (XY direction)** | **Normal PA6-CF** | **Bambu PA6-CF** | **Bambu PAHT-CF** | **Bambu PPA-CF** |
 | --- | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ The table below consolidates published TDS values across the major brands for di
 | **Strength decline dry**->**wet** | 52.5% | 37.1% | 8.0% | 2.9% |
 | **HDT @ 0.45 MPa (°C)** | — | — | 194 | 227 |
 
-<sub><em>Table 14.6 — Bambu Lab PPA-CF Technical Data Sheet V1.0, XY tensile/flexural bars, 100% concentric infill. *Wet = sample conditioned to equilibrium at ~25 °C, 55% RH (an in-service humidity state, not full immersion saturation). The 2.4% stiffness decline and 2.9% strength decline for Bambu PPA-CF wet-vs-dry are the empirical case for PPA over PA6-CF in any humidity-exposed application; the 60%+ decline for unfilled-matrix PA6-CF is the principal failure mode this chapter exists to document. The heat row is HDT on the cited test basis, not a continuous max-use temperature; use RTI, creep/load state, humidity, and anneal state for continuous-service design.</em></sub>
+<sub><em>Table 14.6 — Bambu Lab published data: dry values from the PPA-CF Technical Data Sheet V1.0 (XY tensile/flexural bars, 100% infill); wet values and the PA6-CF / PAHT-CF comparison columns from Bambu's product page. *Wet = sample conditioned to equilibrium at ~25 °C, 55% RH (an in-service humidity state, not full immersion saturation). The 2.4% stiffness decline and 2.9% strength decline for Bambu PPA-CF wet-vs-dry are the empirical case for PPA over PA6-CF in any humidity-exposed application; the 60%+ decline for unfilled-matrix PA6-CF is the principal failure mode this chapter exists to document. The heat row is HDT on the cited test basis, not a continuous max-use temperature; use RTI, creep/load state, humidity, and anneal state for continuous-service design.</em></sub>
 
 **3DXTech (CarbonX, FibreX).** The Grand Rapids, Michigan industrial line with the longest continuous history of PPA filament production. ISO 9001:2015 manufacturing; HTN terminology rather than PPA in product names but the chemistry is the same family. CarbonX HTN+CF reports T<sub>g</sub> 125 °C and heat-resistance/HDT figures up to ~240 °C depending on test method; compare it against PEI only on the same load and method basis. FibreX PPA+GF15 reports HDT 260 °C and T<sub>m</sub> 305 °C — and prints accordingly: 3DXTech specifies a 365–390 °C nozzle, 140–160 °C bed, and chamber up to 140 °C, Tier-4 industrial hardware well outside the Table 14.7 window. Prices run 1.5–2× consumer equivalents; this is the default choice when parts will see qualification testing.
 
@@ -214,7 +214,7 @@ The table below consolidates published TDS values across the major brands for di
 
 #### 14.7 Print process and calibration
 
-PPA's narrow processing window — driven by the small gap between melt temperature and degradation onset, and by fast crystallization on cooling — produces less brand-to-brand variation in recommended parameters than most polymer families. Starting points for 0.4 mm hardened-nozzle hardware:
+PPA's narrow processing window — driven by the small gap between melt temperature and degradation onset, and by fast crystallization on cooling — keeps brand-to-brand variation in recommended parameters modest, though not uniform: the Flashforge LUVOCOM PPA-CF grade of §14.6 specifies a 255–275 °C nozzle, well below the PPA-CF window in the table below. Starting points for 0.4 mm hardened-nozzle hardware:
 
 | **Parameter** | **Unfilled PPA** | **PPA-CF** | **PPA-GF** |
 | --- | --- | --- | --- |

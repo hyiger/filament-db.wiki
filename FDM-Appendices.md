@@ -23,8 +23,8 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **ASA** | ~100 | — | 90–98 | 85 |
 | **HIPS** | 90–100 | — | 85 | 70 |
 | **PP unfilled** | -10 | 160–170 | 85–100 | 60 |
-| **PP-GF** | -10 | 160–170 | 115–140 | 100 |
-| **PP-CF** | -10 | 160–170 | 115–160 | 100 |
+| **PP-GF** | -10 | 160–170 | 115–140 | ~80–90, grade-dependent (g) |
+| **PP-CF** | -10 | 160–170 | 115–160 | ~80–90, grade-dependent (g) |
 | **PE / HDPE** | -110 | ~130 | 60–85 (e) | 60 |
 | **PA6 (dry)** | ~55 | 215–225 | 150–170 | 80 |
 | **PA66 (dry)** | ~70 | 255–265 | 180–200 | 100 |
@@ -33,7 +33,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **PA11** | ~45 | 180–190 | 140–150 | 90 |
 | **PPA (unfilled, filament)** | ~80 | ~230–260 | 75–85 | 70–90 (c) |
 | **PPA-CF (filament)** | ~80 | ~230–260 | 120–230 (c) | 130–150 (c) |
-| **PC blend (general)** | 109–145 | — | 95–145 | 100 |
+| **PC blend (general)** | 109–145 | — | 105–120 | 100 |
 | **PC-CF** | ~113–142+ | — | 114–140 | 100–130 |
 | **ESD-PC** | 143 | — | 135–138 | 120 |
 | **PEI 9085-CF** | 186 | — | 180 | 170 |
@@ -46,13 +46,13 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **PVDF** | -35 | 165–175 | 115–150 (e) | 120 |
 | **TPU 95A** | — | ~200 | 50–70 | 70 |
 | **TPEE 55D** | — | ~200 | 90–110 | 110 |
-| **PEBA 40D** | — | ~160 | ~45–55 | grade-dependent — stiffer PEBA grades reach 100–120 (Ch 16); 40D substantially lower |
+| **PEBA 40D** | — | ~160 | ~45–55 | grade-dependent — ~70–90, stiffest grades ~100 short-term (Ch 16); 40D at the low end |
 | **PVA / BVOH** | n/p (d) | n/p | n/p | n/a — soluble supports, dissolved in service (Ch 20) |
 | **PVB** | n/p (d) | n/p | n/p | cosmetic tier; low layer adhesion limits structural use (Ch 21) |
 | **PHA / PLA-PHA** | n/p (d) | n/p | n/p | n/p — grade-dependent; see Ch 21 |
 | **PCL** | n/p (d) | ~60 | n/p | <40 — softens above 40 °C, loses dimensional stability above 50 °C (Ch 21) |
 
-<sub><em>Table A.1 — Thermal envelope across the polymer families covered in this volume. Continuous service temperature is derived from RTI/HDT data and creep behavior per polymer — there is no reliable T-offset formula — and is not the absolute upper limit, which is closer to T<sub>g</sub> or HDT. Use this column for service-life calculations; use HDT for short-duration thermal events. (a) PETG is an amorphous copolyester with no true crystalline melting point; it is processed across a melt/processing range of roughly 230–250 °C rather than at a defined T<sub>m</sub>. (b) The PEKK row is the amorphous grade (PEKK-A); semi-crystalline PEKK runs a higher continuous-service envelope of roughly 220–240 °C, as noted in §19.4. (c) The PPA rows give printable filament-grade values: commercial PPA filaments are printability-modified semi-aromatic copolymers with a melting point near 230–260 °C, well below the 290–320 °C of neat high-temperature PA6T/PA9T resins. PPA-CF HDT is strongly load- and anneal-dependent — roughly 120 °C at 1.80 MPa rising to ~190–230 °C at 0.45 MPa for annealed and process-tuned grades (vendor figures up to ~240 °C depending on test method; see Table 14.5) — so the filament datasheet should be read with the test basis in mind. The continuous-service figures reflect RTI-class data adjusted for grade: the low-crystallinity printability-modified unfilled grades are creep-limited near their ~80 °C T<sub>g</sub>, while CF grades retain stiffness well above it; the 180–230 °C figures sometimes quoted for PPA-CF are short-term or annealed HDT values, not continuous service. (d) Support and niche polymers are listed for completeness: figures appear only where Chapters 20–21 document them, and n/p cells are deliberately left unpopulated rather than estimated — these materials are selected for function (solubility, post-formability, smoothability, compostability), not thermal envelope. Their process parameters are in Table A.3 and bed-adhesion guidance in Table 24.1. (e) The HDPE and PVDF cells were re-based against named-grade TDS data in July 2026: typical HDPE injection grades read ~60–85 °C at 0.45 MPa (a representative grade: 77 °C), and Kynar-class PVDF spans ~115–150 °C (Kynar 740 homopolymer: 135 °C at 0.46 MPa vs 105 °C at 1.8 MPa; flexible copolymer grades sit at the low end) — the values previously in these cells sat at or near the 1.80 MPa basis. (f) The reinforced-PET row is deliberately sparse: Chapter 9 reports these grades qualitatively (Table 9.1) because fiber loading, fiber length, and base-resin grade vary enough between vendors that a filament-level number is not portable. T<sub>g</sub>/T<sub>m</sub> are the PET backbone's (§9.1); HDT and continuous service depend on the crystallinity the print develops and sit well above PETG when printed hot with low cooling — use the specific spool's TDS.</em></sub>
+<sub><em>Table A.1 — Thermal envelope across the polymer families covered in this volume. Continuous service temperature is derived from RTI/HDT data and creep behavior per polymer — there is no reliable T-offset formula — and is not the absolute upper limit, which is closer to T<sub>g</sub> or HDT. Use this column for service-life calculations; use HDT for short-duration thermal events. (a) PETG is an amorphous copolyester with no true crystalline melting point; it is processed across a melt/processing range of roughly 230–250 °C rather than at a defined T<sub>m</sub>. (b) The PEKK row is the amorphous grade (PEKK-A); semi-crystalline PEKK runs a higher continuous-service envelope of roughly 220–240 °C, as noted in §19.4. (c) The PPA rows give printable filament-grade values: commercial PPA filaments are printability-modified semi-aromatic copolymers with a melting point near 230–260 °C, well below the 290–320 °C of neat high-temperature PA6T/PA9T resins. PPA-CF HDT is strongly load- and anneal-dependent — roughly 120 °C at 1.80 MPa rising to ~190–230 °C at 0.45 MPa for annealed and process-tuned grades (vendor figures up to ~240 °C depending on test method; see Table 14.5) — so the filament datasheet should be read with the test basis in mind. The continuous-service figures reflect RTI-class data adjusted for grade: the low-crystallinity printability-modified unfilled grades are creep-limited near their ~80 °C T<sub>g</sub>, while CF grades retain stiffness well above it; the 180–230 °C figures sometimes quoted for PPA-CF are short-term or annealed HDT values, not continuous service. (d) Support and niche polymers are listed for completeness: figures appear only where Chapters 20–21 document them, and n/p cells are deliberately left unpopulated rather than estimated — these materials are selected for function (solubility, post-formability, smoothability, compostability), not thermal envelope. Their process parameters are in Table A.3 and bed-adhesion guidance in Table 24.1. (e) The HDPE and PVDF cells were re-based against named-grade TDS data in July 2026: typical HDPE injection grades read ~60–85 °C at 0.45 MPa (a representative grade: 77 °C), and Kynar-class PVDF spans ~115–150 °C (Kynar 740 homopolymer: 135 °C at 0.46 MPa vs 105 °C at 1.8 MPa; flexible copolymer grades sit at the low end) — the values previously in these cells sat at or near the 1.80 MPa basis. (f) The reinforced-PET row is deliberately sparse: Chapter 9 reports these grades qualitatively (Table 9.1) because fiber loading, fiber length, and base-resin grade vary enough between vendors that a filament-level number is not portable. T<sub>g</sub>/T<sub>m</sub> are the PET backbone's (§9.1); HDT and continuous service depend on the crystallinity the print develops and sit well above PETG when printed hot with low cooling — use the specific spool's TDS. (g) Chapter 11 deliberately assigns filled PP no single continuous-service figure: fiber loading preserves short-term stiffness at the high HDT test temperatures, but creep governs above 70 °C and structural use above ~90 °C is not recommended (Tables 11.2, 11.4) — treat ~80–90 °C as a grade-dependent envelope, not an allowable.</em></sub>
 
 **A.2 Mechanical envelope (XY-direction, dry as-printed)**
 
@@ -65,9 +65,9 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **ABS** | 1.0–1.1 | 30–45 | ~2 | 10–40 | 15–25 |
 | **ASA** | 1.05–1.1 | 30–45 | ~2 | 10–35 | 15–25 |
 | **HIPS** | 1.03–1.05 | ~34 | ~1.9 | — (d) | — (d) |
-| **PP unfilled** | 0.90–0.91 | 15–25 | 1.0–1.4 | 100–600 | 5–15 |
-| **PP-GF (15–30%)** | 1.05–1.15 | 30–50 | 2.0–3.0 | 3–10 | 7–12 |
-| **PP-CF (15–30%)** | 0.91–1.00 | 25–45 | 2.0–4.0 | 3–6 | 10–15 |
+| **PP unfilled** | 0.90–0.91 | 15–25 | 1.0–1.4 | 100–600 | 5–15 (f) |
+| **PP-GF (15–30%)** | 1.05–1.15 | 30–50 | 2.0–3.0 | 3–10 | 7–12 (f) |
+| **PP-CF (15–30%)** | 0.91–1.00 | 25–45 | 2.0–4.0 (to ~6.5, FL900PP-CF) | 3–6 | 10–15 (f) |
 | **PA6 dry** | 1.13 | 70–85 | 2.0–3.0 | 30 / 5 (Z) | 5–8 |
 | **PA12** | 1.01 | 45–55 | 1.1–1.5 | 30–80 | 4–6 |
 | **PA6-CF (15–25%)** | 1.15–1.23 (≈1.20 at 20% CF) | 90–130 | 5–9 | 3–6 | 8–12 |
@@ -83,7 +83,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **TPU 95A** | 1.20–1.25 | 30–45 | ~0.05 | 400–600 | — |
 | **PEBA 40D** | 1.01 | 35–55 | ~0.08 | 400–700 | — |
 
-<sub><em>Table A.2 — Mechanical envelope across the polymer families. Reinforced grades (CF, GF) carry the highest stiffness numbers but the lowest elongation and notched impact — the brittle/stiff trade is structural. Elastomer modulus values are reported low because the polymer flexes under test load; tensile strength remains useful as a relative metric even though elongation dominates elastomer applications. (b) PCTG elongation and notched-impact figures vary widely with resin grade, test method (ISO 180 Izod vs ISO 179 Charpy), specimen basis, and print orientation; the ~8–24 kJ/m<sup>2</sup> impact range spans vendor TDS values near the low end and independently measured flat-printed specimens near the high end. Treat these as orientation- and method-dependent, not single allowables. (c) The reinforced-PET cells follow Chapter 9's deliberate practice of reporting these grades qualitatively (Table 9.1, Table A.1 note f): direction-of-effect guidance — much stiffer than PETG, brittle-composite impact behavior — is in Table 9.1, and filament-level numbers belong to the specific spool's TDS. (d) Chapter 10 documents HIPS's elongation and notched impact qualitatively (lower than ABS; moderate), and no verified filament-form figures are carried in this volume, so the cells are left unpopulated rather than estimated. (e) The PC-blend notched-Izod range is a neat-resin, ductile-failure figure (§15 intro) retained on resin basis because printed-specimen Izod is not consistently published for this category — layer-bonded parts lose 50–70% of resin notched Izod (§1.4), so treat the cell as an upper bound in the same way as the PCTG row's note (b). The support and niche polymers (PVA, BVOH, PVB, PHA, PCL) are omitted from this table deliberately: vendors do not publish printed-specimen mechanical data for them, and their selection axes are functional rather than mechanical — see Chapters 20–21.</em></sub>
+<sub><em>Table A.2 — Mechanical envelope across the polymer families. Reinforced grades (CF, GF) carry the highest stiffness numbers but the lowest elongation and notched impact — the brittle/stiff trade is structural. Elastomer modulus values are reported low because the polymer flexes under test load; tensile strength remains useful as a relative metric even though elongation dominates elastomer applications. (b) PCTG elongation and notched-impact figures vary widely with resin grade, test method (ISO 180 Izod vs ISO 179 Charpy), specimen basis, and print orientation; the ~8–24 kJ/m<sup>2</sup> impact range spans vendor TDS values near the low end and independently measured flat-printed specimens near the high end. Treat these as orientation- and method-dependent, not single allowables. (c) The reinforced-PET cells follow Chapter 9's deliberate practice of reporting these grades qualitatively (Table 9.1, Table A.1 note f): direction-of-effect guidance — much stiffer than PETG, brittle-composite impact behavior — is in Table 9.1, and filament-level numbers belong to the specific spool's TDS. (d) Chapter 10 documents HIPS's elongation and notched impact qualitatively (lower than ABS; moderate), and no verified filament-form figures are carried in this volume, so the cells are left unpopulated rather than estimated. (e) The PC-blend notched-Izod range is a neat-resin, ductile-failure figure (§15 intro) retained on resin basis because printed-specimen Izod is not consistently published for this category — layer-bonded parts lose 50–70% of resin notched Izod (§1.4), so treat the cell as an upper bound in the same way as the PCTG row's note (b). (f) The PP-family impact figures are Charpy-basis values carried over from Table 11.2's notched-impact row; Charpy (ISO 179) and Izod (ISO 180) are not interchangeable — the distinction note (b) draws for PCTG — so read these cells on their Charpy basis rather than as Izod numbers. The support and niche polymers (PVA, BVOH, PVB, PHA, PCL) are omitted from this table deliberately: vendors do not publish printed-specimen mechanical data for them, and their selection axes are functional rather than mechanical — see Chapters 20–21.</em></sub>
 
 **A.3 Process envelope**
 
@@ -96,11 +96,12 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **ABS / ASA** | 240–270 | 95–110 | enclosed | 60–70 °C, 4–6 h | 2 |
 | **HIPS** | 230–250 | 100–110 | enclosed | 60–70 °C, 4–6 h | 1–2 (g) |
 | **PP family** | 200–280 | 20–105 | optional | unfilled: not required; GF/CF: follow TDS (some specify none; some 60–80 °C, 4–6 h) | 1 (unfilled) / 2 (GF, CF) |
+| **PE / HDPE** | 210–230 (Braskem); 260–290 (Spectrum Low-Warp) | — | — | — | — |
 | **PA12 / 612 / 11** | 245–275 | 60–90 | open OK; passive beneficial | 70–80 °C, 8–12 h | 2 |
 | **PA6** | 260–280 | 90–110 | passive 40–50 | 80–90 °C, 10–16 h | 2 |
 | **PA66** | 280–300 | 90–110 | passive 40–50 | 80–90 °C, 10–16 h | 2 |
 | **PA-CF / GF** | 265–295 | 90–110 | passive 40–50 | 90–110 °C, 8–10 h | 2 |
-| **PPA (unfilled)** | 275–310 | 80–110 | passive 40–60 | 80–140 °C, 4–12 h (d) | 3 |
+| **PPA (unfilled)** | 275–310 | 70–110 | passive 40–60 | 80–140 °C, 4–12 h (d) | 3 |
 | **PPA-CF / GF** | 280–320 | 90–120 | active 55–65 | 80–140 °C, 4–12 h (d) | 3 |
 | **PC blend** | 260–290 | 100–115 | passive 40–50 | 80–100 °C, 6–8 h | 2 |
 | **PC-CF / GF** | 275–300 | 100–115 | passive 40–50 | 90–110 °C, 8–10 h | 3 |
@@ -114,7 +115,7 @@ Consolidated property tables across the polymer families in this volume. Values 
 | **PVDF** | 230–250 | 90–110 | optional | 80 °C, 4–6 h | 2 |
 | **TPU / TPE** | 220–260 | 40–70 | optional | 50–65 °C, 4–6 h | 1 (f) |
 | **TPEE** | 230–250 | 50–70 | optional | 65–75 °C, 6–8 h | 1 |
-| **PEBA** | 225–250 | 50–60 | optional | 70–80 °C, 6–8 h | 1 |
+| **PEBA** | 225–250 | 50–90 | optional | 70–80 °C, 6–8 h | 1 |
 | **PVA / BVOH** | 195–225 | 50–65 | none | 45–60 °C, 8–12 h | 1 |
 | **PVB** | 215±10 | 70–80 | none | 45 °C, 8 h | 1 |
 | **PHA / PLA-PHA** | 200–220 (blends print PLA-like; pure PHA per vendor) | 0–60 (some grades cold-bed) | none | per vendor TDS | 1 |
@@ -141,7 +142,7 @@ Bench-measured calibration values for specific filaments, captured on a represen
 | **iglidur I150-PF (tribological; base polymer undisclosed)** | 245 | 60 | 4 | 1.030 | geometry-dependent (not converged) | — |
 | **Siraya Tech TPU 64D** | 260 | 45 | 5 | 0.970 | tuned | — |
 
-<sub><em>Table B.2 — Bench-measured calibration profiles on a 0.4 mm PCD-tipped or hardened-steel nozzle. Bed surface varies by polymer family per §24; the values above assume the bed surface from that chapter's recommendation. Legend: “tuned” marks a value stored in the machine-side filament profile that is machine-specific and therefore not published as a portable number; “geometry-dependent (not converged)” means repeated calibration runs did not settle on a single value. (Tables in this appendix are numbered by their host section — B.2, B.3 — so table and section numbers stay aligned.)</em></sub>
+<sub><em>Table B.2 — Bench-measured calibration profiles on a 0.4 mm PCD-tipped or hardened-steel nozzle. Bed surface varies by polymer family per §24; the values above assume the bed surface from that chapter's recommendation. Legend: “tuned” marks a value stored in the machine-side filament profile that is machine-specific and therefore not published as a portable number; “geometry-dependent (not converged)” means repeated calibration runs did not settle on a single value. The Spectrum PCTG CF nozzle value (245 °C) sits below the vendor's published 250–270 °C window and the Table A.3 family envelope — it is the author's bench-measured setting on the reference setup, retained as measured rather than adjusted to the datasheet. (Tables in this appendix are numbered by their host section — B.2, B.3 — so table and section numbers stay aligned.)</em></sub>
 
 One profile is deliberately excluded from the table as incomplete: **Prusament ASA** (nozzle 260 °C, bed 105 °C, max volumetric ~9.5 mm<sup>3</sup>/s, EM 1.030) was still in calibration at compilation — pressure advance and XY shrinkage are pending, and the row will join Table B.2 when the values converge.
 
@@ -181,7 +182,7 @@ Alphabetical index of filament brands cited in this volume, with their primary p
 | **Fishy Filaments** | Porthcurno (100% ocean-recovered PA6, sold with Fillamentum), OrCA (adds 10% CF) | 27 |
 | **Flashforge** | PPS-CF (LUVOCOM), PPA-CF, PEEK (limited) | 14, 18, 19, 24 |
 | **FormFutura** | AthenaX (PCTG), ApolloX (ASA), TitanX (ABS), HDglass (PETG), Centaur PP, Atlas Support | 7, 8, 10, 11, 20 |
-| **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU 64D/85A/95A | 15, 16 |
+| **Forward AM (Technologies; ex-BASF, acquired by Stratasys 2025)** | Ultrafuse PC/ABS FR, PC GF30, TPU 64D/85A/95A | 15, 16 |
 | **Gizmo Dorks** | Acetal (POM) | 17, 28 |
 | **Hatchbox** | PLA (US commodity default) | 6 |
 | **igus** | iglidur tribological filaments: I150 / I150-PF, I180, i151 (food-compliant), RW370 and J-class | 8, 13, 22, 28, Appendix B |
@@ -191,7 +192,7 @@ Alphabetical index of filament brands cited in this volume, with their primary p
 | **NinjaTek** | NinjaFlex 85A, Cheetah 95A, Armadillo 75D | 16, 27 |
 | **Nobufil** | PCTG, color-focused European specialty | 8 |
 | **Overture** | PLA, PETG, Easy Nylon (CoPA), ASA | 6, 7, 10, 13, Appendix B |
-| **Polymaker** | PolyLite / PolyTerra / PolySonic / PolyMax PLA, PolyLite PETG, PolyMax PETG, PolyMax PC, PolyLite PC, PC-ABS, PC-PBT, PolyMide CoPA, Fiberon PA6-CF20 / PA612-CF15 / PA6-GF25 / PET-GF15 / PPS-CF10 / PA12-CF10, PolyFlex TPU, PolyDissolve S1, PolySupport | 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 24, 25, 26, 27, Appendix B |
+| **Polymaker** | PolyLite / PolyTerra / PolySonic / PolyMax PLA, PolyLite PETG, PolyMax PETG, PolyMax PC, PolyLite PC, PC-ABS, PC-PBT, PolyMide CoPA, Fiberon PA6-CF20 / PA612-CF15 / PA6-GF25 / PET-GF15 / PPS-CF10 / PA12-CF10, PolyFlex TPU, PolySmooth / PolyCast (PVB), PolyDissolve S1, PolySupport | 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 24, 25, 26, 27, Appendix B |
 | **PPprint** | P-filament 721, P-support 279, P-surface 141 (PP system) | 11 |
 | **protopasta** | HTPLA (the canonical annealable PLA), metal- and carbon-filled PLA | 6 |
 | **Prusament** | PLA, PETG, ASA, PVB, PC Blend, PC Blend CF, PC Space Grade Black, PA11-CF Carbon Fiber, PP CF, PP GF | 6, 7, 10, 11, 13, 15, 21, 27, 29, Appendix B |
@@ -232,7 +233,7 @@ Source list for the data values, methodologies, and references cited throughout 
 | **Eastman** | Tritan TX1001 resin TDS (foundational reference for “PCTG”-marketed filaments; strictly, Tritan is a TMCD-containing terpolymer, chemically distinct from CHDM-based PCTG — see §8.1) |
 | **Fiberlogy** | PCTG, PA12, PP, R PP |
 | **Fillamentum** | PP 2320, PLA-PHA NonOilen |
-| **Forward AM (BASF)** | Ultrafuse PC/ABS FR, PC GF30, TPU |
+| **Forward AM Technologies (ex-BASF; Stratasys, 2025)** | Ultrafuse PC/ABS FR, PC GF30, TPU |
 | **NinjaTek** | NinjaFlex, Cheetah, Armadillo |
 | **Polymaker** | PolyMax PC, PC-ABS, PC-PBT, Fiberon PA, PolyDissolve, PolyTerra, PolyMax PETG |
 | **PPprint** | P-filament 721, P-support 279 |
@@ -241,7 +242,7 @@ Source list for the data values, methodologies, and references cited throughout 
 | **Siraya Tech** | Fibreheart PPA/PPA-CF/PPA-CF Core, TPU 64D, foaming product line |
 | **Spectrum** | PCTG, PC CF, PC/PTFE, PC/ABS FR V0, HDPE |
 
-<sub><em>Table D.1 — Manufacturer TDS sources by filament family. Each manufacturer publishes current technical datasheets on its official domain (e.g. bambulab.com, prusa3d.com, polymaker.com, 3dxtech.com, fiberlogy.com, spectrumfilaments.com, basf-forward-am.com, eastman.com); those domains are the stable entry point and were the live source checked May 2026. Deep links to individual TDS PDFs are deliberately not listed because vendors revise document paths frequently — but, unlike a prior revision of this appendix, the official domains above are given so the source is locatable. Where a datasheet states a version, the volume cites it inline (for example Table 14.6 cites the Bambu Lab PPA-CF TDS V1.0); where it does not, the figure should be treated as the revision current at the time of writing and reconfirmed against the live TDS.</em></sub>
+<sub><em>Table D.1 — Manufacturer TDS sources by filament family. Each manufacturer publishes current technical datasheets on its official domain (e.g. bambulab.com, prusa3d.com, polymaker.com, 3dxtech.com, fiberlogy.com, spectrumfilaments.com, forward-am.com, eastman.com); those domains are the stable entry point and were the live source checked May 2026 (forward-am.com corrected from a stale domain and re-checked July 2026). Deep links to individual TDS PDFs are deliberately not listed because vendors revise document paths frequently — but, unlike a prior revision of this appendix, the official domains above are given so the source is locatable. Where a datasheet states a version, the volume cites it inline (for example Table 14.6 cites the Bambu Lab PPA-CF TDS V1.0); where it does not, the figure should be treated as the revision current at the time of writing and reconfirmed against the live TDS.</em></sub>
 
 **D.3 Resin manufacturer reference data** Base-polymer TDS data is cited from the resin producers where the filament TDS is silent on a property of interest and the filament is clearly built on a documented resin grade. The principal resin producers referenced, with their official material-data domains (accessed May 2026):
 
@@ -251,7 +252,7 @@ productcatalog.eastman.com).
 - **Covestro** — Makrolon polycarbonate (covestro.com / solutions.covestro.com).
 - **SABIC** — Lexan PC, ULTEM PEI (sabic.com).
 - **BASF** — Elastollan TPU, Ultramid PA, Ultrason PSU/PPSU (basf.com; Forward AM at
-basf-forward-am.com).
+forward-am.com).
 
 - **Arkema** — Pebax PEBA, Kynar PVDF (arkema.com; hpp.arkema.com for the Kynar fluoropolymer
 family).
@@ -269,26 +270,27 @@ Resin TDS and SDS documents on these domains are versioned; cite the version sho
 
 **D.4 Standards bodies and occupational safety** Test-method standards are cited by their standard number, which is the stable identifier; full texts are obtained from the issuing body's catalog. **Mechanical testing:** ISO 527 (tensile), ISO 178 (flexural), ISO 179 / ISO 180 (Charpy / Izod impact); ASTM D638 (tensile), ASTM D790 (flexural), ASTM D256 (Izod) — ISO standards via iso.org, ASTM standards via astm.org. **Thermal testing:** ISO 75 / ASTM D648 (HDT), ISO 306 / ASTM D1525 (Vicat), ASTM D3418 (DSC), ASTM D955 (mold shrinkage); UL 746B (long-term thermal aging — the relative thermal index, RTI, behind the continuous-service guidance in Appendix A.1), via ulse.org. **Optical and surface:** ASTM D1003 (haze and transmittance), ASTM D785 (Rockwell hardness). **Flammability:** UL94 (flame test, via ulse.org), EN45545 (rail-vehicle fire-safety, via cen.eu / national standards bodies).
 
-**Indoor air and emissions.** ANSI/CAN/UL 2904, "Standard Method for Testing and Assessing Particle and Chemical Emissions from 3D Printers" (first edition, 2019) — UL Standards & Engagement, ulse.org; background and the underlying UL Chemical Safety / Georgia Tech research at chemicalinsights.ul.org. NIOSH, "Approaches to Safe 3D Printing: A Guide for Makerspace Users, Schools, Libraries, and Small Businesses," DHHS (NIOSH) Publication No. 2024-103, at cdc.gov/niosh/docs/2024-103/. NIOSH Health Hazard Evaluation Report 2017-0059-3291, "Evaluation of 3-D Printer Emissions and Personal Exposures at a Manufacturing Workplace," at cdc.gov/niosh/hhe/ (reports/pdfs/2017-0059-3291.pdf). All accessed May 2026.
+**Indoor air and emissions.** ANSI/CAN/UL 2904, "Standard Method for Testing and Assessing Particle and Chemical Emissions from 3D Printers" (second edition, 2023, superseding the 2019 first edition) — UL Standards & Engagement, ulse.org; background and the underlying UL Chemical Safety / Georgia Tech research at chemicalinsights.ul.org. NIOSH, "Approaches to Safe 3D Printing: A Guide for Makerspace Users, Schools, Libraries, and Small Businesses," DHHS (NIOSH) Publication No. 2024-103, at cdc.gov/niosh/docs/2024-103/. NIOSH Health Hazard Evaluation Report 2017-0059-3291, "Evaluation of 3-D Printer Emissions and Personal Exposures at a Manufacturing Workplace," at cdc.gov/niosh/hhe/ (reports/pdfs/2017-0059-3291.pdf). All accessed May 2026.
 
 **Food contact and biocompatibility.** U.S. FDA food-contact regulations under 21 CFR Part 177 (polymer-specific subparts), via ecfr.gov; NSF/ANSI 51 (food-equipment materials) and NSF/ANSI/CAN 61 (drinking-water system components), via nsf.org. FDA, "Technical Considerations for Additive Manufactured Medical Devices — Guidance for Industry and Food and Drug Administration Staff" (finalized 5 December 2017; docket FDA-2016-D-1210), via fda.gov. ISO 10993-1, "Biological evaluation of medical devices — Part 1: Evaluation and testing within a risk management process," via iso.org. All accessed May 2026. As §8.9 and §19.4 stress, food-contact and biocompatibility certifications attach to a resin grade or a cleared device and validated process — not to filament generically.
 
 **D.5 Editorial scope and revision context** This volume was compiled May 2026, with brand surveys current to early 2026 and calibration profiles measured on the author's prosumer hardware in 2025–2026. The polymer-chemistry foundations and process-physics principles will remain accurate; the brand surveys, price ranges, and specific product availability will drift and should be verified against current vendor data for procurement decisions. Errata and updates are tracked on the author's GitHub repository alongside the supporting calibration methodology and the associated slicer calibration-edition fork.
 
-**Revision and verification policy.** The volatile content classes — brand surveys, prices, product availability, and regulatory notes — should be re-verified against live sources on a roughly six-month cadence, with the check date recorded in the affected table note; the chemistry and process-physics content does not drift. Verification history: compiled May 2026; three independent accuracy passes in July 2026 corrected 92 findings, and a full external review of accuracy, organization, and coverage was implemented in July 2026 (Chapters 29–32 and Appendices E–F date from that pass). The itemized changes are tracked on the [Changelog](Changelog) page and in the repository commit history; regulatory notes last checked July 2026.
+**Revision and verification policy.** The volatile content classes — brand surveys, prices, product availability, and regulatory notes — should be re-verified against live sources on a roughly six-month cadence, with the check date recorded in the affected table note; the chemistry and process-physics content does not drift. Verification history: compiled May 2026; four independent accuracy passes in July 2026 corrected 173 findings (pass 4, July 10, was a full-content audit of every content page against primary sources, itemized finding-by-finding in its pass commit), and a full external review of accuracy, organization, and coverage was implemented in July 2026 (Chapters 29–32 and Appendices E–F date from that pass). The itemized changes are tracked in the repository commit history; regulatory notes last checked July 2026.
 
 **D.6 Source ledger** Where a specific document version, revision, or docket number is known, it is recorded here so a numeric claim can be audited against the exact source revision. Values without a versioned entry are traceable only to the vendor domain and retrieval window per D.2; extend this ledger when adding or re-verifying values. The table→source direction is mapped on the [Source manifest](Source-Manifest) page, which `check-cross-references.py` keeps synchronized with the volume's table inventory.
 
 | **Source** | **Version / identifier** | **Used in** | **Checked** |
 | --- | --- | --- | --- |
-| Bambu Lab PPA-CF TDS | V1.0 | Table 14.6 | May 2026 |
+| Bambu Lab PPA-CF TDS | V1.0 (dry-conditioned single-material data only) | Table 14.6 (dry values) | May 2026 |
+| Bambu Lab PPA-CF product page | vendor page (dry/wet property pairs and the PA6-CF / PAHT-CF comparison) | Table 14.6 (wet values and cross-product comparison) | July 2026 |
 | Polymaker PolyMax PC TDS | V5.4 | Table 15.1 (tensile 53.4 MPa) | July 2026 |
 | Forward AM Ultrafuse PC/ABS FR TDS | v1.2 | Table 15.4 | July 2026 |
 | EPA methylene chloride final rule | 89 FR 39254 (May 2024) | Table 26.1 regulatory note; §5.3 | July 2026 |
 | EPA methylene chloride risk-management page | epa.gov/assessing-and-managing-chemicals-under-tsca/risk-management-methylene-chloride | Table 26.1 regulatory note (compliance-date updates) | July 2026 |
 | OSHA methylene chloride standard | 29 CFR 1910.1052 (osha.gov standard page; treats MC as a potential occupational carcinogen) | §5.3, Table 26.1 regulatory note | July 2026 |
 | IARC dichloromethane classification | Group 2A — Monographs Volume 110 (2017), "Some Chemicals Used as Solvents and in Polymer Manufacture" | §5.3, Table 26.1 regulatory note | July 2026 |
-| ISO 18064 | 2022 edition (ed. 3, 2022-04) — catalog listing verified; full text paywalled, so the TPS-H/TPS-N restructuring in Table 16.1 is reported from secondary sources, not clause-verified | §16.1, Table 16.1 | July 2026 |
+| ISO 18064 | 2022 edition (ed. 3, 2022-04) — the TPS-H/TPS-N restructuring in Table 16.1 verified against the standard's own text (ISO 18064:2022 §6.4, verified July 2026) | §16.1, Table 16.1 | July 2026 |
 | NIOSH Approaches to Safe 3D Printing | DHHS (NIOSH) Publication No. 2024-103 | §5.1, D.4 | May 2026 |
 | NIOSH Health Hazard Evaluation | Report 2017-0059-3291 | D.4 | July 2026 |
 | Eastman Tritan TX1001 TDS | revision current at compilation | Table 8.2 | May 2026 |
@@ -297,6 +299,7 @@ Resin TDS and SDS documents on these domains are versioned; cite the version sho
 | igus iglidur i151 product page | vendor page | Table 28.1 food-contact note | July 2026 |
 | Arkema Kynar 740 material data sheet (distributor copy, Professional Plastics) | HDT 135 °C @ 0.46 MPa / 105 °C @ 1.8 MPa; T<sub>m</sub> 168 °C; UL94 V-0 | Table A.1 PVDF HDT re-basis (note e) | July 2026 |
 | TH3D Bed Cement product page | vendor page (reapplication every 5–10 prints) | Table 24.2 | July 2026 |
+| colorFabb varioShore TPU product page | vendor page (colorfabb.com/varioshore-tpu-natural; foaming activation ~200–250 °C, sold since 2020) | §16.9 foaming-TPU reference product | July 2026 |
 
 ### Appendix E — Regulatory and compliance quick reference
 

@@ -12,7 +12,7 @@ Polycarbonate (PC) occupies a specific niche in the FDM polymer hierarchy: amorp
 
 #### 15.1 Polycarbonate chemistry
 
-BPA-polycarbonate (bisphenol-A polycarbonate) is the dominant chemistry — a thermoplastic polyester of carbonic acid condensed with the bisphenol-A diol. The bulky aromatic groups and the carbonate linkage produce a polymer that is amorphous (no crystallinity, full transparency in clear grades, no Schlieren texture), glass-like in mechanical character (high stiffness combined with substantial impact toughness), high-T<sub>g</sub>, and processable from 280–320 °C in injection molding. Major Western branded resins underlie much of the commercial PC filament market: Covestro Makrolon, SABIC Lexan, Mitsubishi Iupilon, and Trinseo Calibre — with Teijin, LG Chem, Lotte, and Wanhua now also among the largest global PC producers. Filament TDS rarely identify the base resin; differences in molecular weight, additive packages, and (for alloys) the partner polymer account for most brand-to-brand variance in printed performance.
+BPA-polycarbonate (bisphenol-A polycarbonate) is the dominant chemistry — a thermoplastic polyester of carbonic acid condensed with the bisphenol-A diol. The bulky aromatic groups and the carbonate linkage produce a polymer that is amorphous (no crystallinity, full transparency in clear grades, no spherulitic haze), glass-like in mechanical character (high stiffness combined with substantial impact toughness), high-T<sub>g</sub>, and processable from 280–320 °C in injection molding. Major Western branded resins underlie much of the commercial PC filament market: Covestro Makrolon, SABIC Lexan, Mitsubishi Iupilon, and Trinseo Calibre (a legacy source: Trinseo exited virgin PC production in January 2025 and now focuses on recycled grades) — with Teijin, LG Chem, Lotte, and Wanhua now also among the largest global PC producers. Filament TDS rarely identify the base resin; differences in molecular weight, additive packages, and (for alloys) the partner polymer account for most brand-to-brand variance in printed performance.
 
 BPA itself is a regulated monomer with documented endocrine-disruption concerns at consumer-exposure levels. In finished polymer form only trace unreacted monomer remains, which is the relevant context for printed-part safety — effectively negligible for printed surfaces, but worth flagging for risk-communication purposes when end users ask. For applications where BPA is a regulatory or perceptual concern, Eastman Tritan (a TMCD-rich terpolymer marketed as a polycarbonate substitute, covered in Chapter 8) offers hydrolytic stability superior to PC (which hydrolyzes in hot water) at the cost of a substantially lower HDT (~95–110 vs ~135–145 °C), without using BPA. Tritan-class resin carries food-contact certification at the resin level — but, as §8.9 stresses, that certification does not transfer to a printed part: FDM layer lines harbor contamination and hotend residue, so any food- or medical-contact use requires sealing and its own qualification regardless of the resin's pedigree.
 
@@ -28,18 +28,18 @@ Filament TDSs typically disclose "PC blend" (alloy with partner unnamed) or "PC 
 
 #### 15.3 General-purpose PC blends
 
-This is the consumer default for "I need PC behavior on prosumer hardware." Mechanical envelope: tensile yield ~40–65 MPa across the category — PC-dominant blends at the top, PC/ABS and PC/PBT alloys lower (Table 15.1) — below pure PC's 60–70, T<sub>g</sub> 109–145 °C depending on the alloy partner, HDT @ 0.45 MPa 95–145 °C. Print at 260–290 °C nozzle, 100–115 °C bed, enclosed chamber strongly recommended (passive 40–50 °C adequate for most parts up to ~150 mm; active chamber preferred above that). Brass nozzles wear acceptably on unfilled PC blends. The category includes:
+This is the consumer default for "I need PC behavior on prosumer hardware." Mechanical envelope: tensile yield ~40–65 MPa across the category — PC-dominant blends at the top, PC/ABS and PC/PBT alloys lower (Table 15.1) — below pure PC's 60–70, T<sub>g</sub> 109–145 °C depending on the alloy partner, HDT @ 0.45 MPa 105–120 °C. Print at 260–290 °C nozzle, 100–115 °C bed, enclosed chamber strongly recommended (passive 40–50 °C adequate for most parts up to ~150 mm; active chamber preferred above that). Brass nozzles wear acceptably on unfilled PC blends. The category includes:
 
 | **Product** | **Class** | **T<sub>g</sub>(°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile yield (MPa)** | **Notes** |
 | --- | --- | --- | --- | --- | --- |
 | **Prusament PC Blend** | PC alloy (partner not disclosed) | — | 113 | 63 | Most widely-documented consumer PC; published printed-specimen data |
 | **Bambu PC** | PC (alloy-tuned for lower shrinkage) | 145 | 112 | 55 | Active chamber 45–60 °C specified; glue plate; dry before printing |
-| **PolyMax PC** | Engineered PC alloy (partner not disclosed) | 113 | — | 53.4 | Anneal recommended at 90 °C for 2 h for stress relief |
+| **PolyMax PC** | Engineered PC alloy (partner not disclosed) | 113 | 114 (HDT @ 1.8 MPa: 99) | 53.4 | Anneal recommended at 90 °C for 2 h for stress relief |
 | **Polymaker PC-ABS** | PC/ABS alloy (explicit) | 109 | — | 40 | Vicat 135 °C; entry-level toughness; lowest cost in family |
-| **Polymaker PC-PBT** | PC/PBT alloy (explicit) | 140 | — | 42 | Crystallizing alloy; T<sub>m</sub> 223 °C on TDS; chemical resistance step-up |
+| **Polymaker PC-PBT** | PC/PBT alloy (explicit) | 140 | — | 50.4 | Crystallizing alloy; T<sub>m</sub> 223 °C on TDS; chemical resistance step-up |
 | **AzureFilm PC-ABS** | PC/ABS alloy | — | 120 | — | Automotive-positioning; budget tier |
 
-<sub><em>Table 15.1 — General-purpose consumer PC blends. The T<sub>g</sub> spread from 109 °C (Polymaker PC-ABS) to 145 °C (Bambu PC) reflects the alloy-partner choice directly: more ABS lowers T<sub>g</sub>, more PC raises it. Procurement note: tensile values from Polymaker products and Prusament (63 MPa, published as tensile yield per ISO 527-1) are XY printed-coupon yield figures, while Bambu values are XY tensile strength — not directly comparable as written. Always cross-check the TDS test method before ranking products on tensile.</em></sub>
+<sub><em>Table 15.1 — General-purpose consumer PC blends. The T<sub>g</sub> spread from 109 °C (Polymaker PC-ABS) to 145 °C (Bambu PC) reflects the alloy-partner choice directly: more ABS lowers T<sub>g</sub>, more PC raises it. Procurement note: the Prusament value (63 MPa, published as tensile yield per ISO 527-1) is an XY printed-coupon yield figure, while Polymaker and Bambu values are published as XY tensile strength — not directly comparable as written. Always cross-check the TDS test method before ranking products on tensile.</em></sub>
 
 #### 15.4 PC-CF and PC-GF composites
 
@@ -91,9 +91,9 @@ Across the four product categories above, the property envelope spans a range wi
 
 | **Category** | **T<sub>g</sub> range (°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile (MPa)** | **Nozzle (°C)** | **Best for** |
 | --- | --- | --- | --- | --- | --- |
-| **General-purpose PC blend** | 109–145 | 95–145 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
+| **General-purpose PC blend** | 109–145 | 105–120 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
 | **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–300 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
-| **ESD-PC** | 143 | 135–138 | 55–70 | 270–300 | Electronics housings, IC handling, ESD-sensitive workspaces, space hardware |
+| **ESD-PC** | 143 | 135–138 | ~68–75 (printed) | 270–300 | Electronics housings, IC handling, ESD-sensitive workspaces, space hardware |
 | **FR-PC / PC/ABS-FR** | 94–145 | 86–113 | n/p (Table 15.4) | 240–280 | Safety-critical enclosures, transit/rail-certified parts, UL-rated electronics |
 | **PC/PTFE** | — | 140 (annealed) | 55 | 265–295 | Low-friction bushings, guides, wear surfaces; all-metal hotend required |
 
@@ -151,7 +151,7 @@ The consumer-accessible PC market clusters around eight vendors with well-docume
 | **Prusament (Prusa Polymers)** | PC Blend; PC Blend Carbon Fiber; PC Space Grade Black | Three-tier line from consumer engineering through space-qualified specialty; published printed-specimen data; the most-documented consumer PC brand |
 | **Bambu Lab** | PC; PC FR | Tuned for reduced shrinkage; specifies chamber 45–60 °C; FR variant carries UL94 V-0 claim; mainstream consumer pricing |
 | **Polymaker** | PolyMax PC; PolyLite PC; PC-ABS; PC-PBT | Engineered alloys with partner polymers named on the TDS for PC-ABS and PC-PBT; PolyMax PC is the unnamed alloy in the consumer tier |
-| **Forward AM (BASF)** | Ultrafuse PC/ABS FR Black; Ultrafuse PC GF30 | Rail-vehicle FR certification (EN45545-2) on the FR product; GF30 is the stiffest commonly-available PC composite at the consumer tier |
+| **Forward AM Technologies (ex-BASF; Stratasys, 2025)** | Ultrafuse PC/ABS FR Black; Ultrafuse PC GF30 | Rail-vehicle FR certification (EN45545-2) on the FR product; GF30 is the stiffest commonly-available PC composite at the consumer tier |
 | **3DXTech** | 3DXSTAT ESD-Safe PC; CarbonX PC-CF | US industrial line; ISO 9001 manufacturing; ESD product is the consumer-tier ESD-PC default; price 1.5–2× consumer equivalents |
 | **Spectrum Filaments** | PC CF; PC/PTFE; PC/ABS FR V0 | European industrial line; the only consumer-accessible PC/PTFE product; halogen-free FR formulation |
 | **AzureFilm** | PC-ABS | Budget tier; automotive positioning; published HDT 120 °C |

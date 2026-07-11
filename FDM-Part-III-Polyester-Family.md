@@ -14,7 +14,7 @@ PETG (polyethylene terephthalate glycol-modified) is the workhorse functional fi
 
 #### 7.1 Chemistry
 
-PETG is polyethylene terephthalate (PET) with a fraction of the ethylene glycol replaced by 1,4-cyclohexanedimethanol (CHDM). When CHDM is less than 50 mol% of the diol fraction, the polymer is called PETG; the CHDM disrupts crystalline packing enough to keep the polymer amorphous (no melt-driven crystallization, no Schlieren texture, full optical transparency in clear grades) while leaving the PET-class tensile envelope intact. Eastman (Eastar, Amphora) and SK Chemicals (Skygreen) are the major branded base resins, with Skygreen probably the largest by filament volume; unbranded copolyesters fill the lower price tier.
+PETG is polyethylene terephthalate (PET) with a fraction of the ethylene glycol replaced by 1,4-cyclohexanedimethanol (CHDM). When CHDM is less than 50 mol% of the diol fraction, the polymer is called PETG; the CHDM disrupts crystalline packing enough to keep the polymer amorphous (no melt-driven crystallization, no spherulitic haze, full optical transparency in clear grades) while leaving the PET-class tensile envelope intact. Eastman (Eastar, Amphora) and SK Chemicals (Skygreen) are the major branded base resins, with Skygreen probably the largest by filament volume; unbranded copolyesters fill the lower price tier.
 
 #### 7.2 Property envelope
 
@@ -40,7 +40,7 @@ Nozzle 230–250 °C (some impact-modified grades up to 260 °C), bed 80–90 °
 
 #### 7.4 Variants and the broader copolyester family
 
-**Tough PETG / PETG+ / co-PETG**: impact-modified grades from Polymaker (PolyMax PETG), Fiberlogy, and others; elongation pushed to 100%+ at modest tensile sacrifice. PolyMax PETG in particular approaches PCTG behavior without being labeled as such; the high-CHDM characterization is an inference from its property envelope, as Polymaker's current public documentation does not disclose the CHDM content. **nGen, CPE, CPE+ (Amphora-based)**: Eastman Amphora copolyester grades marketed under various proprietary names; functionally similar to PETG with slightly higher T<sub>g</sub> and toughness. **t-glase, PETT**: Taulman's high-clarity copolyester; sold as “100% recyclable” though local infrastructure rarely supports it. **AthenaX** (FormFutura): positioned in the FormFutura X-line as a step above ApolloX (ASA) and TitanX (ABS); FormFutura identifies it as PCTG (AthenaX GF10 is PCTG + 10% glass fiber), and the property envelope matches.
+**Tough PETG / PETG+ / co-PETG**: impact-modified grades from Polymaker (PolyMax PETG), Fiberlogy, and others; notched impact roughly doubled over standard PETG at modest tensile sacrifice (PolyMax's printed-specimen TDS: Charpy 11.6 kJ/m<sup>2</sup> XY). PolyMax PETG in particular approaches PCTG behavior without being labeled as such; the high-CHDM characterization is an inference from its property envelope, as Polymaker's current public documentation does not disclose the CHDM content. **nGen, CPE, CPE+ (Amphora-based)**: Eastman Amphora copolyester grades marketed under various proprietary names; functionally similar to PETG with slightly higher T<sub>g</sub> and toughness. **t-glase, PETT**: Taulman's high-clarity copolyester; sold as “100% recyclable” though local infrastructure rarely supports it. **AthenaX** (FormFutura): positioned in the FormFutura X-line alongside ApolloX (ASA) and TitanX (ABS); FormFutura identifies it as PCTG (AthenaX GF10 is PCTG + 10% glass fiber), and the property envelope matches.
 
 #### 7.5 Application fit
 
@@ -63,7 +63,7 @@ PETG is a commodity: essentially every manufacturer sells one at $15–25/kg, an
 | **Bambu Lab** | PETG HF; PETG-CF | ~20 / ~30 | HF grade is rheology-tuned for high-flow ecosystem printing; CF grade per §7.6 |
 | **Spectrum** | PET-G Premium | ~20–25 | Large color catalog; consistent European mid-tier with published TDS |
 | **Fiberlogy** | Easy PET-G | ~25 | ±0.02 mm tolerance; sibling to its PCTG line |
-| **FormFutura** | HDglass | ~30 | High-clarity positioning within the copolyester X-line family |
+| **FormFutura** | HDglass | ~30 | High-clarity PETG positioning; a separate family from FormFutura's X-line |
 | **Overture, eSUN, Sunlu** | PETG | ~13–18 | The budget default; adequate for prototyping, variable on elongation and moisture packaging |
 
 <sub><em>Table 7.2 — PETG brand landscape (early 2026). Prices are typical 1 kg / 1.75 mm retail; expect ±15% drift. The named-resin copolyester variants (nGen, CPE, t-glase, AthenaX) are covered in §7.4 rather than here. Selection guidance: for parts with a job to do, a documented-TDS brand costs $5–10 more per spool and removes the largest source of variance in the category; for cosmetic and prototype work the budget tier is fine. The brand-variance warning of §1.4 applies with full force — "PETG" spans a wider real property range than any other commodity label.</em></sub>
@@ -80,18 +80,18 @@ PCTG occupies a useful niche between PETG and PC. The headline mechanical signat
 
 #### 8.1 Polymer chemistry: CHDM, TMCD, and the Tritan caveat
 
-PCTG is built on the same TPA + glycol-mix backbone as PETG, but with CHDM above 50 mol% of the diol fraction. The dominant CHDM raises T<sub>g</sub> modestly (85–95 °C vs PETG's 75–80), eliminates crystallinity completely (full transparency, no Schlieren scattering), and produces the notched-impact toughness step-up. One diacid (TPA) and three diols define the compositional space:
+PCTG is built on the same TPA + glycol-mix backbone as PETG, but with CHDM above 50 mol% of the diol fraction. The dominant CHDM raises T<sub>g</sub> modestly (85–95 °C vs PETG's 75–80) and produces the notched-impact toughness step-up, while the diol mixture keeps the polymer amorphous (full transparency, no spherulitic haze): both homopolymers are semi-crystalline — PET on the all-EG side, PCT (T<sub>m</sub> ~285 °C) on the all-CHDM side — and it is the mixed-diol mid-range that cannot crystallize. One diacid (TPA) and three diols define the compositional space:
 
 | **Monomer** | **Role in the polymer** | **Effect when dominant** |
 | --- | --- | --- |
 | **Terephthalic acid (TPA)** | Aromatic diacid backbone | Stiffness, UV absorption, hydrolytic anchor |
 | **Ethylene glycol (EG)** | Linear short diol | Promotes crystallinity; PET-like packing |
-| **1,4-cyclohexanedimethanol (CHDM)** | Bulky cycloaliphatic diol | Disrupts crystallinity; raises T<sub>g</sub> and toughness |
+| **1,4-cyclohexanedimethanol (CHDM)** | Bulky cycloaliphatic diol | Disrupts crystallinity in mixed-diol compositions (pure-CHDM PCT is semi-crystalline); raises T<sub>g</sub> and toughness |
 | **2,2,4,4-tetramethyl-1,3-cyclobutanediol (TMCD)** | Rigid cyclic diol; Tritan-specific | Further raises T<sub>g</sub>; improves hydrolytic stability |
 
 <sub><em>Table 8.1 — The compositional building blocks of the PETG–PCTG–Tritan family.</em></sub>
 
-Eastman Tritan (the resin behind most premium “PCTG” filaments) is technically a terpolymer of TPA + CHDM + TMCD — not strictly PCTG. The TMCD ring lifts T<sub>g</sub> and hydrolytic stability beyond what TPA + CHDM alone produces, which is why Eastman markets Tritan as a polycarbonate substitute in dishware applications. Filaments built on Tritan-class resins (3D-Fuel Pro PCTG, the legacy Essentium PCTG, some Spectrum and Fiberlogy grades) should be expected to outperform pure TPA-CHDM PCTG on the temperature and hydrolysis axes; the converse is that not every filament sold as “PCTG” is the same polymer. The filament TDS rarely identifies the underlying resin grade.
+Eastman Tritan (the resin behind most premium “PCTG” filaments) is technically a terpolymer of TPA + CHDM + TMCD — not strictly PCTG. The TMCD ring lifts T<sub>g</sub> and hydrolytic stability beyond what TPA + CHDM alone produces, which is why Eastman markets Tritan as a polycarbonate substitute in dishware applications. Filaments built on Tritan-class resins (3D-Fuel Pro PCTG, the legacy Essentium PCTG) should be expected to outperform pure TPA-CHDM PCTG on the temperature and hydrolysis axes; the converse is that not every filament sold as “PCTG” is the same polymer. The filament TDS rarely identifies the underlying resin grade.
 
 #### 8.2 Reference property envelope: Eastman Tritan TX1001 (resin)
 
@@ -257,7 +257,7 @@ Polyethylene terephthalate is the parent polyester of the family this Part cover
 
 #### 9.1 Chemistry: the parent polyester
 
-PET is the condensation polymer of terephthalic acid (TPA) and ethylene glycol (EG) — a rigid aromatic diacid joined to a short, regular two-carbon diol. The regularity is the point: an unbranched, symmetric backbone packs readily into crystalline domains. PET is therefore a strongly semi-crystalline polymer, with a melting transition near 250–260 °C and a glass transition near 70–80 °C. In its crystalline form it is the material of drink bottles, polyester fiber, and thermoformed packaging — strong, stiff, chemically durable, and inexpensive at industrial scale.
+PET is the condensation polymer of terephthalic acid (TPA) and ethylene glycol (EG) — a rigid aromatic diacid joined to a short, regular two-carbon diol. The regularity is the point: an unbranched, symmetric backbone packs readily into crystalline domains. PET is therefore a strongly semi-crystalline polymer, with a melting transition near 250–260 °C and a glass transition near 70–80 °C. In its crystalline form it is the material of drink bottles, polyester fiber, and CPET oven trays — strong, stiff, chemically durable, and inexpensive at industrial scale.
 
 That same crystallinity is what makes PET difficult as an FDM feedstock. A polymer that crystallizes readily also crystallizes _unevenly_ during the rapid, directional cooling of fused-filament deposition: crystalline and amorphous regions form at different rates in different parts of the bead, they have different densities, and the resulting differential shrinkage drives warping, poor layer registration, and opacity. PETG and PCTG exist to solve exactly this. Substituting some of the ethylene glycol with the bulky, ring-shaped cyclohexanedimethanol (CHDM) disrupts the backbone regularity enough that the polymer can no longer crystallize on FDM timescales — it stays amorphous, prints predictably, and finishes clear. PETG is the glycol-modified grade; PCTG is the higher-CHDM grade with greater toughness. Both trade PET's crystalline stiffness and temperature resistance for printability.
 

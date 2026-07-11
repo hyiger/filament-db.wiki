@@ -8,11 +8,11 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 
 **Volatility.** `stable` — chemistry and physics; does not drift. `process` — vendor process windows and property envelopes; drifts slowly with reformulation. `market` — brands, SKUs, prices, availability; drifts fast. `regulatory` — tracks rule-making; re-check on the D.5 cadence.
 
-**Maintenance duty.** When a volatile table is re-verified: update its Checked cell here, add or refresh the corresponding D.6 row (URL or document identifier, version if shown, check date), and record the pass on the [Changelog](Changelog). A `domain+window` row upgraded with a recorded version becomes `versioned`.
+**Maintenance duty.** When a volatile table is re-verified: update its Checked cell here, and add or refresh the corresponding D.6 row (URL or document identifier, version if shown, check date) — the repository commit history is the record of each pass. A `domain+window` row upgraded with a recorded version becomes `versioned`.
 
 | **Table** | **Location** | **Content** | **Source basis** | **Provenance** | **Volatility** | **Checked** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **3.1** | Part I §3.5 | Drying protocols by family | Manufacturer TDS values across the D.2 makers | domain+window | process | May 2026 |
+| **3.1** | Part I §3.5 | Drying protocols by family | Manufacturer TDS values across the D.2 makers | domain+window | process | July 2026 |
 | **4.1** | Part I §4 | Hardware tiers and polymer accessibility | Volume's own tier taxonomy over chapter content | synthesis | stable | May 2026 |
 | **5.1** | Part I §5.3 | Per-polymer emissions quick reference | Synthesis of §5.1–5.3; UL 2904 / NIOSH literature (D.4, D.6) | synthesis + standards | regulatory | July 2026 |
 | **6.1** | Ch 6 §6.3 | PLA family property envelope | Resin and filament TDS ranges (D.2/D.3) | domain+window | process | May 2026 |
@@ -20,7 +20,7 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 | **6.3** | Ch 6 §6.8 | PLA post-processing options | Synthesis of §26 methods applied to PLA | synthesis | stable | July 2026 |
 | **7.1** | Ch 7 §7.2 | PETG property envelope | Filament TDS ranges (D.2) | domain+window | process | May 2026 |
 | **7.2** | Ch 7 §7.7 | PETG brand landscape | Vendor catalogs | domain+window | market | July 2026 |
-| **8.1** | Ch 8 §8.1 | PETG–PCTG–Tritan monomers | Polymer chemistry literature; Eastman documentation | synthesis | stable | May 2026 |
+| **8.1** | Ch 8 §8.1 | PETG–PCTG–Tritan monomers | Polymer chemistry literature; Eastman documentation | synthesis | stable | July 2026 |
 | **8.2** | Ch 8 §8.2 | Eastman Tritan TX1001 resin data | Eastman TX1001 TDS (D.6 — revision not recorded) | ledgered | process | May 2026 |
 | **8.3** | Ch 8 §8.3 | PCTG filament envelope by brand | Spectrum / Fiberlogy / FormFutura TDS + TX1001 | domain+window | process | May 2026 |
 | **8.4** | Ch 8 §8.4 | PCTG chemical compatibility | Polyester chemistry + Eastman dishwasher/CRR data | synthesis | stable | May 2026 |
@@ -32,36 +32,36 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 | **10.1** | Ch 10 §10.3 | Prusament ASA in-progress calibration | Bench-measured (B.1 setup) | bench | stable | 2025–2026 |
 | **10.2** | Ch 10 §10.5 | Styrenic property envelope | Representative filament TDS ranges | domain+window | process | May 2026 |
 | **10.3** | Ch 10 §10.6 | Styrenic print parameters | Vendor TDS windows + §23.6 convergence note | domain+window | process | July 2026 |
-| **11.1** | Ch 11 §11.2 | PP filament variants | Editorial taxonomy over vendor catalogs | synthesis | market | May 2026 |
-| **11.2** | Ch 11 §11.3 | PP property envelope | Prusament / Braskem / Fillamentum / Fiberlogy TDS | domain+window | process | May 2026 |
-| **11.3** | Ch 11 §11.6 | PP print parameters | Vendor TDS windows (brand splits noted in text) | domain+window | process | May 2026 |
-| **11.4** | Ch 11 §11.10 | PP application selection | Editorial synthesis | synthesis | stable | May 2026 |
+| **11.1** | Ch 11 §11.2 | PP filament variants | Editorial taxonomy over vendor catalogs | synthesis | market | July 2026 |
+| **11.2** | Ch 11 §11.3 | PP property envelope | Prusament / Braskem / Fillamentum / Fiberlogy TDS | domain+window | process | July 2026 |
+| **11.3** | Ch 11 §11.6 | PP print parameters | Vendor TDS windows (brand splits noted in text) | domain+window | process | July 2026 |
+| **11.4** | Ch 11 §11.10 | PP application selection | Editorial synthesis | synthesis | stable | July 2026 |
 | **13.1** | Ch 13 §13.1 | Nylon subtypes, T<sub>m</sub>, moisture | Resin TDS data (D.3) + polymer literature | domain+window | stable | July 2026 |
 | **13.2** | Ch 13 §13.3 | Nylon printed property envelope | Filament/resin TDS, dry and conditioned | domain+window | process | May 2026 |
 | **13.3** | Ch 13 §13.5 | Nylon print parameters | Vendor TDS windows; PA66 split verified against T<sub>m</sub> data | domain+window | process | July 2026 |
 | **13.4** | Ch 13 §13.6 | Nylon brand landscape | Vendor catalogs | domain+window | market | May 2026 |
-| **14.1** | Ch 14 §14.1 | PPA subtype family | Resin producers (Kuraray, Celanese, DSM — D.3) | domain+window | stable | May 2026 |
+| **14.1** | Ch 14 §14.1 | PPA subtype family | Resin producers (Kuraray, Celanese, DSM — D.3) | domain+window | stable | July 2026 |
 | **14.2** | Ch 14 §14.2 | PPA vs aliphatic nylons | Synthesis of Tables 13.x/14.x + Bambu dry/wet data | synthesis | process | July 2026 |
 | **14.3** | Ch 14 §14.3 | What "PAHT" means by vendor | Vendor packaging and product announcements | domain+window | market | May 2026 |
 | **14.4** | Ch 14 §14.4 | PPA reinforcement variants | Editorial taxonomy over vendor catalogs | synthesis | market | May 2026 |
-| **14.5** | Ch 14 §14.5 | PPA brand property envelope | Vendor TDS 2024–2026 (D.2 domains) | domain+window | process | May 2026 |
-| **14.6** | Ch 14 §14.6 | Bambu PPA-CF dry/wet data | Bambu Lab PPA-CF TDS V1.0 (D.6) | versioned | process | May 2026 |
+| **14.5** | Ch 14 §14.5 | PPA brand property envelope | Vendor TDS 2024–2026 (D.2 domains) | domain+window | process | July 2026 |
+| **14.6** | Ch 14 §14.6 | Bambu PPA-CF dry/wet data | Bambu Lab PPA-CF TDS V1.0 (dry values) + Bambu product page (wet/comparison columns) — both D.6 | versioned + ledgered | process | July 2026 |
 | **14.7** | Ch 14 §14.7 | PPA print parameters | Vendor TDS windows; FibreX exemption page ledgered (D.6) | domain+window + ledgered | process | July 2026 |
 | **15.1** | Ch 15 §15.3 | General-purpose PC blends | Vendor TDS; PolyMax PC V5.4 versioned (D.6) | domain+window, partly versioned | process | July 2026 |
 | **15.2** | Ch 15 §15.4 | PC-CF / PC-GF composites | Vendor TDS (Prusament, Spectrum, Ultrafuse, 3DXTech) | domain+window | process | May 2026 |
 | **15.3** | Ch 15 §15.5 | ESD-PC filaments | Vendor TDS (3DXTech, Prusament) | domain+window | process | May 2026 |
 | **15.4** | Ch 15 §15.6 | FR-PC filaments | Ultrafuse PC/ABS FR TDS v1.2 (D.6); Bambu PC FR TDS | versioned + domain+window | process | July 2026 |
-| **15.5** | Ch 15 §15.8 | PC family consolidated envelope | Synthesis of Tables 15.1–15.4 | synthesis | process | May 2026 |
+| **15.5** | Ch 15 §15.8 | PC family consolidated envelope | Synthesis of Tables 15.1–15.4 | synthesis | process | July 2026 |
 | **15.6** | Ch 15 §15.9 | PC print parameters | Vendor TDS windows | domain+window | process | May 2026 |
 | **15.7** | Ch 15 §15.10 | PC bed-adhesion strategies | Vendor guidance + community practice | synthesis | stable | May 2026 |
-| **15.8** | Ch 15 §15.12 | PC brand landscape | Vendor catalogs | domain+window | market | May 2026 |
-| **16.1** | Ch 16 §16.1 | ISO 18064 TPE classes | ISO 18064:2022 (D.6 — catalog-verified; subclass note from secondary sources) | versioned (with caveat) | stable | July 2026 |
+| **15.8** | Ch 15 §15.12 | PC brand landscape | Vendor catalogs | domain+window | market | July 2026 |
+| **16.1** | Ch 16 §16.1 | ISO 18064 TPE classes | ISO 18064:2022 (D.6 — clause-verified, incl. the §6.4 TPS subclass restructuring) | versioned | stable | July 2026 |
 | **16.2** | Ch 16 §16.3 | Shore hardness landscape | Editorial synthesis | synthesis | stable | May 2026 |
-| **16.3** | Ch 16 §16.4 | Elastomer property envelope | Representative vendor/resin TDS ranges | domain+window | process | May 2026 |
+| **16.3** | Ch 16 §16.4 | Elastomer property envelope | Representative vendor/resin TDS ranges | domain+window | process | July 2026 |
 | **16.4** | Ch 16 §16.8 | Elastomer print parameters | Synthesis of §16.5–16.7 + B.2 bench profile | synthesis + bench | process | July 2026 |
-| **16.5** | Ch 16 §16.10 | Elastomer brand landscape | Vendor catalogs | domain+window | market | May 2026 |
+| **16.5** | Ch 16 §16.10 | Elastomer brand landscape | Vendor catalogs (varioShore TPU ledgered, D.6) | domain+window + ledgered | market | July 2026 |
 | **18.1** | Ch 18 §18.4 | High-temp polymer comparison | Vendor/resin TDS (3DXTech, SABIC, Syensqo — D.2/D.3) | domain+window | process | July 2026 |
-| **19.1** | Ch 19 §19.3 | PAEK brand landscape | Vendor catalogs | domain+window | market | May 2026 |
+| **19.1** | Ch 19 §19.3 | PAEK brand landscape | Vendor catalogs | domain+window | market | July 2026 |
 | **20.1** | Ch 20 §20.3 | Support filament landscape | Vendor catalogs | domain+window | market | July 2026 |
 | **22.1** | Ch 22 §22.2 | Material selection walkthrough | Editorial synthesis over chapter content | synthesis | stable | May 2026 |
 | **22.2** | Ch 22 §22.3 | Application quick reference | Editorial synthesis | synthesis | stable | May 2026 |
@@ -81,10 +81,10 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 | **A.3** | Appendix A | Process envelope and tiers | Synthesis of family chapters and Table 4.1 | synthesis | process | July 2026 |
 | **B.2** | Appendix B | Calibrated profiles, 0.4 mm | Bench-measured (B.1 setup, §23 method) | bench | stable | 2025–2026 |
 | **B.3** | Appendix B | Calibrated profiles, 0.6 mm HF | Bench-measured (B.1 setup, §23 method) | bench | stable | 2025–2026 |
-| **D.1** | Appendix D | Manufacturer TDS source map | The D.2 source list itself | synthesis | market | May 2026 |
+| **D.1** | Appendix D | Manufacturer TDS source map | The D.2 source list itself | synthesis | market | July 2026 |
 | **E.1** | Appendix E | Regulatory orientation by family | Synthesis of §8.9/§15.x/§18.2/§19.4 + D.4 standards + ledgered items (Kynar UL94, EPA DCM) | synthesis + standards | regulatory | July 2026 |
 
-<sub><em>The manifest states provenance; it does not upgrade it. Rows marked domain+window inherit the D.2 caveat in full — the original TDS revision was not recorded during compilation and is generally unrecoverable — and the re-verification path is forward-looking: check the live source, record it in D.6, update the row. Rows marked synthesis are only as current as the sections they consolidate. Checked dates: "May 2026" is the compilation window; "July 2026" means the table was created, corrected, or source-verified during the July 2026 review passes (see the Changelog); bench rows carry the measurement window.</em></sub>
+<sub><em>The manifest states provenance; it does not upgrade it. Rows marked domain+window inherit the D.2 caveat in full — the original TDS revision was not recorded during compilation and is generally unrecoverable — and the re-verification path is forward-looking: check the live source, record it in D.6, update the row. Rows marked synthesis are only as current as the sections they consolidate. Checked dates: "May 2026" is the compilation window; "July 2026" means the table was created, corrected, or source-verified during the July 2026 review passes (itemized in the repository commit history); bench rows carry the measurement window.</em></sub>
 
 ---
 

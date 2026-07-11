@@ -11,7 +11,7 @@ This is the source repository for the **FDM Polymers** wiki. Readers should star
 make check
 ```
 
-3. When content changes, record the pass on the [Changelog](Changelog). When a source is re-verified or a value is corrected against a live source, update the Appendix D.6 ledger and the affected row of the [Source manifest](Source-Manifest).
+3. When a source is re-verified or a value is corrected against a live source, update the Appendix D.6 ledger and the affected row of the [Source manifest](Source-Manifest). The repository commit history is the record of each pass — write commit messages accordingly.
 4. The re-verification cadence for volatile content (brand surveys, prices, availability, regulatory notes) is a rolling six months — defined in Appendix D.5.
 
 ### The checks
