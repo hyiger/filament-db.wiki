@@ -1,1 +1,9 @@
 .DS_Store
+
+# Review/audit report files are per-iteration working artifacts: keep them
+# untracked and out of commits unless explicitly asked to include one.
+# Add each new session report here by name.
+FDM-Wiki-Review-Report.md
+Accuracy-Audit-2026-07.md
+Documentation-Accuracy-Fix-Report.md
+PCTG-Transcript-Review-2026-07.md

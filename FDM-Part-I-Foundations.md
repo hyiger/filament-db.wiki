@@ -113,7 +113,7 @@ Polymer moisture sensitivity in FDM has two distinct consequences: print-quality
 | **Polymer family** | **Temp (°C)** | **Time (h)** | **Notes** |
 | --- | --- | --- | --- |
 | **PLA** | 45–55 | 4–6 | Rarely required; only after months in humid storage |
-| **PETG, PCTG** | 60–70 | 4–6 | Required for transparent or optical-clarity prints |
+| **PETG, PCTG** | 60–70 | 4–8 | Required for transparent or optical-clarity prints |
 | **ABS, ASA, HIPS** | 60–70 | 4–6 | Rarely critical but improves first-layer quality |
 | **TPU, TPE** | 50–65 | 4–6 | Softer grades (60A–80A) use the lower end; do not exceed Vicat |
 | **PA12, PA612** | 70–80 | 8–12 | Mandatory before every serious print |

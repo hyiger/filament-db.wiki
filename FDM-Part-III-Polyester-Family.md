@@ -60,7 +60,7 @@ PETG is a commodity: essentially every manufacturer sells one at $15–25/kg, an
 | --- | --- | --- | --- |
 | **Prusament** | PETG | ~30 | Published printed-specimen TDS; ±0.02 mm; the documentation benchmark for the category |
 | **Polymaker** | PolyLite PETG; PolyMax PETG | ~20 / ~22 | PolyMax is the impact-modified outlier whose envelope sits near PCTG (§7.4, Table 8.5) |
-| **Bambu Lab** | PETG HF; PETG-CF | ~20 / ~30 | HF grade is rheology-tuned for high-flow ecosystem printing; CF grade per §7.6 |
+| **Bambu Lab** | PETG HF; PETG-CF | ~20 / ~30 | HF grade is rheology-tuned for high-flow ecosystem printing — when parts must be qualified, treat it as its own material rather than base PETG with a speed bonus; CF grade per §7.6 |
 | **Spectrum** | PET-G Premium | ~20–25 | Large color catalog; consistent European mid-tier with published TDS |
 | **Fiberlogy** | Easy PET-G | ~25 | ±0.02 mm tolerance; sibling to its PCTG line |
 | **FormFutura** | HDglass | ~30 | High-clarity PETG positioning; a separate family from FormFutura's X-line |
@@ -76,7 +76,7 @@ Assembly is a strength. PETG glues well with CA and structural epoxies, holds he
 
 ### 8. PCTG — deep dive
 
-PCTG occupies a useful niche between PETG and PC. The headline mechanical signature is a two-to-three-fold improvement in printed notched impact strength over PETG — typical Izod values of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while sharing the same processing envelope; the order-of-magnitude gap (≈93 vs ≈7 kJ/m<sup>2</sup>) is a molded-resin figure that printed parts do not realize. Where PETG loses energy to crack propagation, PCTG absorbs it in plastic deformation. The cost is a $10–15/kg premium over PETG and (more importantly) the fact that not every spool marketed as “PCTG” uses the same base resin.
+PCTG occupies a useful niche between PETG and PC. The headline mechanical signature is a two-to-three-fold improvement in printed notched impact strength over PETG — typical Izod values of 8-24 kJ/m<sup>2</sup> vs PETG's 4-8 kJ/m<sup>2</sup> while sharing the same processing envelope; the order-of-magnitude gap (≈93 vs ≈7 kJ/m<sup>2</sup>) is a molded-resin figure that printed parts do not realize. The maker of the flagship product has itself converged on this split: 3D-Fuel publicly retired its early "20–30× tougher than PETG" figure — which compared two different ISO impact tests — for 8–12× on a same-method test-bar basis, while independent printed-specimen testing lands the realized multiple back in the two-to-three-fold band (D.6). Where PETG loses energy to crack propagation, PCTG absorbs it in plastic deformation. The cost is a $10–15/kg premium over PETG and (more importantly) the fact that not every spool marketed as “PCTG” uses the same base resin.
 
 #### 8.1 Polymer chemistry: CHDM, TMCD, and the Tritan caveat
 
@@ -135,7 +135,7 @@ The values below are from the Eastman TX1001 TDS. These are test-bar values, not
 | **Vicat softening (°C)** | 88 | — | — | — |
 | **Rockwell R hardness** | 105 | — | — | 112 |
 
-<sub><em>Table 8.3 — PCTG filament property envelope by brand. Dashes indicate values not published. The filament-vs-resin HDT gap most plausibly reflects base-resin choice (generic CHDM-rich PCTG HDT ~76 °C vs TMCD-containing Tritan 99 °C) plus printability-tuned additive packages; HDT is modulus-governed and largely insensitive to layer-bond quality. * Notched-Izod figures are resin-basis TDS values; printed PCTG specimens run far lower.</em></sub>
+<sub><em>Table 8.3 — PCTG filament property envelope by brand. Dashes indicate values not published. The filament-vs-resin HDT gap most plausibly reflects base-resin choice (generic CHDM-rich PCTG HDT ~76 °C vs TMCD-containing Tritan 99 °C) plus printability-tuned additive packages; HDT is modulus-governed and largely insensitive to layer-bond quality. * Notched-Izod figures are resin-basis TDS values; printed PCTG specimens run far lower. A heat caveat in the same spirit: the T<sub>g</sub>/HDT margins over PETG shown here are ceilings, not typical realized gaps — the flagship's maker frames its temperature advantage as 5–15 °C depending on the PETG grade compared against, and an independent constant-load deformation test measured that flagship at the low end of the band (method variance per §22.4; D.6).</em></sub>
 
 #### 8.4 Chemical and environmental resistance
 
@@ -162,11 +162,11 @@ PCTG is moderately polar and resistant to most non-polar solvents, dilute minera
 
 | **Brand** | **Product** | **$/kg** | **Notable** |
 | --- | --- | --- | --- |
-| **3D-Fuel** | Pro PCTG | ~30 | Tritan-based; broad colors; ReFuel (regrind) variant |
+| **3D-Fuel** | Pro PCTG | ~30 | Tritan-based; ~50–60-color program incl. transparents and tool-brand-matched "toolbox" shades; CF10 and GF10 variants (~55–58); ReFuel (regrind) variant |
 | **Spectrum** | Premium PCTG | ~25 | Well-documented TDS; full CF and GF variants |
 | **Fiberlogy** | PCTG | ~30 | Pure TR (food-contact) clear; CF and GF variants |
 | **FormFutura** | AthenaX | ~30 | Positioned in X-line alongside ApolloX (ASA), TitanX (ABS) |
-| **Essentium / Vision Miner** | PCTG | ~45 | Legacy listing: Essentium exited filament production in the Nexa3D restructuring; 3D-Fuel took over its PCTG line |
+| **Essentium / Vision Miner** | PCTG | ~45 | Legacy listing: reportedly the first PCTG filament to market (2017); Essentium exited filament production in the Nexa3D restructuring; 3D-Fuel took over its PCTG line |
 | **American Filament** | PCTG | ~25 | US; food-contact clear and basic colors |
 | **Nobufil** | PCTG | ~30 | Austrian; smaller catalog; color-focused |
 | **Tangled Filament** | PCTG (preorder) | ~22 | Aggressive price target ($13/kg eventual) |
@@ -176,9 +176,9 @@ PCTG is moderately polar and resistant to most non-polar solvents, dilute minera
 
 #### 8.6 Reinforced and specialty grades
 
-**PCTG-CF (typically 10% chopped CF).** Reference values from Spectrum PCTG CF10: tensile yield 70 MPa (+59% vs the same vendor's unfilled PCTG), elongation @ break 5% (-98% on that same comparison basis), notched Izod 4 kJ/m<sup>2</sup>, HDT @ 0.455 MPa 78 °C (+3%). Because impact data is strongly test-method and specimen-basis dependent, compare the CF and unfilled grades only against the same vendor's TDS or an identical printed-coupon test. The CF gives strength and stiffness but trades away the headline impact toughness; PCTG-CF behaves more like PETG-CF or short-fiber nylon than unfilled PCTG. Use for stiff, dimensionally stable fixtures and brackets, not impact-loaded parts. Hardened nozzle mandatory.
+**PCTG-CF (typically 10% chopped CF).** Reference values from Spectrum PCTG CF10: tensile yield 70 MPa (+59% vs the same vendor's unfilled PCTG), elongation @ break 5% (-98% on that same comparison basis), notched Izod 4 kJ/m<sup>2</sup>, HDT @ 0.455 MPa 78 °C (+3%). Because impact data is strongly test-method and specimen-basis dependent, compare the CF and unfilled grades only against the same vendor's TDS or an identical printed-coupon test. On the Spectrum figures the compound follows the default chopped-fiber contract (Chapter 29) — stiffness up, headline impact toughness traded away — but at these low loadings the contract is brand-dependent: an independent same-batch comparison of 3D-Fuel's 10% grades measured *both* the CF and GF versions noticeably tougher than the same maker's unfilled PCTG on machine Izod and Charpy tests, with layer adhesion rated at least as good (partly a process effect — the fiber profiles run near-zero part cooling where the unfilled profile does not), and a low-load deformation-temperature gain on the order of tens of degrees where the TDS HDT delta reads 2–3 °C — §22.4's method-variance lesson pointing the other way, since a lightly loaded oven test rewards fiber stiffness far more than ISO 75 at 0.455 MPa does (D.6). Read "stiff fixture material, not impact parts" as the datasheet default, and qualify the specific compound before designing to it. Hardened nozzle mandatory either way; on-spool brittleness is mild — bent CF filament kinks without the tube-snapping behavior of PPA-CF (§14.10).
 
-**PCTG-GF (typically 10% GF).** Similar trade as CF, slightly less stiff, lighter color (white/translucent matte). 3D-Fuel, Spectrum, and Fiberlogy offer 10% GF grades. Processing window matches CF closely. Aggressive drying because fiber surface area increases moisture uptake.
+**PCTG-GF (typically 10% GF).** Not simply "CF minus": glass runs less stiff than carbon in bending, and the compounding differs — 3D-Fuel discloses an added impact modifier in its GF grade, and in the same independent comparison the GF version beat unfilled PCTG on impact while measuring *below* it on XY tensile (D.6). Color is a genuine GF advantage: the transparent fibers take pigment, so GF grades ship in real colors where CF stays black-to-dark. 3D-Fuel, Spectrum, and Fiberlogy offer 10% GF grades. Processing window matches CF closely. Aggressive drying because fiber surface area increases moisture uptake. A related labeling caution: "matte" PCTG is often a low-loading fiber compound in disguise — 3D-Fuel states its matte black carries ~4% CF, and its product guidance requires a hardened nozzle for that SKU — so check the nozzle guidance before assuming matte equals unfilled.
 
 **Tritan-based grades.** Where a vendor specifies Tritan resin (or the property envelope strongly implies it: notched Izod >15 kJ/m<sup>2</sup>, HDT >80 °C, <1% haze), expect better dishwasher/hot-fluid behavior, marginally better UV, and a small ($3-7/kg) price premium. For repeatable food-contact or medical-adjacent work, Tritan-based PCTG is the defensible choice.
 
@@ -188,19 +188,19 @@ PCTG is moderately polar and resistant to most non-polar solvents, dilute minera
 
 | **Parameter** | **Range** | **Notes** |
 | --- | --- | --- |
-| **Nozzle (°C)** | 250–280 | Vendors split: Spectrum 250–270; 3D-Fuel 260–280; Fiberlogy 250–270 |
-| **Bed (°C)** | 70–90 | PEI smooth/textured; glue stick on glass; PVP coating |
+| **Nozzle (°C)** | 250–280 | Spectrum and Fiberlogy 250–270; 3D-Fuel's documents span 250–280, with 255–270 the recommended band and ≥245 the layer-bonding floor; high-flow CHT-class nozzles run the low end |
+| **Bed (°C)** | 70–90 | Textured PEI bare (80 °C covers most work); smooth PEI only with a glue/PVP release layer; bare G10/engineering plate for a gloss underside without adhesive |
 | **Chamber** | open or passively warm | No active heating required |
 | **Part cooling fan (%)** | 30–60 | Lower than PLA, higher than ABS; 100% acceptable on small features |
-| **Print speed (mm/s)** | 40–80 body / 30–50 wall | High melt strength tolerates fast moves; stringing increases |
+| **Print speed (mm/s)** | flow-limited: 40–80 on classic bedslingers; vendor CoreXY profiles to 250 | Size linear speed from the volumetric ceiling below (§23.3), not a fixed number; stringing increases with speed |
 | **Max volumetric flow (mm<sup>3</sup>/s)** | 8–12 | 20+ on high-flow hotends (CHT, Bambu HF); always calibrate |
 | **Retraction (direct drive)** | 0.6–1.2 mm @ 30–45 mm/s |  |
 | **Retraction (Bowden)** | 3–6 mm @ 30–45 mm/s |  |
 | **Pressure advance** | 0.03–0.06 | 3D-Fuel Pro PCTG calibrated at 0.053 in author's testing (see Appendix B) |
 | **XY shrinkage compensation** | 0.2–0.5% | User reports of 2–2.5% scaling are inconsistent with amorphous shrinkage physics; likely calibration error (over-extrusion, hole compensation), not material shrinkage |
-| **Drying** | 65–70 °C, 4–6 h | Required for transparent prints; resin TDS spec is 88 °C |
+| **Drying** | 60–70 °C, 4–8 h | Required for transparent prints and any spool whose vacuum bag arrived compromised; 3D-Fuel: 70 °C 6–8 h, or 65 °C 8–12 h at the common dryer ceiling; uptake rate ~⅓ of PETG per the maker; resin TDS spec is 88 °C |
 
-<sub><em>Table 8.6 — PCTG starting print parameters (0.4 mm nozzle). Per-spool calibration mandatory; the Spectrum-vs-3D-Fuel temperature split reflects real composition differences.</em></sub>
+<sub><em>Table 8.6 — PCTG starting print parameters (0.4 mm nozzle). Per-spool calibration mandatory; vendor-window differences reflect real composition differences.</em></sub>
 
 #### 8.8 Slicer-level cautions specific to PCTG
 
@@ -212,14 +212,17 @@ depositing PCTG on the nozzle until it eventually drops onto the part. 3D-Fuel's
 - **Watch top-surface dishing.** On low-density sparse infill (≤15%) thin top surfaces can pull down between infill lines
 as PCTG cools — same mechanism as the PP-CF dishing issue in §11.6, just less severe. Use 6–8 top layers, 20–25% cubic infill, or both.
 
+- **Rely on minimum layer time, not the fan.** PCTG welds and finishes best when layers get time rather than airflow: heavy fan
+cooling weakens the interlayer bond, and fan-frozen layers shrink differently from time-cooled ones — the banded-hull artifact familiar from speed benchmarks. Set a minimum layer time, keep the fan in the lower half of the 30–60% band, and reserve high fan for small overhung features.
+
 - **Multi-material with PETG and PLA.** PCTG bonds well to PETG; pair freely in multi-material prints. PCTG bonds
 poorly to PLA — useful as a release interface for PLA supports, deliberately. Purge volumes between PCTG and PETG can be lower than the typical slicer default.
 
 #### 8.9 Application fit
 
-**Choose PCTG when:** impact loading or drop survival matters (tool housings, drone bodies, RC parts, lab equipment); ductile failure mode is required (living hinges, snap-fits with more than a few cycles, clips, latches); optical clarity matters (light pipes, transparent enclosures, fluid sight glasses, optical mockups — transmittance comparable to PETG clear, with lower haze (<1%) in Tritan-class grades); food and drinking-water contact at the resin level (Tritan carries FDA 21 CFR food-contact compliance and NSF/ANSI 51/61 at the resin level, verify per-filament additives); cold-weather toughness (PCTG retains useful notched Izod at -40 °C where PETG embrittles).
+**Choose PCTG when:** impact loading or drop survival matters (tool housings, drone bodies, RC parts, lab equipment); ductile failure mode is required (living hinges, snap-fits with more than a few cycles, clips, latches); compressive loading must fail ductile if it fails at all (crush bosses, clamped gaskets on bolted joints — the maker reports oil-and-gas flange-gasket use, though Table 8.4's fuel-swelling caveat applies to fuel-wetted service, and an independent five-day constant-load test found PCTG creeping no more — slightly less, in fact — than the same maker's PETG (D.6)); optical clarity matters (light pipes, transparent enclosures, fluid sight glasses, optical mockups — transmittance comparable to PETG clear, with lower haze (<1%) in Tritan-class grades); food and drinking-water contact at the resin level (Tritan carries FDA 21 CFR food-contact compliance and NSF/ANSI 51/61 at the resin level, verify per-filament additives); cold-weather toughness (PCTG retains useful notched Izod at -40 °C where PETG embrittles).
 
-**Do not choose PCTG when:** heat above ~80 °C is in scope (use PC, PC-CF, ASA, or PPA); long-term outdoor UV (use ASA); wear surfaces under sliding load (use POM, PEEK, or iglidur); solvent smoothing is part of the workflow (no common workshop solvent works on PCTG); lowest-cost prototyping (PETG saves $10–20/kg with comparable printability).
+**Do not choose PCTG when:** heat above ~80 °C is in scope (use PC, PC-CF, ASA, or PPA); long-term outdoor UV (use ASA); wear surfaces under sliding load (use POM, PEEK, or iglidur); solvent smoothing is part of the workflow (no common workshop solvent works on PCTG); lowest-cost prototyping (PETG saves $10–20/kg with comparable printability); the printer lacks pressure-advance support (the viscous melt blobs corners and starves post-corner lines without compensation — reportedly why PCTG's 2017 market debut went nowhere on pre-PA hardware).
 
 #### 8.10 Post-processing
 
@@ -243,13 +246,13 @@ poorly to PLA — useful as a release interface for PLA supports, deliberately. 
 
 **Resin identity is rarely disclosed.** Most filament TDSs identify the material as “PCTG” without naming the resin. Whether any given spool is Tritan, generic Eastman PCTG (Eastar series), SK Skygreen or a Chinese copolyester materially affects performance — and is generally only inferable from price and property envelope.
 
-**Z-direction values are largely unpublished.** Vendors publish XY tensile and Izod; Z values can be 15–40% lower. Engineering design requires bracket testing on the actual machine — Chapter 31 gives the procedure.
+**Z-direction values are largely unpublished.** Vendors publish XY tensile and Izod; Z values can be 15–40% lower. Independent rating-scale testing places good PCTG layer adhesion in the average-PETG band — acceptable rather than exceptional — so the material's toughness advantage is an XY and impact story, not a Z-weld story (D.6). Engineering design requires bracket testing on the actual machine — Chapter 31 gives the procedure.
 
-**UV field-life data is sparse.** “UV resistant” on a TDS rarely comes with hours of QUV exposure or color-shift data. Outdoor service life claims should be tested, not trusted.
+**UV field-life data is sparse.** “UV resistant” on a TDS rarely comes with hours of QUV exposure or color-shift data. The partial exception proves the rule: 3D-Fuel reports a 20,000-hour accelerated-weathering comparison behind its claim of roughly double the UV endurance of its own Pro PETG, but the metric and dataset are unpublished, so the claim stays vendor-tier (D.6). Outdoor service life claims should be tested, not trusted; ASA (§10.3) remains the outdoor default.
 
 **Food-contact compliance does not transfer to printed parts.** Resin certifications (FDA 21 CFR, NSF 51, NSF 61) apply to the resin as molded. FDM layer lines harbor bacteria and contamination from hotend residues; for repeated-use food contact, coat or seal. Filament-level certifications typically cover the resin plus additives — not the printed surface.
 
-Independent third-party test coverage of PCTG remains thin relative to PLA and PETG. Cross-brand impact and tensile comparisons under uniform print conditions remain the largest open empirical gap for this material.
+Independent third-party test coverage of PCTG is improving — one lab has published same-machine comparisons of a single maker's PETG, PCTG, and fiber-filled PCTG grades (D.6) — but cross-brand comparisons under uniform print conditions remain the largest open empirical gap for this material.
 
 ### 9. PET and reinforced PET grades
 

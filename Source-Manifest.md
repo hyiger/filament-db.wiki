@@ -22,10 +22,10 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 | **7.2** | Ch 7 §7.7 | PETG brand landscape | Vendor catalogs | domain+window | market | July 2026 |
 | **8.1** | Ch 8 §8.1 | PETG–PCTG–Tritan monomers | Polymer chemistry literature; Eastman documentation | synthesis | stable | July 2026 |
 | **8.2** | Ch 8 §8.2 | Eastman Tritan TX1001 resin data | Eastman TX1001 TDS (D.6 — revision not recorded) | ledgered | process | May 2026 |
-| **8.3** | Ch 8 §8.3 | PCTG filament envelope by brand | Spectrum / Fiberlogy / FormFutura TDS + TX1001 | domain+window | process | May 2026 |
+| **8.3** | Ch 8 §8.3 | PCTG filament envelope by brand | Spectrum / Fiberlogy / FormFutura TDS + TX1001; heat-gap caveat per D.6 video sources | domain+window + ledgered | process | July 2026 |
 | **8.4** | Ch 8 §8.4 | PCTG chemical compatibility | Polyester chemistry + Eastman dishwasher/CRR data | synthesis | stable | May 2026 |
-| **8.5** | Ch 8 §8.5 | PCTG brand landscape | Vendor catalogs; Essentium exit per 3D-Fuel announcement | domain+window | market | July 2026 |
-| **8.6** | Ch 8 §8.7 | PCTG print parameters | Vendor TDS windows + bench PA value (Appendix B) | domain+window + bench | process | May 2026 |
+| **8.5** | Ch 8 §8.5 | PCTG brand landscape | Vendor catalogs; Essentium exit per 3D-Fuel announcement; 3D-Fuel color program and Essentium 2017 debut per CEO interview (D.6) | domain+window + ledgered | market | July 2026 |
+| **8.6** | Ch 8 §8.7 | PCTG print parameters | Vendor TDS windows (3D-Fuel guidance pages ledgered, D.6) + bench PA value (Appendix B) | domain+window + ledgered + bench | process | July 2026 |
 | **8.7** | Ch 8 §8.10 | PCTG post-processing options | Synthesis of §26 methods applied to PCTG | synthesis | stable | May 2026 |
 | **9.1** | Ch 9 §9.3 | Reinforced PET vs PETG (qualitative by design) | Direction-of-effect synthesis; deliberately no filament numbers | synthesis | stable | May 2026 |
 | **9.2** | Ch 9 §9.4 | PET-GF15 calibrated profile | Bench-measured (B.1 setup) | bench | stable | 2025–2026 |

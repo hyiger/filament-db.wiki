@@ -119,7 +119,7 @@ Bed adhesion is the interfacial chemistry problem framed in §3.3: wetting and i
 | --- | --- | --- | --- | --- |
 | **PLA** | smooth PEI | none | 50–60 | Cool fully; pops free |
 | **PETG** | textured PEI | glue stick if over-gripping | 80–90 | Over-grips on smooth PEI; release layer essential |
-| **PCTG** | smooth PEI | glue stick or PVP | 70–90 | Similar to PETG; release layer reduces sheet damage |
+| **PCTG** | textured PEI | glue stick or PVP if smooth PEI is used; bare G10 for a gloss underside | 70–90 | Over-grips smooth PEI at least as badly as PETG — bare smooth PEI risks coating damage; textured and G10 release on cool-down |
 | **ABS / ASA** | smooth PEI | glue stick on first prints | 95–110 | Brim required for parts >100 mm; enclosure mandatory |
 | **HIPS** | smooth PEI | glue stick | 100–110 | Limonene-soluble; brim for large parts |
 | **PP (unfilled, CF, GF)** | PP-coated sheet or PP packing tape | Magigoo PP for difficult parts | 85–105 (PP sheet) / 80–100 (tape) / 20 (cold-bed) | PP-on-PP self-adhesion; cool fully for release |
@@ -442,6 +442,8 @@ Part I established which polymers care about moisture and why (§3.4) and set th
 | **Heated chamber, passively** (§4.3) | chamber temp | Opportunistic top-up during long prints | Not a substitute for a real dry; other spools in the same enclosure may soften |
 
 <sub><em>Table 30.1 — Drying hardware classes. The single most common mismatch: a consumer filament dryer nominally set to 90 °C executing a 100–140 °C PPA or PPS protocol — it cannot (§14.8), and the under-dried spool then fails in exactly the ways §14.8 describes. Match the hardware class to the protocol temperature in Table 3.1 before matching anything else.</em></sub>
+
+One practitioner shortcut is worth bounding rather than ignoring: brief microwave pre-drying of filament (two or three 30-second bursts before a normal dryer cycle) circulates in independent testing channels for glass-fiber spools (D.6). Treat it as reported practice rather than a recommendation — microwave heating is uneven and hostile to plastic spools — and never microwave carbon-fiber filament at all: the conductive fill arcs and heats.
 
 #### 30.2 Dry boxes and storage
 
