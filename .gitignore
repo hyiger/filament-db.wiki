@@ -1,5 +1,9 @@
 .DS_Store
 
+# Bytecode left by the validation scripts (check-cross-references.py,
+# scan-brand-mentions.py) when `make check` runs.
+__pycache__/
+
 # Review/audit report files are per-iteration working artifacts: keep them
 # untracked and out of commits unless explicitly asked to include one.
 # Add each new session report here by name.
