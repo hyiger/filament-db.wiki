@@ -308,7 +308,7 @@ One measured example bounds what the PLA row buys and, more usefully, where it c
 
 ### 27. Cost and procurement landscape
 
-Filament cost spans a roughly 30× range across the polymers in this volume — from $15/kg commodity PLA to $500/kg PEEK-CF. The cost tier drives procurement strategy as much as the technical specifications do.
+Filament cost spans more than a 40× range across the polymers in this volume — from $15/kg commodity PLA to the $600–800/kg specialty-tier PEEK-CF of §19.3, with generic import PEEK a band lower at $200–400/kg. Table 27.1's Ultra band reads 250–500+ because its numeric span is set by the sulfones and PEI (§18.2); the open top of that band is where PAEK sits. The cost tier drives procurement strategy as much as the technical specifications do.
 
 #### 27.1 Price tiers (early 2026, 1 kg / 1.75 mm retail)
 

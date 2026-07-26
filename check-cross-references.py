@@ -10,12 +10,22 @@ Checks:
 - Source-Manifest coverage: every table caption has a manifest row and
   every manifest row corresponds to a real table
 """
-import re, os, sys, collections
+import re, os, sys, collections, subprocess
 
 ROOT = "."
 MANIFEST_PAGE = "Source-Manifest"
-SKIP = {"FDM-Wiki-Review-Report.md"}  # review artifact; same skip as check-source-hygiene.sh
-mdfiles = [f for f in os.listdir(ROOT) if f.endswith(".md") and f not in SKIP]
+
+def wiki_pages():
+    """Wiki source pages: tracked or newly written, minus anything .gitignore
+    lists — that is where report artifacts are registered. Shared listing with
+    check-source-hygiene.sh and scan-brand-mentions.py. The os.path.exists
+    filter drops tracked-but-deleted paths, which git still reports."""
+    out = subprocess.run(["git", "ls-files", "--cached", "--others",
+                          "--exclude-standard", "*.md"],
+                         capture_output=True, text=True, check=True).stdout.split()
+    return sorted({f for f in out if os.path.exists(f)})
+
+mdfiles = wiki_pages()
 
 def slugify(h):
     s = h.strip().lower()

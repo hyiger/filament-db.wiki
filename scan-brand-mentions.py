@@ -18,11 +18,22 @@ Modes:
   --raw       exhaustive context listing (all chapters/appendices), for
               curation and debugging
 """
-import re, os, sys, collections
+import re, os, sys, collections, subprocess
 
 ROOT = "."
-SKIP = {"FDM-Wiki-Review-Report.md"}  # review artifact; same skip as check-source-hygiene.sh
-FILES = [f for f in os.listdir(ROOT) if f.startswith("FDM-") and f.endswith(".md") and f not in SKIP]
+
+def wiki_pages():
+    """Shared listing with check-cross-references.py and check-source-hygiene.sh:
+    tracked or newly written, minus anything .gitignore lists."""
+    out = subprocess.run(["git", "ls-files", "--cached", "--others",
+                          "--exclude-standard", "*.md"],
+                         capture_output=True, text=True, check=True).stdout.split()
+    return sorted({f for f in out if os.path.exists(f)})
+
+# The FDM- prefix filter is retained deliberately: chapter and appendix bodies
+# live only on volume pages, and the prefix was until now the only thing keeping
+# non-FDM report artifacts out of the brand counts.
+FILES = [f for f in wiki_pages() if f.startswith("FDM-")]
 
 INCLUDE_CHAPTERS = {str(n) for n in range(6, 33)}
 INCLUDE_APPENDICES = {"B"}

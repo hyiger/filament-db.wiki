@@ -34,6 +34,6 @@ installs `hooks/pre-push` into `.git/hooks/`, so `git push` refuses to publish a
 
 ### Layout notes
 
-- Every `.md` file is a wiki page except `_Sidebar.md` (navigation) — keep non-page tooling in non-Markdown files.
-- Review/audit report artifacts (`FDM-Wiki-Review-Report.md`, `Accuracy-Audit-*.md`, `Documentation-Accuracy-Fix-Report.md`) are not wiki source: the hygiene check skips them by name, the reference checks read only wiki source pages, and the files are deliberately left untracked.
+- Every `.md` file is a wiki page except `_Sidebar.md` (navigation) and the untracked report artifacts noted below — keep non-page tooling in non-Markdown files.
+- Review/audit report artifacts are not wiki source and are deliberately left untracked. `.gitignore` is the single registry: add each new session report there by name, and it drops out of all three checks at once. Every check derives its file list from `git ls-files --cached --others --exclude-standard '*.md'`, so a page is validated if it is tracked *or* newly written and unstaged — one mechanism rather than three name lists that drift apart. Registering an artifact matters in both directions: an unregistered report can fail the checks on references it merely quotes, and can equally mask a genuinely dangling §N.M in real wiki source by defining the heading itself.
 - Scripts assume the repo root as the working directory.
