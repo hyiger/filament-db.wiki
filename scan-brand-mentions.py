@@ -44,6 +44,7 @@ BRANDS = {
     "3D4Makers": r"3D4Makers",
     "3DXTech": r"3DXTech|3DXTECH|CarbonX|ThermaX|FluorX|3DXSTAT|FibreX|3DXLABS|3DXFLEX",
     "American Filament": r"American Filament",
+    "Atomic Filament": r"Atomic Filament",  # full phrase: avoids color names like 3D-Fuel's "Atomic Purple"
     "AzureFilm": r"AzureFilm",
     "Bambu Lab": r"Bambu",
     "BCN3D": r"BCN3D",
