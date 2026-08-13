@@ -60,7 +60,7 @@ The PLA brand field is the largest in FDM — essentially every filament manufac
 | **Fillamentum** | Extrafill PLA | ~30 | European premium tier; deep color catalog |
 | **Overture, Hatchbox, Sunlu** | Standard PLA lines | ~13–18 | The commodity default; adequate consistency for prototyping and cosmetic work |
 
-<sub><em>Table 6.2 — PLA brand landscape (early 2026). Prices are typical 1 kg / 1.75 mm retail; expect ±15% drift and frequent promotional pricing in this segment. The selection axes: documented consistency (Prusament, Polymaker), effects and ecosystem integration (Bambu), annealing performance (protopasta HTPLA, 3D-Fuel Pro PLA), sustainability packaging (PolyTerra), and commodity price (Overture/Hatchbox/Sunlu/eSUN). For engineering use the documented-TDS brands are worth the premium for the same reason as in every other family: the number on the datasheet is only useful if it was measured on something.</em></sub>
+<sub><em>Table 6.2 — PLA brand landscape (early 2026). Prices are typical 1 kg / 1.75 mm retail; expect meaningful regional and time drift and frequent promotional pricing in this segment (drift figures are heuristics — §27.1). The selection axes: documented consistency (Prusament, Polymaker), effects and ecosystem integration (Bambu), annealing performance (protopasta HTPLA, 3D-Fuel Pro PLA), sustainability packaging (PolyTerra), and commodity price (Overture/Hatchbox/Sunlu/eSUN). For engineering use the documented-TDS brands are worth the premium for the same reason as in every other family: the number on the datasheet is only useful if it was measured on something.</em></sub>
 
 #### 6.5 Process and calibration
 

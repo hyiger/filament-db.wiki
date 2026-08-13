@@ -114,7 +114,7 @@ Across the four product categories above, the property envelope spans a range wi
 | **Category** | **T<sub>g</sub> range (°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile (MPa)** | **Nozzle (°C)** | **Best for** |
 | --- | --- | --- | --- | --- | --- |
 | **General-purpose PC blend** | 109–145 | 105–120 | 40–65 | 260–290 | Default engineering work, electronics enclosures, brackets to 100 °C service |
-| **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–330 | Stiff brackets, fixtures, jigs to 130 °C service; structural parts |
+| **PC-CF / PC-GF composite** | ~113–142+ | 114–140 | 36–76 | 275–330 | Stiff brackets, fixtures, jigs — service per A.1's 100–130 °C screening band, confirmed on the part (§31.6); structural parts |
 | **ESD-PC** | 143 | 135–138 | ~68–75 (printed) | 270–300 | Electronics housings, IC handling, ESD-sensitive workspaces, space hardware |
 | **FR-PC / PC/ABS-FR** | 94–145 | 86–113 | n/p (Table 15.4) | 240–280 | Safety-critical enclosures, transit/rail-certified parts, UL-rated electronics |
 | **PC/PTFE** | — | 140 (annealed) | 55 | 265–295 | Low-friction bushings, guides, wear surfaces; all-metal hotend required |
