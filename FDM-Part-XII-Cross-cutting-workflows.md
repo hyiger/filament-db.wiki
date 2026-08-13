@@ -262,9 +262,9 @@ Vapor smoothing and bath smoothing in compatible solvents produce glass-smooth s
 
 | **Polymer** | **Compatible solvent** | **Method** | **Hazard tier** |
 | --- | --- | --- | --- |
-| **ABS, ASA** | Acetone | Vapor smoothing in purpose-built, non-sparking, non-pressurized equipment with ignition control and exhaust — never an improvised warmed or sealed container (§10.7) | 0 °F flash point, 2.5% LEL (NIOSH); ignition control and ventilation required |
+| **ABS, ASA** | Acetone | Vapor smoothing in purpose-built, non-sparking, non-pressurized equipment with ignition control and exhaust — never an improvised warmed or sealed container (§10.7) | −18 °C flash point, 2.5% LEL (NIOSH); ignition control and ventilation required |
 | **HIPS** | Limonene; acetone with caution | Limonene bath dissolution/finishing; acetone can surface-finish but over-etches easily | Skin sensitizer (limonene); flammable (acetone) |
-| **PVB** | Isopropyl alcohol | Vapor or bath in a purpose-built closed system (Polysher-class); vendor-recommended workflow (§21.3) | Class IB flammable — 53 °F flash point, 2.0% LEL (NIOSH); ventilation and ignition control required |
+| **PVB** | Isopropyl alcohol | Vapor or bath in a purpose-built closed system (Polysher-class); vendor-recommended workflow (§21.3) | Class IB flammable — 12 °C flash point, 2.0% LEL (NIOSH); ventilation and ignition control required |
 | **PLA** | No safe household-tier solvent; DCM and ethyl acetate work | Heat-gun gloss possible; mechanical only for matte | DCM: see regulatory note below; flammable (ethyl acetate) |
 | **PETG, PCTG** | No safe household-tier solvent; DCM works (same hazard tier as the PC row) | Mechanical preferred; XTC-3D / 2K epoxy for gloss | DCM: see regulatory note below; fume hood mandatory |
 | **PC, PC blend** | Dichloromethane (DCM) | Bath or vapor; produces strong solvent-weld bond | DCM: see regulatory note below; fume hood mandatory |

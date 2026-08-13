@@ -117,7 +117,7 @@ The values below are from the Eastman TX1001 TDS. These are test-bar values, not
 | **Haze (%)** | ASTM D1003 | <1 |
 | **HDT @ 0.455 MPa (°C)** | ASTM D648 | 99 |
 | **HDT @ 1.82 MPa (°C)** | ASTM D648 | 85 |
-| **Mold shrinkage (in/in)** | ASTM D955 | 0.005–0.007 |
+| **Mold shrinkage (mm/mm)** | ASTM D955 | 0.005–0.007 |
 | **Drying schedule** | — | 88 °C, 4–6 h |
 | **Melt processing range (°C)** | — | 260–282 |
 
