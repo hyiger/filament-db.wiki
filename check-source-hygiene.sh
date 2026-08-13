@@ -1,7 +1,8 @@
 #!/bin/sh
 # Source-hygiene check for the wiki: fails if U+00AD soft hyphens reappear,
-# if imperial units appear (metric-only policy: no °F/℉, no in/in labels),
-# or a heading directly follows a non-blank line. Run from the repo root.
+# if imperial units appear (metric-only policy: no °F/℉, in/in labels, psi,
+# inch/inches, lb/lbs, oz), or a heading directly follows a non-blank line.
+# Run from the repo root.
 status=0
 # Wiki source pages: tracked or newly written, minus anything .gitignore lists
 # — that is where report artifacts are registered. Same listing as the Python
@@ -11,9 +12,10 @@ for f in $(git ls-files --cached --others --exclude-standard '*.md'); do
   if grep -q "$(printf '\302\255')" "$f"; then
     echo "FAIL: U+00AD soft hyphen(s) in $f"; status=1
   fi
-  if grep -q "°F\|℉\|(in/in)" "$f"; then
+  imperial='°F\|℉\|(in/in)\|\bpsi\b\|\binch\b\|\binches\b\|\blb\b\|\blbs\b\|\boz\b'
+  if grep -q "$imperial" "$f"; then
     echo "FAIL: imperial unit(s) in $f — metric only:"
-    grep -n "°F\|℉\|(in/in)" "$f" | head -3
+    grep -n "$imperial" "$f" | head -3
     status=1
   fi
   awk 'prev != "" && /^#{1,6} / { printf "FAIL: heading without preceding blank line at %s:%d\n", FILENAME, NR; bad=1 }
