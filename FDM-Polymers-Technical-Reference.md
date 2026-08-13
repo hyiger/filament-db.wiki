@@ -6,6 +6,7 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
 
 - **Author:** hyiger
 - **Compiled:** May 2026
+- **Last revised:** August 2026 — verification dates per table notes and Appendix D.5
 - **Hardware envelope:** Prosumer FFF: nozzle to ~350 °C, bed to ~120 °C, chamber to ~65 °C, hardened nozzle (abrasive-rated)
 - **Scope:** Polyesters, polyolefins, polyamides, polycarbonate blends, styrenics, elastomers, high-performance specialty polymers
 - **Reading level:** Engineering practitioner; assumes FDM basics
