@@ -18,7 +18,7 @@ make check
 
 | Command | Enforces |
 | --- | --- |
-| `./check-source-hygiene.sh` | No U+00AD soft hyphens; every heading preceded by a blank line |
+| `./check-source-hygiene.sh` | No U+00AD soft hyphens; no imperial-unit labels (metric-only policy, Appendix D.5); every heading preceded by a blank line |
 | `python3 check-cross-references.py` | Every §N.M, Table, Chapter, and Appendix reference resolves; every wiki link and anchor (cross-page and same-page, with GitHub duplicate-slug suffixing) resolves; the [Source manifest](Source-Manifest) covers exactly the volume's table inventory |
 | `python3 scan-brand-mentions.py --verify` | The Appendix C brand index matches the counting policy stated in its intro, as computed from the full text (policy carve-outs are encoded and commented in the script) |
 

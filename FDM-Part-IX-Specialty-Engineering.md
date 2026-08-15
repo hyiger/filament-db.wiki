@@ -4,11 +4,11 @@
 
 ## Part IX — Specialty engineering thermoplastics
 
-_Three specialty engineering thermoplastics — PMMA, POM, PVDF — that share a hardware tier (Tier 2 to low Tier 3) while addressing three unrelated application axes: optical clarity and outdoor UV endurance, low-friction wear, and broad chemical resistance. Small markets, specialty vendors, and — for POM — a genuine processing hazard._
+_Three specialty engineering thermoplastics — PMMA, POM, PVDF — that share a hardware tier (Tier 2) while addressing three unrelated application axes: optical clarity and outdoor UV endurance, low-friction wear, and broad chemical resistance. Small markets, specialty vendors, and — for POM — a genuine processing hazard._
 
 ### 17. PMMA, POM, PVDF
 
-Three engineering thermoplastics that share a hardware tier (Tier 2 to low Tier 3) but address distinct application axes. PMMA is the optical-clarity polymer with limited heat resistance and brittle behavior. POM (acetal, also marketed as Delrin-class) is the low-friction wear engineering polymer with serious processing hazards. PVDF (Kynar-class) is the fluoropolymer for chemical-resistance applications, with hydrogen fluoride release as a hazard above ~315 °C (the conservative SDS-derived figure; onset nearer 350 °C). All three have small commercial filament markets relative to the commodity polymers, and procurement is concentrated among a handful of specialty vendors.
+Three engineering thermoplastics that share a hardware tier (Tier 2) but address distinct application axes. PMMA is the optical-clarity polymer with limited heat resistance and brittle behavior. POM (acetal, also marketed as Delrin-class) is the low-friction wear engineering polymer with serious processing hazards. PVDF (Kynar-class) is the fluoropolymer for chemical-resistance applications, with hydrogen fluoride release as a hazard above ~315 °C (the conservative figure from Arkema's published thermal-stability limit; the SDS places decomposition onset nearer 350 °C). All three have small commercial filament markets relative to the commodity polymers, and procurement is concentrated among a handful of specialty vendors.
 
 #### 17.1 PMMA (acrylic)
 

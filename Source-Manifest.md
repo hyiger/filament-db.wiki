@@ -23,24 +23,24 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 | **8.1** | Ch 8 §8.1 | PETG–PCTG–Tritan monomers | Polymer chemistry literature; Eastman documentation | synthesis | stable | July 2026 |
 | **8.2** | Ch 8 §8.2 | Eastman Tritan TX1001 resin data | Eastman TX1001 TDS (D.6 — revision not recorded); shrinkage row relabeled mm/mm (dimensionless ratio, values unchanged) under the metric-only convention (D.5) | ledgered | process | August 2026 |
 | **8.3** | Ch 8 §8.3 | PCTG filament envelope by brand | Spectrum / Fiberlogy / FormFutura TDS + TX1001; heat-gap caveat per D.6 video sources; measured cross-check against the MyTechFun independent dataset (D.6); American Filament PCTG TDS ledgered as an off-cluster vendor point (D.6) | domain+window + ledgered + independent | process | July 2026 |
-| **8.4** | Ch 8 §8.4 | PCTG chemical compatibility | Polyester chemistry + Eastman dishwasher/CRR data | synthesis | stable | May 2026 |
+| **8.4** | Ch 8 §8.4 | PCTG chemical compatibility | Polyester chemistry + Eastman dishwasher/CRR data | synthesis | stable | August 2026 |
 | **8.5** | Ch 8 §8.5 | PCTG brand landscape | Vendor catalogs; Essentium exit per 3D-Fuel announcement; 3D-Fuel color program and Essentium 2017 debut per CEO interview (D.6); Tangled Filament row re-verified against the vendor's live listing, July 2026; Atomic Filament row from vendor live listing, American Filament TDS ledgered (both D.6, July 2026); Atomic page inconsistency and the 3D-Fuel resin-identity note recorded August 2026 (D.6) | domain+window + ledgered | market | August 2026 |
-| **8.6** | Ch 8 §8.7 | PCTG print parameters | Vendor TDS windows (3D-Fuel guidance pages ledgered, D.6) + bench PA value (Appendix B) | domain+window + ledgered + bench | process | July 2026 |
+| **8.6** | Ch 8 §8.7 | PCTG print parameters | Vendor TDS windows (3D-Fuel guidance pages ledgered, D.6) + bench PA value (Appendix B) | domain+window + ledgered + bench | process | August 2026 |
 | **8.7** | Ch 8 §8.10 | PCTG post-processing options | Synthesis of §26 methods applied to PCTG | synthesis | stable | May 2026 |
 | **9.1** | Ch 9 §9.3 | Reinforced PET vs PETG (qualitative by design) | Direction-of-effect synthesis; deliberately no filament numbers; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | stable | July 2026 |
 | **9.2** | Ch 9 §9.4 | PET-GF15 calibrated profile | Bench-measured (B.1 setup) | bench | stable | 2025–2026 |
 | **10.1** | Ch 10 §10.3 | Prusament ASA in-progress calibration | Bench-measured (B.1 setup) | bench | stable | 2025–2026 |
 | **10.2** | Ch 10 §10.5 | Styrenic property envelope | Representative filament TDS ranges; measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | July 2026 |
 | **10.3** | Ch 10 §10.6 | Styrenic print parameters | Vendor TDS windows (PolyLite ASA bed window ledgered, D.6) + §23.6 convergence note; measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + ledgered + independent | process | August 2026 |
-| **11.1** | Ch 11 §11.2 | PP filament variants | Editorial taxonomy over vendor catalogs; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | market | July 2026 |
+| **11.1** | Ch 11 §11.2 | PP filament variants | Editorial taxonomy over vendor catalogs; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | market | August 2026 |
 | **11.2** | Ch 11 §11.3 | PP property envelope | Prusament / Braskem / Fillamentum / Fiberlogy TDS — Prusament PP-CF and PP-GF TDSs V1.0 versioned (D.6); measured cross-check against the MyTechFun independent dataset (D.6) | domain+window, partly versioned + independent | process | August 2026 |
 | **11.3** | Ch 11 §11.6 | PP print parameters | Vendor TDS windows (brand splits noted in text); measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | July 2026 |
-| **11.4** | Ch 11 §11.10 | PP application selection | Editorial synthesis; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | stable | August 2026 |
+| **11.4** | Ch 11 §11.10 | PP application selection | Editorial synthesis; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | stable (caption price cross-check: market) | August 2026 |
 | **13.1** | Ch 13 §13.1 | Nylon subtypes, T<sub>m</sub>, moisture | Resin TDS data (D.3) + polymer literature | domain+window | stable | August 2026 |
 | **13.2** | Ch 13 §13.3 | Nylon printed property envelope | Filament/resin TDS, dry and conditioned | domain+window | process | May 2026 |
 | **13.3** | Ch 13 §13.5 | Nylon print parameters | Vendor TDS windows; PA66 split verified against T<sub>m</sub> data | domain+window | process | July 2026 |
 | **13.4** | Ch 13 §13.6 | Nylon brand landscape | Vendor catalogs; measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | market | July 2026 |
-| **14.1** | Ch 14 §14.1 | PPA subtype family | Resin producers (Kuraray, Celanese, DSM — D.3) | domain+window | stable | July 2026 |
+| **14.1** | Ch 14 §14.1 | PPA subtype family | Resin producers (Kuraray, Celanese, DSM (now Envalior) — D.3) | domain+window | stable | August 2026 |
 | **14.2** | Ch 14 §14.2 | PPA vs aliphatic nylons | Synthesis of Tables 13.x/14.x + Bambu dry/wet data | synthesis | process | August 2026 |
 | **14.3** | Ch 14 §14.3 | What "PAHT" means by vendor | Vendor packaging and product announcements | domain+window | market | May 2026 |
 | **14.4** | Ch 14 §14.4 | PPA reinforcement variants | Editorial taxonomy over vendor catalogs; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | market | July 2026 |
@@ -51,19 +51,19 @@ Per-table source map for every numbered table in the volume. Appendix D.6 is the
 | **15.2** | Ch 15 §15.4 | PC-CF / PC-GF composites | Vendor TDS (Prusament, Spectrum, Ultrafuse, 3DXTech); measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | July 2026 |
 | **15.3** | Ch 15 §15.5 | ESD-PC filaments | Vendor TDS (3DXTech, Prusament) | domain+window | process | May 2026 |
 | **15.4** | Ch 15 §15.6 | FR-PC filaments | Ultrafuse PC/ABS FR TDS v1.2 (D.6); Bambu PC FR TDS | versioned + domain+window | process | August 2026 |
-| **15.5** | Ch 15 §15.8 | PC family consolidated envelope | Synthesis of Tables 15.1–15.4 | synthesis | process | August 2026 |
-| **15.6** | Ch 15 §15.9 | PC print parameters | Vendor TDS windows; measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | July 2026 |
+| **15.5** | Ch 15 §15.8 | PC family consolidated envelope | Synthesis of Tables 15.1–15.4 + §15.5/§15.7 vendor TDS values (domain+window) | synthesis + domain+window | process | August 2026 |
+| **15.6** | Ch 15 §15.9 | PC print parameters | Vendor TDS windows; measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | August 2026 |
 | **15.7** | Ch 15 §15.10 | PC bed-adhesion strategies | Vendor guidance + community practice | synthesis | stable | May 2026 |
 | **15.8** | Ch 15 §15.12 | PC brand landscape | Vendor catalogs; measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | market | July 2026 |
-| **16.1** | Ch 16 §16.1 | ISO 18064 TPE classes | ISO 18064:2022 (D.6 — clause-verified, incl. the §6.4 TPS subclass restructuring) | versioned | stable | July 2026 |
+| **16.1** | Ch 16 §16.1 | ISO 18064 TPE classes | ISO 18064:2022 (D.6 — clause-verified, incl. the ISO 18064:2022 §6.4 TPS subclass restructuring) | versioned | stable | July 2026 |
 | **16.2** | Ch 16 §16.3 | Shore hardness landscape | Editorial synthesis; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | stable | July 2026 |
 | **16.3** | Ch 16 §16.4 | Elastomer property envelope | Representative vendor/resin TDS ranges; measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | August 2026 |
 | **16.4** | Ch 16 §16.8 | Elastomer print parameters | Synthesis of §16.5–16.7 + B.2 bench profile | synthesis + bench | process | August 2026 |
-| **16.5** | Ch 16 §16.10 | Elastomer brand landscape | Vendor catalogs (varioShore TPU ledgered, D.6); measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + ledgered + independent | market | July 2026 |
-| **18.1** | Ch 18 §18.4 | High-temp polymer comparison | Vendor/resin TDS (3DXTech, SABIC, Syensqo — D.2/D.3); measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | July 2026 |
+| **16.5** | Ch 16 §16.10 | Elastomer brand landscape | Vendor catalogs (varioShore TPU ledgered, D.6); measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + ledgered + independent | market | August 2026 |
+| **18.1** | Ch 18 §18.4 | High-temp polymer comparison | Vendor/resin TDS (3DXTech, SABIC, Syensqo — D.2/D.3); measured cross-check against the MyTechFun independent dataset (D.6) | domain+window + independent | process | August 2026 |
 | **19.1** | Ch 19 §19.3 | PAEK brand landscape | Vendor catalogs | domain+window | market | July 2026 |
-| **20.1** | Ch 20 §20.3 | Support filament landscape | Vendor catalogs | domain+window | market | July 2026 |
-| **22.1** | Ch 22 §22.2 | Material selection walkthrough | Editorial synthesis over chapter content | synthesis | stable | May 2026 |
+| **20.1** | Ch 20 §20.3 | Support filament landscape | Vendor catalogs | domain+window | market | August 2026 |
+| **22.1** | Ch 22 §22.2 | Material selection walkthrough | Editorial synthesis over chapter content | synthesis | stable | August 2026 |
 | **22.2** | Ch 22 §22.3 | Application quick reference | Editorial synthesis; measured cross-check against the MyTechFun independent dataset (D.6) | synthesis + independent | stable | July 2026 |
 | **24.1** | Ch 24 §24.1 | Bed adhesion by family | Synthesis of family chapters + vendor TDS | synthesis | stable | August 2026 |
 | **24.2** | Ch 24 §24.2 | Build-plate adhesive products | Vendor product pages; TH3D ledgered (D.6) | domain+window + ledgered | market | July 2026 |
