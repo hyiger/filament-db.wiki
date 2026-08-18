@@ -12,7 +12,7 @@ make check
 ```
 
 3. When a source is re-verified or a value is corrected against a live source, update the Appendix D.6 ledger and the affected row of the [Source manifest](Source-Manifest). The repository commit history is the record of each pass — write commit messages accordingly.
-4. The re-verification cadence for volatile content (brand surveys, prices, availability, regulatory notes) is a rolling six months — defined in Appendix D.5.
+4. The re-verification cadence for volatile content is a rolling six months — defined in Appendix D.5. The volatile classes are the [Source manifest](Source-Manifest)'s `market` (brand surveys, prices, product availability), `process` (vendor process windows and property envelopes), and `regulatory` (rule-making); `stable` content is chemistry and process physics and carries no cadence. Where a table's cells rest on more than one class, the fastest-drifting class governs both its label and its re-check, and `market` additionally re-checks before any procurement decision.
 
 ### The checks
 
