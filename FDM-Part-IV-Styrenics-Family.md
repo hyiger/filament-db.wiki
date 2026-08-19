@@ -61,7 +61,7 @@ How real is measurable, and the shape of the variation is instructive. In a ten-
 | --- | --- | --- | --- |
 | **Glass transition (T<sub>g</sub>)** | ~105 °C | ~100 °C | ~90–100 °C |
 | **Tensile strength** | 30–45 MPa | similar to ABS | ~34 MPa |
-| **Modulus** | ~2 GPa | similar to ABS | ~1.9 GPa |
+| **Tensile modulus (TDS basis)** | ~2 GPa | similar to ABS — but printed specimens read lower in tension and about the same in bending: Prusament ASA publishes 1.6 GPa tensile (ISO 527-1) against 2.0 GPa flexural (ISO 178) on printed XY bars | ~1.9 GPa |
 | **Elongation at break** | 10–40 % | similar to ABS | lower than ABS |
 | **Notched Izod impact** | 15–25 kJ/m<sup>2</sup> (TDS basis; the printed-specimen spread is far wider — see note) | similar to ABS, and the same spread | moderate |
 | **UV stability** | poor (months outdoors) | excellent (years outdoors) | poor |

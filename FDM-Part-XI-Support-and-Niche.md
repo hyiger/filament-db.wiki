@@ -31,7 +31,7 @@ BVOH is a more recent soluble support chemistry — a copolymer of butenediol an
 | **Polymaker** | PolyDissolve S1 | PVA-based | High-performance soluble support; documented for PLA, TPU, PVB and nylon, with PETG conditional; mainstream consumer pricing |
 | **eSun** | eSun PVA | PVA | Budget tier; PLA pairing; significant brand-to-brand variance in moisture sensitivity |
 | **Bambu Lab** | PVA | PVA | Print window 220–250 °C, hotter than the legacy PLA-paired grades (§20.1); bed 35–45 °C over glue, cooling fan on; drying 80 °C for 8–12 h in a blast oven or 90–100 °C for 12 h on an X1-series printer heatbed. Figures are from the static TDS V1.0 (D.6), which remains published; the storefront listing could not be reverified in the August 2026 pass, so confirm supply before building a workflow around it |
-| **Verbatim** | BVOH | BVOH | European mainstream; well-documented TDS data; PLA and PETG compatible |
+| **Verbatim** | BVOH | BVOH | European mainstream; well-documented TDS data; the vendor's own pairing list is ABS, PLA and PET (§20.2) — an adhesion claim on its page rather than a test result, so confirm on the actual support-and-model pair |
 | **FormFutura** | Atlas Support | PVA-class | European specialty; multi-material PLA workflow focus |
 | **Specialty break-away** | PolySupport (Polymaker); Bambu's application-named breakaway range — Support for PLA, Support for PLA/PETG, Support for ABS, Support for PA/PET (the older Support W catalog name is legacy) | Mechanical breakaway | Not soluble; mechanical removal; pair by the model material the product names rather than by polymer family — suitable when soluble supports are not available or compatibility is the issue |
 

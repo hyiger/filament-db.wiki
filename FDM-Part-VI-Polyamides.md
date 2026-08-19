@@ -37,9 +37,9 @@ Three practical consequences. **First**, every nylon TDS quotes "dry as-molded" 
 
 #### 13.3 Property envelope
 
-The table below collects typical FDM-printed values across the dominant aliphatic nylons. Where vendor TDS quote dry-as-printed and wet-conditioned values both, both are shown — the gap is the single most useful number on the page.
+The table below collects typical values across the dominant aliphatic nylons. The tensile and modulus columns are FDM-printed figures and carry the conditioning states the caption sets out; T<sub>g</sub> is a polymer property; the HDT column is resin-basis rather than printed, for the reason the caption gives. Where vendor TDS quote dry-as-printed and wet-conditioned values both, both are shown — the gap is the single most useful number on the page.
 
-| **Polymer** | **T<sub>g</sub> dry (°C)** | **HDT @ 0.45 MPa (°C)** | **Tensile (MPa)** | **Modulus (GPa)** | **Modulus loss dry**->**wet** |
+| **Polymer** | **T<sub>g</sub> dry (°C)** | **HDT @ 0.45 MPa (°C), resin basis** | **Tensile (MPa)** | **Modulus (GPa)** | **Modulus loss dry**->**wet** |
 | --- | --- | --- | --- | --- | --- |
 | **PA6** | ~55 | ~155 | 70–85 dry / 40–55 wet | 2.0–3.0 / 0.8–1.5 | ~60% |
 | **PA66** | ~70 | ~190 | 75–90 dry / 50–60 wet | 2.5–3.5 / 1.5–2.0 | ~40% |
@@ -48,7 +48,7 @@ The table below collects typical FDM-printed values across the dominant aliphati
 | **PA11** | ~45 | ~150 | 50–65 dry / 45–55 wet | 1.0–1.4 / 0.8–1.1 | ~20% |
 | **CoPA (PA6/66)** | ~55 | ~150 | 55–70 dry / 35–50 wet | 1.6–2.4 / 0.8–1.4 | ~45% |
 
-<sub><em>Table 13.2 — Aliphatic nylon FDM property envelope. Dry values are as-printed in a <=15% RH environment; wet values are conditioned to equilibrium at ~23 °C, 50% RH (not full saturation, which would be more severe). The dry-to-wet gap is the engineering signal: PA12 and PA11 are the right choices for parts that will see uncontrolled humidity in service. Confusing dry-only TDS values with field performance is the most common over-promising error in nylon part design.</em></sub>
+<sub><em>Table 13.2 — Aliphatic nylon FDM property envelope. The conditioning note covers the tensile and modulus columns: dry values are as-printed in a <=15% RH environment; wet values are conditioned to equilibrium at ~23 °C, 50% RH (not full saturation, which would be more severe). The HDT column is on a different footing — those are resin-basis magnitudes, molded and dry-as-molded, and not printed-part figures. A published polyamide filament TDS whose specimens are stated to be produced by fused filament fabrication gives an unfilled copolyamide 6/66 grade 113 °C at 0.45 MPa on ISO 75-2, against the ~150 °C this table carries for CoPA — the same polymer class on both sides (D.6). Use the HDT column to rank the polymers against each other, never as a printed-part service figure. The dry-to-wet gap is the engineering signal: PA12 and PA11 are the right choices for parts that will see uncontrolled humidity in service. Confusing dry-only TDS values with field performance is the most common over-promising error in nylon part design.</em></sub>
 
 #### 13.4 Reinforced grades (PA-CF, PA-GF)
 

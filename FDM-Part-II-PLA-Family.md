@@ -32,17 +32,17 @@ Glass is worth separating from carbon here. Across the three PLA-GF products in 
 
 | **Property** | **Standard PLA** | **PLA+ / Tough** | **HTPLA (annealed)** | **LW-PLA (foamed)** |
 | --- | --- | --- | --- | --- |
-| **Density (g/cm<sup>3</sup>)** | 1.24 | 1.20–1.24 | 1.24 | 0.43–0.9 (foaming-dependent) |
+| **Density (g/cm<sup>3</sup>)** | 1.24 | 1.20–1.24 | 1.24 | 0.40–1.43 (foaming-dependent: colorFabb publishes 0.40–0.48 at full foaming and 1.21–1.43 unfoamed) |
 | **T<sub>m</sub>(°C)** | 150–170 | 150–170 | 150–170 | 150–170 |
 | **T<sub>g</sub>(°C)** | 55–65 | 55–65 | 55–65 (post-anneal effective HDT ~120 °C) | 55–65 |
 | **Tensile strength (MPa)** | 50–70 | 40–60 | 60–70 | 20–35 |
 | **Tensile modulus (GPa)** | 3–4 | 2–3 | 3–4 | 1–2 |
 | **Elongation @ break (%)** | 3–8 | 10–25 | 3–6 | 5–10 |
 | **Notched Izod (kJ/m<sup>2</sup>)** | 2–4 | 6–12 | 2–4 | low |
-| **Nozzle (°C)** | 200–220 | 210–230 | 210–230 | 220–260* |
-| **Bed (°C)** | 50–60 | 50–60 | 50–60 | 50–60 |
+| **Nozzle (°C)** | 190–230 | 210–230 | 210–230 | 195–260* |
+| **Bed (°C)** | 25–60 | 50–60 | 50–60 | 50–60 |
 
-<sub><em>Table 6.1 — PLA family property envelope. *LW-PLA nozzle temperature is the foaming-control variable: 220 °C gives near-solid extrusion; 250 °C+ activates full foaming. Per-spool calibration of foaming temperature is mandatory.</em></sub>
+<sub><em>Table 6.1 — PLA family property envelope. The nozzle and bed rows are family bands and the named sheets run wider than they do: Polymaker's PolyLite PLA specifies a 190–230 °C nozzle and a 25–60 °C build plate, so an unheated or low-temperature bed is within spec for a standard grade — take both figures from the spool's own sheet. *LW-PLA nozzle temperature is the foaming-control variable: colorFabb puts foaming onset at about 230 °C with volume expansion approaching 3×, so the bottom of the window is the unfoamed regime that first layers and solid features need, and the upper half trades density for expansion. No vendor publishes a "full foaming" temperature, and colorFabb advises a 50–60 °C bed while calling a heated bed not strictly necessary. Per-spool calibration of foaming temperature is mandatory.</em></sub>
 
 #### 6.4 Brand landscape
 
@@ -64,9 +64,9 @@ The PLA brand field is the largest in FDM — essentially every filament manufac
 
 #### 6.5 Process and calibration
 
-PLA prints on essentially any FDM hardware with minimal tuning. Nozzle 200–220 °C, bed 50–60 °C, fan 100% after layer 2 or 3, brass nozzle adequate for unfilled grades. Glue stick or hairspray on glass for adhesion; smooth PEI grips without adhesives. Metal-filled and glow-in-the-dark PLA require hardened nozzles (the fills are abrasive); wood-filled PLA is not abrasive — brass is fine — but wants a larger bore (≥0.5 mm) to resist clogging; LW-PLA is unfilled and no more abrasive than standard PLA, so brass nozzles are fine.
+PLA prints on essentially any FDM hardware with minimal tuning. Nozzle 190–230 °C and bed 25–60 °C are the band a named standard-grade sheet covers — Polymaker's PolyLite PLA publishes both — with 200–220 °C and 50–60 °C the usual working center; fan 100% after layer 2 or 3, brass nozzle adequate for unfilled grades. Glue stick or hairspray on glass for adhesion; smooth PEI grips without adhesives. Metal-filled and glow-in-the-dark PLA require hardened nozzles (the fills are abrasive); wood-filled PLA is not abrasive — brass is fine — but wants a larger bore (≥0.5 mm) to resist clogging; LW-PLA is unfilled and no more abrasive than standard PLA, so brass nozzles are fine.
 
-Calibration order matches the generic FDM workflow: temperature tower 190–220 °C in 5 °C steps, max volumetric flow (typically 12–18 mm<sup>3</sup>/s on standard hotends, up to 30 mm<sup>3</sup>/s on high-flow setups like CHT or Bambu HF), extrusion multiplier via single-wall cube, pressure advance bracket (0.020–0.040 typical), XY shrinkage compensation (0.3% standard). PLA is the calibration baseline for most printers.
+Calibration order matches the generic FDM workflow: temperature tower across the grade's published window in 5 °C steps (190–230 °C for a standard PLA on the sheets named above), max volumetric flow (typically 12–18 mm<sup>3</sup>/s on standard hotends, up to 30 mm<sup>3</sup>/s on high-flow setups like CHT or Bambu HF), extrusion multiplier via single-wall cube, pressure advance bracket (0.020–0.040 typical), XY shrinkage compensation (0.3% standard). PLA is the calibration baseline for most printers.
 
 #### 6.6 Annealing workflow
 

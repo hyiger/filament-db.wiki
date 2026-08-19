@@ -22,12 +22,12 @@ PETG is polyethylene terephthalate (PET) with a fraction of the ethylene glycol 
 | --- | --- | --- |
 | **Density (g/cm<sup>3</sup>)** | 1.23–1.27 | Pigment-dependent |
 | **T<sub>g</sub>(°C)** | 75–80 | Service ceiling (amorphous; annealing does not raise it) |
-| **T<sub>m</sub>(°C)** | n/a | No true T<sub>m</sub> - amorphous; print 230-250 |
-| **HDT @ 0.45 MPa (°C)** | 70–75 | Filament-form value |
+| **T<sub>m</sub>(°C)** | n/a | No true T<sub>m</sub> — amorphous; print 230–260 (Prusament PETG 250 ± 10, Spectrum PET-G Premium 230–255 — both standard grades) |
+| **HDT @ 0.45 MPa (°C)** | 68–75 | Filament-form value, ISO 75. Prusament PETG publishes 68 °C at both 0.45 and 1.80 MPa; Spectrum PET-G Premium publishes 70 °C on ASTM D648 with no load stated — screen against the load and method the candidate's own sheet reports |
 | **Tensile strength @ yield (MPa)** | 40–50 | ISO 527, XY |
-| **Tensile modulus (GPa)** | 1.9–2.1 |  |
+| **Tensile modulus (GPa)** | 1.5–2.1 | Basis-split: molded/resin sheets publish ~1.9–2.1 (Spectrum PET-G Premium 1,950 MPa, ASTM D638), printed specimens lower (Prusament PETG 1.5 GPa XY and 1.6 GPa Z, ISO 527-1). Take the top of the band only from a sheet that states molded specimens |
 | **Elongation @ break (%)** | 8–25 | Brand-dependent; tough grades higher |
-| **Notched Izod (kJ/m<sup>2</sup>)** | 4–8 | Resin basis; ~2× PLA on that basis only — printed parts reverse the ordering, see below |
+| **Notched Izod (kJ/m<sup>2</sup>)** | 4–8 | Resin basis, ISO 180; ~2× PLA on that basis only — printed parts reverse the ordering, see below. Method before number: Spectrum PET-G Premium publishes 126 J/m by ASTM D256, about 12 kJ/m<sup>2</sup> once put on this row's specimen basis, so a D256 sheet reading well above this band is not out of family |
 | **Saturated moisture absorption (%)** | 0.2–0.4 | Cosmetic effect on prints |
 | **Optical clarity** | good | Clear grades 85–90% transmittance |
 | **UV stability** | moderate | Months outdoor; pigments help |
@@ -38,7 +38,7 @@ The Izod row carries a caveat the datasheets do not. Read 4–8 kJ/m<sup>2</sup>
 
 #### 7.3 Process parameters
 
-Nozzle 230–250 °C (some impact-modified grades up to 260 °C), bed 80–90 °C, part cooling 30–60% (lower than PLA, higher than ABS), brim recommended for parts over 60 mm in longest dimension. Pressure advance bracket typically 0.030–0.060. Max volumetric flow 10–14 mm<sup>3</sup>/s on standard hotends. PETG is sticky in melt and tends to over-adhere to smooth PEI: glue stick on glass, or PVP coating, or accept reduced bed temperature on textured PEI to prevent sheet damage on part removal.
+Nozzle 230–260 °C — the top of that band is ordinary standard-grade practice rather than an impact-modified-grade allowance, since Prusament PETG specifies 250 ± 10 °C and Spectrum PET-G Premium 230–255 °C — bed 60–90 °C (Prusament 80 ± 10, Spectrum 60–80), part cooling 30–60% (lower than PLA, higher than ABS), brim recommended on large or flat-footprint parts: footprint, unbroken flat area and corner radius move lift risk alongside overall size, so bracket-test the actual part rather than working to a dimension (§31.4). Pressure advance bracket typically 0.030–0.060. Max volumetric flow 10–14 mm<sup>3</sup>/s on standard hotends. PETG is sticky in melt and tends to over-adhere to smooth PEI: glue stick on glass, or PVP coating, or accept reduced bed temperature on textured PEI to prevent sheet damage on part removal.
 
 #### 7.4 Variants and the broader copolyester family
 
@@ -127,15 +127,15 @@ The values below are from the Eastman TX1001 TDS. These are test-bar values, not
 
 | **Property** | **Spectrum Premium** | **Fiberlogy PCTG** | **FormFutura AthenaX** | **Tritan TX1001 (resin)** |
 | --- | --- | --- | --- | --- |
-| **Density (g/cm<sup>3</sup>)** | 1.23 | ~1.23 | ~1.23 | 1.18 |
-| **Tensile @ yield (MPa)** | 44 | — | 44 | 43 |
-| **Tensile @ break (MPa)** | 46 | — | 44 | 58 |
-| **Elongation @ break (%)** | 220 | — | 220 | 185 |
-| **Flexural strength (MPa)** | 60 | — | — | 59 |
-| **Flexural modulus (MPa)** | 1,600 | — | — | 1,495 |
-| **Notched Izod (kJ/m<sup>2</sup>) *** | 93 | ~90 | — | 93 |
+| **Density (g/cm<sup>3</sup>)** | 1.23 | 1.23 | ~1.23 | 1.18 |
+| **Tensile @ yield (MPa)** | 44 | 43 | 44 | 43 |
+| **Tensile @ break (MPa)** | 46 | 45 | 44 | 58 |
+| **Elongation @ break (%)** | 220 | 220 | 220 | 185 |
+| **Flexural strength (MPa)** | 60 | 60 | — | 59 |
+| **Flexural modulus (MPa)** | 1,600 | 1,600 | — | 1,495 |
+| **Notched Izod (kJ/m<sup>2</sup>) *** | 93 | 92 | — | 93 |
 | **HDT @ 0.455 MPa (°C)** | 76 | 76 | — | 99 |
-| **HDT @ 1.82 MPa (°C)** | 64 | — | — | 85 |
+| **HDT @ 1.82 MPa (°C)** | 64 | 64 | — | 85 |
 | **Vicat softening (°C)** | 88 | — | — | — |
 | **Rockwell R hardness** | 105 | — | — | 112 |
 

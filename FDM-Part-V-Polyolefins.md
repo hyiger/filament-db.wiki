@@ -89,7 +89,7 @@ Industrial-grade unfilled PP. Density 0.96 g/cm<sup>3</sup> (above typical unfil
 
 **Fiberlogy PP**
 
-Virgin PP copolymer. Density 1.05 g/cm<sup>3</sup> (well above neat PP resin, implying mineral or additive content the page does not itemize), tensile strength 14 MPa, tensile modulus 700 MPa, elongation at break >100% (ISO 527), Charpy notched 30 kJ/m<sup>2</sup> at 23 °C (ISO 179), Vicat 110 °C (ISO 306), HDT 51 °C at 0.45 MPa (ISO 75), T<sub>g</sub> -31 °C (DSC). Diameter tolerance ±0.02 mm. Print 220–250 °C nozzle, bed not strictly required when using packing tape (most users 80–100 °C). 0.75 kg and 2.5 kg spools. Values as published on the current product page, read 2026-08-17 (D.6); the page states the test load, and Table 11.2 now carries the same 0.45 MPa basis for both Fiberlogy grades.
+Virgin PP copolymer. Density 1.05 g/cm<sup>3</sup> (well above neat PP resin, implying mineral or additive content the page does not itemize), tensile strength 14 MPa, tensile modulus 700 MPa, elongation at break >100% (ISO 527), Charpy notched 30 kJ/m<sup>2</sup> at 23 °C (ISO 179), Vicat 110 °C (ISO 306), HDT 51 °C at 0.45 MPa (ISO 75), T<sub>g</sub> -31 °C (DSC). Diameter tolerance ±0.02 mm. Print 220–250 °C nozzle, bed not strictly required when using packing tape (most users 80–100 °C). The same page publishes a 50 °C, 4 h conditioning cycle under a field labeled curing rather than drying — read it as this grade's own step rather than as a drying requirement the family shares (Table 11.3, §3.5). 0.75 kg and 2.5 kg spools. Values as published on the current product page, read 2026-08-17 (D.6); the page states the test load, and Table 11.2 now carries the same 0.45 MPa basis for both Fiberlogy grades.
 
 **Fiberlogy R PP**
 
@@ -125,7 +125,7 @@ Germany; polypropylene specialist. P-filament 721 extrudes at only 200–220 °C
 | **Enclosure** | beneficial | optional | not required |
 | **Chamber temp (°C)** | 25–50 | 25–50 | ambient |
 | **Nozzle hardness** | brass OK | hardened | hardened |
-| **Drying** | no | per TDS | per TDS |
+| **Drying** | not required by most brands; Fiberlogy PP publishes a 50 °C, 4 h cycle (its page labels that field "curing") — follow the spool's own page | per TDS | per TDS |
 
 <sub><em>Table 11.3 — PP starting print parameters. *Unfilled-PP bed temperature is dictated by the adhesion strategy: PP packing tape works at 80–100 °C; the cold-bed approach uses a 20 °C steady-state bed; the Recreus workflow uses 40 °C on glass with PP glue. Drying guidance is formulation-specific for PP-GF and PP-CF: some brands specify 60–80 °C for 4–6 h, while others explicitly do not require drying.</em></sub>
 
