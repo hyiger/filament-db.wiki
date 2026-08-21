@@ -1,4 +1,30 @@
 #!/bin/sh
-# Wiki validation gate: refuse to push a state that fails `make check`.
+# Wiki validation gate: validate each COMMIT BEING PUSHED, not the working tree.
+# Git supplies "<local_ref> <local_sha> <remote_ref> <remote_sha>" lines on stdin;
+# each outbound SHA is checked out into a detached temporary worktree and
+# `make -s check` runs there, so uncommitted repairs cannot mask a broken commit
+# and unrelated uncommitted breakage cannot block a valid one.
 # Installed by `make install-hooks`.
-cd "$(git rev-parse --show-toplevel)" && exec make -s check
+set -u
+zero=0000000000000000000000000000000000000000
+repo=$(git rev-parse --show-toplevel) || exit 1
+status=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+    [ "$local_sha" = "$zero" ] && continue   # ref deletion: nothing to validate
+    tmp=$(mktemp -d) || { echo "pre-push: mktemp failed" >&2; exit 1; }
+    wt="$tmp/wt"
+    if git -C "$repo" worktree add --detach -q "$wt" "$local_sha" 2>/dev/null; then
+        out=$( cd "$wt" && make -s check 2>&1 )
+        if [ $? -ne 0 ]; then
+            echo "pre-push: make check FAILED for $local_ref at $local_sha" >&2
+            echo "$out" | sed 's/^/    /' >&2
+            status=1
+        fi
+        git -C "$repo" worktree remove --force "$wt" >/dev/null 2>&1
+    else
+        echo "pre-push: could not create a worktree for $local_sha" >&2
+        status=1
+    fi
+    rm -rf "$tmp"
+done
+exit $status

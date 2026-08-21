@@ -1,0 +1,119 @@
+#!/bin/sh
+# Mutation-test harness for the three validators (2026-08-20 review):
+# every false negative the review proved by mutation is re-injected into a
+# disposable clone, where "make -s check" must now FAIL. A mutation that
+# survives is a validator regression. The clone's committed validators are
+# replaced with the source WORKING-TREE copies (committed or not) and that
+# state is committed as the restore baseline — the harness tests the code
+# under development, not HEAD.
+set -eu
+src=$(git rev-parse --show-toplevel)
+tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
+git clone -q "$src" "$tmp/clone"
+cd "$tmp/clone"
+for f in check-source-hygiene.sh check-cross-references.py \
+         scan-brand-mentions.py wiki_pages.py Makefile; do
+  cp "$src/$f" "$f"
+done
+git -c user.email=t@t -c user.name=t add -A
+git -c user.email=t@t -c user.name=t commit -q --allow-empty -m "harness baseline"
+page=FDM-Part-II-PLA-Family.md
+status=0
+
+make -s check >/dev/null 2>&1 || { echo "FIXTURE BROKEN: clean clone should pass make check"; exit 2; }
+
+# assert the injected mutation FAILS "make -s check", then restore the baseline
+expect_fail() {
+  if make -s check >/dev/null 2>&1; then
+    echo "FAIL: $1 — mutation survived make check"; status=1
+  else
+    echo "ok:   $1"
+  fi
+  git reset -q --hard && git clean -qfd
+}
+
+# M-18: a tracked filename with whitespace must be enumerated (NUL-safe),
+# not word-split into phantom paths and silently dropped from validation
+m18_page_with_space() {
+  printf 'Rated to 100 PSI. See §99.9 for details.\n' > 'Page With Space.md'
+  git add 'Page With Space.md'
+  expect_fail "M-18  tracked 'Page With Space.md' with PSI and dangling §99.9"
+}
+
+# L-06: prohibited imperial units in any letter case, bare or parenthesized
+l06_imperial_units() {
+  printf '\nRated to 100 PSI.\n' >> "$page"
+  expect_fail "L-06a '100 PSI'"
+  printf '\nShrinkage of 0.012 in/in was measured.\n' >> "$page"
+  expect_fail "L-06b bare 'in/in'"
+  printf '\nAutoignition near 451 °F.\n' >> "$page"
+  expect_fail "L-06c '451 °F'"
+  printf '\nRated to 100psi burst.\n' >> "$page"
+  expect_fail "L-06d digit-adjacent '100psi'"
+  printf '\nSpool weighs 5lb net.\n' >> "$page"
+  expect_fail "L-06e digit-adjacent '5lb'"
+}
+
+# M-19: Source-Manifest rows validated cell by cell, not as a bare ID set
+m19_manifest_rows() {
+  # blank the source-basis cell of the first numbered-table row
+  awk 'BEGIN{FS=OFS="|"} !done && $2 ~ /^ \*\*[0-9]+\.[0-9]+\*\* $/ { $5=" "; done=1 } { print }' \
+    Source-Manifest.md > "$tmp/mut" && mv "$tmp/mut" Source-Manifest.md
+  expect_fail "M-19a blank source-basis cell"
+  # out-of-vocabulary volatility class
+  awk 'BEGIN{FS=OFS="|"} !done && $2 ~ /^ \*\*[0-9]+\.[0-9]+\*\* $/ { $7=" volatile "; done=1 } { print }' \
+    Source-Manifest.md > "$tmp/mut" && mv "$tmp/mut" Source-Manifest.md
+  expect_fail "M-19b volatility 'volatile' not in the vocabulary"
+  # drop one chapter row: its no-table chapter falls out of the manifest
+  awk '!del && /^\| \*\*Ch [0-9]+\*\*/ { del=1; next } { print }' \
+    Source-Manifest.md > "$tmp/mut" && mv "$tmp/mut" Source-Manifest.md
+  expect_fail "M-19c deleted no-table chapter row"
+}
+
+# M-20: links resolved structurally — underscore anchors, .md-suffixed
+# targets, and reference-style links all validate against real pages
+m20_links() {
+  printf '\nSee [details](#foo_bar).\n' >> "$page"
+  expect_fail "M-20a link to nonexistent underscore anchor '#foo_bar'"
+  printf '\nSee [notes](No-Such-Page.md).\n' >> "$page"
+  expect_fail "M-20b '.md'-suffixed link to a missing page"
+  printf '\nSee [the notes][deadref].\n\n[deadref]: No-Such-Page\n' >> "$page"
+  expect_fail "M-20c reference-style link to a missing target"
+}
+
+# M-21: every list element and BOTH range endpoints must resolve
+m21_ref_lists() {
+  printf '\nCompare Tables 15.1–15.99 for the full set.\n' >> "$page"
+  expect_fail "M-21a range endpoint 'Tables 15.1–15.99'"
+  printf '\nAppendix H lists the vendors.\n' >> "$page"
+  expect_fail "M-21b 'Appendix H'"
+  printf '\nSee Tables 6.1–A.1 for the pairing.\n' >> "$page"
+  expect_fail "M-21c cross-domain range 'Tables 6.1–A.1'"
+}
+
+# M-22: a table number defined by two captions is a defect, not a set no-op
+m22_duplicate_caption() {
+  cap=$(awk '/<em>Table /{print; exit}' "$page")
+  printf '\n%s\n' "$cap" >> "$page"
+  expect_fail "M-22  duplicated table caption"
+}
+
+# M-23: a duplicated Appendix C registry row must fail, not silently overwrite
+m23_duplicate_registry_row() {
+  awk '{ print } !done && /^\| \*\*Hatchbox\*\* /{ print; done=1 }' \
+    FDM-Appendices.md > "$tmp/mut" && mv "$tmp/mut" FDM-Appendices.md
+  expect_fail "M-23  duplicated Appendix C registry row"
+}
+
+m18_page_with_space
+l06_imperial_units
+m19_manifest_rows
+m20_links
+m21_ref_lists
+m22_duplicate_caption
+m23_duplicate_registry_row
+
+if [ $status -eq 0 ]; then
+  echo "PASS: all 17 mutations (14 reviewed false negatives + 3 hardening fixtures) now fail make check"
+fi
+exit $status

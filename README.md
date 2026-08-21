@@ -4,7 +4,7 @@ This is the source repository for the **FDM Polymers** wiki. Readers should star
 
 ### Editing workflow
 
-1. Clone the wiki repository and edit locally. **Web-UI edits bypass every check below** — GitHub wikis cannot run Actions on wiki pushes, so validation is local-only. Prefer the clone.
+1. Clone the wiki repository and edit locally. **Web-UI edits bypass every check below** — the wiki repository itself cannot run Actions, so pre-publication validation is local-only. Prefer the clone. (The associated main repository *can* watch wiki edits: a workflow on its default branch triggered by the `gollum` event can clone the wiki and run `make check` as post-publication detection — that catches web-UI edits after the fact, it does not gate them.)
 2. After any edit, run the full validation suite:
 
 ```
@@ -19,10 +19,10 @@ make check
 | Command | Enforces |
 | --- | --- |
 | `./check-source-hygiene.sh` | No U+00AD soft hyphens; no imperial-unit labels (metric-only policy, Appendix D.5); every heading preceded by a blank line |
-| `python3 check-cross-references.py` | Every §N.M, Table, Chapter, and Appendix reference resolves; every wiki link and anchor (cross-page and same-page, with GitHub duplicate-slug suffixing) resolves; the [Source manifest](Source-Manifest) covers exactly the volume's table inventory |
-| `python3 scan-brand-mentions.py --verify` | The Appendix C brand index matches the counting policy stated in its intro, as computed from the full text (policy carve-outs are encoded and commented in the script) |
+| `python3 check-cross-references.py` | Every §N.M, Table, Chapter, and Appendix reference resolves — including every element of a list and both endpoints of a range; every wiki link and anchor resolves (inline and reference-style, URL-decoded, `.md`-suffixed, with GitHub duplicate-slug suffixing); every identifier is defined exactly once; the [Source manifest](Source-Manifest) covers exactly the volume's table inventory and each row satisfies the seven-column schema (provenance and volatility vocabulary, checked-date format, one row per no-table chapter) |
+| `python3 scan-brand-mentions.py --verify` | The Appendix C brand index matches the counting policy stated in its intro, as computed from the full text (policy carve-outs are encoded and commented in the script); duplicate registry rows fail. This verifies the curated registry — it is closed-world, not a claim that no unregistered brand exists |
 
-`make check` runs all three. `python3 scan-brand-mentions.py` (no flag) prints the computed brand→chapter lists for regenerating Appendix C; `--raw` prints the exhaustive context listing for curation.
+`make check` runs all three; the shared page enumeration lives in `wiki_pages.py` (the shell validator mirrors the identical `git ls-files -z` enumeration inline). `make test-validators` runs the mutation-test harness (`tests/validator-mutations.sh`), which injects each historically missed defect class into a disposable clone and asserts `make check` now fails — run it after any validator change. `make check-a4 XLSX=<workbook>` regenerates Table A.4 from the (private) MyTechFun workbook via `build-table-a4.py` and verifies the published block matches; it is not part of `make check` because the workbook is not in the repository. `python3 scan-brand-mentions.py` (no flag) prints the computed brand→chapter lists for regenerating Appendix C; `--raw` prints the exhaustive context listing for curation.
 
 ### Optional pre-push hook
 
@@ -30,7 +30,7 @@ make check
 make install-hooks
 ```
 
-installs `hooks/pre-push` into `.git/hooks/`, so `git push` refuses to publish a state that fails `make check`.
+installs `hooks/pre-push` into the repository's effective hooks path (respecting `core.hooksPath`; it refuses to overwrite a differing existing hook). The hook validates **each commit being pushed** in a detached temporary worktree — not the working tree — so an uncommitted repair cannot mask a broken outbound commit, and unrelated uncommitted breakage cannot block a valid one. `make test-hooks` runs the regression fixture for exactly that masking case.
 
 ### Layout notes
 

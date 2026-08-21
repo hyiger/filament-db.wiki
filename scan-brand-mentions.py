@@ -11,29 +11,35 @@ Implements the counting rule stated in the Appendix C intro, as code:
 - non-filament products do not count (per-brand carve-outs below);
 - budget-tier names appearing only in passing generic lists get no row.
 
+The verifier is closed-world: it checks the curated Appendix C registry (the
+BRANDS dict below and the checked-in table) against itself and the counting
+rule — a brand absent from both is invisible to it. Two guards narrow that
+gap: every brand named in Appendix C's own prose must have a registry row
+(NO_ROW exemptions aside), and any case/spelling variant of a registry name
+in countable text that the curated pattern misses is reported. Duplicate
+registry rows are an error, not a silent overwrite.
+
 Modes:
   (no args)   print the computed brand -> chapter lists (generator output)
   --verify    compare computed lists against the checked-in Appendix C
-              table; exit 1 on any drift
+              table (closed-world registry verification, plus the guards
+              above); exit 1 on any drift
   --raw       exhaustive context listing (all chapters/appendices), for
               curation and debugging
 """
-import re, os, sys, collections, subprocess
+import re, os, sys, collections
+
+from wiki_pages import pages
 
 ROOT = "."
 
-def wiki_pages():
-    """Shared listing with check-cross-references.py and check-source-hygiene.sh:
-    tracked or newly written, minus anything .gitignore lists."""
-    out = subprocess.run(["git", "ls-files", "--cached", "--others",
-                          "--exclude-standard", "*.md"],
-                         capture_output=True, text=True, check=True).stdout.split()
-    return sorted({f for f in out if os.path.exists(f)})
-
+# Shared NUL-safe listing with the other validators (M-18): tracked pages
+# only, so a filename with spaces cannot split into phantom paths.
 # The FDM- prefix filter is retained deliberately: chapter and appendix bodies
 # live only on volume pages, and the prefix was until now the only thing keeping
-# non-FDM report artifacts out of the brand counts.
-FILES = [f for f in wiki_pages() if f.startswith("FDM-")]
+# non-FDM report artifacts out of the brand counts. The os.path.exists test
+# drops tracked-but-deleted paths git still reports.
+FILES = [f for f in pages() if f.startswith("FDM-") and os.path.exists(f)]
 
 INCLUDE_CHAPTERS = {str(n) for n in range(6, 33)}
 INCLUDE_APPENDICES = {"B"}
@@ -152,21 +158,70 @@ def norm_name(s):
     return re.sub(r"\s*\([^)]*\)\s*$", "", s)
 
 def parse_appendix_c():
-    """Extract brand -> chapter list from the checked-in Appendix C table."""
-    rows = {}
+    """Extract brand -> chapter list from the checked-in Appendix C table.
+
+    Returns (rows, dups, prose): a duplicate normalized brand name is an
+    error, not a silent overwrite (M-23) — the first row wins and both rows
+    are reported in dups; prose lists every BRANDS match on the section's
+    non-table lines, each of which must resolve to a registry row."""
+    rows, seen, dups, prose = {}, {}, [], []
     in_c = False
     with open(os.path.join(ROOT, "FDM-Appendices.md"), encoding="utf-8") as f:
-        for line in f:
+        for lineno, line in enumerate(f, 1):
             if line.startswith("### Appendix C"):
                 in_c = True
                 continue
             if in_c and line.startswith("### Appendix"):
                 break
-            if in_c:
-                m = re.match(r"^\| \*\*(.+?)\*\* \| .+ \| (.+?) \|\s*$", line)
-                if m and m.group(1) != "Brand":
-                    rows[norm_name(m.group(1))] = [c.strip() for c in m.group(2).split(",")]
-    return rows
+            if not in_c:
+                continue
+            m = re.match(r"^\| \*\*(.+?)\*\* \| .+ \| (.+?) \|\s*$", line)
+            if m and m.group(1) != "Brand":
+                name = norm_name(m.group(1))
+                if name in seen:
+                    dups.append(f"{name}: duplicate registry row\n"
+                                f"    FDM-Appendices.md:{seen[name][0]}: {seen[name][1]}\n"
+                                f"    FDM-Appendices.md:{lineno}: {line.strip()}")
+                    continue
+                seen[name] = (lineno, line.strip())
+                rows[name] = [c.strip() for c in m.group(2).split(",")]
+            elif not line.startswith("|"):
+                for brand, pat in BRANDS.items():
+                    if re.search(pat, line):
+                        prose.append((lineno, line.strip(), brand))
+    return rows, dups, prose
+
+def variant_mentions(published):
+    """Guard on the closed-world verify: a case/spelling variant of a registry
+    name that the curated BRANDS pattern misses would silently undercount.
+    Flags any countable-scope line where a registry name matches
+    case-insensitively but the brand's own pattern does not."""
+    pat_by_norm = {norm_name(b): p for b, p in BRANDS.items()}
+    excl_by_norm = {norm_name(b): c for b, c in CONTEXT_EXCLUDE.items()}
+    ci = {name: re.compile(r"\b" + re.escape(name) + r"\b", re.IGNORECASE)
+          for name in published}
+    out = []
+    for fn in FILES:
+        cur = None
+        with open(os.path.join(ROOT, fn), encoding="utf-8") as f:
+            for lineno, line in enumerate(f, 1):
+                m = chap_re.match(line)
+                if m:
+                    cur = m.group(1)
+                m = appx_re.match(line)
+                if m:
+                    cur = "Appendix " + m.group(1)
+                if cur is None or not (cur in INCLUDE_CHAPTERS or
+                        (cur.startswith("Appendix") and cur[-1] in INCLUDE_APPENDICES)):
+                    continue
+                for name, rx in ci.items():
+                    if cur in excl_by_norm.get(name, set()):
+                        continue
+                    pat = pat_by_norm.get(name)
+                    if rx.search(line) and not (pat and re.search(pat, line)):
+                        out.append(f"{name}: uncounted case/spelling variant\n"
+                                   f"    {fn}:{lineno}: {line.strip()}")
+    return out
 
 hits = scan()
 
@@ -180,8 +235,8 @@ if "--raw" in sys.argv:
 computed = policy_lists(hits)
 
 if "--verify" in sys.argv:
-    published = parse_appendix_c()
-    problems = []
+    published, dups, prose = parse_appendix_c()
+    problems = list(dups)
     comp_by_norm = {norm_name(k): v for k, v in computed.items()}
     for name, chapters in published.items():
         if name in {norm_name(b) for b in NO_ROW}:
@@ -197,12 +252,18 @@ if "--verify" in sys.argv:
     for name in comp_by_norm:
         if name not in published:
             problems.append(f"{name}: qualifying mentions found but no Appendix C row")
+    for lineno, text, brand in prose:
+        if brand in NO_ROW or norm_name(brand) in published:
+            continue
+        problems.append(f"{brand}: named in Appendix C prose but has no registry row\n"
+                        f"    FDM-Appendices.md:{lineno}: {text}")
+    problems += variant_mentions(published)
     if problems:
         print(f"{len(problems)} BRAND-INDEX PROBLEMS:")
         for p in problems:
             print(" ", p)
         sys.exit(1)
-    print(f"brand index verified: {len(published)} rows match the counting policy")
+    print(f"brand index verified: {len(published)} registry rows match the counting policy")
     sys.exit(0)
 
 for brand in sorted(computed, key=str.lower):

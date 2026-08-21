@@ -3,64 +3,69 @@
 
 Checks:
 - section refs (§N.M / §N) against chapter/subsection headings
-- Table refs (N.M, X.N) against <em>Table …</em> captions
-- Chapter and Appendix references, including bold appendix-section labels
-- wiki links: cross-page (Page / Page#anchor) AND same-page (#anchor),
-  with GitHub duplicate-slug suffixing (-1, -2, …) modeled exactly
-- Source-Manifest coverage: every table caption has a manifest row and
-  every manifest row corresponds to a real table
+- Table/Chapter/Appendix references tokenized as full lists and ranges:
+  every list element and both range endpoints must resolve, and malformed
+  identifiers fail instead of being skipped
+- duplicate definitions: a chapter, subsection, appendix, bold appendix
+  label, or table caption defined twice fails with both locations
+- markdown links, inline AND reference-style: cross-page (Page / Page.md /
+  Page#anchor) and same-page (#anchor), URL-decoded, normalized per GitHub
+  anchor rules, with duplicate-slug suffixing (-1, -2, …) modeled exactly
+- Source-Manifest rows: seven columns each; non-empty id/location/content/
+  source; provenance classes from the manifest's own legend vocabulary;
+  volatility stable/process/market/regulatory; Checked as "Month YYYY"
+  (bench rows may carry a YYYY–YYYY measurement window); one chapter row
+  for exactly the chapters that define no numbered table; and every table
+  caption has a manifest row and every manifest row a real table
 """
-import re, os, sys, collections, subprocess
+import re, os, sys, collections, urllib.parse
+
+from wiki_pages import pages
 
 ROOT = "."
 MANIFEST_PAGE = "Source-Manifest"
 
-def wiki_pages():
-    """Wiki source pages: tracked or newly written, minus anything .gitignore
-    lists — that is where report artifacts are registered. Shared listing with
-    check-source-hygiene.sh and scan-brand-mentions.py. The os.path.exists
-    filter drops tracked-but-deleted paths, which git still reports."""
-    out = subprocess.run(["git", "ls-files", "--cached", "--others",
-                          "--exclude-standard", "*.md"],
-                         capture_output=True, text=True, check=True).stdout.split()
-    return sorted({f for f in out if os.path.exists(f)})
-
-mdfiles = wiki_pages()
+mdfiles = pages()
 
 def slugify(h):
     s = h.strip().lower()
     s = re.sub(r"[^\w\- ]", "", s)   # GitHub: drop punctuation, keep word chars/space/hyphen
     return s.replace(" ", "-")
 
-# ---- collect definitions ----
-sections = set()        # "13" chapters, "13.7" subsections
-tables = set()          # "13.3", "A.1", "B.2"
-appendices = set()      # "A".."G"
-appx_subsections = set()# "D.5", "B.2", "G.1" (bold labels)
-page_anchors = {}       # page -> set of anchors (with GitHub dup suffixes)
+# ---- collect definitions (id -> [file:line, …]; more than one is a defect) ----
+sections = {}        # "13" chapters, "13.7" subsections
+tables = {}          # "13.3", "A.1", "B.2" (<em>Table …</em> captions)
+appendices = {}      # "A".."G"
+appx_labels = {}     # "D.5", "B.2", "G.1" (bold labels at line start)
+appx_mentions = set()# bold X.n anywhere: valid ref targets, not definitions
+page_anchors = {}    # page -> set of anchors (with GitHub dup suffixes)
+refdefs = {}         # file -> {label: (target, line)} reference-style link defs
 
 chap_re = re.compile(r"^### (\d+)\. ")
 sub_re = re.compile(r"^#### (\d+)\.(\d+) ")
 appx_re = re.compile(r"^### Appendix ([A-G]) ")
 bold_sub_re = re.compile(r"^\*\*([A-G])\.(\d+) ")
 tbl_cap_re = re.compile(r"<em>Table ((\d+|[A-G])\.(\d+)) ")
-head_re = re.compile(r"^(#{2,6}) (.*)")
+head_re = re.compile(r"^(#{1,6}) (.*)")          # H1 anchors are valid targets too
+refdef_re = re.compile(r"^ {0,3}\[([^\]]+)\]:\s*(\S+)")
 
 for fn in mdfiles:
     counts = collections.Counter()
     anchors = set()
+    defs = {}
     with open(os.path.join(ROOT, fn), encoding="utf-8") as f:
-        for line in f:
+        for lineno, line in enumerate(f, 1):
+            where = f"{fn}:{lineno}"
             m = chap_re.match(line)
-            if m: sections.add(m.group(1))
+            if m: sections.setdefault(m.group(1), []).append(where)
             m = sub_re.match(line)
-            if m: sections.add(f"{m.group(1)}.{m.group(2)}")
+            if m: sections.setdefault(f"{m.group(1)}.{m.group(2)}", []).append(where)
             m = appx_re.match(line)
-            if m: appendices.add(m.group(1))
+            if m: appendices.setdefault(m.group(1), []).append(where)
             m = bold_sub_re.match(line)
-            if m: appx_subsections.add(f"{m.group(1)}.{m.group(2)}")
+            if m: appx_labels.setdefault(f"{m.group(1)}.{m.group(2)}", []).append(where)
             for m in tbl_cap_re.finditer(line):
-                tables.add(m.group(1))
+                tables.setdefault(m.group(1), []).append(where)
             m = head_re.match(line)
             if m:
                 base = slugify(m.group(2))
@@ -68,83 +73,251 @@ for fn in mdfiles:
                 anchors.add(base if counts[base] == 0 else f"{base}-{counts[base]}")
                 counts[base] += 1
             for m in re.finditer(r"\*\*([A-G])\.(\d+)\b", line):
-                appx_subsections.add(f"{m.group(1)}.{m.group(2)}")
+                appx_mentions.add(f"{m.group(1)}.{m.group(2)}")
+            m = refdef_re.match(line)
+            if m: defs[m.group(1).lower()] = (m.group(2), lineno)
     page_anchors[fn[:-3]] = anchors
+    refdefs[fn] = defs
 
 problems = []
+
+# ---- duplicate definitions: exactly one home per identifier ----
+for kind, defined in (("chapter/section", sections), ("Table caption", tables),
+                      ("Appendix", appendices), ("appendix label", appx_labels)):
+    for ident, locs in defined.items():
+        if len(locs) > 1:
+            problems.append(f"{locs[0]}: duplicate {kind} definition {ident}"
+                            f" (also at {'; '.join(locs[1:])})")
+
+section_ids = set(sections)
+table_ids = set(tables)
+appendix_ids = set(appendices)
+appx_sub_ids = set(appx_labels) | appx_mentions
+
+# ---- Table/Chapter/Appendix reference lists: "Tables 15.1–15.4, A.1 and E.1" ----
+DASHES = "–-"                                    # en dash and hyphen both form ranges
+kw_re = re.compile(r"\b(Tables?|Chapters?|Ch|Appendices|Appendix)\b ")
+id_res = {"Table": re.compile(r"(?:\d+|[A-G])\.(?:\d+|x)\b"),
+          "Chapter": re.compile(r"\d+\b"),
+          "Appendix": re.compile(r"[A-Z]\b(?:\.\d+)?")}
+sep_re = re.compile(r",\s+(?:and\s+|or\s+)?|\s+(?:and|or)\s+|/")
+junk_re = re.compile(r"[\w.]+")
+
+def ref_items(kind, line, pos):
+    """Tokenize the identifier list at pos: elements split by ',', 'and', 'or'
+    or '/', ranges by en dash or hyphen. Yields ('id', ident, lead) for every
+    list element and both range endpoints, ('bad', text, lead) for malformed
+    identifiers; a plain word — or a prose number after a comma, "Table A.4,
+    13 of its 14 rows" — ends the list."""
+    id_re = id_res[kind]
+    lead = True
+    while True:
+        m = id_re.match(line, pos)
+        if not m:
+            j = junk_re.match(line, pos)
+            if j and j.group(0)[0].isdigit() and (lead or re.search(r"\.[\dx]", j.group(0))):
+                yield ("bad", j.group(0), lead)  # number-shaped but not a valid id
+            return
+        pos = m.end()
+        if kind == "Chapter" and re.match(r"\.\d", line[pos:pos + 2]):
+            yield ("bad", m.group(0) + junk_re.match(line, pos).group(0), lead)
+            return
+        yield ("id", m.group(0), lead)
+        if pos < len(line) and line[pos] in DASHES:   # range: check BOTH endpoints
+            m2 = id_re.match(line, pos + 1)
+            if not m2:
+                j = junk_re.match(line, pos + 1)
+                if j and j.group(0)[0].isdigit():
+                    yield ("bad", m.group(0) + line[pos] + j.group(0), lead)
+                return
+            if m.group(0)[0].isdigit() != m2.group(0)[0].isdigit():
+                # a range must stay in one domain: "Tables 6.1–A.1" is
+                # malformed even when both endpoints resolve
+                yield ("bad", m.group(0) + line[pos] + m2.group(0), lead)
+            else:
+                yield ("id", m2.group(0), lead)
+            pos = m2.end()
+        m = sep_re.match(line, pos)
+        if not m: return
+        pos = m.end()
+        lead = False
+
+def check_ref(kind, ident, where, lead=True):
+    if kind == "Table":
+        if ident.endswith(".x"):                 # series ref like "Tables 13.x"
+            if not any(t.startswith(ident[:-1]) for t in table_ids):
+                problems.append(f"{where}: Table series {ident} matches no caption")
+        elif ident in table_ids:
+            pass
+        elif not lead and ident[0].isalpha() and ident in appx_sub_ids:
+            pass                                 # citation list: "Table A.4, D.6"
+        else:
+            problems.append(f"{where}: Table {ident} caption not found")
+    elif kind == "Chapter":
+        if ident not in section_ids:
+            problems.append(f"{where}: Chapter {ident} not found")
+    else:
+        if ident[0] not in appendix_ids:
+            problems.append(f"{where}: Appendix {ident[0]} not found")
+        if "." in ident and ident not in appx_sub_ids:
+            problems.append(f"{where}: Appendix {ident} label not found")
+
+# ---- markdown links: inline and reference-style, decoded and normalized ----
+link_re = re.compile(r"!?\[[^\]]*\]\((<[^>]*>|[^)\s]*)(?:\s+(?:\"[^\"]*\"|'[^']*'))?\)")
+refuse_re = re.compile(r"\[([^\]]+)\]\[([^\]]*)\]")
+scheme_re = re.compile(r"[A-Za-z][A-Za-z0-9+.\-]*:")
+
+def check_target(where, page, raw):
+    t = raw.strip()
+    if t.startswith("<") and t.endswith(">"):
+        t = t[1:-1].strip()
+    if not t:
+        problems.append(f"{where}: empty link target")
+        return
+    if scheme_re.match(t) or t.startswith("//"):
+        return                                   # external URL / mailto
+    t = urllib.parse.unquote(t)
+    target, hash_, frag = t.partition("#")
+    name = target[:-3] if target.endswith(".md") else target  # both forms valid
+    if target and name not in page_anchors:
+        problems.append(f"{where}: wiki page '{target}' missing")
+        return
+    if hash_:
+        dest = name if target else page
+        # GitHub-normalize the fragment: lowercase, spaces to hyphens,
+        # punctuation dropped the way heading slugs drop it
+        if slugify(frag) not in page_anchors[dest]:
+            problems.append(f"{where}: anchor '#{frag}' not in {dest}")
 
 # ---- scan references ----
 for fn in mdfiles:
     page = fn[:-3]
     with open(os.path.join(ROOT, fn), encoding="utf-8") as f:
         for lineno, line in enumerate(f, 1):
+            where = f"{fn}:{lineno}"
             # §N.M and §N
             for m in re.finditer(r"§(\d+)(?:\.(\d+))?", line):
                 ref = m.group(1) + ("." + m.group(2) if m.group(2) else "")
-                if ref not in sections:
-                    problems.append(f"{fn}:{lineno}: §{ref} not found")
+                if ref not in section_ids:
+                    problems.append(f"{where}: §{ref} not found")
             # §N.M ranges like §15.5–15.6
             for m in re.finditer(r"§\d+\.\d+–(\d+\.\d+)", line):
-                if m.group(1) not in sections:
-                    problems.append(f"{fn}:{lineno}: §range end {m.group(1)} not found")
-            # Table refs
-            for m in re.finditer(r"Table ((\d+|[A-G])\.(\d+))", line):
-                if m.group(1) not in tables:
-                    problems.append(f"{fn}:{lineno}: Table {m.group(1)} caption not found")
-            # Chapter refs
-            for m in re.finditer(r"Chapters? (\d+)(?:–(\d+))?", line):
-                for g in (m.group(1), m.group(2)):
-                    if g and g not in sections:
-                        problems.append(f"{fn}:{lineno}: Chapter {g} not found")
-            for m in re.finditer(r"\bCh (\d+)", line):
-                if m.group(1) not in sections:
-                    problems.append(f"{fn}:{lineno}: Ch {m.group(1)} not found")
-            # Appendix refs
-            for m in re.finditer(r"Appendix ([A-G])\b(?:\.(\d+))?", line):
-                if m.group(1) not in appendices:
-                    problems.append(f"{fn}:{lineno}: Appendix {m.group(1)} not found")
-                if m.group(2) and f"{m.group(1)}.{m.group(2)}" not in appx_subsections:
-                    problems.append(f"{fn}:{lineno}: Appendix {m.group(1)}.{m.group(2)} label not found")
+                if m.group(1) not in section_ids:
+                    problems.append(f"{where}: §range end {m.group(1)} not found")
+            # Table/Chapter/Appendix refs, incl. lists and ranges
+            for m in kw_re.finditer(line):
+                kind = ("Table" if m.group(1).startswith("Table")
+                        else "Appendix" if m.group(1).startswith("Append") else "Chapter")
+                for tok, val, lead in ref_items(kind, line, m.end()):
+                    if tok == "bad":
+                        problems.append(f"{where}: malformed {kind} reference '{val}'")
+                    else:
+                        check_ref(kind, val, where, lead)
             # bare appendix-section refs like "the D.6 ledger", "B.3", "A.1" (not versions)
             for m in re.finditer(r"(?<![\w.$])([A-G])\.(\d+)\b(?!\.\d)", line):
                 ref = f"{m.group(1)}.{m.group(2)}"
                 if re.search(rf"Table {re.escape(ref)}", line):
                     continue
-                if ref not in appx_subsections and ref not in tables:
-                    problems.append(f"{fn}:{lineno}: bare ref {ref} matches no appendix label or table")
-            # wiki links: cross-page (Page or Page#anchor)
-            for m in re.finditer(r"\]\(([A-Za-z0-9_][A-Za-z0-9_-]*)(#[A-Za-z0-9\-]+)?\)", line):
-                target, anchor = m.group(1), m.group(2)
-                if target.startswith("http"):
-                    continue
-                if target not in page_anchors:
-                    problems.append(f"{fn}:{lineno}: wiki page '{target}' missing")
-                elif anchor and anchor[1:] not in page_anchors[target]:
-                    problems.append(f"{fn}:{lineno}: anchor '{anchor}' not in {target}")
-            # wiki links: same-page (#anchor)
-            for m in re.finditer(r"\]\((#[A-Za-z0-9\-]+)\)", line):
-                anchor = m.group(1)[1:]
-                if anchor not in page_anchors.get(page, set()):
-                    problems.append(f"{fn}:{lineno}: same-page anchor '#{anchor}' not in {page}")
+                if ref not in appx_sub_ids and ref not in table_ids:
+                    problems.append(f"{where}: bare ref {ref} matches no appendix label or table")
+            # wiki links: inline …](Page), …](Page#anchor), …](#anchor)
+            for m in link_re.finditer(line):
+                check_target(where, page, m.group(1))
+            # wiki links: reference-style […][label] and collapsed […][]
+            for m in refuse_re.finditer(line):
+                label = (m.group(2) or m.group(1)).lower()
+                if label in refdefs[fn]:
+                    check_target(where, page, refdefs[fn][label][0])
+                else:
+                    problems.append(f"{where}: reference link '[{m.group(2) or m.group(1)}]'"
+                                    " has no definition")
+    for label, (target, dlineno) in refdefs[fn].items():
+        check_target(f"{fn}:{dlineno}", page, target)
 
-# ---- Source-Manifest coverage ----
+# ---- Source-Manifest rows: seven columns on the documented vocabulary ----
+MONTHS = ("January", "February", "March", "April", "May", "June", "July",
+          "August", "September", "October", "November", "December")
+month_re = re.compile(r"(?:%s) \d{4}$" % "|".join(MONTHS))
+window_re = re.compile(r"\d{4}[–-]\d{4}$")       # bench measurement window
+tbl_row_re = re.compile(r"^\*\*((?:\d+|[A-G])\.\d+)\*\*$")
+ch_row_re = re.compile(r"^\*\*Ch (\d+)\*\*$")
+COLS = ("row id", "location", "content", "source basis",
+        "provenance", "volatility", "Checked")
+
 manifest_path = os.path.join(ROOT, MANIFEST_PAGE + ".md")
 if not os.path.exists(manifest_path):
     problems.append(f"{MANIFEST_PAGE}.md missing — every table caption must have a manifest row")
 else:
-    manifest_rows = set()
-    row_re = re.compile(r"^\| \*\*((\d+|[A-G])\.\d+)\*\* \|")
     with open(manifest_path, encoding="utf-8") as f:
-        for lineno, line in enumerate(f, 1):
-            m = row_re.match(line)
-            if m:
-                if m.group(1) in manifest_rows:
-                    problems.append(f"{MANIFEST_PAGE}.md:{lineno}: duplicate manifest row {m.group(1)}")
-                manifest_rows.add(m.group(1))
-    for t in sorted(tables - manifest_rows):
+        mlines = f.readlines()
+    prov_vocab = set()
+    for line in mlines:
+        if line.startswith("**Provenance vocabulary.**"):
+            prov_vocab = set(re.findall(r"`([^`]+)`", line))
+    if not prov_vocab:
+        problems.append(f"{MANIFEST_PAGE}.md: '**Provenance vocabulary.**' legend not found")
+    prov_comp_re = re.compile(r"(?:%s)(?:, partly versioned)?(?: \(.+\))?$"
+                              % "|".join(sorted(map(re.escape, prov_vocab),
+                                                key=len, reverse=True)))
+    vol_re = re.compile(r"(?:stable|process|market|regulatory)(?: \(.+\))?$")
+    manifest_rows = {}   # table id -> [lineno, …]
+    chapter_rows = {}    # chapter -> [lineno, …]
+    for lineno, line in enumerate(mlines, 1):
+        s = line.strip()
+        if not s.startswith("|"):
+            continue
+        cells = [c.strip() for c in s.strip("|").split("|")]
+        if cells[0] in ("**Table**", "**Chapter**") or set(cells[0]) <= set("- "):
+            continue                             # header / separator rows
+        where = f"{MANIFEST_PAGE}.md:{lineno}"
+        mt = tbl_row_re.match(cells[0])
+        mc = ch_row_re.match(cells[0])
+        if not mt and not mc:
+            problems.append(f"{where}: unrecognized manifest row id {cells[0]!r}")
+            continue
+        if mt: manifest_rows.setdefault(mt.group(1), []).append(lineno)
+        else: chapter_rows.setdefault(mc.group(1), []).append(lineno)
+        if len(cells) != 7:
+            problems.append(f"{where}: expected 7 columns, found {len(cells)}")
+            continue
+        for i in (1, 2, 3):
+            if not cells[i]:
+                problems.append(f"{where}: empty {COLS[i]} column")
+        if prov_vocab:
+            for part in cells[4].split(" + "):
+                if not prov_comp_re.match(part):
+                    problems.append(f"{where}: provenance {part!r} not in the"
+                                    " manifest's documented vocabulary")
+        if not vol_re.match(cells[5]):
+            problems.append(f"{where}: volatility {cells[5]!r} not stable/process/market/regulatory")
+        bench = re.search(r"\bbench\b", cells[4])
+        if not (month_re.match(cells[6]) or (bench and window_re.match(cells[6]))):
+            problems.append(f"{where}: Checked {cells[6]!r} is not 'Month YYYY'"
+                            + (" or a bench YYYY–YYYY window" if bench else ""))
+    for t, lns in sorted(manifest_rows.items()):
+        if len(lns) > 1:
+            problems.append(f"{MANIFEST_PAGE}.md:{lns[1]}: duplicate manifest row {t}"
+                            f" (first at line {lns[0]})")
+    for c, lns in sorted(chapter_rows.items()):
+        if len(lns) > 1:
+            problems.append(f"{MANIFEST_PAGE}.md:{lns[1]}: duplicate chapter row Ch {c}"
+                            f" (first at line {lns[0]})")
+    for t in sorted(table_ids - set(manifest_rows)):
         problems.append(f"{MANIFEST_PAGE}.md: no manifest row for Table {t}")
-    for t in sorted(manifest_rows - tables):
+    for t in sorted(set(manifest_rows) - table_ids):
         problems.append(f"{MANIFEST_PAGE}.md: manifest row {t} has no matching table caption")
+    # chapters that define no numbered table need exactly one chapter row
+    chapters = {c for c in section_ids if "." not in c}
+    tableless = {c for c in chapters if not any(t.startswith(c + ".") for t in table_ids)}
+    for c in sorted(tableless - set(chapter_rows), key=int):
+        problems.append(f"{MANIFEST_PAGE}.md: no chapter row for Ch {c},"
+                        " which defines no numbered table")
+    for c in sorted(set(chapter_rows) - tableless, key=int):
+        where = f"{MANIFEST_PAGE}.md:{chapter_rows[c][0]}"
+        if c in chapters:
+            problems.append(f"{where}: chapter row Ch {c}, but chapter {c} defines numbered tables")
+        else:
+            problems.append(f"{where}: chapter row Ch {c} matches no chapter heading")
 
 print(f"chapters+sections defined: {len(sections)}; tables: {len(tables)}; appendices: {sorted(appendices)}")
 if problems:
