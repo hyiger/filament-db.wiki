@@ -99,7 +99,6 @@ NO_ROW = {"Eryone", "Iemai", "Yousu"}
 CONTEXT_EXCLUDE = {
     "Bambu Lab": {
         "8",   # "Bambu HF" high-flow hotend (Table 8.6) — hardware, not filament
-        "24",  # build plates (§24.3) and Liquid Glue (Table 24.2) — not filament
     },
 }
 
