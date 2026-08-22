@@ -1360,7 +1360,7 @@
       }
     ],
     "must_not": [],
-    "source": "Table 6.1, Table A.2 note (h)/(i); D.2 PLA TDS sources",
+    "source": "Table 6.1, Table A.2 notes (g)/(h); D.2 PLA TDS sources",
     "checked": "August 2026",
     "volatility": "stable"
   },
@@ -1406,7 +1406,7 @@
       }
     ],
     "must_not": [],
-    "source": "Table 7.1; Table A.2 note (g); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
+    "source": "Table 7.1; Table A.2 note (f); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
     "checked": "August 2026",
     "volatility": "process"
   },
@@ -1460,7 +1460,7 @@
       }
     ],
     "must_not": [],
-    "source": "Table 10.2; Table A.2 note (h); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
+    "source": "Table 10.2; Table A.2 note (g); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
     "checked": "August 2026",
     "volatility": "process"
   },
@@ -1511,7 +1511,7 @@
         "regex": "61\\.2%"
       }
     ],
-    "source": "Table 13.2, Table 14.6; Table A.2 notes (h)/(i); audit 2026-08-14 re-attributed the 61.2% figure",
+    "source": "Table 13.2, Table 14.6; Table A.2 notes (g)/(h); audit 2026-08-14 re-attributed the 61.2% figure",
     "checked": "August 2026",
     "volatility": "stable"
   },
@@ -1563,11 +1563,11 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PC blend\\*\\* \\| ~1\\.20 \\| 40–65 \\| ~2\\.0–2\\.5 \\| 6–80 \\| n/p \\(e\\)"
+        "regex": "\\*\\*PC blend\\*\\* \\| ~1\\.20 \\| 40–65 \\| ~2\\.0–2\\.5 \\| 6–80 \\| n/p \\(d\\)"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PC-CF \\(10–15%\\)\\*\\* \\| ~1\\.25 \\| 64–76 \\| ~5 \\| ~3 \\| 15–30 \\(j\\)"
+        "regex": "\\*\\*PC-CF \\(10–15%\\)\\*\\* \\| ~1\\.25 \\| 64–76 \\| ~5 \\| ~3 \\| 15–30 \\(i\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1612,7 +1612,7 @@
         "regex": "PC blend\\*\\* \\|[^\\n]*50–80"
       }
     ],
-    "source": "Table 15.5; Table A.2 notes (e)/(j); D.6 Polymaker PolyMax PC TDS V5.5, Prusament PC Blend TDS V1.1",
+    "source": "Table 15.5; Table A.2 notes (d)/(i); D.6 Polymaker PolyMax PC TDS V5.5, Prusament PC Blend TDS V1.1",
     "checked": "August 2026",
     "volatility": "market"
   },
@@ -1622,15 +1622,15 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\| 10–25 \\| 0\\.25–1\\.4 \\| 100–800\\+ \\| 5–15 \\(f\\)"
+        "regex": "\\| 10–25 \\| 0\\.25–1\\.4 \\| 100–800\\+ \\| 5–15 \\(e\\)"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PP-GF \\(15–30%\\)\\*\\* \\| 1\\.05–1\\.15 \\| 30–50 \\| 2\\.0–3\\.0 \\| 3–10 \\| 7–15 \\(f\\)"
+        "regex": "\\*\\*PP-GF \\(15–30%\\)\\*\\* \\| 1\\.05–1\\.15 \\| 30–50 \\| 2\\.0–3\\.0 \\| 3–10 \\| 7–15 \\(e\\)"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PP-CF \\(15–30%\\)\\*\\* \\| 0\\.91–1\\.00 \\| 25–45 \\| 2\\.0–4\\.0 \\(to ~6\\.5, FL900PP-CF\\) \\| 3–6 \\| 7–15 \\(f\\)"
+        "regex": "\\*\\*PP-CF \\(15–30%\\)\\*\\* \\| 0\\.91–1\\.00 \\| 25–45 \\| 2\\.0–4\\.0 \\(to ~6\\.5, FL900PP-CF\\) \\| 3–6 \\| 7–15 \\(e\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1650,7 +1650,7 @@
       }
     ],
     "must_not": [],
-    "source": "Table 11.2; Table A.2 note (f); D.6 Prusament PP TDS V1.0 (Charpy, ISO 179)",
+    "source": "Table 11.2; Table A.2 note (e); D.6 Prusament PP TDS V1.0 (Charpy, ISO 179)",
     "checked": "August 2026",
     "volatility": "stable"
   },
@@ -1660,7 +1660,7 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PPS-CF \\(10–20%\\)\\*\\* \\| ~1\\.35–1\\.45 \\| 60–110 \\| 5–12 \\| ~2 \\| ~5 \\(k\\)"
+        "regex": "\\*\\*PPS-CF \\(10–20%\\)\\*\\* \\| ~1\\.35–1\\.45 \\| 60–110 \\| 5–12 \\| ~2 \\| ~5 \\(j\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1697,7 +1697,7 @@
         "regex": "PPS-CF \\(10–20%\\)\\*\\* \\|[^|]*\\| [789]0–110"
       }
     ],
-    "source": "§18.1, §19.1; Table A.2 note (k); D.3 Victrex 450G class; audit 2026-08-14 widened the PPS-CF floor to 60 MPa",
+    "source": "§18.1, §19.1; Table A.2 note (j); D.3 Victrex 450G class; audit 2026-08-14 widened the PPS-CF floor to 60 MPa",
     "checked": "August 2026",
     "volatility": "stable"
   },
@@ -1715,7 +1715,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PVDF\\*\\* \\| 1\\.75–1\\.80 \\(l\\) \\| 35–50 \\(l\\) \\| 1\\.5–2\\.5 \\| 50–200 \\(l\\)"
+        "regex": "\\*\\*PVDF\\*\\* \\| 1\\.75–1\\.80 \\(k\\) \\| 35–50 \\(k\\) \\| 1\\.5–2\\.5 \\| 50–200 \\(k\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1739,7 +1739,7 @@
       }
     ],
     "must_not": [],
-    "source": "§17.1–17.3; Table A.2 note (l); D.6 3DXTech FluorX PVDF TDS Rev 3.0",
+    "source": "§17.1–17.3; Table A.2 note (k); D.6 3DXTech FluorX PVDF TDS Rev 3.0",
     "checked": "August 2026",
     "volatility": "market"
   },
@@ -1807,7 +1807,7 @@
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "the ~20–30% figure §31\\.4 flags is the sample range over the mean, a screening trip-wire"
+        "regex": "[Tt]he ~20–30% figure §31\\.4 flags is the sample range over the mean, a screening trip-wire"
       }
     ],
     "must_not": [
@@ -3948,7 +3948,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "80–140 °C, 4–12 h \\(d\\)"
+        "regex": "80–140 °C, 4–12 h \\(a\\)"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -4206,7 +4206,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PCTG\\*\\* \\| 250–280 \\| 70–90 \\| optional \\| 60–70 °C, 4–8 h \\| 2 \\(e\\)"
+        "regex": "PCTG\\*\\* \\| 250–280 \\| 70–90 \\| optional \\| 60–70 °C, 4–8 h \\| 2 \\(b\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -4227,7 +4227,7 @@
         "regex": "shares PETG"
       }
     ],
-    "source": "Table 8.6, Table A.3 note (e), Table 4.1, Table 3.1 (Spectrum, Fiberlogy, 3D-Fuel PCTG documents — D.6)",
+    "source": "Table 8.6, Table A.3 note (b), Table 4.1, Table 3.1 (Spectrum, Fiberlogy, 3D-Fuel PCTG documents — D.6)",
     "checked": "August 2026",
     "volatility": "process"
   },
@@ -4483,7 +4483,7 @@
       }
     ],
     "must_not": [],
-    "source": "Table 4.1, §4.3, Table A.3 notes * and (g), Table 18.1, §19.1",
+    "source": "Table 4.1, §4.3, Table A.3 notes * and (d), Table 18.1, §19.1",
     "checked": "August 2026",
     "volatility": "stable"
   },

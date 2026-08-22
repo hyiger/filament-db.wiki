@@ -78,7 +78,7 @@ Elastomer mechanical properties are dominated by Shore hardness and base polymer
 | **Tear strength (kN/m)** | 80–120 | 100–150 | 80–130 | 100–180 |
 | **Continuous service (°C)** | 70–80 | 70–85 | 100–120 | 70–90 |
 | **Useful low-temp flex (°C)** | -20 | -20 | -30 | -40 |
-| **Compression set (%)** | — | — | — | — |
+| **Compression set (%)** (c) | no comparable basis | no comparable basis | no comparable basis | no comparable basis |
 | **Hydrolytic stability** | fair (polyester) / good (polyether) | fair (polyester) / good (polyether) | good | excellent |
 
 Representative property ranges for the four elastomer family columns. The PEBA column is the high-performance reference point: low density, broad temperature range, exceptional dynamic flex, excellent hydrolytic stability. For applications where weight, dynamic-flex performance, or wet-service durability matter, PEBA outperforms TPU enough to justify the cost premium (on the wet-service axis the decisive gap is against polyester-soft-segment TPU — polyether TPU itself resists hydrolysis well); for everything else, TPU is the practical default.

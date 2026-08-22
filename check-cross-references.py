@@ -7,7 +7,7 @@ Checks:
   every list element and both range endpoints must resolve, and malformed
   identifiers fail instead of being skipped
 - duplicate definitions: a chapter, subsection, appendix, bold appendix
-  label, or table caption defined twice fails with both locations
+  label, or table heading defined twice fails with both locations
 - markdown links, inline AND reference-style: cross-page (Page / Page.md /
   Page#anchor) and same-page (#anchor), URL-decoded, normalized per GitHub
   anchor rules, with duplicate-slug suffixing (-1, -2, …) modeled exactly
@@ -16,7 +16,7 @@ Checks:
   volatility stable/process/market/regulatory; Checked as "Month YYYY"
   (bench rows may carry a YYYY–YYYY measurement window); one chapter row
   for exactly the chapters that define no numbered table; and every table
-  caption has a manifest row and every manifest row a real table
+  heading has a manifest row and every manifest row a real table
 """
 import re, os, sys, collections, urllib.parse
 
@@ -32,7 +32,7 @@ mdfiles = pages()
 
 # ---- collect definitions (id -> [file:line, …]; more than one is a defect) ----
 sections = {}        # "13" chapters, "13.7" subsections
-tables = {}          # "13.3", "A.1", "B.2" (<em>Table …</em> captions)
+tables = {}          # "13.3", "A.1", "B.2" (##### Table … headings)
 appendices = {}      # "A".."G"
 appx_labels = {}     # "D.5", "B.2", "G.1" (bold labels at line start)
 appx_mentions = set()# bold X.n anywhere: valid ref targets, not definitions
@@ -44,7 +44,7 @@ sub_re = re.compile(r"^#### (\d+)\.(\d+) ")
 appx_re = re.compile(r"^### Appendix ([A-G]) ")
 bold_sub_re = re.compile(r"^(?:\*\*|#{3,6} )([A-G])\.(\d+) ")   # appendix subdivisions: headings (H-09) or legacy bold labels
 tbl_cap_re = re.compile(r"<em>Table ((\d+|[A-G])\.(\d+)) ")
-tbl_head_re = re.compile(r"^##### Table ((\d+|[A-G])\.(\d+)) — ")  # heading-style captions
+tbl_head_re = re.compile(r"^##### Table ((\d+|[A-G])\.(\d+)) — ")  # the table heading defines the table
 head_re = re.compile(r"^(#{1,6}) (.*)")          # H1 anchors are valid targets too
 refdef_re = re.compile(r"^ {0,3}\[([^\]]+)\]:\s*(\S+)")
 
@@ -83,7 +83,7 @@ for fn in mdfiles:
 problems = []
 
 # ---- duplicate definitions: exactly one home per identifier ----
-for kind, defined in (("chapter/section", sections), ("Table caption", tables),
+for kind, defined in (("chapter/section", sections), ("Table heading", tables),
                       ("Appendix", appendices), ("appendix label", appx_labels)):
     for ident, locs in defined.items():
         if len(locs) > 1:
@@ -147,13 +147,13 @@ def check_ref(kind, ident, where, lead=True):
     if kind == "Table":
         if ident.endswith(".x"):                 # series ref like "Tables 13.x"
             if not any(t.startswith(ident[:-1]) for t in table_ids):
-                problems.append(f"{where}: Table series {ident} matches no caption")
+                problems.append(f"{where}: Table series {ident} matches no heading")
         elif ident in table_ids:
             pass
         elif not lead and ident[0].isalpha() and ident in appx_sub_ids:
             pass                                 # citation list: "Table A.4, D.6"
         else:
-            problems.append(f"{where}: Table {ident} caption not found")
+            problems.append(f"{where}: Table {ident} heading not found")
     elif kind == "Chapter":
         if ident not in section_ids:
             problems.append(f"{where}: Chapter {ident} not found")
@@ -256,7 +256,7 @@ COLS = ("row id", "location", "content", "source basis",
 
 manifest_path = os.path.join(ROOT, MANIFEST_PAGE + ".md")
 if not os.path.exists(manifest_path):
-    problems.append(f"{MANIFEST_PAGE}.md missing — every table caption must have a manifest row")
+    problems.append(f"{MANIFEST_PAGE}.md missing — every table heading must have a manifest row")
 else:
     with open(manifest_path, encoding="utf-8") as f:
         mlines = f.readlines()
@@ -315,7 +315,7 @@ else:
     for t in sorted(table_ids - set(manifest_rows)):
         problems.append(f"{MANIFEST_PAGE}.md: no manifest row for Table {t}")
     for t in sorted(set(manifest_rows) - table_ids):
-        problems.append(f"{MANIFEST_PAGE}.md: manifest row {t} has no matching table caption")
+        problems.append(f"{MANIFEST_PAGE}.md: manifest row {t} has no matching table heading")
     # chapters that define no numbered table need exactly one chapter row
     chapters = {c for c in section_ids if "." not in c}
     tableless = {c for c in chapters if not any(t.startswith(c + ".") for t in table_ids)}

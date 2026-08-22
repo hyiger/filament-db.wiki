@@ -1,4 +1,4 @@
-.PHONY: check hygiene xref brands install-hooks test-hooks test-validators check-a4
+.PHONY: check hygiene xref brands claims install-hooks test-hooks test-validators check-a4
 
 check: hygiene xref brands claims
 
