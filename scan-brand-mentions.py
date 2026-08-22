@@ -28,6 +28,7 @@ Modes:
               curation and debugging
 """
 import re, os, sys, collections
+LINK_TARGET = re.compile(r"\]\([^)]*\)")   # link targets: anchor slugs are not brand mentions
 
 from wiki_pages import pages
 
@@ -117,6 +118,7 @@ def scan():
         cur = None
         with open(os.path.join(ROOT, fn), encoding="utf-8") as f:
             for lineno, line in enumerate(f, 1):
+                line = LINK_TARGET.sub("]", line)  # drop link targets: anchor slugs are not mentions
                 m = chap_re.match(line)
                 if m:
                     cur = m.group(1)
@@ -168,6 +170,7 @@ def parse_appendix_c():
     in_c = False
     with open(os.path.join(ROOT, "FDM-Appendices.md"), encoding="utf-8") as f:
         for lineno, line in enumerate(f, 1):
+            line = LINK_TARGET.sub("]", line)
             if line.startswith("### Appendix C"):
                 in_c = True
                 continue
@@ -184,7 +187,9 @@ def parse_appendix_c():
                                 f"    FDM-Appendices.md:{lineno}: {line.strip()}")
                     continue
                 seen[name] = (lineno, line.strip())
-                rows[name] = [c.strip() for c in m.group(2).split(",")]
+                # chapter numbers may be wiki links after link-references.py: "[6](Page#anchor)"
+                cell = re.sub(r"\[([^\]]+)\](?:\([^)]*\))?", r"\1", m.group(2))  # targets already dropped on read
+                rows[name] = [c.strip() for c in cell.split(",")]
             elif not line.startswith("|"):
                 for brand, pat in BRANDS.items():
                     if re.search(pat, line):
@@ -205,6 +210,7 @@ def variant_mentions(published):
         cur = None
         with open(os.path.join(ROOT, fn), encoding="utf-8") as f:
             for lineno, line in enumerate(f, 1):
+                line = LINK_TARGET.sub("]", line)  # drop link targets: anchor slugs are not mentions
                 m = chap_re.match(line)
                 if m:
                     cur = m.group(1)

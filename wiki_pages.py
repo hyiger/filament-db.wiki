@@ -18,3 +18,15 @@ def pages(exclude=()):
                          capture_output=True, check=True).stdout
     names = {p.decode() for p in out.split(b'\0') if p}
     return sorted(n for n in names if n not in exclude)
+
+
+def slugify(h):
+    """GitHub heading anchor: lowercase, punctuation dropped, spaces to hyphens.
+
+    The single implementation shared by the cross-reference checker and the
+    reference link generator — the two must never disagree on an anchor.
+    """
+    import re
+    s = h.strip().lower()
+    s = re.sub(r"[^\w\- ]", "", s)
+    return s.replace(" ", "-")

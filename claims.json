@@ -1,0 +1,4529 @@
+[
+  {
+    "id": "pom-nozzle-window",
+    "claim": "POM community-practice nozzle window 210–230 °C (no vendor window ledgered)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "POM\\*\\* \\| 210–230 as community practice"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "210–230 °C as POM's community-practice nozzle window"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "formaldehyde fuming above 230"
+      }
+    ],
+    "source": "D.6: Celanese Hostaform POM product manual; Table A.3",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "emissions-tier-is-temperature-proxy",
+    "claim": "Table 5.1's tier is a process-temperature/control tier, not a measured emission ranking",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Process-temperature / control tier"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "process-temperature/control tier"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "process-temperature/control tier"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "ultrafine-particle tier"
+      }
+    ],
+    "source": "Review 2026-08-20 H-01",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "eu-bpa-scoped-prohibition",
+    "claim": "EU BPA prohibition is scoped (Regulation 2024/3190 Article 3), not an outright ban",
+    "must": [
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "2024/3190"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "EU Regulation 2024/3190 \\+ EFSA"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "banned outright"
+      }
+    ],
+    "source": "D.6: EU Regulation 2024/3190 + EFSA BPA re-evaluation",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "a4-pla-izod-cohort",
+    "claim": "Standard-PLA printed Izod: pooled 6.1 kJ/m²; 2025–26 cohort median 10.7 (generation-sensitive)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA \\(standard grades\\)\\*\\* \\|[^\\n]*\\| 6\\.1 \\(1\\.7–56\\.8\\) ‡ ◊"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Izod 20\\.5 \\(4\\) and 10\\.7 \\(15\\) against 4\\.6 \\(23\\)"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "below the 10\\.7 median of the 2025–26 cohort"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "gap widens to 10\\.7 against 2\\.5"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "2025–26 standard-PLA cohort reads 10\\.7"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "a1-crosscheck-per-cell-n",
+    "claim": "A.1's measured cross-check quotes Table A.4 deformation cells with their per-cell n",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA 53 °C \\(48–70, n = 28\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PETG 65 °C \\(61–74, n = 29\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC blends 105 °C \\(91–170, n = 13\\)"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA 53 °C \\(48–70, n = 44\\)"
+      }
+    ],
+    "source": "Table A.4 (generated)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "dcm-not-a-reason-to-choose-pc",
+    "claim": "Dichloromethane finishing is a regulatory-compliance question, never a reason to choose PC",
+    "must": [
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "never a reason to choose the polymer"
+      }
+    ],
+    "must_not": [],
+    "source": "Review 2026-08-20 H-02; D.6 EPA methylene chloride rows",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "thermal-pla-tg-55-65-and-htpla-hdt-120",
+    "claim": "PLA T_g 55–65 °C with 50 °C continuous service; annealed/nucleated HTPLA HDT ~120 °C (nucleated ~110–120, annealed commodity ~85–110)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PLA\\*\\* \\| 55–65 \\| 150–170 \\| 55–60 \\| 50 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PLA annealed \\(HTPLA\\)\\*\\* \\| 55–65 \\| 150–170 \\| ~120 \\(j\\) \\| 100 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "~110–120 °C for nucleated/HTPLA-class grades, against ~85–110 °C for annealed commodity PLA"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "T<sub>g</sub>\\(°C\\)\\*\\* \\| 55–65 \\| 55–65 \\| 55–65 \\(post-anneal effective HDT ~120 °C\\)"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "~110–120 °C for nucleated/HTPLA-class grades \\(commodity PLA typically reaches ~85–110 °C"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "cosmetic parts that do not see service above 50 °C"
+      },
+      {
+        "page": "FDM-Part-XI-Support-and-Niche.md",
+        "regex": "PLA \\(T<sub>g</sub> 55–65 °C\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 6.1; §6.6; §6.10; Table A.1 note (j)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-petg-pctg-tg-and-hdt",
+    "claim": "PETG T_g 75–80 °C (service ceiling, 60 °C continuous screen); PCTG T_g 85–95 °C with filament HDT ~76 °C against the Tritan TX1001 resin's 99 °C at 0.455 MPa",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PETG\\*\\* \\| 75–80 \\| — \\(a\\) \\| 70–75 \\| 60 \\(h\\) \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PCTG\\*\\* \\| 85–95 \\| — \\| ~76 \\(filament TDS; Tritan resin basis 99"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "T<sub>g</sub>\\(°C\\)\\*\\* \\| 75–80 \\| Service ceiling \\(amorphous; annealing does not raise it\\)"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "indoor mechanical parts that see service up to 60 °C"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "85–95 °C vs PETG's 75–80"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "resin HDT \\(99 °C\\) and typical filament HDT \\(~76 °C\\)"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "HDT @ 0\\.455 MPa \\(°C\\)\\*\\* \\| ASTM D648 \\| 99"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PCTG\\*\\* \\| 85–95 \\| — \\| 76–99"
+      }
+    ],
+    "source": "Table 7.1; §7.5; §8.1; Table 8.2 (Eastman TX1001 TDS, D.6)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-styrenic-tg-hdt-90-98",
+    "claim": "ABS T_g ~105 / ASA ~100 / HIPS 90–100 °C; ABS and ASA HDT 90–98 °C at 0.45 MPa; continuous service ABS 80, ASA 85, HIPS 70 °C; measured unfilled-ASA onset 91 °C (79–94, n = 9)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ABS\\*\\* \\| ~105 \\| — \\| 90–98 \\| 80 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ASA\\*\\* \\| ~100 \\| — \\| 90–98 \\| 85 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*HIPS\\*\\* \\| 90–100 \\| — \\| 85 \\| 70 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ASA 91 °C \\(79–94, n = 9\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "Glass transition \\(T<sub>g</sub>\\)\\*\\* \\| ~105 °C \\| ~100 °C \\| ~90–100 °C"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "90–98 °C HDT-at-0\\.45 MPa band Table A\\.1 carries"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "80 °C continuous-service figure"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "ASA measures alongside it at 91 °C \\(n = 9"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "ASA has a glass transition near 100 °C"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "HIPS has a glass transition near 90–100 °C"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 10.2; §10.1–10.3; Table A.4 (generated)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-pp-tm-160-and-hdt-bands",
+    "claim": "PP T_m near 160 °C (160–170 band); HDT at 0.45 MPa: unfilled 40–100 (floor = Fiberlogy R PP 40 °C, ISO 75), PP-GF 115–140, PP-CF 115–160; filled-PP service ~80–90 °C grade-dependent, not 100",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PP unfilled\\*\\* \\| -10 \\(m\\) \\| 160–170 \\| 40–100 at 0\\.45 MPa \\(l\\) \\| 60 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PP-GF\\*\\* \\| -10 \\(m\\) \\| 160–170 \\| 115–140 \\| ~80–90, grade-dependent \\(g\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PP-CF\\*\\* \\| -10 \\(m\\) \\| 160–170 \\| 115–160 \\| ~80–90, grade-dependent \\(g\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Fiberlogy R PP publishes 40 °C at 0\\.45 MPa by ISO 75"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "HDT @ 0\\.45 MPa \\(°C\\)\\*\\* \\| 40–100 \\| 115–140 \\| 115–160"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "melting transition near 160 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "\\*\\*PP\\*\\* \\(polypropylene\\)[^\\n]{0,80}T<sub>m</sub> near 160 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PP unfilled\\*\\* \\| [^|\\n]* \\| 160–170 \\| (85|51)–100"
+      },
+      {
+        "page": "*",
+        "regex": "PP-(CF|GF)\\*\\* \\| [^|\\n]* \\| 160–170 \\| 115–1[46]0 \\| 100 \\|"
+      }
+    ],
+    "source": "Table 11.2; §11.2; §11.5 (Fiberlogy R PP current page, D.6); Table A.1 notes (g), (l)",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "thermal-pp-creep-ceiling-60-70",
+    "claim": "Unfilled PP is creep-limited near 60–70 °C; filled PP: creep governs above 70 °C and structural service above ~90 °C is declined",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "creep governs above 70 °C and structural use above ~90 °C is not recommended"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "Unfilled PP is creep-limited near 60–70 °C"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "declines structural service above 90 °C"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "inside its 60–70 °C unfilled creep ceiling"
+      }
+    ],
+    "must_not": [],
+    "source": "§11.3; Tables 11.2, 11.4; Table A.1 note (g); Table 22.1 step 5b",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-aliphatic-pa-tm-tg-hdt",
+    "claim": "PA6 T_m 215–225 / T_g ~55 / HDT 150–170; PA12 175–180 / ~45 / 140–150; PA612 210–220 / ~50 / 150–160 (°C, dry, HDT at 0.45 MPa)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA6 \\(dry\\)\\*\\* \\| ~55 \\| 215–225 \\| 150–170 \\| 80 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA12\\*\\* \\| ~45 \\| 175–180 \\| 140–150 \\| 90 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA612\\*\\* \\| ~50 \\| 210–220 \\| 150–160 \\| 100 \\|"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\*\\*PA6\\*\\* \\| caprolactam \\(C6 amide\\) \\| 215–225"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\*\\*PA12\\*\\* \\| laurolactam \\(C12 amide\\) \\| 175–180"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\*\\*PA612\\*\\* \\| HMDA \\+ DDDA \\(C6\\+C12\\) \\| 210–220"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "T<sub>g</sub>\\(°C\\)\\*\\* \\| ~55 \\| ~45 \\| ~50 \\| ~80–85"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "HDT @ 0\\.45 MPa \\(°C\\)\\*\\* \\| 150–170 \\| 140–150 \\| 150–160 \\| ~80–227"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 13.1; Table 14.2",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-ppa-filament-vs-neat-resin",
+    "claim": "Printable PPA filaments melt near 230–260 °C with T_g ~80 °C, below neat PA6T/PA9T resins (T_g 120–140, T_m 290–320 °C); unfilled PPA filament continuous service 70–80 °C",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PPA \\(unfilled, filament\\)\\*\\* \\| ~80 \\| ~230–260 \\| 75–85 \\| 70–80 \\(c\\) \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "melting point near 230–260 °C, well below the 290–320 °C of neat high-temperature PA6T/PA9T resins"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "melt near 230–260 °C rather than at the neat-resin values"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "melt between 290 and 320 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "T<sub>g</sub> 120–140 °C and T<sub>m</sub> 290–320 °C, while many printable PPA filaments are printability-modified"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PPA \\(unfilled, filament\\)\\*\\* \\| ~80 \\| ~230–260 \\| 75–85 \\| 70–90"
+      }
+    ],
+    "source": "§2.1; §14.1; Table 14.1; Table A.1 note (c)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-ppa-cf-tg-85-and-hdt-by-load",
+    "claim": "PPA-CF filament T_g ~85 °C (Bambu PPA-CF by DSC; 3DXTech's former 125 °C withdrawn); HDT 188–227 °C at 0.45 MPa and 113–200 °C at 1.80 MPa across Table 14.5, load- and anneal-dependent, no ~240 °C grade",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Bambu PPA-CF at 85 by DSC \\(the unfilled Siraya grade reads 80\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "188–227 at 0\\.45 MPa, anneal/grade-dependent; 113–200 at 1\\.80 MPa \\(c\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "113–200 °C at 1\\.80 MPa and 188–227 °C at 0\\.45 MPa"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "no current grade publishes the ~240 °C this note once quoted"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "85 °C \\(Bambu PPA-CF\\), both by DSC"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "3DXTech formerly published a T<sub>g</sub> of 125 °C"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "227 \\(0\\.45 MPa\\) / 196 \\(1\\.8 MPa\\), ISO 75, not annealed"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "~85–125, grade-dependent"
+      },
+      {
+        "page": "*",
+        "regex": "PPA-CF \\(filament\\)\\*\\* \\| ~80 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "\\| 1[29]0–2[03]0 (anneal/grade-dependent[^|\\n]*)?\\(c\\) \\| 1[38]0"
+      }
+    ],
+    "source": "§14.1; Table 14.2; Table 14.5 (Bambu PPA-CF TDS, 3DXTech CarbonX HTN+CF TDS, D.6)",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "thermal-ppa-cf-long-term-ratings-120-150",
+    "claim": "PPA-CF continuous service is grade-specific: the only two published long-term ratings are Flashforge LUVOCOM PPA-CF 120 °C and 3DXTech CarbonX HTN+CF 150 °C (20,000 h), both IEC 60216 — not a family band",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "120 \\(Flashforge LUVOCOM PPA-CF\\) and 150 \\(3DXTech CarbonX HTN\\+CF\\), both IEC 60216"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "3DXTech CarbonX HTN\\+CF 150 °C at 20,000 h, Flashforge LUVOCOM PPA-CF 120 °C, both IEC 60216"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "3DXTech CarbonX HTN\\+CF at 150 °C for 20,000 h per IEC 60216, and Flashforge's LUVOCOM PPA-CF at 120 °C on the same standard"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "a PPA-CF grade whose supplier publishes both a long-term thermal rating and creep data"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\| 130–150 \\(c\\) \\|"
+      },
+      {
+        "page": "*",
+        "regex": "\\| 120–200 \\(c\\) \\| 180 \\|"
+      }
+    ],
+    "source": "§14.12; Table 14.5 (D.6: 3DXTech CarbonX HTN+CF TDS, Flashforge LUVOCOM PPA-CF TDS); Table 22.1 step 3",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "thermal-pc-blend-service-80-100",
+    "claim": "General-purpose PC blends: T_g 109–145 °C, HDT 105–120 °C at 0.45 MPa, continuous-service screen 80–100 °C (not 100 flat, not 80–120)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PC blend \\(general\\)\\*\\* \\| 109–145 \\| — \\| 105–120 \\| 80–100 \\|"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "screens general-purpose PC blends at 80–100 °C continuous service against 100–130 °C for PC-CF"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "\\*\\*General-purpose PC blend\\*\\* \\| 109–145 \\| 105–120"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "service temperatures 80–100 °C continuous"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PC blends at 80–100 °C \\(§15\\.13\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "inside its 80–100 °C screen \\(§15\\.13\\)"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PC blend \\(general\\)\\*\\* \\| [^|\\n]* \\| — \\| 95–145"
+      },
+      {
+        "page": "*",
+        "regex": "PC blend \\(general\\)\\*\\* \\| 105–150"
+      },
+      {
+        "page": "*",
+        "regex": "PC blends? [^\\n]{0,40}80–120 °C"
+      }
+    ],
+    "source": "§15.2; Table 15.7; §15.13; Tables 22.1 (step 3) and 22.2",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-pc-cf-hdt-114-140-service-100-130",
+    "claim": "PC-CF conventional-blend HDT band 114–140 °C at 0.45 MPa with a 100–130 °C continuous-service screen; measured CF-filled PC onset 164 °C median (110–206, n = 6) does not re-base the cell",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PC-CF\\*\\* \\| ~113–142\\+ \\| — \\| 114–140 \\(i\\) \\| 100–130 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "six CF-filled PC products spanning 110–206 °C with a 164 °C median"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF 164 °C \\(110–206, n = 6\\) against 114–140"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "\\*\\*PC-CF / PC-GF composite\\*\\*[^\\n]*\\| 114–140 \\|"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "continuous service stays inside A\\.1's 100–130 °C PC-CF screening band"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "110–206 °C for PC-CF, medians 105 and 164 °C"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PC-CF only on A\\.1's 100–130 °C screening band"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PC-CF\\*\\* \\| 142\\+ \\| — \\| 140 \\| 130"
+      }
+    ],
+    "source": "Table 15.7; §15.13; Table A.1 note (i); Table A.4 (generated)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "thermal-esd-pc-tg-143-vs-147",
+    "claim": "3DXTech ESD-PC T_g is carried unreconciled: 143 °C by DSC on TDS Rev 3.0 against 147 °C on the product page",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ESD-PC\\*\\* \\| 143 by DSC \\(TDS Rev 3\\.0\\) against 147 on the vendor's product page — unreconciled"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "T<sub>g</sub> 143 °C by DSC on TDS Rev 3\\.0 against 147 °C on the current product page"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "\\*\\*ESD-PC\\*\\* \\| 143 / 147 \\(unreconciled"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ESD-PC\\*\\* \\| 143 \\| — \\|"
+      }
+    ],
+    "source": "Table 15.3; Table 15.7 (3DXTech 3DXSTAT ESD-PC TDS Rev 3.0 and product page, D.6)",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "thermal-tpe-service-bands-and-tpu-hdt",
+    "claim": "TPEE continuous service 100–120 °C (typical-grade vendor envelope) against 70–85 °C typical TPU; PEBA ~70–90 grade-dependent; TPU 95A HDT 50–70 °C at 0.45 MPa, with MyTechFun's flexible-sheet onset of 70–104 °C read for ranking only",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*TPEE 55D\\*\\* \\| n/p \\| ~200 \\| 90–110 \\| 100–120 — a typical-grade vendor envelope"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PEBA 40D\\*\\* \\| n/p \\| ~160 \\| ~45–55 \\| grade-dependent — ~70–90, stiffest grades ~100 short-term"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*TPU 95A\\*\\* \\| n/p \\| ~200 \\| 50–70 \\(k\\) \\| 70 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "seven nominally 95A TPUs recorded deflection onset at 70–104 °C and its single 90A grade at 58 °C"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "Continuous service \\(°C\\)\\*\\* \\| 70–80 \\| 70–85 \\| 100–120 \\| 70–90"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "vendor continuous-service figures around 100–120 °C, against roughly 70–85 °C for typical TPU"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "seven nominally 95A products spans 70–104 °C"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "deformation onset spread 70–104 °C with a 95 °C median"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "TPEE 55D\\*\\* \\| [^|\\n]* \\| ~200 \\| 90–110 \\| 110 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "PEBA 40D\\*\\* \\| [^|\\n]* \\| [^|\\n]* \\| 80–95 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "stiffer PEBA grades reach 100–120"
+      }
+    ],
+    "source": "§16.1; Table 16.3; §16.4; §16.9; Table A.1 note (k) (MyTechFun flexible-filament sheet, D.1)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "thermal-pom-pmma-envelope",
+    "claim": "PMMA T_g 100–110 °C (HDT 94, service 70); POM T_g -60 / T_m 165–180 / HDT 155–175 °C at 0.45 MPa, service 90",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PMMA\\*\\* \\| 100–110 \\| — \\| 94 \\| 70 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*POM\\*\\* \\| -60 \\| 165–180 \\| 155–175 \\| 90 \\|"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "Amorphous, T<sub>g</sub> ~100–110 °C"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "T<sub>m</sub> ~165–180 °C, T<sub>g</sub> ~-60 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PMMA\\*\\* \\| 80–110 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "POM\\*\\* \\| -60 \\| 165–180 \\| 100–120"
+      }
+    ],
+    "source": "§17.1; §17.2 (Celanese Hostaform POM product manual, D.6)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-note-e-hdpe-pvdf-hdt-rebase",
+    "claim": "HDPE HDT 60–85 °C and PVDF 115–150 °C at 0.45 MPa (July 2026 re-basing: Kynar 740 135 °C at 0.45 vs 105 at 1.8 MPa), with 3DXTech FluorX 158 °C (ISO 75, TDS Rev 3.0) carried as a named exception above the PVDF band; PVDF T_m 165–175, T_g ~-35 °C",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PE / HDPE\\*\\* \\| -110 \\| ~130 \\| 60–85 \\(e\\) \\| 60 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PVDF\\*\\* \\| -35 \\| 165–175 \\| 115–150 \\(e\\); one named filament sits above the band — 3DXTech FluorX 158, ISO 75 at 0\\.45 MPa"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "typical HDPE injection grades read ~60–85 °C at 0\\.45 MPa \\(a representative grade: 77 °C\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Kynar 740 homopolymer: 135 °C at 0\\.45 MPa by ISO 75 vs 105 °C at 1\\.8 MPa"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "FluorX TDS Rev 3\\.0 publishes 158 °C at 0\\.45 MPa by ISO 75"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "Table A\\.1 gives PVDF an HDT @ 0\\.45 MPa band of 115–150 °C — Kynar 740 homopolymer reads 135 °C"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "FluorX sheet reads 158 °C at 0\\.45 MPa by ISO 75, above that band"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "T<sub>m</sub> 165–175 °C, T<sub>g</sub> ~-35 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PVDF\\*\\* \\| -35 \\| 165–175 \\| 110 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "PE / HDPE\\*\\* \\| -110 \\| ~130 \\| 50–60"
+      }
+    ],
+    "source": "Table A.1 note (e); §17.3 (Arkema Kynar 740 TDS; 3DXTech FluorX TDS Rev 3.0, D.6)",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "thermal-pps-cf-180-screen-vs-resin-rti",
+    "claim": "PPS-CF continuous service is A.1's conservative 180 °C screening figure, not the 200–220 °C resin RTI; no printed-part aging or creep rating is ledgered",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PPS-CF\\*\\* \\| ~90 \\| ~280 \\| 200\\+ \\| 180 — a screening figure, not the 200–220 °C resin RTI"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "\\*\\*PPS-CF\\*\\* \\| Semi-crystalline \\| 90 \\| No printed-part rating ledgered — screen at A\\.1's conservative 180 against a 200–220 resin RTI"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "resin RTI of 200–220 °C \\(a resin-class rating, not a printed-part figure"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "A\\.1's conservative 180 °C entry is a candidacy screen"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "continuous-use rating of roughly 200–220 °C \\(RTI\\); printed PPS-CF parts screen below that resin figure"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PPS-CF on Tier 3 hardware, screened at about 180 °C on A\\.1's envelope"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "A\\.1's ~180 °C screening envelope, not a demonstrated printed-part rating"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "180–200 °C printed-compound band"
+      },
+      {
+        "page": "*",
+        "regex": "PPS-CF\\*\\* \\| ~90 \\| ~280 \\| 200\\+ \\| 180 \\|"
+      }
+    ],
+    "source": "§2.1; §18.1; Table 18.1; §31.6; Table 22.1 step 2 (Celanese Fortron RTI basis, D.6)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-pei-tg-186-217-service-170",
+    "claim": "PEI T_g 186 °C (9085, a proprietary blend) and 217 °C (1010-class neat PEI); continuous service ~170 °C on an RTI basis; measured unfilled onsets 182 (9085) and 215 °C (1010) within 5 °C of the tabulated T_g",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PEI 9085-CF\\*\\* \\| 186 \\| — \\| 180 \\| 170 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\| 217 \\| — \\| 210 \\| ~170 \\(RTI\\) \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "unfilled 9085 at 182 °C against the 180 °C of the 9085-CF row here and its unfilled 1010 at 215 °C against 210 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "\\*\\*PEI 9085-CF\\*\\* \\| Amorphous \\| 186 \\| 170 \\|"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "\\*\\*PEI 1010-CF\\*\\* \\| Amorphous \\| 217 \\| ~170 \\(RTI\\)"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "T<sub>g</sub> 217 °C for 1010-class neat PEI \\(186 °C for 9085"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "began deflecting at 186, 215, 182 and 215 °C against the 185, 220, 186 and 217 °C tabulated here"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "near its ~217 °C T<sub>g</sub>"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PEI about 170 °C on an RTI basis"
+      }
+    ],
+    "must_not": [],
+    "source": "§18.3; Table 18.1 (SABIC ULTEM 9085/1010 and 3DXTech CarbonX PEI TDS, D.6); Table A.4 (generated); §4.3",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-psu-ppsu-service-and-tier4-bed",
+    "claim": "PSU T_g 185 / service 150–170 °C and PPSU T_g 220 / service 180–200 °C (Table 18.1, Table 22.1); the sulfone and PEI grades set the Tier 4 bed top at 140–160 °C while the PEEK/PEKK band stops at 155",
+    "must": [
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "\\*\\*PSU\\*\\* \\| Amorphous \\| 185 \\| 150–170 \\|"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "\\*\\*PPSU\\*\\* \\| Amorphous \\| 220 \\| 180–200 \\|"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "ThermaX PEI 9085 350–380 °C on 140–160 °C, and CarbonX PEI 9085\\+CF 365–390 °C on 140–160 °C"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PSU 150–170 °C, PPSU 180–200 °C, PEI about 170 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "bed 140–160 °C \\(the bed top is set by the sulfone and PEI grades — PSU, PPSU and PEI 9085-CF all specify 140–160, Table 18\\.1"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PEEK/PEKK family band stops at 155"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PEEK / PEKK\\*\\*[^\\n]*\\| 130–155 \\(ThermaX PEEK 130–145"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 18.1; §18.2; §18.3 (3DXTech ThermaX PSU/PPSU/PEI pages, D.6); Table 4.1; Table A.3",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "thermal-paek-peek-pekk-envelope",
+    "claim": "PEEK T_g 143 / T_m 343 °C, continuous service 250 °C (240–250 family); PEKK-A T_g ~165 / T_m ~305 °C with a 150 °C amorphous screen, semi-crystalline PEKK 220–240 °C; a part left amorphous is T_g-limited to ~140–150 °C",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PEEK\\*\\* \\| 143 \\| 343 \\| 160 / 240 annealed \\| 250 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PEKK-A \\(amorphous\\)\\*\\* \\| ~165 \\| ~305, but so slow-crystallizing[^\\n]*\\| 160 \\| 150 \\(b\\) \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "semi-crystalline PEKK runs a higher continuous-service envelope of roughly 220–240 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "T<sub>g</sub> 143 °C, T<sub>m</sub> 343 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "continuous service temperature 240–250 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "T<sub>g</sub> ~165 °C, T<sub>m</sub> ~305 °C, but so slow-crystallizing"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "crystallized PEKK typically 220–240 °C continuous vs PEEK's 250 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "T<sub>g</sub>-limited to a realistic ~140–150 °C"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PAEK at 240–250 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PEKK-A \\(amorphous\\)\\*\\* \\| ~165 \\| — \\|"
+      }
+    ],
+    "source": "§19.1; §19.2; §19.4; Table A.1 note (b); Table 22.1 step 2",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "thermal-continuous-service-is-a-screen-not-hdt",
+    "claim": "A.1's continuous-service column is a screening envelope (RTI-class data, HDT, creep), not a service-life basis, and HDT is not a continuous-use rating; no reliable T-offset formula exists",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Continuous service temperature is a screening envelope derived from generic RTI-class data, HDT, and creep behavior"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "there is no reliable T-offset formula"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "HDT is a short-ramp deflection test, not long-term creep life"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "HDT is not a continuous-use rating \\(§22\\.4\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "use the continuous-service column in Appendix A\\.1"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "HDT is a minutes-long test; service is not"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "resin RTI is not a service temperature for a printed compound|not a printed-part figure"
+      }
+    ],
+    "must_not": [],
+    "source": "Table A.1 continuous-service paragraph; §22.1; §22.4; §31.6 (Accuracy audit 2026-08-12 re-labeling)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "mechanical-anisotropy-planning-bands",
+    "claim": "Z-direction planning bands: 35–60% of XY for unfilled polymers, 30–50% for fiber-filled (re-based July 2026 from 60–85% / 40–60%)",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "35–60% of XY for unfilled polymers and 30–50% for fiber-reinforced grades"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Z typically lands between 35% and 60% of XY"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Plan fiber-filled Z at 30–50% of XY"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "§3\\.1 bands \\(35–60% unfilled, 30–50% fiber-filled\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "Z near 30–50% of XY, median 0\\.41 across 103"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "§1\\.4 planning band of 35–60% of XY"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "35–60% Z-to-XY band §1\\.4 and §3\\.1 give for unfilled"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "§3\\.1's 30–50% band sits at its optimistic edge for nylon-CF"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "60–85% of XY|40–60% of XY|between 60% and 85%|Z typically lands between 60"
+      }
+    ],
+    "source": "MyTechFun 2026-07-16 workbook (D.1), Table A.4 Z:XY column; Revision-History measured cross-check pass July 2026",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-zxy-pooled-medians",
+    "claim": "Pooled Z:XY medians across the MyTechFun set: 0.48 over 134 unfilled rows, 0.41 over 103 fiber-filled rows",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "medians 0\\.48 and 0\\.41 across the MyTechFun printed-specimen database \\(n = 134 unfilled rows and 103 filled rows"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "unfilled median across 134 measured rows is 0\\.48"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "filled median is 0\\.41 across 103 filled rows"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "median 0\\.41 across 103 measured fiber-filled rows"
+      }
+    ],
+    "must_not": [],
+    "source": "MyTechFun 2026-07-16 workbook (D.1); §1.4, §3.1, §29.1",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-zxy-standard-pla",
+    "claim": "Standard-PLA Z:XY: pooled median 0.55 over 41 of 44 rows (◊); cohorts 0.44 undated, 0.54 in 2024, 0.61 in 2025–26",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA \\(standard grades\\)\\*\\* \\|[^\\n]*\\| 0\\.55 \\(0\\.12–0\\.89\\) ◊ <sub>n 41</sub>"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "standard-PLA Z:XY 0\\.54 \\(4\\) in 2024 and 0\\.61 \\(12\\) in 2025–26 against 0\\.44 \\(23\\) undated"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PLA 0\\.55 \\(44 standard-grade rows, 41 of them carrying the ratio\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "standard PLA 0\\.44 on the undated early cohort and 0\\.61 on 2025–26"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "0\\.55 median of the 41 Z:XY readings among Table A\\.4's 44 standard PLA rows"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "Table A\\.4's 0\\.55 for standard grades"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "standard PLA at 0\\.55"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "at 0\\.55 \\(n = 41\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-zxy-commodity-cluster",
+    "claim": "Commodity unfilled Z:XY medians cluster 0.45–0.55: PETG 0.49 (n=32), ABS 0.45 (n=16), ASA 0.51 (n=11), PC 0.51 (n=14)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PETG\\*\\* \\| 32 \\(27; 2022–26 \\+ und\\.\\) \\| 0\\.49 \\(0\\.18–0\\.74\\) ◊"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ABS\\*\\* \\| 16 \\(16; 2022–26 \\+ und\\.\\) \\| 0\\.45 \\(0\\.23–0\\.72\\) ◊"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ASA\\*\\* \\| 11 \\(11; 2022–26 \\+ und\\.\\) \\| 0\\.51 \\(0\\.24–0\\.65\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PC / PC blends\\*\\* \\| 14 \\(14; 2022–26 \\+ und\\.\\) \\| 0\\.51 \\(0\\.15–0\\.80\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "ASA 0\\.51 \\(n=11\\), PC 0\\.51 \\(n=14\\), PETG 0\\.49 \\(n=32\\), ABS 0\\.45 \\(n=16\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "ABS reading 0\\.36 on its 2024 cohort and 0\\.54 undated"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "ASA at 0\\.51 \\(n = 11\\), against unfilled PETG at 0\\.49 \\(n = 32\\)"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "0\\.49 for PETG \\(n = 32\\)"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "0\\.49 median for unfilled PETG"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); §3.1",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-zxy-fiber-filled-grades",
+    "claim": "Fiber-filled Z:XY medians below the 0.41 pooled filled median: PA-CF 0.35 (n=13), PPA-CF 0.38 (n=8); PLA-CF 0.44 (n=6) against standard PLA's 0.55",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA-CF\\*\\* \\| 13 \\(13; 2022–26 \\+ und\\.\\) \\| 0\\.35 \\(0\\.16–0\\.57\\) ◊"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PPA-CF\\*\\* \\| 8 \\(8; 2024–26\\) \\| 0\\.38 \\(0\\.22–0\\.41\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PLA-CF\\*\\* \\| 6 \\(6; 2024–26 \\+ und\\.\\) \\| 0\\.44 \\(0\\.29–0\\.61\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PA-CF 0\\.35 \\(n=13, interquartile 0\\.29–0\\.48\\) and PPA-CF 0\\.38 \\(n=8, range 0\\.22–0\\.41\\)"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "0\\.35 across thirteen nylon-CF grades \\(0\\.16–0\\.57, n = 13\\)"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "median Z:XY falls from 0\\.55 to 0\\.44"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "PLA-CF grades \\(0\\.44 median, n = 6\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); §3.1, §6.2, §13.4",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-zxy-unfilled-pa-pvdf-exceptions",
+    "claim": "Unfilled polyamide Z:XY 0.78 (n=4, range 0.59–1.05) and PVDF 0.79 (n=1) are the high-end exceptions, indicative of the products tested rather than family values",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA \\(unfilled\\)\\*\\* \\| 4 \\(4; 2022–26 \\+ und\\.\\) \\| 0\\.78 \\(0\\.59–1\\.05\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PVDF\\*\\* \\| 1 \\(1; 2025–26\\) \\| 0\\.79 \\|"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "unfilled PA and PVDF, rest on n = 4 and n = 1 and are not family values"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "median Z:XY 0\\.78 across four products, range 0\\.59–1\\.05"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "A single unfilled PVDF product reached 0\\.79"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "median 0\\.78 across four unfilled nylons \\(0\\.59–1\\.05, n = 4\\)"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "a single PVDF spool at 0\\.79 \\(n = 1\\)"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "Read 0\\.79 as a mechanical anisotropy observation and nothing further"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); §3.1, §13.4, §17.3",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-zxy-color-spread",
+    "claim": "Color alone moves Z:XY by up to 0.13 within one unfilled product (Polymaker PETG, five colors, 0.52–0.65, n = 1 per color) and 0.16 across one filled five-color set — an observed span, not a noise floor",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "color alone moves it by up to 0\\.13 within a single unfilled product — 0\\.16 across one filled five-color set"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "source of the 0\\.13 color-to-color spread"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "five-color run of one Polymaker PETG product, all in a single session, returned Z:XY of 0\\.52–0\\.65"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "same five specimens swing Z:XY from 0\\.52 to 0\\.65"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "0\\.13 within one unfilled product, 0\\.16 across one filled five-color set"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "0\\.13 color-to-color Z:XY spread §1\\.4 records"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "neither a noise floor nor a resolution threshold"
+      }
+    ],
+    "must_not": [],
+    "source": "MyTechFun Polymaker PETG five-color session (D.1); audit 2026-08-17 de-rated the span from a noise floor to an observed span",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-resin-vs-printed-margins",
+    "claim": "Resin TDS overstates printed performance: molded tensile typically 10–30% above printed; layer-bonded parts lose 50–70% of resin notched Izod (a working expectation, not a bound); no portable stiffness derating is published",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "typically 10–30% above the same polymer's FDM-printed tensile strength"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "can lose 50–70% of resin-grade notched Izod values"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "§1\\.4's 50–70% layer-bonding loss puts the printed expectation nearer 1–4"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "layer-bonded parts lose 50–70% of resin notched Izod"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Tritan resin's 58 at break is a test-bar figure §8\\.2 puts 10–30% above printed"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "50–70% layer-bonding loss on notched impact puts the printed expectation nearer 1–4 kJ/m"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "printed tensile and modulus envelope runs 10–30% below"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "10–30% resin-versus-printed tensile margin of §1\\.4"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "this volume publishes no portable derating"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "20–30% (stiffness|reduction|derating|lower modulus)|universal 20–30|stiffness derating"
+      }
+    ],
+    "source": "§1.4, §22.4; post-fix audit 2026-08-17 withdrew the universal 20–30% stiffness derating",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "mechanical-a2-pla-row",
+    "claim": "PLA (standard) mechanical envelope: tensile 50–70 MPa, modulus 3–4 GPa, notched Izod 2–4 kJ/m² on a TDS resin basis; printed pendulum reads above the cell (6.1 pooled, n = 44)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PLA\\*\\* \\| 1\\.24 \\| 50–70 \\| 3–4 \\| 3–8 \\| 2–4 — a TDS figure on a resin basis"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA \\(6\\.1 kJ/m<sup>2</sup>, n = 44, against 2–4\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA 2\\.40 and 2\\.42 GPa on two Polymaker PLA Pro specimens from one video against 3–4"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "\\*\\*Tensile strength \\(MPa\\)\\*\\* \\| 50–70 \\|"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "\\*\\*Tensile modulus \\(GPa\\)\\*\\* \\| 3–4 \\|"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "\\*\\*Notched Izod \\(kJ/m<sup>2</sup>\\)\\*\\* \\| 2–4 \\|"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "tensile strength 50–70 MPa, elongation 3–8%"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "not the 2–4 kJ/m<sup>2</sup> numbers in it: printed PLA measures above that cell"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Table A\\.2's PLA row \\(2–4\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 6.1, Table A.2 note (h)/(i); D.2 PLA TDS sources",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "mechanical-a2-petg-row",
+    "claim": "PETG envelope: tensile 40–50 MPa, resin modulus 1.9–2.1 GPa, notched Izod 4–8 kJ/m² resin basis (ISO 180); printed pendulum median 3.7 (n = 32, range 2.1–5.7) sits just under the cell and below PLA's 6.1",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PETG\\*\\* \\| 1\\.23–1\\.27 \\| 40–50 \\| 1\\.9–2\\.1 \\| 8–25 \\| 4–8 — a TDS figure on a resin basis"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "unfilled median 3\\.7 \\(n = 32\\), PETG-CF 4\\.0 \\(n = 11\\), PETG-GF 3\\.8 \\(n = 3\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PETG's 3\\.7 sits only just under its 4–8 cell"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PETG\\*\\* \\| 32 \\(27; 2022–26 \\+ und\\.\\) \\|[^\\n]*\\| 3\\.7 \\(2\\.1–5\\.7\\) ◊"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "\\*\\*Tensile strength @ yield \\(MPa\\)\\*\\* \\| 40–50 \\| ISO 527, XY"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "\\*\\*Notched Izod \\(kJ/m<sup>2</sup>\\)\\*\\* \\| 4–8 \\| Resin basis, ISO 180"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "32 unfilled PETG rows span 2\\.1–5\\.7 kJ/m<sup>2</sup> with a median of 3\\.7, against a median of 6\\.1 for the 44 standard-PLA rows"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "indistinguishable from printed PETG \\(3\\.7, n = 32\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PETG 3\\.7 \\(n = 32\\) → 4\\.0 \\(CF, n = 11\\) and 3\\.8 \\(GF, n = 3\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 7.1; Table A.2 note (g); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-a2-styrenics-row",
+    "claim": "ABS/ASA envelope: tensile 30–45 MPa, modulus ~2 GPa, notched Izod 15–25 kJ/m² TDS basis; printed medians ABS 26.0 (n = 16, bucket incl. two PC/ABS) or 24.7 across fourteen straight-ABS rows, ASA 21.8 (n = 11)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ABS\\*\\* \\| 1\\.0–1\\.1 \\| 30–45 \\| ~2 \\| 10–40 \\| 15–25 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ASA\\*\\* \\| 1\\.05–1\\.1 \\| 30–45 \\| ~2 \\| 10–35 \\| 15–25 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS \\(26\\.0, n = 16, against 15–25, a bucket that also absorbs two PC/ABS blends\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS \\(26\\.0 against 15–25, or 24\\.7 across the fourteen straight-ABS rows"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*ASA\\*\\* \\| 11 \\(11; 2022–26 \\+ und\\.\\) \\|[^\\n]*\\| 21\\.8 \\(11\\.8–74\\.2\\) ‡"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "\\*\\*Tensile strength\\*\\* \\| 30–45 MPa \\| similar to ABS \\| ~34 MPa"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "\\*\\*Notched Izod impact\\*\\* \\| 15–25 kJ/m<sup>2</sup> \\(TDS basis"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "median 24\\.7 kJ/m<sup>2</sup> \\(n = 14; the two PC/ABS alloys excluded"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "unfilled ASA grades at 21\\.8 kJ/m<sup>2</sup> \\(n = 11\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "A\\.2 15–25 kJ/m<sup>2</sup>; printed medians 24\\.7 for straight ABS and 21\\.8 for ASA"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "ABS 26\\.0 kJ/m² \\(n = 16; 24\\.7 across the fourteen straight-ABS rows"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 10.2; Table A.2 note (h); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-a2-polyamide-rows",
+    "claim": "Polyamide envelope: PA6 dry 70–85 MPa / 2.0–3.0 GPa, PA12 45–55 MPa / 1.1–1.5 GPa, PA6-CF 90–130 MPa / 5–9 GPa / 8–12 kJ/m²; the dataset's coarser PA-CF bucket reads 20.6 kJ/m² (n = 13) above the cell and one PA6-CF flexural point 3.46 GPa below it",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA6 dry\\*\\* \\| 1\\.13 \\| 70–85 \\| 2\\.0–3\\.0 \\| 30 / 5 \\(Z\\) \\| 5–8"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA12\\*\\* \\| 1\\.01 \\| 45–55 \\| 1\\.1–1\\.5 \\| 30–80 \\| 4–6"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA6-CF \\(15–25%\\)\\*\\* \\|[^\\n]*\\| 90–130 \\| 5–9 \\| 3–6 \\| 8–12"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA-CF bucket \\(20\\.6, n = 13, against the PA6-CF cell's 8–12"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA6-CF 3\\.46 GPa \\(one Fillamentum spool\\) against 5–9"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PA-CF\\*\\* \\| 13 \\(13; 2022–26 \\+ und\\.\\) \\|[^\\n]*\\| 20\\.6 \\(3\\.2–56\\.4\\) ‡ ◊"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\*\\*PA6\\*\\* \\| ~55 \\| ~155 \\| 70–85 dry / 40–55 wet \\| 2\\.0–3\\.0 / 0\\.8–1\\.5"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\*\\*PA12\\*\\* \\| ~45 \\| ~145 \\| 45–55 dry / 40–50 wet \\| 1\\.1–1\\.5 / 1\\.0–1\\.3"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "the 61\\.2% decline belongs to the unnamed \"normal PA6-CF\" comparator on Bambu's page, not to PA6-CF"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "61\\.2%"
+      }
+    ],
+    "source": "Table 13.2, Table 14.6; Table A.2 notes (h)/(i); audit 2026-08-14 re-attributed the 61.2% figure",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "mechanical-a2-ppa-cf-row",
+    "claim": "PPA-CF tensile 93–170 MPa (floor Qidi PAHT-CF 93.2 ± 1.6, top Bambu PPA-CF 168 ± 4), modulus cell 6–10 GPa on Table 14.5's flexural basis with ledgered tensile moduli 7,800–11,800 MPa; Izod 6–10 matched by the printed median 6.7 (n = 8)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "93–170 — the floor is Qidi's PAHT-CF at 93\\.2 ± 1\\.6 MPa[^\\n]{0,60}and the top Bambu PPA-CF's 168 ± 4 MPa"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "6–10 flexural — the band is Table 14\\.5's flexural-modulus column"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Raise3D's 7,800 ± 520 MPa to Bambu's 11,800 ± 670 MPa \\(ISO 527"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPA-CF \\(6\\.7, range 5\\.2–10\\.3, n = 8, against 6–10"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "tensile X-Y 168 ± 4 MPa \\(ISO 527\\), Young's modulus X-Y 11,800 ± 670 MPa"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Young's modulus X-Y 7,800 ± 520 MPa \\(ISO 527\\)"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\*\\*Qidi · PAHT-CF\\*\\* \\| 93\\.2 ± 1\\.6 \\|"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\*\\*Bambu Lab · PPA-CF\\*\\* \\| 168 ± 4 \\(XY, ISO 527, not annealed\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 14.5; D.6 Bambu Lab PPA-CF TDS V1.0, Raise3D and Qidi PPA/PAHT-CF TDS rows",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "mechanical-a2-pc-rows",
+    "claim": "PC blend tensile 40–65 MPa with the notched-Izod cell unpopulated (resin 50–80 held in note e beside PolyMax PC 21.28 ± 1.69 and Prusament PC Blend 12 ± 1 kJ/m² Charpy); neat PC resin 60–85; PC-CF 64–76 MPa / 15–30 kJ/m² read as an upper bound against the printed median 7.7 (n = 6)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PC blend\\*\\* \\| ~1\\.20 \\| 40–65 \\| ~2\\.0–2\\.5 \\| 6–80 \\| n/p \\(e\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PC-CF \\(10–15%\\)\\*\\* \\| ~1\\.25 \\| 64–76 \\| ~5 \\| ~3 \\| 15–30 \\(j\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "50–80 kJ/m<sup>2</sup> on a resin-datasheet basis, ductile failure"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PolyMax PC reports 21\\.28 ± 1\\.69 kJ/m<sup>2</sup> on XY printed specimens"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Prusament PC Blend 12 ± 1 kJ/m<sup>2</sup> on horizontal and vertical-xz printed specimens"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "run 5\\.4–18\\.7 kJ/m<sup>2</sup> with a 7\\.7 median"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF \\(7\\.7 against 15–30\\)"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "Neat PC resin can reach roughly 60–85 kJ/m<sup>2</sup> notched Izod"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "printed-Izod median is 3\\.9 kJ/m<sup>2</sup>"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "\\*\\*General-purpose PC blend\\*\\* \\|[^\\n]*\\| 40–65 \\| 260–290"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "tensile ~40–65 MPa across the category"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PC blend\\*\\* \\|[^\\n]*50–80"
+      }
+    ],
+    "source": "Table 15.5; Table A.2 notes (e)/(j); D.6 Polymaker PolyMax PC TDS V5.5, Prusament PC Blend TDS V1.1",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "mechanical-a2-pp-charpy-basis",
+    "claim": "PP cells: unfilled 10–25 MPa / 0.25–1.4 GPa / 5–15, PP-GF 30–50 / 2.0–3.0 / 7–15, PP-CF 25–45 / 2.0–4.0 (to ~6.5) / 7–15 — the impact figures are ISO 179 Charpy from Table 11.2, not Izod",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\| 10–25 \\| 0\\.25–1\\.4 \\| 100–800\\+ \\| 5–15 \\(f\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PP-GF \\(15–30%\\)\\*\\* \\| 1\\.05–1\\.15 \\| 30–50 \\| 2\\.0–3\\.0 \\| 3–10 \\| 7–15 \\(f\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PP-CF \\(15–30%\\)\\*\\* \\| 0\\.91–1\\.00 \\| 25–45 \\| 2\\.0–4\\.0 \\(to ~6\\.5, FL900PP-CF\\) \\| 3–6 \\| 7–15 \\(f\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PP-family impact figures are Charpy-basis values carried over from Table 11\\.2's notched-impact row"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "\\*\\*Tensile strength, XY \\(MPa\\)\\*\\* \\| 10–25 \\| 30–50 \\| 25–45"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "\\*\\*Tensile modulus, XY \\(GPa\\)\\*\\* \\| 0\\.25–1\\.4 \\| 2\\.0–3\\.0 \\| 2\\.0–6\\.5"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "\\*\\*Charpy notched \\(kJ/m<sup>2</sup>\\)\\*\\* \\| 5–15 \\| 7–15 \\| 7–15"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 11.2; Table A.2 note (f); D.6 Prusament PP TDS V1.0 (Charpy, ISO 179)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "mechanical-a2-high-temperature-rows",
+    "claim": "PPS-CF 60–110 MPa / 5–12 GPa / ~5 kJ/m² (printed median 9.2, n = 3, roughly twice the cell); PEEK 90–100 MPa / 3.5–4.0 GPa and PEEK-CF 130–170 / 12–15 on a molded-resin basis with no printed source ledgered",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PPS-CF \\(10–20%\\)\\*\\* \\| ~1\\.35–1\\.45 \\| 60–110 \\| 5–12 \\| ~2 \\| ~5 \\(k\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "reads a 9\\.2 kJ/m<sup>2</sup> median over a 4\\.4–10\\.7 range at n = 3, roughly twice this cell"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PPS-CF\\*\\* \\| 3 \\(3; 2025–26\\) \\|[^\\n]*\\| 9\\.2 \\(4\\.4–10\\.7\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PEEK unfilled\\*\\* \\| 1\\.30 \\| 90–100 — molded-resin magnitudes on this row, not printed values"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PEEK-CF \\(15–30%\\)\\*\\* \\| 1\\.35 \\| 130–170, on the unfilled row's molded-resin basis"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "tensile strength roughly 60–110 MPa printed XY for filled grades"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "modulus roughly 5–12 GPa for printed CF-filled grades"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "tensile strength 90–100 MPa \\(unfilled\\), 130–170 MPa \\(CF-filled\\), modulus 3\\.5–4\\.0 GPa unfilled and up to 12–15 GPa"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PPS-CF \\(10–20%\\)\\*\\* \\|[^|]*\\| [789]0–110"
+      }
+    ],
+    "source": "§18.1, §19.1; Table A.2 note (k); D.3 Victrex 450G class; audit 2026-08-14 widened the PPS-CF floor to 60 MPa",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "mechanical-a2-specialty-rows",
+    "claim": "PMMA 60–75 MPa / 3.0–3.5 GPa; POM 65–75 MPa / 2.5–3.0 GPa; PVDF family bands 35–50 MPa / 1.5–2.5 GPa / 50–200% with 3DXTech FluorX (51 MPa, 2450 MPa, 25% elongation, ISO 527) outside three cells",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PMMA\\*\\* \\| 1\\.18–1\\.20 \\| 60–75 \\| 3\\.0–3\\.5 \\| 2–5 \\| ~2"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*POM\\*\\* \\| 1\\.4 \\| 65–75 \\| 2\\.5–3\\.0 \\| 10–30 \\| 6–8"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "\\*\\*PVDF\\*\\* \\| 1\\.75–1\\.80 \\(l\\) \\| 35–50 \\(l\\) \\| 1\\.5–2\\.5 \\| 50–200 \\(l\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "tensile strength at break 51 MPa \\(ISO 527\\) and elongation at break 25% \\(ISO 527\\), with tensile modulus 2450 MPa"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "tensile strength 60–75 MPa, modulus 3\\.0–3\\.5 GPa"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "tensile strength 65–75 MPa, modulus 2\\.5–3\\.0 GPa"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "FluorX TDS Rev 3\\.0 publishes tensile strength at break 51 MPa \\(ISO 527\\)"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "elongation at break 25% against the 50–200% Table A\\.2 carries"
+      }
+    ],
+    "must_not": [],
+    "source": "§17.1–17.3; Table A.2 note (l); D.6 3DXTech FluorX PVDF TDS Rev 3.0",
+    "checked": "August 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "mechanical-printed-izod-hinge-threshold",
+    "claim": "A MyTechFun printed-Izod value above ~40 kJ/m² is a specimen that hinged rather than broke — read as 'did not break', never as a number",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "read every value above roughly 40 kJ/m<sup>2</sup> as \"did not break\" rather than as a number"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Impact values above roughly 40 kJ/m² are non-breaks"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "a value above ~40 kJ/m<sup>2</sup> is a specimen that hinged rather than broke and is not a measured energy"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "above the ~40 kJ/m<sup>2</sup> mark at which the specimen hinges rather than fracturing"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "above the ~40 kJ/m<sup>2</sup> threshold at which specimens hinge instead of breaking"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "hinge threshold near 40 kJ/m<sup>2</sup> means \"did not break\", not a number"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "printed-Izod values above ~40 kJ/m² are specimens that hinged rather than broke"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "every value above ~40 kJ/m² as a specimen that hinged rather than broke"
+      }
+    ],
+    "must_not": [],
+    "source": "D.1 (MyTechFun dataset conventions); Table A.4 note (‡)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "mechanical-five-specimen-screening-floor",
+    "claim": "Five specimens is a screening floor, not a derived sample size or qualification minimum; a sample range wider than ~20–30% of the mean is a trip-wire, not a control limit",
+    "must": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "five specimens each as a screening floor rather than a derived sample size"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "\\*\\*five specimens\\*\\* as the practical floor for anything load-bearing"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "five specimens support neither a tolerance bound at high reliability nor any claim about the tail"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "wider than roughly 20–30% of the mean is a trip-wire rather than a control limit"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "the ~20–30% figure §31\\.4 flags is the sample range over the mean, a screening trip-wire"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "five-specimen (minimum|qualification)|minimum of five specimens|at least five specimens|five specimens minimum"
+      }
+    ],
+    "source": "§31.3, §31.4, §31.7; post-fix audit 2026-08-17 withdrew the five-specimen qualification minimum",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "mechanical-fiber-loading-does-not-rank",
+    "claim": "Nominal fiber loading does not rank measured stiffness across shipped products from different makers, and no loading plateau or brittleness threshold is established",
+    "must": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "Nominal fiber loading does not rank measured stiffness across shipped products from different makers"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "A within-formulation plateau, or a loading above which brittleness rises monotonically, would need a controlled same-matrix, same-process loading series; none is available"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "nominal fiber loading does not rank measured stiffness across products from different makers"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "a nominal weight percent does not rank measured stiffness across shipped products from different makers"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "printed modulus does not identify fiber content"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "plateaus? (near|around|at|above|beyond|past) (about |roughly |~)?\\d|(above|beyond|past) (about |roughly |~)?20 ?wt%|diminishing returns (above|past|beyond)"
+      }
+    ],
+    "source": "§29.5, §14.11, §22.4; recheck audit 2026-08-18 removed the fiber-loading plateau near 20 wt% repository-wide",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "process-pla-anneal-schedule",
+    "claim": "PLA annealing: 90–110 °C for HTPLA/nucleated grades, 80–100 °C the safer band for standard PLA, 0.5–2 h; HDT ~55 → ~110–120 °C (nucleated), ~85–110 °C (commodity); 1–3% anisotropic shrink",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "annealing PLA at 90–110 °C \\(HTPLA/nucleated grades; 80–100 °C is the safer band for standard PLA\\) for 0\\.5–2 hours"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "preheat to 90–110 °C for HTPLA \\(80–100 °C is the safer band for standard PLA\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PLA / HTPLA\\*\\* \\| Crystallinity \\| 90–110 \\(HTPLA\\); 80–100 \\(standard PLA\\) \\| 0\\.5–2"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "annealing PLA at 90–110 °C for 1–2"
+      },
+      {
+        "page": "*",
+        "regex": "1–2 hours raises crystallinity"
+      }
+    ],
+    "source": "§3.6, §6.6 (protopasta HTPLA protocol), Table 26.2",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pctg-anneal-stress-relief",
+    "claim": "Amorphous copolyester (PETG/PCTG) stress-relief anneal: 60–70 °C for 2–4 h, no HDT change",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "for PCTG the safe range is 60–70 °C for 2–4 hours"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "60–70 °C for 2–4"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PETG / PCTG\\*\\* \\| Stress relief \\| 60–70 \\| 2–4"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "60–70 °C for the copolyesters"
+      }
+    ],
+    "must_not": [],
+    "source": "§3.6, §8.10, Table 26.2",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "measured-working-set-counts",
+    "claim": "MyTechFun 2026-07-16 FFF working set is 242 rows / 220 distinct products; Table A.4's 31 family rows tabulate 230 of them, 12 rows cited inline",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "242-row working set covers 220 distinct brand-and-product names"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "31 family rows tabulated here sum to 230 of the 242"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "242 FFF-printed filament rows covering 220 distinct products"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "242-row FFF working set after removing vat-photopolymer"
+      },
+      {
+        "page": "Source-Manifest.md",
+        "regex": "31 tabulated family rows cover 230 of those rows; the 12 untabulated rows"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "242 FFF-printed rows — 220 distinct products"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "53 styrenic rows out of 242"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\b(?!242-)\\d{3}-row (?:FFF |MyTechFun )?working set"
+      },
+      {
+        "page": "*",
+        "regex": "\\b(?!220 )\\d{3} distinct (?:brand-and-)?products\\b(?![^.]{0,40}(?:collapsed|styrenic))"
+      }
+    ],
+    "note": "Observed drift not registrable as must_not because it is present: FDM-Part-VII-Polycarbonates.md line 67 says 'MyTechFun's 242-product printed-specimen set' — 242 is the row count, 220 the product count.",
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-twelve-cohort-flags",
+    "claim": "◊ marks the twelve Table A.4 cells where a test-date cohort of at least three rows departs from the pooled median by more than 15% (cohorts 2022–23, 2024, 2025–26, undated)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "◊ marks the twelve cells where a cohort of at least three rows departs from the pooled median by more than 15%"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "single test-date cohorts \\(2022–23, 2024, 2025–26;"
+      },
+      {
+        "page": "Source-Manifest.md",
+        "regex": "test-era cohort flags \\(◊\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "◊-flagged in A\\.4"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "◊-flagged in A\\.4"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "◊-flagged cell in A\\.4"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "(?:eleven|thirteen|ten|fourteen|\\b1[0-9]) (?:◊-flagged |generation-sensitive )?cells where a cohort"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pla-zxy-cohort",
+    "claim": "Standard-PLA Z:XY pooled 0.55 over the 41 of 44 rows carrying the ratio (◊); cohorts 0.54 (4) 2024, 0.61 (12) 2025–26, 0.44 (23) undated",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA \\(standard grades\\)\\*\\* \\| 44 \\(37;[^\\n]*\\| 0\\.55 \\(0\\.12–0\\.89\\) ◊ <sub>n 41</sub>"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "standard-PLA Z:XY 0\\.54 \\(4\\) in 2024 and 0\\.61 \\(12\\) in 2025–26 against 0\\.44 \\(23\\) undated"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "0\\.55 median of the 41 Z:XY readings"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "standard PLA 0\\.44 on the undated early cohort and 0\\.61 on 2025–26"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PLA 0\\.55 \\(44 standard-grade rows, 41 of them carrying the ratio\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "median 0\\.55 across the 41 standard unfilled-PLA rows carrying the ratio"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "PLA at 0\\.55 \\(n = 41\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "standard PLA at 0\\.55"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "standard[- ]PLA[^.\\n]{0,60}Z:XY[^.\\n]{0,20}0\\.5[0-46-9]\\b(?! \\()"
+      }
+    ],
+    "note": "Observed drift not registrable as must_not because it is present: FDM-Part-IV-Styrenics-Family.md line 94 quotes 'standard PLA at 0.55 (n = 44)' — the Z:XY cell's n is 41 (44 is the row count).",
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-abs-zxy-cohort",
+    "claim": "ABS-bucket Z:XY pooled 0.45 (0.23–0.72, n 16, two PC/ABS included, ◊); cohorts 0.36 (6) 2024, 0.48 (5) 2025–26, 0.54 (3) undated — no monotone rig drift",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS\\*\\* \\| 16 \\(16;[^\\n]*\\| 0\\.45 \\(0\\.23–0\\.72\\) ◊"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS Z:XY 0\\.36 \\(6\\) in 2024 against 0\\.48 \\(5\\) in 2025–26 and 0\\.54 \\(3\\) undated — no monotone rig drift"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "ABS reading 0\\.36 on its 2024 cohort and 0\\.54 undated"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "ABS 0\\.45 \\(n=16\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "ABS bucket \\(two PC/ABS alloys included[^)]*\\) at a median 0\\.45 \\(n = 16\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "ABS bucket spans 0\\.23 to 0\\.72"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-petg-zxy-izod-cells",
+    "claim": "PETG (32 rows, 27 products) pooled Z:XY 0.49 (◊) and printed Izod 3.7 (2.1–5.7, ◊); Izod cohorts 3.7 (9) 2024 vs 2.5 (12) 2025–26",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PETG\\*\\* \\| 32 \\(27;[^\\n]*\\| 0\\.49 \\(0\\.18–0\\.74\\) ◊[^\\n]*\\| 3\\.7 \\(2\\.1–5\\.7\\) ◊"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Izod 3\\.7 \\(9\\) in 2024 against 2\\.5 \\(12\\) in 2025–26"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "unfilled median 3\\.7 \\(n = 32\\)"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "32 unfilled PETG rows span 2\\.1–5\\.7 kJ/m<sup>2</sup> with a median of 3\\.7"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "0\\.49 median for unfilled PETG"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PETG 0\\.49 \\(n=32\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "unfilled PETG at 0\\.49 \\(n = 32\\)"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "0\\.49 for PETG \\(n = 32\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PETG 3\\.7 \\(n = 32\\)"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "printed PETG \\(3\\.7, n = 32\\)"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PETG[^.\\n]{0,40}Izod[^.\\n]{0,30}\\b3\\.[0-68-9] \\(n = 32\\)"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-petg-deformation-cell",
+    "claim": "PETG deformation onset 65 °C (61–74) over 29 of 32 rows; genuine PETG (28 of 31) medians 64.5 °C with the 74 °C top set by Extrudr's PCTG filed under PETG",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PETG\\*\\* \\|[^\\n]*\\| 65 \\(61–74\\) <sub>n 29</sub>"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "median of 64\\.5 °C across the 28 of 31 genuine PETG rows"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "29 of its 32 rows carrying a reading because the dataset files Extrudr's PCTG under PETG"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "65 °C median \\(61–74 °C observed\\) for unfilled PETG"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "64\\.5 °C median for unfilled PETG"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "PETG row at 65 °C and its PCTG row at 94 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PETG[^.\\n]{0,60}65 °C \\(61–7[0-9], n = 32\\)"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pla-deformation-cell",
+    "claim": "Standard-PLA deformation onset 53 °C (48–70) over the 28 of 44 rows carrying the reading",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA \\(standard grades\\)\\*\\*[^\\n]*\\| 53 \\(48–70\\) <sub>n 28</sub>"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "44 standard-PLA rows \\(28 of them carrying a deformation-temperature measurement\\)"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "53 °C median \\(48–70 °C\\) across the 28 of Table A\\.4's 44 standard PLA rows"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "runs 48–70 °C and puts only one of its 28 measured rows above 65 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "53 °C median for the 28 standard-grade unfilled PLA rows"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "standard-PLA median of 53 °C, range 48–70, n = 28"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "53 °C[^.\\n]{0,80}n = 44"
+      },
+      {
+        "page": "*",
+        "regex": "48–70[^.\\n]{0,40}n = 44"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pa-cf-cells-cohort",
+    "claim": "PA-CF (n 13) pooled Z:XY 0.35 (0.16–0.57) ◊, Izod 20.6 ◊, 30 s flexural 2936 (n 12) ◊; 2024 vs 2025–26 cohorts 0.39 (3)/0.25 (6), 15.6/20.8, 1761/2936",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA-CF\\*\\* \\| 13 \\(13;[^\\n]*\\| 0\\.35 \\(0\\.16–0\\.57\\) ◊[^\\n]*\\| 20\\.6 \\(3\\.2–56\\.4\\) ‡ ◊ \\| 2936 \\(1089–4606\\) ◊ <sub>n 12</sub>"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA-CF Z:XY 0\\.39 \\(3\\) against 0\\.25 \\(6\\), Izod 15\\.6 \\(3\\) against 20\\.8 \\(6\\) and flexural 1761 \\(3\\) against 2936 \\(6\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA-CF bucket \\(20\\.6, n = 13"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "0\\.35 across thirteen nylon-CF grades \\(0\\.16–0\\.57, n = 13\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PA-CF 0\\.35 \\(n=13, interquartile 0\\.29–0\\.48\\)"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "PA-CF median \\(2936 MPa, n = 12\\)"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PA-CF[^.\\n]{0,40}2936 MPa, n = 13"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-unfilled-pa-zxy",
+    "claim": "Unfilled-PA Z:XY 0.78 (0.59–1.05, n 4) — highest multi-product median in A.4, not a family value; the 1.05 top row was a soft, hinged specimen",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA \\(unfilled\\)\\*\\* \\| 4 \\(4;[^\\n]*\\| 0\\.78 \\(0\\.59–1\\.05\\)"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "median 0\\.78 across four unfilled nylons \\(0\\.59–1\\.05, n = 4\\)"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "The top ratio — 1\\.05, layer adhesion exceeding tensile"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "median Z:XY 0\\.78 across four products, range 0\\.59–1\\.05"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "at 0\\.78 across four products \\(Table A\\.4\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "unfilled PA and PVDF, rest on n = 4 and n = 1"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pc-izod-bimodal-cohort",
+    "claim": "PC/PC-blend printed Izod pooled 3.9 (n 14, ◊) describes the breaking grades only — five of fourteen hinged; cohorts 1.7 (3) 2024 vs 41.1 (7) 2025–26 are a specimen-generation change; flexural 1577 (n 10, ◊), cohorts 1932 (3) vs 1535 (7)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC / PC blends\\*\\* \\| 14 \\(14;[^\\n]*\\| 3\\.9 \\(1\\.7–145\\.7\\) ‡ ◊ \\| 1577 \\(1089–1996\\) ◊ <sub>n 10</sub>"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "1\\.7 \\(3\\) in 2024 against 41\\.1 \\(7\\) in 2025–26"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "flexural cohorts read 1932 \\(3\\) against 1535 \\(7\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "five of its fourteen rows hinged rather than broke"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "five of the PC row's fourteen"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC row \\(3\\.9, n = 14\\)"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "printed-Izod median is 3\\.9 kJ/m<sup>2</sup>"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "cohort medians 41\\.1 against 1\\.7"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "max 1996 MPa, n = 10"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PC[^.\\n]{0,40}Izod[^.\\n]{0,40}\\b3\\.9 \\(n = 1[0-35-9]\\)"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pc-deformation-cells",
+    "claim": "Deformation onset: PC/PC blends 105 °C (91–170) over 13 of 14 rows; PC-CF 164 °C (110–206, n 6); same-brand pairs 3DO 170→183 and Prusament 150→165",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC / PC blends\\*\\*[^\\n]*\\| 105 \\(91–170\\) <sub>n 13</sub>"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF\\*\\* \\| 6 \\(6;[^\\n]*\\| 164 \\(110–206\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "six CF-filled PC products spanning 110–206 °C with a 164 °C median"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF 164 °C \\(110–206, n = 6\\)"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "medians 105 and 164 °C \\(13 of the 14 unfilled rows and all 6 CF rows"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "13 of its 14 rows carrying a value\\) returns a median of 105 °C over a 91–170 °C range"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "median deformation onset of 164 °C against 105 °C for the thirteen unfilled PC and PC-blend rows"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "3DO PC 170 °C against 3DO PC-CF 183 °C[^.]*Prusament PC Blend 150 °C against PC Blend CF 165 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PC blends? 105 °C \\(91–170, n = 14\\)"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pc-cf-izod-zxy",
+    "claim": "PC-CF (n 6) printed Izod 7.7 (5.4–18.7) sits under A.2's 15–30 cell; Z:XY 0.35 (0.14–0.72) against 0.51 for the fourteen unfilled PC rows",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF\\*\\*[^\\n]*\\| 0\\.35 \\(0\\.14–0\\.72\\) \\| 164 \\(110–206\\) \\| 7\\.7 \\(5\\.4–18\\.7\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "run 5\\.4–18\\.7 kJ/m<sup>2</sup> with a 7\\.7 median"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF \\(7\\.7 against 15–30\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF \\(7\\.7, n = 6\\)"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "at 0\\.35 across six PC-CF products against 0\\.51 across the fourteen non-fiber PC rows"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PC 0\\.51 \\(n=14\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-abs-asa-izod",
+    "claim": "Printed Izod: ABS bucket 26.0 (n 16, includes two PC/ABS; 24.7 across the fourteen straight-ABS rows) and ASA 21.8 (n 11), both ‡-censored at the top",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS\\*\\* \\| 16 \\(16;[^\\n]*\\| 26\\.0 \\(9\\.0–165\\.4\\) ‡"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ASA\\*\\* \\| 11 \\(11;[^\\n]*\\| 21\\.8 \\(11\\.8–74\\.2\\) ‡"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS \\(26\\.0 against 15–25, or 24\\.7 across the fourteen straight-ABS rows"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS \\(26\\.0, n = 16, against 15–25"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ASA \\(21\\.8, n = 11\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "median 24\\.7 kJ/m<sup>2</sup> \\(n = 14"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "ASA grades at 21\\.8 kJ/m<sup>2</sup> \\(n = 11\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "ABS 26\\.0 kJ/m² \\(n = 16"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "ASA 21\\.8 \\(n = 11\\)"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "printed ABS \\(26\\.0, n = 16\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-ppa-cells",
+    "claim": "PPA-CF (n 8, 2024–26) deformation 221 °C (210–225, below the 230 °C censor), Z:XY 0.38 (0.22–0.41), Izod 6.7 (5.2–10.3), 30 s flexural 6320; unfilled PPA is one Siraya spool at 87 °C",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPA-CF\\*\\* \\| 8 \\(8; 2024–26\\) \\| 0\\.38 \\(0\\.22–0\\.41\\) \\| 221 \\(210–225\\) \\| 6\\.7 \\(5\\.2–10\\.3\\) \\| 6320 \\(4606–7484\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPA \\(unfilled\\)\\*\\* \\| 1 \\(1; 2025–26\\) \\| 0\\.24 \\| 87 \\| 3\\.5 \\| 2218"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "unfilled PPA row is a single Siraya spool"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPA-CF \\(6\\.7, range 5\\.2–10\\.3, n = 8"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "eight PPA-CF products span 210–225 °C, median 221 °C, at n = 8"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "unfilled Fibreheart PPA reached deformation onset at 87 °C against 222 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PPA-CF 0\\.38 \\(n=8, range 0\\.22–0\\.41\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pps-cells",
+    "claim": "PPS-CF (n 3, 2025–26) deformation 230 °C right-censored (†), Izod 9.2 (4.4–10.7), flexural 5988 (3326–6653); unfilled PPS (n 3) 210 °C (180–215), Izod 4.1 ‡, flexural 1932 (982–2065); Z:XY medians 0.29 vs 0.30",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPS-CF\\*\\* \\| 3 \\(3; 2025–26\\) \\| 0\\.30 \\(0\\.22–0\\.44\\) \\| 230 \\(230–230\\) † \\| 9\\.2 \\(4\\.4–10\\.7\\) \\| 5988 \\(3326–6653\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPS\\*\\* \\| 3 \\(3; 2025–26\\) \\| 0\\.29 \\(0\\.13–0\\.42\\) \\| 210 \\(180–215\\) \\| 4\\.1 \\(3\\.4–57\\.6\\) ‡ \\| 1932 \\(982–2065\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "9\\.2 kJ/m<sup>2</sup> median over a 4\\.4–10\\.7 range at n = 3"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "right-censored near 230 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "All three PPS-CF products in the MyTechFun set \\(n = 3\\) report exactly 230 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "180–215 °C against a right-censored ≥230 °C for the CF grades, and the 30-second secant flexural modulus to 982–2065 MPa against 3326–6653 MPa"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "4\\.4–10\\.7 kJ/m<sup>2</sup> across the three PPS-CF products"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "the two medians, 0\\.29 and 0\\.30, are indistinguishable"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PPS-CF[^.\\n]{0,80}\\b(?:22[0-9]|23[1-9]) °C (?:median|deformation)"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-zxy-anisotropy-bands",
+    "claim": "Z:XY-derived planning bands: Z commonly 35–60% of XY unfilled (median 0.48, n 134) and 30–50% fiber-filled (median 0.41, n 103); 238 rows carry the ratio (dataset median 0.44)",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "35–60% of XY for unfilled polymers and 30–50% for fiber-reinforced grades — medians 0\\.48 and 0\\.41"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "n = 134 unfilled rows and 103 filled rows carrying the ratio"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "unfilled median across 134 measured rows is 0\\.48"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "filled median is 0\\.41 across 103 filled rows"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Plan fiber-filled Z at 30–50% of XY"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "35–60% unfilled, 30–50% fiber-filled"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "median 0\\.41 across 103 measured fiber-filled rows"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "planning band of 35–60% of XY"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "35–60% Z-to-XY band"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "30–50% band sits at its optimistic edge for nylon-CF"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "238 rows carrying a Z:XY ratio"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "238 rows that carry the ratio"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "0\\.44 dataset median \\(n = 238\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "basis for the revised anisotropy bands in §1\\.4 and §3\\.1"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "60–85%"
+      },
+      {
+        "page": "*",
+        "regex": "40–60% of XY"
+      },
+      {
+        "page": "*",
+        "regex": "Z typically lands between (?:[4-9]\\d|\\d)% and [6-9]\\d%(?! of XY[^.]{0,10}\\. In the MyTechFun)"
+      },
+      {
+        "page": "*",
+        "regex": "\\b(?!35–60)\\d{2}–\\d{2}% of XY for unfilled"
+      }
+    ],
+    "source": "MyTechFun 2026-07-16 working set (D.1); §1.4, §3.1, §31.3 — re-based July 2026 from 60–85% / 40–60%",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-hinge-threshold-40",
+    "claim": "Printed-Izod values above ~40 kJ/m² are hinged non-breaks, not energies; ‡ rows: five of PC's 14, four of ABS's 16, three of ASA's 11, three of PLA's 44, one each in heat-modified PLA, unfilled PA, PA-CF and PPS; 19 of 138 unfilled vs 1 of 103 filled rows did not break",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Impact values above roughly 40 kJ/m² are non-breaks"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "read every value above roughly 40 kJ/m<sup>2</sup> as \\\"did not break\\\""
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "five of the PC row's fourteen, four of ABS's sixteen, three of ASA's eleven and three of standard PLA's forty-four, with one apiece in the heat-modified PLA, unfilled PA, PA-CF and PPS rows"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "a value above ~40 kJ/m<sup>2</sup> is a specimen that hinged rather than broke"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "five of those 25 rows sit above the ~40 kJ/m<sup>2</sup> mark"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "hinge threshold near 40 kJ/m<sup>2</sup> means \\\"did not break\\\""
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "Izod above the ~40 kJ/m<sup>2</sup> threshold at which specimens hinge"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "printed-Izod values above ~40 kJ/m² are specimens that hinged rather than broke"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "19 of 138 unfilled rows did not break against 1 of 103 fiber-filled"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "above (?:roughly |~)?(?:[5-9]\\d|[1-3]\\d) kJ/m(?:²|<sup>2</sup>)[^.\\n]{0,40}(?:hinged|did not break|non-break)"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "measured-secant-flex-validity",
+    "claim": "A.4's flexural column is a 30 s secant under 1.25 kgf (includes creep); only 23 rows (22 products) carry the true ISO 178 three-point test; E = FL³/48Iδ reproduces 199 of 205 rows, the six misses being drag-fill duplicates the generator drops; set median 2065 MPa",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "30-second secant modulus computed from mid-span deflection under a 1\\.25 kgf load"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "present on 23 rows \\(22 products\\) from 2025 onward"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "for 199 of the 205 rows in the working set that carry it — the six misses being the drag-fill duplicates"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "23 rows of the 242-row working set — 22 distinct products"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "six of its cells \\(Spectrum ASA-X CF/GF and ASA Kevlar, LDO ABS/ASA/ASA-CF\\) repeat three values across paired rows and are drag-fill artifacts"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "confirmed here for one property on 22 products"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "fourth-lowest of the 199 rows carrying that column once Table A\\.4's six drag-fill duplicates are set aside, against a 2065 MPa set median"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "30-second flexural modulus at 2529 MPa against 2065 MPa for the standard-PLA row"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\b(?!23 rows)\\d{2} rows \\(\\d{2} products\\) from 2025 onward"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-pla-cf-cells-cohort",
+    "claim": "PLA-CF (n 6) Z:XY 0.44 (0.29–0.61), deformation 61 °C (50–65), Izod 5.1, 30 s flexural 2529 (◊: 2529 (2) 2024 vs 3742 (3) undated); Bambu PLA Basic 2303 → PLA-CF 3742 same-video pair",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA-CF\\*\\* \\| 6 \\(6;[^\\n]*\\| 0\\.44 \\(0\\.29–0\\.61\\) \\| 61 \\(50–65\\) \\| 5\\.1 \\(4\\.1–13\\.0\\) \\| 2529 \\(1761–3992\\) ◊"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA-CF flexural 2529 \\(2\\) in 2024 against 3742 \\(3\\) undated"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "61 °C median \\(50–65 °C, n = 6\\) against standard PLA's 53 °C"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "median Z:XY falls from 0\\.55 to 0\\.44 and median printed Izod from 6\\.1 to 5\\.1"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "PLA-CF grades \\(0\\.44 median, n = 6\\)"
+      },
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "Bambu Lab PLA Basic 2303 → PLA-CF 3742 MPa"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PLA 6\\.1 \\(n = 44\\) → 5\\.1 \\(CF, n = 6\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "measured-color-repeat-rows",
+    "claim": "Row counts exceed product counts through single-session color studies: PET-GF 7 rows = 2 products (Polymaker PET-GF15 ×6), ASA-CF 9 = 5 (ASA-CF08 ×5), PETG-GF 3 = 2, Polymaker PETG ×5, Bambu PLA Basic ×4; eight products supply the 22 extra rows",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PET-GF\\*\\* \\| 7 \\(2; 2025–26\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ASA-CF\\*\\* \\| 9 \\(5;"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PETG-GF\\*\\* \\| 3 \\(2; 2024–26\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PET-GF row's seven rows are two products, ASA-CF's nine are five, and PETG-GF's three are two"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "eight products contribute the 22 extra rows[^.]*\\(Polymaker PET-GF15 ×6, ASA-CF08 ×5 and PETG ×5, Bambu Lab PLA Basic ×4\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PLA's 44 rows are 37 products and PETG's 32 are 27"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "PET-GF n = 7 rows but only 2 products — six are one Polymaker PET-GF15 in six colors"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "five of the 32 PETG rows are one Polymaker product tested in five colors"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "46 distinct products once the two multi-color sets are collapsed"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PET-GF\\*\\* \\| 7 \\(7;"
+      }
+    ],
+    "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "regulatory-safety-pc-21cfr-177-1580-infant-exclusion",
+    "claim": "21 CFR 177.1580 is a grade- and condition-specific US resin pathway for PC food contact; paragraph (d) excludes infant feeding bottles and spill-proof training cups (closures and lids included) — a resin authorization, not a filament or printed-article approval",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "21 CFR 177\\.1580 permits polycarbonate resins as food-contact articles under stated conditions, paragraph \\(d\\) excluding infant feeding bottles and spill-proof training cups"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "21 CFR 177\\.1580 lists polycarbonate resins as permitted food-contact articles"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "paragraph \\(d\\) excluding infant feeding bottles and spill-proof cups"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "21 CFR 177\\.1580, grade- and condition-specific, with paragraph \\(d\\) excluding infant feeding bottles and spill-proof training cups"
+      },
+      {
+        "page": "Source-Manifest.md",
+        "regex": "21 CFR 177\\.1580 for PC and its infant-feeding exclusions"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\*\\*PC / PC blends\\*\\* \\| (Market )?[Pp]erception"
+      },
+      {
+        "page": "*",
+        "regex": "no (US|U\\.S\\.) food-contact pathway"
+      }
+    ],
+    "source": "D.6: 21 CFR 177.1580 (Polycarbonate resins) rows; Table E.1 PC row and note (d); §15.13",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-eu-bpa-derogations-and-dates",
+    "claim": "EU Regulation 2024/3190 Article 3(2)/Annex II derogations reach only epoxy varnishes and coatings on self-supporting articles above 1,000 L and polysulfone filtration membranes — none covering a polycarbonate article — with transitional periods to 20 July 2026 (repeat-use articles) and 20 January 2028 (professional equipment)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "1,000 L capacity and polysulfone filtration membranes, and transitional periods running to 20 July 2026 for repeat-use articles and to 20 January 2028 for professional equipment"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "transitional periods that ran to 20 July 2026 for repeat-use articles and to 20 January 2028 for professional equipment"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "2024/3190 Article 3\\(1\\) prohibits BPA in food-contact materials, with no derogation covering a polycarbonate article"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "transitional periods to 20 July 2026 for repeat-use articles and to 20 January 2028 for professional equipment"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "narrow Annex II derogations — none reaching polycarbonate articles"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "outright ban"
+      },
+      {
+        "page": "*",
+        "regex": "(a|an|the) derogation (covers|reaches) polycarbonate"
+      },
+      {
+        "page": "*",
+        "regex": "20 July 2025|20 January 2027"
+      }
+    ],
+    "source": "D.6: EU Regulation 2024/3190 + EFSA BPA re-evaluation; Table E.1 note (d); §15.1, §15.13",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-abs-21cfr-177-1020-conditions",
+    "claim": "21 CFR 177.1020 permits ABS copolymer at not more than 11 ppm residual acrylonitrile for all foods except those containing alcohol, only under conditions of use E, F and G of 21 CFR 176.170(c) table 2, and not for beverage containers; the volume routes food-contact work away from ABS",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "21 CFR 177\\.1020 permits ABS copolymer meeting the section's composition, residual-acrylonitrile and extractives limits for all foods except those containing alcohol, only under conditions of use E, F and G"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "not more than 11 ppm in the finished copolymer articles and permits the copolymer as an article or component of articles"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "residual-acrylonitrile \\(not more than 11 ppm in the finished copolymer articles\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "does not authorize these copolymers to fabricate beverage containers"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "food-contact compliance, or when no enclosure is available — PCTG is the easier engineering filament"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\*\\*ABS / ASA\\*\\* \\| n/p"
+      },
+      {
+        "page": "*",
+        "regex": "ABS[^.\\n|]{0,60}no (US|U\\.S\\.|FDA) (food-contact )?pathway"
+      }
+    ],
+    "source": "D.6: 21 CFR 177.1020 row; Table E.1 ABS / ASA row and note (a); §10.10",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-pps-21cfr-177-2490-repeat-use-coatings",
+    "claim": "PPS's own US listing is 21 CFR 177.2490 — coatings or components of coatings of articles for repeated food-contact use, not articles — and the E.1 PPS cell carries no Syensqo Ryton repeat-use claim (held unsourced in D.6 only)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPS resins permitted as coatings or components of coatings of articles intended for repeated food-contact use"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "repeated-use food-contact coatings at 21 CFR 177\\.2490"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "repeated-use food-contact coatings at 21 CFR 177\\.2490"
+      },
+      {
+        "page": "Source-Manifest.md",
+        "regex": "21 CFR 177\\.2490 for PPS"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\*\\*PPS\\*\\* \\|[^\\n]{0,400}Ryton"
+      },
+      {
+        "page": "*",
+        "regex": "177\\.2490[^.\\n|]{0,80}food-contact articles"
+      }
+    ],
+    "source": "D.6: 21 CFR 177.2490 row; Table E.1 PPS row; Table 22.1 note (h); Source-Manifest E.1 row",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-pp-21cfr-177-1520-grade-specific",
+    "claim": "21 CFR 177.1520 is the US olefin-polymer food-contact pathway, authorizing defined grades under stated conditions — not the PP family or any printed article; Centaur PP's food-contact declaration attaches to the natural SKU only",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "21 CFR 177\\.1520 \\(Olefin polymers\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "authorization is grade- and condition-specific, not polymer-family-wide"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "21 CFR 177\\.1520 is the olefin-polymer pathway in the US"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "FormFutura's declarations — food-contact compliant, dishwasher safe, microwaveable — attach to the natural \\(uncolored\\) Centaur PP specifically"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "filament declarations exist \\(Fillamentum, Centaur"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PP is food[- ]safe|polypropylene is food[- ]safe"
+      },
+      {
+        "page": "*",
+        "regex": "Centaur[^.\\n|]{0,120}(FDA|EU)[- ]approved"
+      }
+    ],
+    "source": "D.6: 21 CFR 177.1520 (Olefin polymers) row; §11.1, §11.5; Table E.1 PP row",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-tritan-resin-level-food-contact",
+    "claim": "Eastman Tritan carries FDA 21 CFR food-contact compliance and NSF/ANSI 51/61 listings at the exact-grade resin level, transferring only with a supplier declaration for the exact spool and never to a printed part",
+    "must": [
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Tritan carries FDA 21 CFR food-contact compliance and NSF/ANSI 51/61 listings at the exact-grade resin level"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Eastman's Tritan copolyester carries FDA 21 CFR food-contact compliance and NSF/ANSI 51/61 listings at the exact-grade resin level"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "certifications attach to a specific resin grade, filament SKU, or cleared device-plus-process — never to a polymer name"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PCTG (is|carries) (FDA|NSF)"
+      },
+      {
+        "page": "*",
+        "regex": "certification (transfers|carries over) to (the|a) printed part"
+      }
+    ],
+    "source": "§8.9; Table E.1 Tritan row and Appendix E preamble; D.4 food-contact and biocompatibility entry",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-ppprint-721-iso-10993-5-cytotoxicity-only",
+    "claim": "PPprint P-filament 721 (natural grade) passed in-vitro cytotoxicity per DIN EN ISO 10993-5 on printed material — one test in the ISO 10993 series, not a biocompatibility status; the formulation is not FDA food-contact compliant",
+    "must": [
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "DIN EN ISO 10993-5 — one test in the ISO 10993 series, not a blanket biocompatibility status"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "ISO 10993-5, natural grade \\(PPprint\\) — one in-vitro test, not device biocompatibility"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "in-vitro cytotoxicity pass on printed material per DIN EN ISO 10993-5, one test in the series and not a biocompatibility status"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "721[^.\\n|]{0,120}biocompatible\\b"
+      },
+      {
+        "page": "*",
+        "regex": "ISO 10993[- ]certified"
+      }
+    ],
+    "source": "§11.5, Table 11.4; Table E.1 PP row; PPprint vendor documentation (D.6)",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-medical-pc-steam-121-134",
+    "claim": "Qualified medical PC grades (Makrolon Rx, LEXAN Healthcare) support defined 121 °C steam cycles and some grades 134 °C; ordinary consumer PC filament is not a validated autoclave material and hydrolyzes over repeated cycles",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "qualified medical PC grades support defined 121 °C steam cycles; some grades 134 °C"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "qualified medical PC grades support defined 121 °C cycles and some grades 134 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "qualified medical PC grades support defined 121 °C cycles and some grades 134 °C programs"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "not autoclavable|cannot be autoclaved"
+      },
+      {
+        "page": "*",
+        "regex": "hundreds of (autoclave|steam|sterili)"
+      },
+      {
+        "page": "*",
+        "regex": "PC[^.\\n]{0,40}(never|cannot) (be )?(steam|autoclav)"
+      }
+    ],
+    "source": "D.6: Covestro and SABIC healthcare polycarbonate guides; Table E.1 PC row and note (e); §18.2",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-evonik-pa12-peba-cycle-counts",
+    "claim": "Evonik VESTAMID Care steam-cycle counts by grade: PA12 5–25 (base grades), 25–50 (highest viscosity), 25–100 (glass-bead compound); PEBA under 5 at 40D, 5–25 at 47D, 25–50 at 55–71D; Care ME26 (26D) does not meet the ISO 10993-5 cytotoxicity threshold (53% viability against ≥70%)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA12 \\(Care ML\\) 5–25 for the base grades, 25–50 at the highest viscosity and 25–100 for the glass-bead compound"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "roughly 5–25 for the base grades, 25–50 at the highest viscosity and 25–100 for a glass-bead compound"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "under 5 at 40D, 5–25 at 47D and 25–50 at 55–71D"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "under 5 cycles at 40D up to 25–50 at 55–71D"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Evonik's softest grade \\(26D\\) does not meet the ISO 10993-5 cytotoxicity threshold"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Care ME26 reaches 53% viability"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "EtO fine"
+      },
+      {
+        "page": "*",
+        "regex": "gamma fine|gamma ok"
+      }
+    ],
+    "source": "D.6: Evonik VESTAMID Care medical brochure (2024, EN); Table E.1 PA and PEBA rows and note (c)",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-sterilization-column-screens-not-qualifies",
+    "claim": "Table E.1's sterilization column screens candidates and qualifies nothing: moist heat validated under ISO 17665, EtO under ISO 11135 with residuals under ISO 10993-7, radiation under ISO 11137-1, all on the finished device; no cycle count or validated cycle is recorded for PSU/PPSU or PAEK",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "The sterilization column screens candidates; it qualifies nothing"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Moist heat is validated under ISO 17665; ethylene oxide under ISO 11135, with residuals limited under ISO 10993-7"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "this volume records no published cycle count and no validated cycle for either sulfone"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "a sterilization route the exact grade and finished device can be validated for"
+      },
+      {
+        "page": "Source-Manifest.md",
+        "regex": "ISO 17665, ISO 11135, ISO 10993-7, ISO 11137-1"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PEEK[^.\\n]{0,100}autoclav"
+      },
+      {
+        "page": "*",
+        "regex": "PPSU[^.\\n]{0,80}\\d+ (autoclave|steam)[- ]cycles"
+      }
+    ],
+    "source": "Table E.1 sterilization paragraph; D.6: ISO 17665 / ISO 11135 / ISO 10993-7 / ISO 11137-1 + FDA sterilization overview row; §18.2, §19.4",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-peek-clearance-attaches-to-device",
+    "claim": "Biocompatibility attaches to an implant-grade resin inside a cleared device-plus-process system, not to PEEK filament: Curiteva's cervical interbody was the first FDA-cleared 3D-printed PEEK implant and 3D Systems' cranioplasty the first cleared AM PEEK cranioplasty — two distinct milestones; a prosumer PEEK print carries no biocompatibility status",
+    "must": [
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "A part printed from ordinary PEEK filament on prosumer hardware is not an implant and carries no biocompatibility status"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Curiteva's porous-PEEK cervical interbody system was the first FDA-cleared 3D-printed PEEK implant overall"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "two distinct milestones: first FDA-cleared 3D-printed PEEK implant \\(cervical interbody\\); first cleared AM PEEK cranioplasty"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Implant-grade resin precedent exists only inside cleared device-plus-process systems"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "attach to a resin grade or a cleared device and validated process — not to filament generically"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "biocompatible PEEK filament|PEEK filament is biocompatible|medical-grade PEEK filament"
+      },
+      {
+        "page": "*",
+        "regex": "3D Systems'?[^.\\n|]{0,80}(was|is) the first FDA-cleared 3D-printed PEEK implant"
+      }
+    ],
+    "source": "§19.4; D.6: Curiteva Inspire 510(k) / 3D Systems PEEK cranioplasty row; Table E.1 PEEK / PEKK row; D.4 ISO 10993-1 entry",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-ul94-compound-thickness-rule",
+    "claim": "Every UL94 rating is held by a named compound at a stated thickness and specimen form — Fortron 1140L4 V-0 to 0.38 mm (LOI 47%), ULTEM 1010 UL Recognized 94V-0 at 1.5 mm and 94-5VA at 3 mm — never by the family, and a rated filament confers no rating on a printed part (UL AM recognition covers the recognized process only)",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "every UL94 rating is issued for a specific compound at a stated thickness in a stated specimen form"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Every UL94 rating here is held by a named compound at a stated thickness and specimen form, never by the family"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "a rated filament does not confer a rating on your printed part"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Fortron 1140L4 at V-0 down to 0\\.38 mm with an LOI of 47%"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "ULTEM 1010 resin as UL Recognized 94V-0 at 1\\.5 mm and 94-5VA at 3 mm"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "a grade-and-thickness recognition on the resin rather than a family guarantee or a rating carried by a printed part"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "which no filament rating confers"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "inherently (UL ?94 )?V-0"
+      },
+      {
+        "page": "*",
+        "regex": "V-0 (by|as a) family|family V-0"
+      },
+      {
+        "page": "*",
+        "regex": "(PPS|PEI|PVDF|PC) is (UL ?94 )?V-0\\b"
+      }
+    ],
+    "source": "D.6: SABIC ULTEM 1010 TDS and Celanese Fortron 1140L4 datasheet rows; Table E.1 UL94 column and exact-compound paragraph; §15.13, §18.1, §18.3; Table 22.2",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-kynar-740-v0-iec-not-ul",
+    "claim": "Arkema Kynar 740 (pellet resin, TDS 2026-08-11) reports V-0 burning behavior at nominal 1.5 mm and 0.55 mm under IEC 60695-11-10 with LOI 44% (ASTM D2863) — a test result on a molding grade, not a UL listing and not a filament rating; the earlier distributor figures (1.6 and 0.8 mm, LOI 43%) are retired outside the ledger",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "V-0 at nominal 1\\.5 mm and at nominal 0\\.55 mm under IEC 60695-11-10 — a test result, not a UL listing"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "V-0 burning behavior at nominal 1\\.5 mm and at nominal 0\\.55 mm under IEC 60695-11-10, with a limiting oxygen index of 44%"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "Kynar 740 PVDF — V-0 at nominal 1\\.5 mm and 0\\.55 mm under IEC 60695-11-10, LOI 44%"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "V-0 burning behavior at nominal 1\\.5 mm and at nominal 0\\.55 mm under IEC 60695-11-10, with a limiting oxygen index of 44% \\(ASTM D2863\\)"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "Kynar 740 homopolymer reads 135 °C at 0\\.46 MPa"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "1\\.6 and 0\\.8 mm|oxygen index (of )?43"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "1\\.6 and 0\\.8 mm|oxygen index (of )?43"
+      },
+      {
+        "page": "*",
+        "regex": "Kynar 740[^.\\n|]{0,80}UL[- ]?(listed|Recognized)"
+      }
+    ],
+    "source": "D.6: Arkema Kynar 740 technical data sheet row; Table E.1 PVDF UL94 cell; Table 22.1 note and Table 22.2",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-pom-formaldehyde-no-single-onset",
+    "claim": "POM formaldehyde generation has no single onset temperature: it depends on grade and stabilizer package, melt temperature and residence time (Celanese Hostaform manual), and no per-grade filament SDS establishing a numeric onset is ledgered — the universal 230 °C onset is withdrawn",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "no single onset temperature governs the family: formaldehyde generation depends on the grade and its stabilizer package, on melt temperature, and on residence time"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "No single onset temperature governs the family: formaldehyde generation depends on the grade and its stabilizer package, on melt temperature, and on residence time"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ties formaldehyde formation to excessive thermal stress and residence time in the melt and requires extraction at the machine, publishing no single fuming-onset temperature"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "thermal-stress condition under which formaldehyde generation climbs"
+      },
+      {
+        "page": "Source-Manifest.md",
+        "regex": "requires extraction rather than stating a numeric fuming onset"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "formaldehyde[^.\\n]{0,40}(above|at|from|beyond|past) ~?230"
+      },
+      {
+        "page": "*",
+        "regex": "(above|at|from|beyond|past) ~?230 °C[^.\\n]{0,40}formaldehyde"
+      },
+      {
+        "page": "*",
+        "regex": "universal 230|230 °C onset|onset of 230"
+      }
+    ],
+    "source": "D.6: Celanese Hostaform POM product manual; §5.3, §17.2; Table A.3 POM row; Source-Manifest",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "regulatory-safety-formaldehyde-classification-and-venting",
+    "claim": "Formaldehyde is IARC Group 1, an NTP known human carcinogen, and governed by OSHA 29 CFR 1910.1048 (0.75 ppm 8-h PEL, 2 ppm 15-min STEL, 0.5 ppm action level); POM's control is continuous outdoor venting without exception, not a timed filtration hold, because untreated activated carbon retains formaldehyde poorly",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "IARC Group 1 \\(carcinogenic to humans\\)[^.\\n]{0,200}29 CFR 1910\\.1048, at a 0\\.75 ppm 8-hour PEL, a 2 ppm 15-minute STEL, and a 0\\.5 ppm action level"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "active ventilation to outdoors, without exception \\| continuous vent, not a timed cycle"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "IARC Group 1[^.\\n]{0,200}29 CFR 1910\\.1048"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "the control is a continuous vent rather than a filtration cycle"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "continuous outdoor venting without exception rather than a timed post-print cycle"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "POM\\*?\\*? ?\\|[^\\n]{0,400}\\| (180|300) s"
+      },
+      {
+        "page": "*",
+        "regex": "filtration (is|as) the control[^.\\n]{0,40}formaldehyde"
+      },
+      {
+        "page": "*",
+        "regex": "formaldehyde[^.\\n]{0,60}Group 2"
+      }
+    ],
+    "source": "§5.3, Table 5.1 POM row; §17.2; §26.3 coatings paragraph; D.4 occupational-safety entries",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-fluoropolymer-graded-decomposition",
+    "claim": "Fluoropolymers decompose on a graded schedule: the FluorX PVDF SDS tags hydrogen fluoride among thermal-decomposition products above 315 °C (the thermal-runaway guard figure; Arkema's 375 °C is a TGA result, not an HF threshold, and the retired 290 °C ceiling is gone), while PTFE gives polymer-fume-fever particulate from roughly 300–350 °C, active pyrolysis near 400 °C and HF/carbonyl fluoride from roughly 400 °C",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "hydrogen fluoride among the products of thermal decomposition from ~315 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "HF only on overheat or decomposition \\(≥ ~315 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "polymer-fume fever from particulate, relevant from roughly 300–350 °C, with active pyrolysis near 400 °C and hydrogen fluoride and carbonyl fluoride from roughly 400 °C"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "hydrofluoric acid among the products of thermal decomposition, tagged at above 315 °C"
+      },
+      {
+        "page": "FDM-Part-IX-Specialty-Engineering.md",
+        "regex": "design the thermal-runaway guard around 315 °C"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "polymer-fume-fever risk becoming relevant around 300–350 °C, active pyrolysis near 400 °C, and the more hazardous gases — hydrogen fluoride and carbonyl fluoride — appearing at higher temperatures still, roughly 400 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "degrad\\w* (above|at|around|beyond) 290"
+      },
+      {
+        "page": "*",
+        "regex": "PVDF[^.\\n|]{0,80}290 °C"
+      },
+      {
+        "page": "*",
+        "regex": "(HF|hydrogen fluoride)[^.\\n]{0,40}(above|at|from) 375"
+      },
+      {
+        "page": "*",
+        "regex": "375 °C[^.\\n]{0,40}(HF|hydrogen fluoride)"
+      },
+      {
+        "page": "*",
+        "regex": "PTFE[^.\\n]{0,80}(decompos|fume|toxic)[^.\\n]{0,40}260"
+      },
+      {
+        "page": "*",
+        "regex": "PTFE decomposes (above|at)"
+      }
+    ],
+    "source": "§5.3, Table 5.1 PVDF row; §17.3; §15.7; D.6: 3DXTech FluorX PVDF SDS/product rows and Arkema Kynar performance-characteristics brochure",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "regulatory-safety-dcm-tsca-consumer-prohibition",
+    "claim": "Under EPA's TSCA final rule on methylene chloride (89 FR 39254, May 2024) all US consumer uses of DCM are prohibited and most industrial/commercial uses prohibited or phasing out, with continuing uses under the Workplace Chemical Protection Program; OSHA regulates DCM as a potential occupational carcinogen (29 CFR 1910.1052) and IARC classifies it 2A (Monographs Vol. 110)",
+    "must": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "EPA's TSCA final rule on methylene chloride \\(89 FR 39254, May 2024\\), all consumer uses are prohibited"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "OSHA regulates DCM as a potential occupational carcinogen \\(29 CFR 1910\\.1052\\); IARC classifies it 2A"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "EPA's 2024 TSCA rule has ended lawful US consumer sale of DCM"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "under EPA's 2024 TSCA rule all US consumer uses of DCM are prohibited[^.\\n]{0,200}Workplace Chemical Protection Program"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "\\(29 CFR 1910\\.1052\\), classified IARC 2A, and — under EPA's 2024 TSCA final rule — banned from US consumer sale"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "89 FR 39254 \\(May 2024\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Group 2A — Monographs Volume 110 \\(2017\\)"
+      },
+      {
+        "page": "Source-Manifest.md",
+        "regex": "EPA 2024 TSCA rule"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "hardware[- ]store"
+      },
+      {
+        "page": "*",
+        "regex": "paint stripper"
+      },
+      {
+        "page": "*",
+        "regex": "(DCM|dichloromethane)[^.\\n]{0,60}(readily|widely|freely) available"
+      },
+      {
+        "page": "*",
+        "regex": "IARC (Group )?2B[^.\\n]{0,40}(DCM|dichloromethane)|(DCM|dichloromethane)[^.\\n]{0,60}(Group )?2B"
+      }
+    ],
+    "source": "D.6: EPA methylene chloride final rule and risk-management page, OSHA 29 CFR 1910.1052, IARC dichloromethane rows; Table 26.1 regulatory note; §26.5; §5.3; §15.13",
+    "checked": "August 2026",
+    "volatility": "regulatory"
+  },
+  {
+    "id": "regulatory-safety-limonene-sds-hazard-classes",
+    "claim": "d-Limonene (Redox SDS rev. 6, 26 Jan 2023): Flammable Liquids Category 3 with a 45–48 °C flash point, skin sensitizer (H317), skin irritant (H315), aspiration hazard (H304), and H410 aquatic waste that must not go to drain",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Flammable Liquids Category 3, flash point 45–48 °C; Skin Corrosion/Irritation Category 2 \\(H315\\); Skin Sensitisation Category 1 \\(H317\\); Aspiration Hazard Category 1 \\(H304\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "limonene[^.\\n]{0,80}Category 3 flammable liquid with a 45–48 °C flash point as well as a skin sensitizer \\(H317\\) and an aspiration hazard \\(H304\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "Category 3 flammable liquid with a 45–48 °C flash point, a Category 1 skin sensitizer \\(H317\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "Limonene: Flammable Liquids Category 3, flash point 45–48 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "limonene[^.\\n]{0,80}(non-?flammable|low[- ]hazard|safe solvent)"
+      },
+      {
+        "page": "*",
+        "regex": "limonene is (a )?(safe|mild|benign)"
+      },
+      {
+        "page": "*",
+        "regex": "limonene[^.\\n]{0,60}Category 4 flammable|limonene[^.\\n]{0,60}flash point (43|50|54) °C"
+      }
+    ],
+    "source": "D.6: d-Limonene safety data sheet (Redox, revision 6, 26 Jan 2023); §5.3; §10.4; Table 26.1 HIPS row",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "regulatory-safety-leaded-brass-nozzle-food-contact",
+    "claim": "Standard nozzle brass is a free-machining leaded alloy — UNS C36000 permits 2.5–3.7 wt% Pb, EN 12164 CuZn39Pb3 (CW614N) 2.5–3.5 wt% — so the nozzle alloy is a process variable recorded in every food-contact caveat, with stainless the class vendors position for food-grade work",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Standard nozzle brass is a\\s+free-machining leaded alloy — UNS C36000 permits 2\\.5–3\\.7 wt% Pb"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Standard nozzle brass is a free-machining leaded alloy — UNS C36000 permits 2\\.5–3\\.7 wt% Pb"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "standard brass is free-machining leaded alloy \\(C36000\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "CuZn39Pb3 / CW614N, permits Pb 2\\.5–3\\.5 wt%"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "standard nozzle brass is a free-machining leaded alloy \\(UNS C36000, 2\\.5–3\\.7 wt% Pb\\)"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "brass[^.\\n]{0,60}lead[- ]free"
+      },
+      {
+        "page": "*",
+        "regex": "C36000[^.\\n]{0,40}(3\\.0|4\\.0) wt%"
+      }
+    ],
+    "source": "D.6: UNS C36000 / EN 12164 alloy records and nozzle-vendor stainless positioning row; §4.1; §8.11; Appendix E preamble; Table 22.2",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "regulatory-safety-nitrogen-combustion-hcn",
+    "claim": "Combustion is a separate question from emission: nitrogen-bearing families (ABS/ASA acrylonitrile, every polyamide and PPA, TPU and PEBA) evolve hydrogen cyanide with ammonia and nitrogen oxides on pyrolysis and combustion, fluoropolymers give HF and carbonyl fluoride, and a smoking or burning printer is a leave-the-room-and-ventilate event; stated in §5.3 only (no chapter restates it), so the guard is presence on Part I",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "evolve hydrogen cyanide, together with ammonia and nitrogen oxides, on pyrolysis and combustion"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Fluoropolymers under the same conditions give hydrogen fluoride and carbonyl fluoride"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "leave-the-room-and-ventilate event"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "combustion products[^.\\n]{0,80}(benign|harmless|ordinary) (for|across) (all|every)"
+      },
+      {
+        "page": "*",
+        "regex": "no special fire risk"
+      },
+      {
+        "page": "*",
+        "regex": "(ABS|nylon|TPU)[^.\\n]{0,60}burns? (cleanly|harmlessly)"
+      }
+    ],
+    "source": "§5.3 (Review 2026-08-18 majors: combustion products stated by product class)",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "process-pc-anneal-vendor-schedules",
+    "claim": "PC stress-relief anneal is per vendor: PolyMax PC 90 °C for 2 h; Bambu PC / PC FR 85–100 °C for 6–12 h; ceiling is the grade's own Tg minus 10–15 °C (94–130 °C across the 109–145 °C Tg spread), not a family constant",
+    "must": [
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "PolyMax PC 90 °C for 2 h \\(stress relief\\); Bambu PC and PC FR 85–100 °C for 6–12 h"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "109–145 °C T<sub>g</sub> spread it runs roughly 94–130 °C"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PC blends\\*\\* \\| Stress relief \\| 85–100 \\(PolyMax 90 for 2 h; Bambu 85–100 for 6–12 h\\)"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "85–100 °C for PC blends for 2–12 hours per vendor"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "100 °C is the practical upper bound"
+      }
+    ],
+    "source": "§15.11 (Polymaker PolyMax PC page; Bambu PC / PC FR TDS), §26.4, Table 26.2",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-ppa-anneal-product-specific",
+    "claim": "PPA annealing has no family schedule: unfilled Siraya Fibreheart 80–100 °C for 4–8 h with natural cool-down; CF/GF per TDS (Raise3D 80–100; Qidi 80–100; Siraya PPA-GF 90; Bambu PPA-CF 120–140); Siraya HDT @0.45 MPa 84.5 → 192 °C (CF), 84 → 185 °C (GF) while Charpy falls ~40% (11 → 6.3, 12.2 → 7.1 kJ/m²); annealed Z strength is not a documented gain",
+    "must": [
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "80–100 °C for 4–8 hours with a natural cool-down"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "from 84\\.5 to 192 °C HDT at 0\\.45 MPa"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "11 to 6\\.3 kJ/m<sup>2</sup>"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "80–100 °C for 4–8 hours with a natural cool-down"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PPA unfilled \\(Siraya\\)\\*\\* \\| Crystallinity \\| 80–100, natural cool-down \\| 4–8"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "Raise3D 80–100; Qidi 80–100; Siraya PPA-GF 90; Bambu PPA-CF 120–140"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "84\\.5 → 192 °C \\(CF\\) and 84 → 185 °C \\(GF\\)"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "HDT and Z-strength gains"
+      },
+      {
+        "page": "*",
+        "regex": "Crystallinity \\| 100–120 \\(Bambu"
+      }
+    ],
+    "source": "§14.9 (Siraya Fibreheart PPA / PPA-CF / PPA-GF sheets; Raise3D, Qidi, Bambu TDS), §3.6, Table 26.2",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pps-cf-anneal-product-specific",
+    "claim": "PPS-CF annealing is product-specific, no family schedule: Polymaker Fiberon PPS-CF10 125 °C for 16 h; Bambu PPS-CF 180–220 °C for 6–12 h; the ~120–130 °C figure is cold-crystallization/annealing behavior and ~219–220 °C melt crystallization, neither a chamber requirement",
+    "must": [
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "125 °C for 16 h"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "180–220 °C for 6–12 h"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Read ~120–130 °C as annealing behavior and ~219–220 °C as cooling behavior"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "Fiberon PPS-CF10: 125; Bambu: 180–220"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "Holds the 180–200 °C heat envelope"
+      },
+      {
+        "page": "*",
+        "regex": "falls off above ~80 mm"
+      }
+    ],
+    "source": "§18.1 (Polymaker Fiberon PPS-CF10 TDS; Bambu PPS-CF TDS), Table 26.2",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-peek-crystallinity-bands",
+    "claim": "PEEK has three separate bands: ThermaX PEEK printability window 375–410 °C nozzle / 130–145 °C bed / 120 °C 4 h drying / chamber 70–140 °C recommended 'if possible'; full-crystallinity chamber 150–200 °C (industrial); post-print anneal ~160–200 °C for 2–4 h with 200 °C typical, 1–3% shrink; 85–110 °C chambers sit above the 65 °C Tier 3 ceiling and still need the anneal",
+    "must": [
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "375–410 °C nozzle, a 130–145 °C bed, drying at 120 °C for 4 h"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Active chamber temperatures of 150–200 °C during printing"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "~160–200 °C for 2–4 hours; a 200 °C hold is typical"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "65 °C Tier 3 chamber ceiling"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ThermaX PEEK 375–410 \\(D\\.6\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "150–200 \\(§19\\.1\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ThermaX PEEK 120 °C, 4 h"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PEEK, PEKK\\*\\* \\| 120–130 \\| ≥4"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PEEK\\*\\* \\| Crystallinity \\| 160–200 \\(typical: 200\\) \\| 2–4"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "380–440"
+      },
+      {
+        "page": "*",
+        "regex": "active 85\\+"
+      },
+      {
+        "page": "*",
+        "regex": "active chamber >=85"
+      }
+    ],
+    "source": "§19, §19.1 (3DXTech ThermaX PEEK page — D.6), Table A.3, Table 3.1, Table 26.2",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pei-9085-cf-window",
+    "claim": "CarbonX PEI 9085+CF: 365–390 °C nozzle, 140–160 °C bed, 120 °C for 4 h drying, hardened nozzle ≥0.4 mm at layers ≥0.25 mm; chamber recommended with no published temperature so the volume carries no chamber floor; Tier 4 because nozzle and bed exceed the Tier 3 envelope (350 °C nozzle, 120 °C bed)",
+    "must": [
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "CarbonX PEI 9085\\+CF 365–390 °C on 140–160 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "PEI 9085-CF\\*\\*[^\\n]*365–390 \\(CarbonX PEI 9085\\+CF"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PEI 9085-CF\\*\\* \\| 365–390"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "140–160 \\(CarbonX PEI 9085\\+CF — D\\.6\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "120 °C, 4 h \\(CarbonX PEI 9085\\+CF — D\\.6\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Tier 3 envelope defined in §4 \\(nozzle to 350 °C, bed ≤120 °C\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "120 °C, 4 h for both 9085 grades"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "350–390"
+      },
+      {
+        "page": "*",
+        "regex": "PEI[^\\n|]{0,40}\\| 130–150"
+      },
+      {
+        "page": "*",
+        "regex": "130–150 °C, 4–[68] h"
+      }
+    ],
+    "source": "§18.3, Table 18.1, Table A.3 note *, Table 3.1 (3DXTech CarbonX PEI 9085+CF page — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pps-cf-print-window",
+    "claim": "PPS-CF: 320–350 °C nozzle, 80–120 °C bed; chamber product-dependent — none (Polymaker Fiberon PPS-CF10, Flashforge) to 60–90 °C (Bambu); drying per TDS — Bambu 100–140 °C for 8–12 h, Flashforge 120 °C for ≥8 h, so a generic 80–110 °C / 6–8 h cycle under-dries",
+    "must": [
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Nozzle 320–350 °C; bed 80–120 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Bambu PPS-CF specifies 60–90 °C"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Bambu specifies 100–140 °C for 8–12 h and Flashforge 120 °C for ≥8 h"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "PPS-CF\\*\\*[^\\n]*\\| 320–350 \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PPS-CF\\*\\* \\| 320–350 \\| 80–120 \\| product-dependent: none \\(Polymaker, Flashforge\\) to 60–90 \\(Bambu\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Bambu PPS-CF specifies 100–140 °C for 8–12 h and Flashforge PPS-CF 120 °C for ≥8 h"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PPS-CF\\*\\* \\| G10 garolite[^\\n]*Bambu specifies 60–90 °C"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PPS[^\\n|]{0,40}\\|\\s*80–110 \\|"
+      }
+    ],
+    "source": "§18.1, Table 18.1, Table A.3, Table 3.1, Table 24.1 (Bambu, Flashforge, Polymaker PPS-CF TDSs — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-ppa-cf-bed-chamber-drying-per-vendor",
+    "claim": "PPA-CF/GF process figures are per vendor, not a family band: bed 65–120 °C (Raise3D 65–80; Qidi 70–90; Flashforge 80–100; Bambu 100–120; 3DXTech 110–120); chamber 50–80 °C active where specified (Bambu PPA-CF 50–80; Siraya PPA-GF 60–80) while 3DXTech and Flashforge print with none; the ~80 mm Z-height chamber threshold is withdrawn; drying 80–140 °C / 4–12 h brand-split — Siraya 80–100 °C 4–6 h, Bambu 100–140 °C 8–12 h, never above the spool's rating",
+    "must": [
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "65–120 per vendor sheet \\(Raise3D 65–80; Qidi 70–90; Flashforge 80–100; Bambu 100–120; 3DXTech 110–120\\)"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "50–80 °C active where specified \\(Bambu 50–80\\)"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "up to 100–140 °C for 8–12 hours"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "Siraya Fibreheart PPA calls for 80–100 °C for 4–6 hours"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "65–120 per vendor sheet \\(Raise3D 65–80; Qidi 70–90; Flashforge 80–100; Bambu 100–120; 3DXTech 110–120\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Bambu PPA-CF 50–80; Siraya PPA-GF 60–80"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "80–140 °C, 4–12 h \\(d\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PPA, PPA-CF, PPA-GF\\*\\* \\| 80–140 \\(brand-dependent\\) \\| 4–12"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "\\(Siraya\\) 80–100 °C, 4–6 h; high-melting engineering grades \\(Bambu PPA-CF\\) 100–140 °C, 8–12 h"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PPA / PPA-CF / PPA-GF\\*\\*[^\\n]*65–120"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "55–65 °C active"
+      },
+      {
+        "page": "*",
+        "regex": "active 55–65"
+      },
+      {
+        "page": "*",
+        "regex": "PPA-CF / GF\\*\\* \\| 280–320 \\| 90–120"
+      },
+      {
+        "page": "*",
+        "regex": "falls off above ~80 mm"
+      },
+      {
+        "page": "*",
+        "regex": "do not exceed 160 °C"
+      }
+    ],
+    "source": "Table 14.7, §14.8, Table A.3 + note (d), Table 3.1, Table 24.1 (Raise3D, Qidi, Flashforge, Bambu, 3DXTech, Siraya PPA sheets — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-nylon-drying-and-pa-cf-grades",
+    "claim": "Aliphatic nylon drying: PA12/PA612 70–80 °C for 8–12 h; PA6/PA66 80–90 °C for 10–16 h (spool deforms above 90 °C); PA-CF/GF is a named-grade spread rather than a band — Polymaker PA6-CF20 bed 40–50 °C, room-temperature chamber, 100 °C 10 h; Bambu PA6-GF bed 80–100 °C, 45–60 °C active chamber, 80 °C 8–12 h; Prusament PA11-CF bed 110 ± 10 °C",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PA12, PA612\\*\\* \\| 70–80 \\| 8–12"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PA6, PA66\\*\\* \\| 80–90 \\| 10–16"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "80–90 °C, 10–16 h \\| 70–80 °C, 8–12 h"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "Polymaker PA6-CF20: 40–50; Bambu PA6-GF: 80–100; Prusament PA11-CF: 110 ± 10"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "Polymaker PA6-CF20: 100 °C, 10 h; Bambu PA6-GF: 80 °C, 8–12 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA12 / 612 / 11\\*\\* \\| 245–275 \\| 70–90[^\\n]*\\| 70–80 °C, 8–12 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PA6\\*\\* \\| 260–280 \\| 90–110 \\| passive 40–50 \\| 80–90 °C, 10–16 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Polymaker PA6-CF20: 40–50; Bambu PA6-GF: 80–100; Prusament PA11-CF: 110 ± 10"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Polymaker PA6-CF20: 100 °C, 10 h; Bambu PA6-GF: 80 °C, 8–12 h"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PA-CF / GF\\*\\* \\| 265–295 \\| 90–110"
+      },
+      {
+        "page": "*",
+        "regex": "active 55 °C for large parts"
+      },
+      {
+        "page": "*",
+        "regex": "\\| 60–85 \\|"
+      }
+    ],
+    "source": "Table 3.1, Table 13.3, Table A.3 (Polymaker Fiberon PA6-CF20 TDS V1.1; Bambu PA6-GF TDS V1.0; Prusament PA11-CF — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pc-family-window",
+    "claim": "PC blends 260–290 °C nozzle / 100–115 °C bed / 80–100 °C 6–8 h drying, chamber per product (Bambu PC 45–60 °C active, TDS V2.0; PolyMax PC 70–100 °C closed chamber; passive ~40–50 °C only where nothing is published); PC-CF/GF 275–300 °C with Ultrafuse PC GF30 at 280–330 °C on a ≥0.6 mm nozzle and 80–100 °C bed, drying 90–110 °C 8–10 h",
+    "must": [
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "260–290 °C nozzle and 100–115 °C bed"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "Bambu PC 45–60 °C active \\(TDS V2\\.0\\)"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "PolyMax PC 70–100 °C closed chamber"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "Ultrafuse PC GF30: 280–330, nozzle ≥ 0\\.6 mm"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "PC at 80–100 °C for 6–8 h and the reinforced grades at 90–110 °C for 8–10 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC blend\\*\\* \\| 260–290 \\| 100–115 \\| per product"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Bambu PC 45–60 active \\(TDS V2\\.0\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Ultrafuse PC GF30 280–330"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PC-CF / GF\\*\\*[^\\n]*\\| 90–110 °C, 8–10 h \\|"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PC, PC blends\\*\\* \\| 80–100 \\| 6–8"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PC-CF, PC-GF\\*\\* \\| 90–110 \\| 8–10"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PC blend\\*\\* \\| 260–290 \\| 100–115 \\| passive 40–50 \\|"
+      }
+    ],
+    "source": "§15.3, §15.9, Table 15.6, Table A.3, Table 3.1 (Bambu PC TDS V2.0; Polymaker PolyMax PC page; BASF Ultrafuse PC GF30 — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-styrenic-window",
+    "claim": "ABS/ASA 240–270 °C nozzle (filled and PC-blended grades to 280 °C); ABS bed 90–110 °C, ASA 75–110 °C brand-dependent (PolyLite ASA 75–95); ABS passive chamber 40–50 °C; HIPS 230–250 °C on 100–110 °C; drying 60–70 °C for 4–6 h",
+    "must": [
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "240–270 °C \\(filled and PC-blended grades to 280 °C\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "75–110 °C \\(brand-dependent; PolyLite ASA 75–95\\)"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "enclosed, passive 40–50 °C"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "\\| 230–250 °C \\|"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "ABS / ASA\\*\\* \\| 240–270 \\(filled and PC-blended grades to 280 — Table 10\\.3\\) \\| 90–110 \\(ASA brand-dependent to 75 — Table 10\\.3\\) \\| enclosed; ABS passive 40–50"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "HIPS\\*\\* \\| 230–250 \\| 100–110 \\| enclosed \\| 60–70 °C, 4–6 h"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "ABS, ASA, HIPS\\*\\* \\| 60–70 \\| 4–6"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "ABS / ASA\\*\\* \\| 240–270 \\| 90–110"
+      }
+    ],
+    "source": "Table 10.3 + note (c) (Polymaker PolyLite ASA guidance), Table A.3 + note (g), Table 3.1",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pp-variant-window",
+    "claim": "PP by variant: unfilled 200–270 °C nozzle, GF 230–260, CF 240–280 (Braskem 240–260; Prusament 260–280); chamber unfilled beneficial 25–50 °C, GF optional 25–50, CF not required/ambient; unfilled bed 20–105 °C set by adhesion strategy; drying unfilled not required, GF/CF per TDS with some specifying 60–80 °C for 4–6 h",
+    "must": [
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "\\| 200–270 \\| 230–260 \\| 240–280 \\(Braskem 240–260; Prusament 260–280\\)"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "Chamber temp \\(°C\\)\\*\\* \\| 25–50 \\| 25–50 \\| ambient"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "some brands specify 60–80 °C for 4–6 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PP family\\*\\* \\| 200–280 \\| 20–105 \\| variant-dependent \\(Table 11\\.3\\): unfilled beneficial at 25–50; GF optional at 25–50; CF not required, ambient"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "some 60–80 °C, 4–6 h"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PP-GF, PP-CF\\*\\*[^\\n]*60–80 °C for 4–6 h"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PP, PE \\(unfilled\\)\\*\\* \\| \\(not required\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 11.3 + notes, Table A.3, Table 3.1 (Braskem FL900PP-CF; Prusament PP-CF TDS)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pctg-window",
+    "claim": "PCTG 250–280 °C nozzle as the union of vendor documents (Spectrum and Fiberlogy 250–270; 3D-Fuel's own documents span 250–280 and disagree), bed 70–90 °C, no active chamber, drying 60–70 °C for 4–8 h; sits above the Tier 1 nozzle ceiling so Tier 2 hotend without enclosure",
+    "must": [
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Nozzle \\(°C\\)\\*\\* \\| 250–280 \\| Spectrum and Fiberlogy 250–270"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Bed \\(°C\\)\\*\\* \\| 70–90 \\| Textured PEI"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Drying\\*\\* \\| 60–70 °C, 4–8 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PCTG\\*\\* \\| 250–280 \\| 70–90 \\| optional \\| 60–70 °C, 4–8 h \\| 2 \\(e\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Mainstream PCTG grades specify 250–270 °C \\(Spectrum, Fiberlogy\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PCTG sits just above this tier: mainstream grades specify 250–270 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PETG, PCTG\\*\\* \\| 60–70 \\| 4–8"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "shares PETG"
+      }
+    ],
+    "source": "Table 8.6, Table A.3 note (e), Table 4.1, Table 3.1 (Spectrum, Fiberlogy, 3D-Fuel PCTG documents — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-petg-window",
+    "claim": "PETG nozzle band reaches 260 °C (Prusament PETG 250 ± 10 °C; Spectrum PET-G Premium 230–255 °C). NOTE for reviewers: §7.3 states 230–260 with the top 'ordinary standard-grade practice rather than an impact-modified-grade allowance' and a 60–90 °C bed (Prusament 80 ± 10, Spectrum 60–80), while Table A.3 states 230–250 'some impact-modified grades to 260' and an 80–90 °C bed — the two pages disagree on the attribution of 260 and on the bed floor; both regexes below match the current text and the pair should be reconciled",
+    "must": [
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Nozzle 230–260 °C"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Prusament PETG specifies 250 ± 10 °C and Spectrum PET-G Premium 230–255 °C"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PETG\\*\\* \\| 230–250 \\(some impact-modified grades to 260 — §7\\.3\\) \\| 80–90"
+      }
+    ],
+    "must_not": [],
+    "source": "§7.3 (Prusament PETG, Spectrum PET-G Premium TDS), Table A.3",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-elastomer-window",
+    "claim": "Elastomer windows: TPU 60A–85A 220–240 °C, 90A–95A 220–250, 64D+ 230–260, TPEE 230–250 on 50–70 °C bed with 65–75 °C 6–8 h drying, PEBA 225–250 on 50–90 °C with Arkema drying spanning ~55–80 °C by hardness (70–80 °C 6–8 h stiff-grade default); TPU drying per spool TDS with 50–65 °C 4–6 h only as the fallback — Bambu TPU 95A HF and TPU for AMS (68D) specify 70 °C 8 h forced-air or 80–90 °C 12 h on an X1-series heatbed",
+    "must": [
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "\\| 220–240 \\| 220–250 \\| 230–260 \\| 230–250 \\| 225–250 \\|"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "\\| 65–75 °C, 6–8 h \\|"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "Arkema spans ~55–80 °C by hardness"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "Bambu TPU 95A HF specifies 70 °C, 8 h forced-air, or 80–90 °C, 12 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "TPU / TPE\\*\\* \\| 220–260 \\| 40–70 \\| optional \\| per spool TDS — 50–65 °C, 4–6 h where none is published"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "TPEE\\*\\* \\| 230–250 \\| 50–70 \\| optional \\| 65–75 °C, 6–8 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PEBA\\*\\* \\| 225–250 \\| 50–90 \\| optional \\| per grade TDS — Arkema spans ~55–80 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "TPU, TPE\\*\\* \\| per spool TDS \\(50–65 fallback\\)"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Bambu TPU 95A HF and TPU for AMS \\(68D\\) specify 70 °C, 8 h forced-air"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\| 50–65 °C, 4–6 h \\|"
+      },
+      {
+        "page": "*",
+        "regex": "TPU, TPE\\*\\* \\| 50–65 \\| 4–6 \\|"
+      }
+    ],
+    "source": "Table 16.4, §16.7, Table A.3 + note (f), Table 3.1 (Bambu TPU 95A HF / TPU for AMS TDS; Arkema Pebax guidance — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-soluble-and-pvb-per-product",
+    "claim": "Support and PVB windows are per product, not per chemistry: legacy PVA 195–220 °C; Bambu PVA 220–250 °C on 35–45 °C bed, dried 80 °C 8–12 h (blast oven) or 90–100 °C 12 h (X1 heatbed); PolyDissolve S1 215–225 °C on 25–60 °C, 80 °C 12 h; Fiberlogy BVOH 190–220 °C and Verbatim BVOH 210 ± 10 °C both on 60 °C, Fiberlogy 50 °C 4 h; BVOH does not sit above PVA. Prusament PVB 215 ± 10 °C / 75 °C / 45 °C 8 h; PolySmooth 190–220 °C / 25–70 °C / 60 °C 12 h",
+    "must": [
+      {
+        "page": "FDM-Part-XI-Support-and-Niche.md",
+        "regex": "Bambu's PVA specifies 220–250 °C and Polymaker's PolyDissolve S1 215–225 °C"
+      },
+      {
+        "page": "FDM-Part-XI-Support-and-Niche.md",
+        "regex": "PolyDissolve S1 specifies 25–60 °C, Bambu PVA 35–45 °C"
+      },
+      {
+        "page": "FDM-Part-XI-Support-and-Niche.md",
+        "regex": "PolyDissolve S1 gives 80 °C for 12 h, and the Bambu PVA TDS gives 80 °C for 8–12 h"
+      },
+      {
+        "page": "FDM-Part-XI-Support-and-Niche.md",
+        "regex": "Fiberlogy BVOH publishes 190–220 °C and Verbatim BVOH 210 ±10 °C, both on a 60 °C bed"
+      },
+      {
+        "page": "FDM-Part-XI-Support-and-Niche.md",
+        "regex": "The 215 °C nozzle, 75 °C bed and roughly 45 °C for 8 h drying this chapter previously gave as generic PVB settings are Prusament PVB's"
+      },
+      {
+        "page": "FDM-Part-XI-Support-and-Niche.md",
+        "regex": "PolySmooth product information sheet \\(V1\\.1\\) instead gives a 190–220 °C nozzle, a 25–70 °C bed, cooling fan on, and 60 °C for 12 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "legacy PVA 195–220; Bambu PVA 220–250 \\(TDS V1\\.0\\); PolyDissolve S1 215–225 \\(PIS V1\\.1\\); Fiberlogy BVOH 190–220; Verbatim BVOH 210 ± 10"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Bambu PVA 35–45 \\(TDS V1\\.0\\); PolyDissolve S1 25–60 \\(PIS V1\\.1\\); Fiberlogy and Verbatim BVOH both 60"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Bambu PVA 80 °C, 8–12 h in a blast oven or 90–100 °C, 12 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Fiberlogy BVOH 50 °C, 4 h"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Prusament PVB 215 ± 10"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Prusament PVB 75; PolySmooth 25–70"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PolySmooth 60 °C, 12 h"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PVA, BVOH\\*\\* \\| 45–80 \\(per spool TDS — Bambu PVA and PolyDissolve S1 specify 80\\) \\| 4–12"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Fiberlogy BVOH's milder 50 °C for 4 h"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "BVOH 200–225"
+      },
+      {
+        "page": "*",
+        "regex": "Bed 50–65 °C"
+      },
+      {
+        "page": "*",
+        "regex": "PVA / BVOH\\*\\*[^\\n]*\\| 50–65 \\| none"
+      },
+      {
+        "page": "*",
+        "regex": "PVA, BVOH\\*\\* \\| 45–80[^|]*\\| 8–12 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "PVB\\*\\* \\| 215±10 \\| 70–80"
+      }
+    ],
+    "source": "§20.1, §20.2, §21.3, Table A.3, Table 3.1 (Bambu PVA TDS V1.0; Polymaker PolyDissolve S1 and PolySmooth PIS V1.1; Fiberlogy and Verbatim BVOH pages; Prusament PVB — D.6)",
+    "checked": "August 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-pressure-advance-scale",
+    "claim": "Converged pressure-advance ranges on the Klipper / M572 scale: 0.020–0.040 PLA, 0.030–0.060 PETG/PCTG, 0.025–0.050 PC blends, 0.04–0.08 fiber-reinforced — the chapter tables quote the same bands",
+    "must": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "0\\.020–0\\.040 for PLA, 0\\.030–0\\.060 for PETG/PCTG, 0\\.025–0\\.050 for PC blends, 0\\.04–0\\.08 for fiber-reinforced"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Pressure advance bracket typically 0\\.030–0\\.060"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Pressure advance\\*\\* \\| 0\\.03–0\\.06"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "\\| 0\\.030–0\\.06 \\| 0\\.025–0\\.05 \\| 0\\.025–0\\.05 \\| 0\\.04–0\\.08 \\|"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "Pressure advance\\*\\* \\| 0\\.025–0\\.05 \\|"
+      }
+    ],
+    "must_not": [],
+    "source": "§23.5, §7.3, Table 8.6, Table 13.3, Table 15.6, Appendix B bench values",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "process-hardware-tier-envelopes",
+    "claim": "Hardware tiers: Tier 1 nozzle ≤250 °C / bed ≤100 °C; Tier 3 nozzle to 350 °C / bed to 120 °C / active chamber to 65 °C; Tier 4 nozzle 380–450 °C / bed 140–160 °C / chamber ≥85 °C entry; a passive enclosure reaches roughly 40–50 °C (§4.3) — the figures every A.3 row and chapter table cite",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Nozzle ≤250 °C, bed ≤100 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Nozzle to 350 °C, bed to 120 °C, active chamber to 65 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "Nozzle 380–450 °C, bed 140–160 °C"
+      },
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "roughly 40–50 °C"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Tier 3 envelope defined in §4 \\(nozzle to 350 °C, bed ≤120 °C\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "65 °C Tier 3 active-chamber ceiling"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "~40–50, §4\\.3"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "Tier 3 envelope \\(350 °C nozzle, 120 °C bed\\)"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "65 °C Tier 3 chamber ceiling"
+      },
+      {
+        "page": "FDM-Part-IV-Styrenics-Family.md",
+        "regex": "passive 40–50 °C"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "passive 40–50 °C"
+      },
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "passive \\(~40–50 °C, §4\\.3\\)"
+      }
+    ],
+    "must_not": [],
+    "source": "Table 4.1, §4.3, Table A.3 notes * and (g), Table 18.1, §19.1",
+    "checked": "August 2026",
+    "volatility": "stable"
+  },
+  {
+    "id": "process-pet-gf-b3-profile",
+    "claim": "PET-CF/GF: 260–300 °C brand-dependent; the B.3 worked Fiberon PET-GF15 profile runs 290 °C, fans off, on an actively heated 55–60 °C chamber on the B.1 rig (a measured setting, not a passive-enclosure claim — Table 9.2 publishes no chamber value); drying mandatory per the exact TDS",
+    "must": [
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Nozzle temperature\\*\\* \\| 290 °C"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "Drying\\*\\* \\| mandatory before printing"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "PET-CF / PET-GF\\*\\* \\| 260–300 \\(brand-dependent; the B\\.3 worked profile runs 290\\)"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "actively heated 55–60 on the B\\.1 reference rig"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "mandatory, per the exact TDS \\(§9\\.3\\)"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "passive helps \\(B\\.3 profile: 55–60\\)"
+      },
+      {
+        "page": "*",
+        "regex": "fiber accelerates uptake"
+      }
+    ],
+    "source": "Table 9.2, §9.3, Appendix B.1/B.3, Table A.3",
+    "checked": "August 2026",
+    "volatility": "process"
+  }
+]

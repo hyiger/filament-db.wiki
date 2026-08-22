@@ -1,0 +1,15 @@
+FDM Polymers: A Technical Reference — © hyiger
+
+Document text, tables, and appendices (every wiki page):
+  Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+  (CC BY-NC-ND 4.0)
+  Deed:       https://creativecommons.org/licenses/by-nc-nd/4.0/
+  Legal code: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en
+  Plain-language terms and the governing-text note: Appendix G of the wiki.
+  Suggested attribution: "FDM Polymers: A Technical Reference, (c) hyiger,
+  CC BY-NC-ND 4.0".
+
+Maintenance and validation code (check-*.sh, *.py, hooks/, tests/, Makefile):
+  Not covered by the CC license above. No separate license is granted at this
+  time; all rights reserved. (Recorded explicitly so the code's status is
+  stated rather than implied — see the wiki review of 2026-08-20, finding L-09.)

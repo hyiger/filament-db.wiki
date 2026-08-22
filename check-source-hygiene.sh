@@ -29,5 +29,19 @@ while IFS= read -r -d '' f; do
   awk 'prev != "" && /^#{1,6} / { printf "FAIL: heading without preceding blank line at %s:%d\n", FILENAME, NR; bad=1 }
        { prev = $0 } END { exit bad }' "$f" || status=1
 done < <(git ls-files -z --cached --others --exclude-standard -- '*.md')
+
+# Advisory prose-length report (M-15): paragraphs over 300 words are flagged
+# for the editor's attention but never fail the build — length is a judgment,
+# not a defect. Table rows, headings, list items and captions are skipped.
+long=$(while IFS= read -r -d '' f; do
+  [ -f "$f" ] || continue
+  if [ "$f" = README.md ] || [ "$f" = _Sidebar.md ] || [ "$f" = Revision-History.md ]; then continue; fi
+  awk -v F="$f" '!/^[|#>-]/ && !/^\*\*[A-Z]\.[0-9]/ && NF > 300 { printf "  %s:%d: %d words\n", F, NR, NF }' "$f"
+done < <(git ls-files -z --cached --others --exclude-standard -- '*.md'))
+if [ -n "$long" ]; then
+  n=$(printf '%s\n' "$long" | wc -l | tr -d ' ')
+  echo "advisory: $n paragraph(s) over 300 words (not a failure):"
+  printf '%s\n' "$long" | sort -t: -k3 -rn | head -5
+fi
 [ $status -eq 0 ] && echo "source hygiene OK"
 exit $status

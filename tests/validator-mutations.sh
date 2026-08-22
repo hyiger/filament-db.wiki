@@ -12,9 +12,13 @@ tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 git clone -q "$src" "$tmp/clone"
 cd "$tmp/clone"
 for f in check-source-hygiene.sh check-cross-references.py \
-         scan-brand-mentions.py wiki_pages.py Makefile; do
+         scan-brand-mentions.py check-claims.py claims.json \
+         link-references.py wiki_pages.py Makefile; do
   cp "$src/$f" "$f"
 done
+# The pages under test are the working tree's too: the validators and the
+# content they validate evolve together (e.g. link enforcement needs linked pages).
+for f in "$src"/*.md; do cp "$f" .; done
 git -c user.email=t@t -c user.name=t add -A
 git -c user.email=t@t -c user.name=t commit -q --allow-empty -m "harness baseline"
 page=FDM-Part-II-PLA-Family.md
@@ -57,15 +61,15 @@ l06_imperial_units() {
 # M-19: Source-Manifest rows validated cell by cell, not as a bare ID set
 m19_manifest_rows() {
   # blank the source-basis cell of the first numbered-table row
-  awk 'BEGIN{FS=OFS="|"} !done && $2 ~ /^ \*\*[0-9]+\.[0-9]+\*\* $/ { $5=" "; done=1 } { print }' \
+  awk 'BEGIN{FS=OFS="|"} !done && $2 ~ /^ \*\*\[?[0-9]+\.[0-9]+/ { $5=" "; done=1 } { print }' \
     Source-Manifest.md > "$tmp/mut" && mv "$tmp/mut" Source-Manifest.md
   expect_fail "M-19a blank source-basis cell"
   # out-of-vocabulary volatility class
-  awk 'BEGIN{FS=OFS="|"} !done && $2 ~ /^ \*\*[0-9]+\.[0-9]+\*\* $/ { $7=" volatile "; done=1 } { print }' \
+  awk 'BEGIN{FS=OFS="|"} !done && $2 ~ /^ \*\*\[?[0-9]+\.[0-9]+/ { $7=" volatile "; done=1 } { print }' \
     Source-Manifest.md > "$tmp/mut" && mv "$tmp/mut" Source-Manifest.md
   expect_fail "M-19b volatility 'volatile' not in the vocabulary"
   # drop one chapter row: its no-table chapter falls out of the manifest
-  awk '!del && /^\| \*\*Ch [0-9]+\*\*/ { del=1; next } { print }' \
+  awk '!del && /^\| \*\*Ch \[?[0-9]+/ { del=1; next } { print }' \
     Source-Manifest.md > "$tmp/mut" && mv "$tmp/mut" Source-Manifest.md
   expect_fail "M-19c deleted no-table chapter row"
 }
@@ -91,9 +95,21 @@ m21_ref_lists() {
   expect_fail "M-21c cross-domain range 'Tables 6.1–A.1'"
 }
 
+# H-09: a plain-text reference is a regression once links are generated
+h09_unlinked_reference() {
+  printf '\nCompare §6.1 and Table 6.1 before choosing.\n' >> "$page"
+  expect_fail "H-09  unlinked §/Table reference"
+}
+
+# H-07: a duplicated claim that drifts in one place must fail reconciliation
+h07_claim_drift() {
+  sed -i '' 's/| 210–230 as community practice/| 200–230 as community practice/' FDM-Appendices.md
+  expect_fail "H-07  drifted duplicated claim (POM window)"
+}
+
 # M-22: a table number defined by two captions is a defect, not a set no-op
 m22_duplicate_caption() {
-  cap=$(awk '/<em>Table /{print; exit}' "$page")
+  cap=$(awk '/^##### Table /{print; exit}' "$page")   # heading-style captions (H-08)
   printf '\n%s\n' "$cap" >> "$page"
   expect_fail "M-22  duplicated table caption"
 }
@@ -112,8 +128,10 @@ m20_links
 m21_ref_lists
 m22_duplicate_caption
 m23_duplicate_registry_row
+h09_unlinked_reference
+h07_claim_drift
 
 if [ $status -eq 0 ]; then
-  echo "PASS: all 17 mutations (14 reviewed false negatives + 3 hardening fixtures) now fail make check"
+  echo "PASS: all 19 mutations (14 reviewed false negatives + 5 hardening fixtures) now fail make check"
 fi
 exit $status

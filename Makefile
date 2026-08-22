@@ -1,15 +1,18 @@
 .PHONY: check hygiene xref brands install-hooks test-hooks test-validators check-a4
 
-check: hygiene xref brands
+check: hygiene xref brands claims
 
 hygiene:
 	./check-source-hygiene.sh
 
 xref:
-	python3 check-cross-references.py
+	python3 check-cross-references.py --require-links
 
 brands:
 	python3 scan-brand-mentions.py --verify
+
+claims:
+	python3 check-claims.py
 
 install-hooks:
 	@hookpath=$$(git rev-parse --git-path hooks/pre-push); \

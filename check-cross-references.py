@@ -20,17 +20,15 @@ Checks:
 """
 import re, os, sys, collections, urllib.parse
 
-from wiki_pages import pages
+REQUIRE_LINKS = "--require-links" in sys.argv      # enforced once link-references.py is in use
+LINK_EXEMPT = {"README.md", "_Sidebar.md", "_Footer.md"}
+
+from wiki_pages import pages, slugify
 
 ROOT = "."
 MANIFEST_PAGE = "Source-Manifest"
 
 mdfiles = pages()
-
-def slugify(h):
-    s = h.strip().lower()
-    s = re.sub(r"[^\w\- ]", "", s)   # GitHub: drop punctuation, keep word chars/space/hyphen
-    return s.replace(" ", "-")
 
 # ---- collect definitions (id -> [file:line, …]; more than one is a defect) ----
 sections = {}        # "13" chapters, "13.7" subsections
@@ -44,8 +42,9 @@ refdefs = {}         # file -> {label: (target, line)} reference-style link defs
 chap_re = re.compile(r"^### (\d+)\. ")
 sub_re = re.compile(r"^#### (\d+)\.(\d+) ")
 appx_re = re.compile(r"^### Appendix ([A-G]) ")
-bold_sub_re = re.compile(r"^\*\*([A-G])\.(\d+) ")
+bold_sub_re = re.compile(r"^(?:\*\*|#{3,6} )([A-G])\.(\d+) ")   # appendix subdivisions: headings (H-09) or legacy bold labels
 tbl_cap_re = re.compile(r"<em>Table ((\d+|[A-G])\.(\d+)) ")
+tbl_head_re = re.compile(r"^##### Table ((\d+|[A-G])\.(\d+)) — ")  # heading-style captions
 head_re = re.compile(r"^(#{1,6}) (.*)")          # H1 anchors are valid targets too
 refdef_re = re.compile(r"^ {0,3}\[([^\]]+)\]:\s*(\S+)")
 
@@ -64,6 +63,8 @@ for fn in mdfiles:
             if m: appendices.setdefault(m.group(1), []).append(where)
             m = bold_sub_re.match(line)
             if m: appx_labels.setdefault(f"{m.group(1)}.{m.group(2)}", []).append(where)
+            m = tbl_head_re.match(line)
+            if m: tables.setdefault(m.group(1), []).append(where)
             for m in tbl_cap_re.finditer(line):
                 tables.setdefault(m.group(1), []).append(where)
             m = head_re.match(line)
@@ -220,6 +221,15 @@ for fn in mdfiles:
                     continue
                 if ref not in appx_sub_ids and ref not in table_ids:
                     problems.append(f"{where}: bare ref {ref} matches no appendix label or table")
+            # H-09: after link-references.py has run, a plain-text reference is a
+            # regression — every §, Table, Chapter, Appendix and X.N token must
+            # sit inside a link (headings excepted: they are the definitions).
+            if REQUIRE_LINKS and fn not in LINK_EXEMPT and not line.startswith("#"):
+                bare = re.sub(r"`[^`]*`|\[[^\]]*\]\([^)]*\)", " ", line)
+                for m in re.finditer(r"§\d+(?:\.\d+)?|\bTables? (?:\d+|[A-G])\.\d+(?!x)"
+                                     r"|\bChapters? \d+|\bCh \d+|\bAppendi(?:x|ces) [A-G]\b"
+                                     r"|(?<![\w.$])[A-G]\.\d+\b(?!\.\d)", bare):
+                    problems.append(f"{where}: unlinked reference '{m.group(0)}' — run link-references.py")
             # wiki links: inline …](Page), …](Page#anchor), …](#anchor)
             for m in link_re.finditer(line):
                 check_target(where, page, m.group(1))
@@ -266,7 +276,7 @@ else:
         s = line.strip()
         if not s.startswith("|"):
             continue
-        cells = [c.strip() for c in s.strip("|").split("|")]
+        cells = [re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", c).strip() for c in s.strip("|").split("|")]  # ids may be links
         if cells[0] in ("**Table**", "**Chapter**") or set(cells[0]) <= set("- "):
             continue                             # header / separator rows
         where = f"{MANIFEST_PAGE}.md:{lineno}"

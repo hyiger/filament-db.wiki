@@ -1,4 +1,4 @@
-# FDM Polymers
+## FDM Polymers
 
 _A Technical Reference_
 
@@ -6,11 +6,11 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
 
 - **Author:** hyiger
 - **Compiled:** May 2026
-- **Last revised:** August 2026 — verification dates per table notes and Appendix D.5
+- **Last revised:** August 2026 — verification dates per table notes; policy in Appendix [D.5](FDM-Appendices#d5-editorial-scope-and-revision-context), pass chronology on the [Revision history](Revision-History) page
 - **Hardware envelope:** Prosumer FFF: nozzle to ~350 °C, bed to ~120 °C, chamber to ~65 °C, hardened nozzle (abrasive-rated)
 - **Scope:** Polyesters, polyolefins, polyamides, polycarbonate blends, styrenics, elastomers, high-performance specialty polymers
 - **Reading level:** Engineering practitioner; assumes FDM basics
-- **License:** CC BY-NC-ND 4.0 - free, non-commercial use; see Appendix G
+- **License:** [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) — share unaltered copies with attribution, non-commercial, no derivatives (© hyiger; full terms in Appendix [G](FDM-Appendices#appendix-g--license-and-terms-of-use), [legal code](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en)). Suggested attribution: "FDM Polymers: A Technical Reference, © hyiger, CC BY-NC-ND 4.0". The repository's validation code is not covered by this license — no separate license is granted and all rights are reserved; see the repository's LICENSE file and [G.4](FDM-Appendices#g4-trademarks-and-third-party-material)
 
 ## Contents
 
@@ -20,13 +20,13 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
   - [3. Process physics common to all FDM polymers](FDM-Part-I-Foundations#3-process-physics-common-to-all-fdm-polymers)
   - [4. Hardware requirement tiers](FDM-Part-I-Foundations#4-hardware-requirement-tiers)
   - [5. Safety, emissions, and sustainability](FDM-Part-I-Foundations#5-safety-emissions-and-sustainability)
-- **[Part II — PLA Family](FDM-Part-II-PLA-Family)**
+- **[Part II — PLA family](FDM-Part-II-PLA-Family)**
   - [6. PLA family](FDM-Part-II-PLA-Family#6-pla-family)
-- **[Part III — Polyester Family](FDM-Part-III-Polyester-Family)**
+- **[Part III — Polyester family](FDM-Part-III-Polyester-Family)**
   - [7. PETG and the copolyester family](FDM-Part-III-Polyester-Family#7-petg-and-the-copolyester-family)
   - [8. PCTG — deep dive](FDM-Part-III-Polyester-Family#8-pctg--deep-dive)
   - [9. PET and reinforced PET grades](FDM-Part-III-Polyester-Family#9-pet-and-reinforced-pet-grades)
-- **[Part IV — Styrenics Family](FDM-Part-IV-Styrenics-Family)**
+- **[Part IV — Styrenics family](FDM-Part-IV-Styrenics-Family)**
   - [10. Styrenics: ABS, ASA, HIPS](FDM-Part-IV-Styrenics-Family#10-styrenics-abs-asa-hips)
 - **[Part V — Polyolefins](FDM-Part-V-Polyolefins)**
   - [11. Polypropylene (PP) — deep dive](FDM-Part-V-Polyolefins#11-polypropylene-pp--deep-dive)
@@ -70,23 +70,19 @@ Polymer chemistry, mechanical and thermal envelopes, calibration guidance, post-
 
 ---
 
-<div align="justify">
-
 ### Preface
 
 This volume is a single technical reference on the polymers used in engineering-grade FFF/FDM 3D printing, covering the commodity, engineering, and high-performance families a practitioner is likely to encounter. It uses one numbering scheme, one terminology set, and one bibliography throughout. Material common across polymer families - process physics, hardware tiers, and emissions safety - is consolidated into Part I (Foundations) and Part XII (Cross-cutting workflows) so it is stated once rather than repeated. The polymer-family-specific content is organized into Parts II-XI, with each chapter following the same outline (chemistry → property envelope → brand landscape → print process → application fit → post-processing) where the underlying material supports it.
 
 The polymer-family ordering follows the rough commodity-to-specialty axis that practitioners actually traverse: commodity polymers (PLA, PETG, PCTG) and styrenics (ABS, ASA, HIPS) first, then engineering polyolefins (PP), polyamides (aliphatic nylons and PPA), and polycarbonate blends, then the elastomer family, the specialty engineering trio (PMMA, POM, PVDF), and the high-temperature tier (PPS, PSU/PPSU/PEI, PAEK), and finally the support and niche polymers. This is not a ranking by performance — it is a ranking by how a typical engineering build progresses from prototyping to functional service.
 
-Three editorial principles apply throughout. First, data values are from manufacturer technical datasheets unless explicitly labeled otherwise; printed-specimen values are preferred to resin-pellet values where vendors disclose both, and resin-grade data points are flagged when used. **Second,** vendor marketing claims (especially around heat-resistance ceilings, food-contact compliance, and emissions) are reported as such and qualified where the empirical case is weak. **Third,** the author's own bench-measured calibration values for specific filament + nozzle combinations are included in Appendix B as worked examples on a representative prosumer setup — these are marked as measured rather than vendor-supplied and should be treated as starting points rather than universal values.
+Three editorial principles apply throughout. First, data values are from manufacturer technical datasheets unless explicitly labeled otherwise; printed-specimen values are preferred to resin-pellet values where vendors disclose both, and resin-grade data points are flagged when used. **Second,** vendor marketing claims (especially around heat-resistance ceilings, food-contact compliance, and emissions) are reported as such and qualified where the empirical case is weak. **Third,** the author's own bench-measured calibration values for specific filament + nozzle combinations are included in Appendix [B](FDM-Appendices#appendix-b--example-calibrated-filament-profiles) as worked examples on a representative prosumer setup — these are marked as measured rather than vendor-supplied and should be treated as starting points rather than universal values.
 
 What this document is _not_: it is not a tutorial for FFF/FDM beginners, not a comprehensive print-failure troubleshooting guide, not a recommendation engine for specific projects, and not a substitute for per-spool calibration on the actual machine. Calibration values cited are starting points. Brand surveys reflect public TDS availability as of early 2026 and will go stale; the polymer-chemistry foundations and process-physics principles will not.
 
-Two polymer families that are technically in scope receive less coverage than they merit. PPS (polyphenylene sulfide), available in CF-filled grades from Bambu, Polymaker Fiberon, and Flashforge — and, from Polymaker alone among the three, in a GF-filled grade (Fiberon PPS-GF20, §18.1) — is summarized at the family level in Chapter 18 but does not have a dedicated brand survey. The PAEK family (PEEK, PEKK, PEKK-CF) is summarized in Chapter 19, with a brief accessibility-focused brand table (Table 19.1); PPS receives family-level coverage without a dedicated brand survey.
+Two polymer families that are technically in scope receive less coverage than they merit. PPS (polyphenylene sulfide), available in CF-filled grades from Bambu, Polymaker Fiberon, and Flashforge — and, from Polymaker alone among the three, in a GF-filled grade (Fiberon PPS-GF20, [§18.1](FDM-Part-X-High-Temperature-Polymers#181-pps-polyphenylene-sulfide)) — is summarized at the family level in Chapter [18](FDM-Part-X-High-Temperature-Polymers#18-pps-psu-ppsu-pei) but does not have a dedicated brand survey. The PAEK family (PEEK, PEKK, PEKK-CF) is summarized in Chapter [19](FDM-Part-X-High-Temperature-Polymers#19-paek-family-peek-pekk), with a brief accessibility-focused brand table (Table [19.1](FDM-Part-X-High-Temperature-Polymers#table-191--consumer-accessible-paek-filaments)); PPS receives family-level coverage without a dedicated brand survey.
 
-Finally, three datasets and tools that inform this volume are referenced but not reproduced: a substantial body of independent third-party filament testing covering tensile, layer-adhesion, and thermal measurements; the author's published statistical analysis of community troubleshooting threads (~910 threads, 15-category classifier); and the Califlower Mk2 dimensional calibration methodology published on its creator's (Vector3D's) Printables profile. These appear in Appendix D references where individual data points are drawn from them.
-
-</div>
+Finally, three datasets and tools that inform this volume are referenced but not reproduced: a substantial body of independent third-party filament testing covering tensile, layer-adhesion, and thermal measurements; the author's published statistical analysis of community troubleshooting threads (~910 threads, 15-category classifier); and the Califlower Mk2 dimensional calibration methodology published on its creator's (Vector3D's) Printables profile. These appear in Appendix [D](FDM-Appendices#appendix-d--consolidated-references) references where individual data points are drawn from them.
 
 ---
 
