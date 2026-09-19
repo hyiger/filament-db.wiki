@@ -6,7 +6,7 @@ _The PLA family — the most-printed material in FDM and the natural starting po
 
 ### 6. PLA family
 
-PLA (polylactic acid) is the most-produced biopolymer and the most-consumed FDM filament by volume. Sourced from corn-derived lactic acid, it processes at the lowest temperature and pressure of the mainstream structural filaments (only niche materials like PCL print cooler; PVB prints in a PLA-like 205–225 °C window), prints reliably without an enclosure, and generally sits among the lowest-emitting mainstream FDM materials under typical desktop printing conditions. The conventional “not strong” criticism of PLA misreads the material: PLA exceeds PETG on tensile strength and modulus and matches ABS on most non-impact metrics. The actual weaknesses are thermal (T<sub>g</sub> 55–65 °C) and notch sensitivity, not bulk tensile.
+PLA (polylactic acid) is the most-produced biopolymer and the most-consumed FDM filament by volume. Sourced from corn-derived lactic acid, it processes at the lowest temperature and pressure of the mainstream structural filaments (only niche materials like PCL print cooler; PVB prints in PLA-class windows, 190–220 °C for Polymaker PolySmooth and 215 ± 10 °C for Prusament PVB — [§21.3](FDM-Part-XI-Support-and-Niche#213-pvb-polyvinyl-butyral)), prints reliably without an enclosure, and generally sits among the lowest-emitting mainstream FDM materials under typical desktop printing conditions. The conventional “not strong” criticism of PLA misreads the material: PLA exceeds PETG on tensile strength and modulus and matches ABS on most non-impact metrics. The actual weaknesses are thermal (T<sub>g</sub> 55–65 °C) and notch sensitivity, not bulk tensile.
 
 #### 6.1 Polymer chemistry
 

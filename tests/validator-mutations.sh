@@ -19,6 +19,7 @@ done
 # The pages under test are the working tree's too: the validators and the
 # content they validate evolve together (e.g. link enforcement needs linked pages).
 for f in "$src"/*.md; do cp "$f" .; done
+cp "$src/.gitignore" .gitignore   # the working tree's ignore list too, or its report artifacts become pages
 git -c user.email=t@t -c user.name=t add -A
 git -c user.email=t@t -c user.name=t commit -q --allow-empty -m "harness baseline"
 page=FDM-Part-II-PLA-Family.md

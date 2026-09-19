@@ -4263,7 +4263,7 @@
       },
       {
         "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
-        "regex": "\\| 65–75 °C, 6–8 h \\|"
+        "regex": "no TPEE filament schedule is ledgered; 65–75 °C, 6–8 h is an editorial fallback where none is published"
       },
       {
         "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
@@ -4279,7 +4279,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "TPEE\\*\\* \\| 230–250 \\| 50–70 \\| optional \\| 65–75 °C, 6–8 h"
+        "regex": "TPEE\\*\\* \\| 230–250 — the 55D-class resin-typical envelope of Table 16\\.4[^|]*\\| 50–70 — the same 55D-class envelope \\| optional \\| per spool TDS — no TPEE filament schedule is ledgered; 65–75 °C, 6–8 h is an editorial fallback"
       },
       {
         "page": "FDM-Appendices.md",
@@ -4302,6 +4302,10 @@
       {
         "page": "*",
         "regex": "TPU, TPE\\*\\* \\| 50–65 \\| 4–6 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "is the standard TPEE schedule"
       }
     ],
     "source": "Table 16.4, §16.7, Table A.3 + note (f), Table 3.1 (Bambu TPU 95A HF / TPU for AMS TDS; Arkema Pebax guidance — D.6)",
@@ -4330,7 +4334,7 @@
       },
       {
         "page": "FDM-Part-XI-Support-and-Niche.md",
-        "regex": "The 215 °C nozzle, 75 °C bed and roughly 45 °C for 8 h drying this chapter previously gave as generic PVB settings are Prusament PVB's"
+        "regex": "The 215 °C nozzle, 75 °C bed and 45 °C for 8 h drying this chapter previously gave as generic PVB settings are Prusament PVB's — and that product's own documents disagree on two of the three"
       },
       {
         "page": "FDM-Part-XI-Support-and-Niche.md",
@@ -4338,11 +4342,11 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "legacy PVA 195–220; Bambu PVA 220–250 \\(TDS V1\\.0\\); PolyDissolve S1 215–225 \\(PIS V1\\.1\\); Fiberlogy BVOH 190–220; Verbatim BVOH 210 ± 10"
+        "regex": "legacy PVA 195–220; Bambu PVA 220–250 \\(TDS V1\\.0\\); PolyDissolve S1 215–225 \\(TDS V5\\.4\\); Fiberlogy BVOH 190–220; Verbatim BVOH 210 ± 10"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "Bambu PVA 35–45 \\(TDS V1\\.0\\); PolyDissolve S1 25–60 \\(PIS V1\\.1\\); Fiberlogy and Verbatim BVOH both 60"
+        "regex": "Bambu PVA 35–45 \\(TDS V1\\.0\\); PolyDissolve S1 25–60 \\(TDS V5\\.4\\); Fiberlogy and Verbatim BVOH both 60"
       },
       {
         "page": "FDM-Appendices.md",
@@ -4358,7 +4362,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "Prusament PVB 75; PolySmooth 25–70"
+        "regex": "Prusament PVB 75 ± 5 on TDS V1\\.1 and 65–85 on the material page[^|]*PolySmooth 25–70 \\(PIS V1\\.1\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -4366,7 +4370,7 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PVA, BVOH\\*\\* \\| 45–80 \\(per spool TDS — Bambu PVA and PolyDissolve S1 specify 80\\) \\| 4–12"
+        "regex": "PVA, BVOH\\*\\* \\| per spool TDS \\(Bambu PVA and PolyDissolve S1 specify 80; Fiberlogy BVOH 50\\) \\| 4–12"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -4393,10 +4397,22 @@
       {
         "page": "*",
         "regex": "PVB\\*\\* \\| 215±10 \\| 70–80"
+      },
+      {
+        "page": "*",
+        "regex": "PolyDissolve S1 [^|\\n]{0,40}\\(PIS V1\\.1\\)"
+      },
+      {
+        "page": "*",
+        "regex": "Facilan PCL 100 at ~120"
+      },
+      {
+        "page": "*",
+        "regex": "\\| 45–80 \\(per spool TDS"
       }
     ],
-    "source": "§20.1, §20.2, §21.3, Table A.3, Table 3.1 (Bambu PVA TDS V1.0; Polymaker PolyDissolve S1 and PolySmooth PIS V1.1; Fiberlogy and Verbatim BVOH pages; Prusament PVB — D.6)",
-    "checked": "August 2026",
+    "source": "§20.1, §20.2, §21.3, Table A.3, Table 3.1 (Bambu PVA TDS V1.0; Polymaker PolyDissolve S1 TDS V5.4 and PolySmooth PIS V1.1; Fiberlogy and Verbatim BVOH pages; Prusament PVB — D.6)",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
