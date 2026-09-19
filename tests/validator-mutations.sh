@@ -27,6 +27,16 @@ status=0
 
 make -s check >/dev/null 2>&1 || { echo "FIXTURE BROKEN: clean clone should pass make check"; exit 2; }
 
+# assert a legitimate construct still PASSES, then restore the baseline
+expect_pass() {
+  if make -s check >/dev/null 2>&1; then
+    echo "ok:   $1"
+  else
+    echo "FAIL: $1 — valid construct rejected"; status=1
+  fi
+  git reset -q --hard && git clean -qfd
+}
+
 # assert the injected mutation FAILS "make -s check", then restore the baseline
 expect_fail() {
   if make -s check >/dev/null 2>&1; then
@@ -102,6 +112,40 @@ h09_unlinked_reference() {
   expect_fail "H-09  unlinked §/Table reference"
 }
 
+# F11: a LINKED table identifier must be validated — the reference scans read
+# the rendered label, or every published (linked) identifier goes unchecked
+f11_linked_table_ref() {
+  printf '\nCompare Table [99.99](FDM-Part-II-PLA-Family#61-polymer-chemistry) first.\n' >> "$page"
+  expect_fail "F11  linked Table [99.99] with a valid target"
+}
+
+# F12: a link fragment must equal a generated anchor exactly, not merely
+# re-slugify to one — GitHub resolves the anchor, not an approximation
+f12_fragment_not_exact() {
+  printf '\nSee [chemistry](FDM-Part-II-PLA-Family#61-polymer-chemistry!) for the backbone.\n' >> "$page"
+  expect_fail "F12  link fragment '#61-polymer-chemistry!' that only normalizes"
+}
+
+# F13: a must_not rule naming a missing page silently disabled the guard
+f13_mustnot_missing_page() {
+  python3 - <<'  PY'
+import json
+j = json.load(open('claims.json', encoding='utf-8'))
+j.append({"id": "harness-typo-guard", "claim": "harness fixture",
+          "must": [], "must_not": [{"page": "FDM-Part-II-typo.md", "regex": "PLA"}],
+          "source": "fixture", "checked": "September 2026", "volatility": "stable"})
+json.dump(j, open('claims.json', 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
+  PY
+  expect_fail "F13  must_not rule on a nonexistent page"
+}
+
+# F14 (the other direction): a VALID reference-style link is a link, and must
+# not be reported as an unlinked reference
+f14_reference_style_link_ok() {
+  printf '\nCompare [§6.1][harness-ref] before choosing.\n\n[harness-ref]: FDM-Part-II-PLA-Family#61-polymer-chemistry\n' >> "$page"
+  expect_pass "F14  valid reference-style link accepted under --require-links"
+}
+
 # H-07: a duplicated claim that drifts in one place must fail reconciliation
 h07_claim_drift() {
   sed -i '' 's/| 210–230 as community practice/| 200–230 as community practice/' FDM-Appendices.md
@@ -131,8 +175,12 @@ m22_duplicate_caption
 m23_duplicate_registry_row
 h09_unlinked_reference
 h07_claim_drift
+f11_linked_table_ref
+f12_fragment_not_exact
+f13_mustnot_missing_page
+f14_reference_style_link_ok
 
 if [ $status -eq 0 ]; then
-  echo "PASS: all 19 mutations (14 reviewed false negatives + 5 hardening fixtures) now fail make check"
+  echo "PASS: all 22 mutations (14 reviewed false negatives + 8 hardening fixtures) now fail make check, and 1 acceptance fixture still passes"
 fi
 exit $status

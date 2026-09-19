@@ -54,7 +54,12 @@ def main():
                 problems.append(f"claim {c['id']}: {page} no longer states it "
                                 f"(regex /{rule['regex']}/ has no match)")
         for rule in c.get('must_not', []):
-            targets = texts if rule['page'] == '*' else {rule['page']: texts.get(rule['page'], '')}
+            page = rule['page']
+            if page != '*' and page not in texts:
+                # a renamed or mistyped page silently disabled the guard
+                problems.append(f"claim {c['id']}: page {page} not found")
+                continue
+            targets = texts if page == '*' else {page: texts[page]}
             for page, text in targets.items():
                 for m in re.finditer(rule['regex'], text):
                     line = text[:m.start()].count('\n') + 1

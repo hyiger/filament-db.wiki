@@ -166,6 +166,18 @@ def check_ref(kind, ident, where, lead=True):
 # ---- markdown links: inline and reference-style, decoded and normalized ----
 link_re = re.compile(r"!?\[[^\]]*\]\((<[^>]*>|[^)\s]*)(?:\s+(?:\"[^\"]*\"|'[^']*'))?\)")
 refuse_re = re.compile(r"\[([^\]]+)\]\[([^\]]*)\]")
+label_re = re.compile(r"!?\[([^\]]*)\]\((?:<[^>]*>|[^)\s]*)(?:\s+(?:\"[^\"]*\"|'[^']*'))?\)")
+
+def render_links(line):
+    """The reference scans must see what a READER sees: after link-references.py
+    every identifier is inside a link, so "Table [6.1](…)" is a reference to
+    Table 6.1. Scanning the raw line skips every linked identifier — the
+    bracket stops the list parser dead (F11, 2026-09-19 audit) — and scanning
+    the link-STRIPPED line the unlinked-reference check uses would skip them
+    too. Link targets are a different question and are checked on the raw line
+    by check_target: the label says which identifier is meant, the target says
+    where it points, and both have to be right."""
+    return refuse_re.sub(lambda m: m.group(1), label_re.sub(lambda m: m.group(1), line))
 scheme_re = re.compile(r"[A-Za-z][A-Za-z0-9+.\-]*:")
 
 def check_target(where, page, raw):
@@ -185,9 +197,13 @@ def check_target(where, page, raw):
         return
     if hash_:
         dest = name if target else page
-        # GitHub-normalize the fragment: lowercase, spaces to hyphens,
-        # punctuation dropped the way heading slugs drop it
-        if slugify(frag) not in page_anchors[dest]:
+        # Exact match against the generated anchor inventory. Generating an
+        # anchor from a heading and resolving a link to one are different
+        # operations: re-slugifying the fragment made the check accept any
+        # spelling that happens to normalize the same way — "#61-polymer-
+        # chemistry!" for "#61-polymer-chemistry" — which GitHub does not
+        # resolve (F12, 2026-09-19 audit).
+        if frag not in page_anchors[dest]:
             problems.append(f"{where}: anchor '#{frag}' not in {dest}")
 
 # ---- scan references ----
@@ -196,28 +212,29 @@ for fn in mdfiles:
     with open(os.path.join(ROOT, fn), encoding="utf-8") as f:
         for lineno, line in enumerate(f, 1):
             where = f"{fn}:{lineno}"
+            shown = render_links(line)          # identifiers as the reader reads them
             # §N.M and §N
-            for m in re.finditer(r"§(\d+)(?:\.(\d+))?", line):
+            for m in re.finditer(r"§(\d+)(?:\.(\d+))?", shown):
                 ref = m.group(1) + ("." + m.group(2) if m.group(2) else "")
                 if ref not in section_ids:
                     problems.append(f"{where}: §{ref} not found")
             # §N.M ranges like §15.5–15.6
-            for m in re.finditer(r"§\d+\.\d+–(\d+\.\d+)", line):
+            for m in re.finditer(r"§\d+\.\d+–(\d+\.\d+)", shown):
                 if m.group(1) not in section_ids:
                     problems.append(f"{where}: §range end {m.group(1)} not found")
             # Table/Chapter/Appendix refs, incl. lists and ranges
-            for m in kw_re.finditer(line):
+            for m in kw_re.finditer(shown):
                 kind = ("Table" if m.group(1).startswith("Table")
                         else "Appendix" if m.group(1).startswith("Append") else "Chapter")
-                for tok, val, lead in ref_items(kind, line, m.end()):
+                for tok, val, lead in ref_items(kind, shown, m.end()):
                     if tok == "bad":
                         problems.append(f"{where}: malformed {kind} reference '{val}'")
                     else:
                         check_ref(kind, val, where, lead)
             # bare appendix-section refs like "the D.6 ledger", "B.3", "A.1" (not versions)
-            for m in re.finditer(r"(?<![\w.$])([A-G])\.(\d+)\b(?!\.\d)", line):
+            for m in re.finditer(r"(?<![\w.$])([A-G])\.(\d+)\b(?!\.\d)", shown):
                 ref = f"{m.group(1)}.{m.group(2)}"
-                if re.search(rf"Table {re.escape(ref)}", line):
+                if re.search(rf"Table {re.escape(ref)}", shown):
                     continue
                 if ref not in appx_sub_ids and ref not in table_ids:
                     problems.append(f"{where}: bare ref {ref} matches no appendix label or table")
@@ -225,7 +242,7 @@ for fn in mdfiles:
             # regression — every §, Table, Chapter, Appendix and X.N token must
             # sit inside a link (headings excepted: they are the definitions).
             if REQUIRE_LINKS and fn not in LINK_EXEMPT and not line.startswith("#"):
-                bare = re.sub(r"`[^`]*`|\[[^\]]*\]\([^)]*\)", " ", line)
+                bare = re.sub(r"`[^`]*`|\[[^\]]*\]\([^)]*\)|\[[^\]]*\]\[[^\]]*\]", " ", line)
                 for m in re.finditer(r"§\d+(?:\.\d+)?|\bTables? (?:\d+|[A-G])\.\d+(?!x)"
                                      r"|\bChapters? \d+|\bCh \d+|\bAppendi(?:x|ces) [A-G]\b"
                                      r"|(?<![\w.$])[A-G]\.\d+\b(?!\.\d)", bare):

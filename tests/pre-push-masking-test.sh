@@ -30,4 +30,4 @@ if ! printf 'refs/heads/master %s refs/heads/master %s\n' \
    | sh hooks/pre-push >/dev/null 2>&1; then
     echo "FAIL: hook blocked a valid outbound commit because of unrelated working-tree breakage"; exit 1
 fi
-echo "PASS: pre-push validates outbound commits, not the working tree"
+echo "PASS: pre-push validates the pushed ref's tip, not the working tree"

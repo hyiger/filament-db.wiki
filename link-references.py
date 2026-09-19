@@ -82,6 +82,7 @@ def mask_spans(line):
 
     line = re.sub(r"`[^`]*`", keep, line)
     line = re.sub(r"\[[^\]]*\]\([^)]*\)", keep, line)
+    line = re.sub(r"\[[^\]]*\]\[[^\]]*\]", keep, line)   # reference-style links are links too
     return line, saved
 
 

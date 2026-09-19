@@ -1,9 +1,12 @@
 #!/bin/sh
-# Wiki validation gate: validate each COMMIT BEING PUSHED, not the working tree.
+# Wiki validation gate: validate the TIP OF EACH PUSHED REF, not the working tree.
 # Git supplies "<local_ref> <local_sha> <remote_ref> <remote_sha>" lines on stdin;
-# each outbound SHA is checked out into a detached temporary worktree and
-# `make -s check` runs there, so uncommitted repairs cannot mask a broken commit
-# and unrelated uncommitted breakage cannot block a valid one.
+# each ref's local_sha — the state that will land — is checked out into a
+# detached temporary worktree and `make -s check` runs there, so uncommitted
+# repairs cannot mask a broken tip and unrelated uncommitted breakage cannot
+# block a valid one. Intermediate commits in the pushed range are NOT visited:
+# what a wiki publishes is its tip. Enumerate remote_sha..local_sha here if a
+# clean history ever becomes the contract.
 # Installed by `make install-hooks`.
 set -u
 zero=0000000000000000000000000000000000000000

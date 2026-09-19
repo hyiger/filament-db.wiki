@@ -39,7 +39,7 @@ When a correction changes a value that is stated in more than one place, add or 
 make install-hooks
 ```
 
-installs `hooks/pre-push` into the repository's effective hooks path (respecting `core.hooksPath`; it refuses to overwrite a differing existing hook). The hook validates **each commit being pushed** in a detached temporary worktree — not the working tree — so an uncommitted repair cannot mask a broken outbound commit, and unrelated uncommitted breakage cannot block a valid one. `make test-hooks` runs the regression fixture for exactly that masking case.
+installs `hooks/pre-push` into the repository's effective hooks path (respecting `core.hooksPath`; it refuses to overwrite a differing existing hook). The hook validates **the tip of each pushed ref** — the state that will land — in a detached temporary worktree, not the working tree, so an uncommitted repair cannot mask a broken tip and unrelated uncommitted breakage cannot block a valid one. Intermediate commits in the pushed range are not visited: what the wiki publishes is its tip. `make test-hooks` runs the regression fixture for exactly that masking case.
 
 ### Layout notes
 
