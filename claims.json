@@ -809,6 +809,10 @@
       {
         "page": "*",
         "regex": "PPS-CF\\*\\* \\| ~90 \\| ~280 \\| 200\\+ \\| 180 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "PPS-CF and PPSU at the same 180–200"
       }
     ],
     "source": "§2.1; §18.1; Table 18.1; §31.6; Table 22.1 step 2 (Celanese Fortron RTI basis, D.6)",
@@ -857,13 +861,13 @@
       }
     ],
     "must_not": [],
-    "source": "§18.3; Table 18.1 (SABIC ULTEM 9085/1010 and 3DXTech CarbonX PEI TDS, D.6); Table A.4 (generated); §4.3",
-    "checked": "August 2026",
+    "source": "§18.3; Table 18.1 (217 °C: SABIC ULTEM 1010 TDS and 3DXTech CarbonX PEI TDS, D.6; 186 °C: D.3 basis — neither ledgered ULTEM 9085 revision prints a T_g); Table A.4 (generated); §4.3",
+    "checked": "September 2026",
     "volatility": "stable"
   },
   {
     "id": "thermal-psu-ppsu-service-and-tier4-bed",
-    "claim": "PSU T_g 185 / service 150–170 °C and PPSU T_g 220 / service 180–200 °C (Table 18.1, Table 22.1); the sulfone and PEI grades set the Tier 4 bed top at 140–160 °C while the PEEK/PEKK band stops at 155",
+    "claim": "PSU T_g 185 / service 150–170 °C and PPSU T_g 220 / service 180–200 °C (Table 18.1, Table 22.1); the sulfone and PEI grades set the Tier 4 bed top at 140–160 °C while the PEEK/PEKK family band of roughly 120–160 is only partly documented",
     "must": [
       {
         "page": "FDM-Part-X-High-Temperature-Polymers.md",
@@ -887,16 +891,29 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PEEK/PEKK family band stops at 155"
+        "regex": "PEEK/PEKK family band of roughly 120–160 is only partly documented"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PEEK / PEKK\\*\\*[^\\n]*\\| 130–155 \\(ThermaX PEEK 130–145"
+        "regex": "\\*\\*PEEK / PEKK\\*\\*[^\\n]*\\| 120–160 across the two ledgered vendor windows — ThermaX PEEK 130–145 \\(D\\.6\\) and CarbonX PEEK\\+CF10 120–160"
       }
     ],
-    "must_not": [],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "family band stops at 155"
+      },
+      {
+        "page": "*",
+        "regex": "130–155 \\(ThermaX PEEK"
+      },
+      {
+        "page": "*",
+        "regex": "roughly 130–160"
+      }
+    ],
     "source": "Table 18.1; §18.2; §18.3 (3DXTech ThermaX PSU/PPSU/PEI pages, D.6); Table 4.1; Table A.3",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "market"
   },
   {
@@ -1656,7 +1673,7 @@
   },
   {
     "id": "mechanical-a2-high-temperature-rows",
-    "claim": "PPS-CF 60–110 MPa / 5–12 GPa / ~5 kJ/m² (printed median 9.2, n = 3, roughly twice the cell); PEEK 90–100 MPa / 3.5–4.0 GPa and PEEK-CF 130–170 / 12–15 on a molded-resin basis with no printed source ledgered",
+    "claim": "PPS-CF 60–110 MPa / 5–12 GPa / ~5 kJ/m² (printed median 9.2, n = 3, roughly twice the cell); PEEK 90–100 MPa / 3.5–4.0 GPa and PEEK-CF 130–170 / 12–15 on a molded-resin basis, the one ledgered PEEK filament sheet (CarbonX PEEK+CF10, 10% CF, printed XY 105 MPa / 8.1 GPa) sitting outside the rows' loading scope",
     "must": [
       {
         "page": "FDM-Appendices.md",
@@ -1689,16 +1706,28 @@
       {
         "page": "FDM-Part-X-High-Temperature-Polymers.md",
         "regex": "tensile strength 90–100 MPa \\(unfilled\\), 130–170 MPa \\(CF-filled\\), modulus 3\\.5–4\\.0 GPa unfilled and up to 12–15 GPa"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "the one PEEK filament TDS ledgered, CarbonX PEEK\\+CF10 Rev 3\\.0, is a 10% CF printed-specimen sheet \\(105 MPa / 8\\.1 GPa XY"
+      },
+      {
+        "page": "FDM-Part-X-High-Temperature-Polymers.md",
+        "regex": "the one PEEK filament TDS ledgered here, CarbonX PEEK\\+CF10's, reports 105 MPa and 8\\.1 GPa printed XY at 10% CF"
       }
     ],
     "must_not": [
       {
         "page": "*",
         "regex": "PPS-CF \\(10–20%\\)\\*\\* \\|[^|]*\\| [789]0–110"
+      },
+      {
+        "page": "*",
+        "regex": "no PEEK mechanical datasheet is ledgered"
       }
     ],
     "source": "§18.1, §19.1; Table A.2 note (j); D.3 Victrex 450G class; audit 2026-08-14 widened the PPS-CF floor to 60 MPa",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "stable"
   },
   {
