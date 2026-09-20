@@ -895,7 +895,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PEEK / PEKK\\*\\*[^\\n]*\\| 120–160 across the two ledgered vendor windows — ThermaX PEEK 130–145 \\(D\\.6\\) and CarbonX PEEK\\+CF10 120–160"
+        "regex": "\\*\\*PEEK / PEKK\\*\\*[^\\n]*\\| 120–160 across the three ledgered vendor windows — ThermaX PEEK 130–145 \\(D\\.6\\) and CarbonX PEEK\\+CF10 120–160"
       }
     ],
     "must_not": [
@@ -1279,18 +1279,39 @@
         "regex": "neither a noise floor nor a resolution threshold"
       }
     ],
-    "must_not": [],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "color-variation floor"
+      },
+      {
+        "page": "*",
+        "regex": "color-variance floor"
+      },
+      {
+        "page": "*",
+        "regex": "the ABS-versus-ASA gap is not a real one"
+      },
+      {
+        "page": "*",
+        "regex": "inside the 13% color-to-color tensile spread"
+      },
+      {
+        "page": "*",
+        "regex": "inside the dataset's own color-to-color scatter"
+      }
+    ],
     "source": "MyTechFun Polymaker PETG five-color session (D.1); audit 2026-08-17 de-rated the span from a noise floor to an observed span",
     "checked": "August 2026",
     "volatility": "process"
   },
   {
     "id": "mechanical-resin-vs-printed-margins",
-    "claim": "Resin TDS overstates printed performance: molded tensile typically 10–30% above printed; layer-bonded parts lose 50–70% of resin notched Izod (a working expectation, not a bound); no portable stiffness derating is published",
+    "claim": "Resin TDS overstates printed performance, but by no portable amount: this volume publishes no percentage to subtract from a resin tensile or modulus figure (§22.4, §1.4). Layer-bonded parts lose 50–70% of resin notched Izod — a working expectation, not a bound.",
     "must": [
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "typically 10–30% above the same polymer's FDM-printed tensile strength"
+        "regex": "the size of that gap is not portable, and this volume publishes no percentage to subtract"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -1306,7 +1327,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "Tritan resin's 58 at break is a test-bar figure §8\\.2 puts 10–30% above printed"
+        "regex": "Tritan resin's 58 at break is a molded test-bar figure on a different basis, and §22\\.4 publishes no portable"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
@@ -1314,11 +1335,11 @@
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
-        "regex": "printed tensile and modulus envelope runs 10–30% below"
+        "regex": "§22\\.4 publishes no portable derating, because how far a printed figure falls short"
       },
       {
         "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
-        "regex": "10–30% resin-versus-printed tensile margin of §1\\.4"
+        "regex": "far wider than the resin-versus-printed tensile gap §1\\.4 describes — that section publishes no percentage for it"
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
@@ -1329,10 +1350,26 @@
       {
         "page": "*",
         "regex": "20–30% (stiffness|reduction|derating|lower modulus)|universal 20–30|stiffness derating"
+      },
+      {
+        "page": "*",
+        "regex": "typically 10–30% above the same polymer's FDM-printed tensile"
+      },
+      {
+        "page": "*",
+        "regex": "printed tensile and modulus envelope runs 10–30% below"
+      },
+      {
+        "page": "*",
+        "regex": "10–30% above printed"
+      },
+      {
+        "page": "*",
+        "regex": "10–30% resin-versus-printed tensile margin"
       }
     ],
     "source": "§1.4, §22.4; post-fix audit 2026-08-17 withdrew the universal 20–30% stiffness derating",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "stable"
   },
   {
@@ -1635,11 +1672,11 @@
   },
   {
     "id": "mechanical-a2-pp-charpy-basis",
-    "claim": "PP cells: unfilled 10–25 MPa / 0.25–1.4 GPa / 5–15, PP-GF 30–50 / 2.0–3.0 / 7–15, PP-CF 25–45 / 2.0–4.0 (to ~6.5) / 7–15 — the impact figures are ISO 179 Charpy from Table 11.2, not Izod",
+    "claim": "PP cells: unfilled 10–25 MPa / 0.25–1.4 GPa / 5–15 kJ/m² with Fiberlogy PP and R PP named at 30 above the band, PP-GF 30–50 / 2.0–3.0 / 7–15, PP-CF 25–45 / 2.0–4.0 (to ~6.5) / 7–15 — the impact figures are ISO 179 Charpy from Table 11.2, not Izod",
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\| 10–25 \\| 0\\.25–1\\.4 \\| 100–800\\+ \\| 5–15 \\(e\\)"
+        "regex": "\\| 10–25 \\| 0\\.25–1\\.4 \\| 100–800\\+ \\| 5–15 \\(e\\), with two named grades published above the band: Fiberlogy PP and Fiberlogy R PP each give 30 kJ/m<sup>2</sup> notched Charpy"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1663,12 +1700,12 @@
       },
       {
         "page": "FDM-Part-V-Polyolefins.md",
-        "regex": "\\*\\*Charpy notched \\(kJ/m<sup>2</sup>\\)\\*\\* \\| 5–15 \\| 7–15 \\| 7–15"
+        "regex": "\\*\\*Charpy notched \\(kJ/m<sup>2</sup>\\)\\*\\* \\| 5–15 across the surveyed set, except Fiberlogy PP and R PP, which publish 30 at 23 °C by ISO 179"
       }
     ],
     "must_not": [],
     "source": "Table 11.2; Table A.2 note (e); D.6 Prusament PP TDS V1.0 (Charpy, ISO 179)",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "stable"
   },
   {
@@ -4119,26 +4156,34 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PC, PC blends\\*\\* \\| 80–100 \\| 6–8"
+        "regex": "PC, PC blends\\*\\* \\| per spool TDS \\(80–100 fallback\\) \\| per spool TDS \\(6–8 fallback\\)"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PC-CF, PC-GF\\*\\* \\| 90–110 \\| 8–10"
+        "regex": "PC-CF, PC-GF\\*\\* \\| per spool TDS \\(90–110 fallback\\) \\| per spool TDS \\(8–10 fallback\\)"
       }
     ],
     "must_not": [
       {
         "page": "*",
         "regex": "PC blend\\*\\* \\| 260–290 \\| 100–115 \\| passive 40–50 \\|"
+      },
+      {
+        "page": "*",
+        "regex": "PC, PC blends\\*\\* \\| 80–100 \\| 6–8"
+      },
+      {
+        "page": "*",
+        "regex": "PC-CF, PC-GF\\*\\* \\| 90–110 \\| 8–10"
       }
     ],
     "source": "§15.3, §15.9, Table 15.6, Table A.3, Table 3.1 (Bambu PC TDS V2.0; Polymaker PolyMax PC page; BASF Ultrafuse PC GF30 — D.6)",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
     "id": "process-styrenic-window",
-    "claim": "ABS/ASA 240–270 °C nozzle (filled and PC-blended grades to 280 °C); ABS bed 90–110 °C, ASA 75–110 °C brand-dependent (PolyLite ASA 75–95); ABS passive chamber 40–50 °C; HIPS 230–250 °C on 100–110 °C; drying 60–70 °C for 4–6 h",
+    "claim": "ABS/ASA 240–270 °C nozzle (filled and PC-blended grades to 280 °C); ABS bed 90–110 °C, ASA 75–110 °C brand-dependent (PolyLite ASA 75–95); ABS passive chamber 40–50 °C; HIPS 230–250 °C on 100–110 °C; drying per the spool's own schedule (60–70 °C for 4–6 h as the editorial fallback)",
     "must": [
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
@@ -4166,17 +4211,21 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "ABS, ASA, HIPS\\*\\* \\| 60–70 \\| 4–6"
+        "regex": "ABS, ASA, HIPS\\*\\* \\| per spool TDS \\(60–70 fallback\\) \\| per spool TDS \\(4–6 fallback\\)"
       }
     ],
     "must_not": [
       {
         "page": "*",
         "regex": "ABS / ASA\\*\\* \\| 240–270 \\| 90–110"
+      },
+      {
+        "page": "*",
+        "regex": "ABS, ASA, HIPS\\*\\* \\| 60–70 \\| 4–6"
       }
     ],
     "source": "Table 10.3 + note (c) (Polymaker PolyLite ASA guidance), Table A.3 + note (g), Table 3.1",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -4219,7 +4268,7 @@
   },
   {
     "id": "process-pctg-window",
-    "claim": "PCTG 250–280 °C nozzle as the union of vendor documents (Spectrum and Fiberlogy 250–270; 3D-Fuel's own documents span 250–280 and disagree), bed 70–90 °C, no active chamber, drying 60–70 °C for 4–8 h; sits above the Tier 1 nozzle ceiling so Tier 2 hotend without enclosure",
+    "claim": "PCTG 250–280 °C nozzle as the union of vendor documents (Spectrum and Fiberlogy 250–270; 3D-Fuel's own documents span 250–280 and disagree), bed 70–90 °C, no active chamber, drying per the spool's own schedule (60–70 °C for 4–8 h as the editorial fallback); sits above the Tier 1 nozzle ceiling so Tier 2 hotend without enclosure",
     "must": [
       {
         "page": "FDM-Part-III-Polyester-Family.md",
@@ -4235,7 +4284,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PCTG\\*\\* \\| 250–280 \\| 70–90 \\| optional \\| 60–70 °C, 4–8 h \\| 2 \\(b\\)"
+        "regex": "PCTG\\*\\* \\| 250–280 \\| 70–90 \\| optional \\| 60–70 °C, 4–8 h — 3D-Fuel's published schedule for Pro PCTG"
       },
       {
         "page": "FDM-Appendices.md",
@@ -4247,17 +4296,21 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PETG, PCTG\\*\\* \\| 60–70 \\| 4–8"
+        "regex": "PETG, PCTG\\*\\* \\| per spool TDS \\(60–70 fallback\\) \\| per spool TDS \\(4–8 fallback\\)"
       }
     ],
     "must_not": [
       {
         "page": "*",
         "regex": "shares PETG"
+      },
+      {
+        "page": "*",
+        "regex": "PETG, PCTG\\*\\* \\| 60–70 \\| 4–8"
       }
     ],
     "source": "Table 8.6, Table A.3 note (b), Table 4.1, Table 3.1 (Spectrum, Fiberlogy, 3D-Fuel PCTG documents — D.6)",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -4570,5 +4623,70 @@
     "source": "Table 9.2, §9.3, Appendix B.1/B.3, Table A.3",
     "checked": "August 2026",
     "volatility": "process"
+  },
+  {
+    "id": "mechanical-pctg-impact-no-comparable-basis",
+    "claim": "PCTG notched impact carries no comparable family band: the vendor sheets' resin-basis notched Izod sits far above the independent printed specimens and neither brackets a range (Table A.2 note (a); §8).",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "the notched-impact cell therefore states no comparable basis rather than carrying a family band"
+      },
+      {
+        "page": "FDM-Part-III-Polyester-Family.md",
+        "regex": "this volume carries no comparable family band for it"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\| ~8–24 \\(mixed basis"
+      }
+    ],
+    "source": "Table A.2 note (a); §8.2; D.6 3D-Fuel Pro PCTG TDS; MyTechFun independent dataset",
+    "checked": "September 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "process-tpu-smooth-pei-release-layer",
+    "claim": "TPU and TPEE over-grip smooth PEI and need a release layer or a textured sheet — the foundation chapter, §16.6 and Table 24.1 now agree; PEBA is the documented exception, releasing from bare PEI at a 50–90 °C bed on a practice-derived basis.",
+    "must": [
+      {
+        "page": "FDM-Part-I-Foundations.md",
+        "regex": "PETG, PCTG, PC, and the TPU/TPEE elastomers over-grip it"
+      },
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "TPU and TPEE adhere strongly to smooth PEI"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "most TPUs without adhesives"
+      }
+    ],
+    "source": "§4.2; §16.6; Table 24.1",
+    "checked": "September 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "selection-cf-color-not-categorical",
+    "claim": "CF-filled filament is usually black or dark and matte, but not categorically: coloured CF grades are sold — this volume documents Polymaker ASA-CF08 in five colours (Table 29.1, §10.6).",
+    "must": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "not categorically: colored CF grades are sold"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "\\| \\*\\*Color\\*\\* \\| Black only"
+      }
+    ],
+    "source": "Table 29.1; §10.6",
+    "checked": "September 2026",
+    "volatility": "stable"
   }
 ]

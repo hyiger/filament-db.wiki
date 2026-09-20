@@ -89,25 +89,26 @@ Aliphatic nylons share a process envelope at the upper end of Tier 2 hardware (s
 
 | **Parameter** | **PA6 / PA66** | **PA12 / PA612** | **PA11** | **PA-CF / PA-GF** |
 | --- | --- | --- | --- | --- |
-| **Nozzle (°C)** | 260–280 (PA6) / 280–300 (PA66) | 245–275 | 245–270 | 265–295 |
+| **Nozzle (°C)** | 260–280 (PA6) / 280–300 (PA66) | 245–275 | 245–270 unfilled (Prusament PA11-CF: 285 ± 10) | 265–295 |
 | **Bed (°C)** | 90–110 | 70–90 | 60–120 (Prusament PA11-CF: 110 ± 10) | grade-specific, 40–120 (Polymaker PA6-CF20: 40–50; Bambu PA6-GF: 80–100; Prusament PA11-CF: 110 ± 10) |
 | **Chamber** | passive 40–50 °C | open OK | open OK (Prusament PA11-CF: enclosure not required; filtration recommended for odor) | grade-specific (Polymaker PA6-CF20: room temperature; Bambu PA6-GF: 45–60 °C active) |
 | **Part cooling (%)** | 0–10 | 0–20 | 0–20 | 0–10 |
 | **Max volumetric (mm<sup>3</sup>/s)** | 8–12 | 8–14 | 8–12 | 6–10 |
 | **Pressure advance** | 0.030–0.06 | 0.025–0.05 | 0.025–0.05 | 0.04–0.08 |
-| **Nozzle hardness** | brass OK | brass OK | brass OK | hardened mandatory; PCD/ruby preferred |
-| **Drying** | 80–90 °C, 10–16 h | 70–80 °C, 8–12 h | 70–80 °C, 8–12 h | 80–100 °C, 8–12 h per vendor sheet, never above the spool's stated rating (Polymaker PA6-CF20: 100 °C, 10 h; Bambu PA6-GF: 80 °C, 8–12 h in a blast oven, or 90–100 °C, 12 h on the X1 heatbed against a 90 °C spool) |
-| **Bed surface** | G10 garolite, or PEI + PVP / glue | smooth PEI; G10 acceptable | smooth PEI; G10 acceptable | G10 garolite; PEI + Magigoo PA or PVP |
+| **Nozzle hardness** | brass OK | brass OK | brass OK unfilled (Prusament PA11-CF: hardened nozzle required) | hardened mandatory; PCD/ruby preferred |
+| **Drying** | 80–90 °C, 10–16 h | 70–80 °C, 8–12 h | 70–80 °C, 8–12 h unfilled; Prusament PA11-CF 90 °C for 6 h (the maker's drying guide — [D.6](FDM-Appendices#d6-source-ledger); its product page publishes none), the guide warning against exceeding the temperature it lists, so never above the spool's stated rating | 80–100 °C, 8–12 h per vendor sheet, never above the spool's stated rating (Polymaker PA6-CF20: 100 °C, 10 h; Bambu PA6-GF: 80 °C, 8–12 h in a blast oven, or 90–100 °C, 12 h on the X1 heatbed against a 90 °C spool) |
+| **Bed surface** | G10 garolite, or PEI + PVP / glue | smooth PEI; G10 acceptable | smooth PEI; G10 acceptable unfilled (Prusament PA11-CF: PA-specific print sheet required; where smooth PEI is used the vendor calls for a glue release layer and the adhesion it supports is geometry-dependent) | G10 garolite; PEI + Magigoo PA or PVP |
 
 Starting points dictated by the polymer chemistry; per-spool calibration on the actual machine is mandatory. Skipping the drying row is where most first-time nylon prints fail before any other parameter has a chance to be wrong.
 
 Notes:
 - Treat the PA-CF / PA-GF column as a band rather than a specification: the named products in that class do not share a bed, chamber, fan or drying figure.
+- The PA11 column's unmarked figures are the unfilled matrix. Prusament PA11-CF is a carbon-filled grade, and only the cells that name it carry its settings: its 110 ± 10 °C bed and its enclosure/filtration note do not turn the column's 245–270 °C nozzle, brass nozzle, 70–80 °C drying and smooth-PEI sheet into recommendations for that product, for which the vendor page gives 285 ± 10 °C, a hardened nozzle and a PA-specific print sheet (Appendix [D.6](FDM-Appendices#d6-source-ledger)).
 - Never set a drying temperature above the spool's stated rating ([§14.8](FDM-Part-VI-Polyamides#148-drying-protocol) records the same constraint on the PPA side).
 
 **Named-grade spread (PA-CF / PA-GF column).** Polymaker Fiberon PA6-CF20 (TDS V1.1) specifies a 40–50 °C build plate, room-temperature chamber, cooling fan off and 100 °C for 10 h of drying; Bambu PA6-GF (TDS V1.0) specifies an 80–100 °C bed, a 45–60 °C chamber, 0–60% fan and 80 °C for 8–12 h in a blast oven. The drying ceiling is a spool limit before it is a polymer limit, and the vendors are not always consistent about it — Bambu ships PA6-GF on a PC+ABS spool rated 90 °C while its own sheet offers an alternative 90–100 °C heatbed schedule that runs to that rating and past it, so the 80 °C oven figure is the one with margin.
 
-Bed adhesion deserves a paragraph. G10 garolite is the engineering default for PA6, PA66, and any high-warp CF-reinforced nylon: it grips strongly during the print and releases cleanly on full cool-down, with effectively no wear on the garolite sheet. Smooth PEI works for PA12, PA612, and PA11 (lower shrinkage, lower grip needed) and for short prints of PA6 over a glue-stick release layer. Textured PEI is acceptable for PA12-family materials but tends to over-grip PA6 and damage the sheet on removal. Magigoo PA is the dedicated adhesive in the Magigoo family for the nylon class. CryoGrip Glacier — a frost-effect engineered sheet — has been documented as a stable cold-release surface for CoPA at moderate bed temperatures and worth knowing about for prints where standard garolite-on-magnet stacks aren't available.
+Bed adhesion deserves a paragraph. G10 garolite is the engineering default for PA6, PA66, and any high-warp CF-reinforced nylon: it grips strongly during the print and releases cleanly on full cool-down, with effectively no wear on the garolite sheet. Smooth PEI works for unfilled PA12, PA612, and PA11 (lower shrinkage, lower grip needed) and for short prints of PA6 over a glue-stick release layer; carbon-filled PA11 falls under the CF-reinforced case above and under its own vendor's print-sheet requirement (Table [13.3](FDM-Part-VI-Polyamides#table-133--aliphatic-nylon-process-parameters-04-mm-nozzle-starting-points) notes). Textured PEI is acceptable for PA12-family materials but tends to over-grip PA6 and damage the sheet on removal. Magigoo PA is the dedicated adhesive in the Magigoo family for the nylon class. CryoGrip Glacier — a frost-effect engineered sheet — has been documented as a stable cold-release surface for CoPA at moderate bed temperatures and worth knowing about for prints where standard garolite-on-magnet stacks aren't available.
 
 #### 13.6 Brand landscape
 
