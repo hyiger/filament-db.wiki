@@ -18,7 +18,7 @@ Modes:
 Column semantics and validity rules (documented once, applied everywhere):
   * Working set: the Filaments sheet minus vat-photopolymer resins, blank
     spacer rows, CNC-machined reference stock, and service-bureau parts
-    (242 rows as of the 2026-07-16 edition).
+    (256 rows as of the 2026-09-20 edition).
   * Family statistics additionally exclude service-bureau brands and rows
     whose fiber class has no family row (kevlar, graphene, and GF variants
     with a single specimen and no row of their own).

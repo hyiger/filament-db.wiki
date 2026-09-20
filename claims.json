@@ -1062,11 +1062,11 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "unfilled median across 134 measured rows is 0\\.48"
+        "regex": "unfilled median across 142 measured rows is 0\\.49"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "filled median is 0\\.41 across 103 filled rows"
+        "regex": "filled median is 0\\.41 across 109 filled rows"
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
@@ -1075,7 +1075,7 @@
     ],
     "must_not": [],
     "source": "MyTechFun 2026-07-16 workbook (D.1); §1.4, §3.1, §29.1",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -1126,11 +1126,11 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PETG\\*\\* \\| 32 \\(27; 2022–26 \\+ und\\.\\) \\| 0\\.49 \\(0\\.18–0\\.74\\) ◊"
+        "regex": "\\*\\*PETG\\*\\* \\| 36 \\(31; 2022–26 \\+ und\\.\\) \\| 0\\.47 \\(0\\.18–0\\.75\\)"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*ABS\\*\\* \\| 16 \\(16; 2022–26 \\+ und\\.\\) \\| 0\\.45 \\(0\\.23–0\\.72\\) ◊"
+        "regex": "\\*\\*ABS\\*\\* \\| 18 \\(18; 2022–26 \\+ und\\.\\) \\| 0\\.48 \\(0\\.23–0\\.72\\) ◊"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1142,7 +1142,7 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "ASA 0\\.51 \\(n=11\\), PC 0\\.51 \\(n=14\\), PETG 0\\.49 \\(n=32\\), ABS 0\\.45 \\(n=16\\)"
+        "regex": "ASA 0\\.51 \\(n=11\\), PC 0\\.51 \\(n=14\\), PETG 0\\.47 \\(n=36\\), ABS 0\\.48 \\(n=18\\)"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -1150,7 +1150,7 @@
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "ASA at 0\\.51 \\(n = 11\\), against unfilled PETG at 0\\.49 \\(n = 32\\)"
+        "regex": "ASA at 0\\.51 \\(n = 11\\), against unfilled PETG at 0\\.47 \\(n = 36\\)"
       },
       {
         "page": "FDM-Part-IX-Specialty-Engineering.md",
@@ -1163,7 +1163,7 @@
     ],
     "must_not": [],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); §3.1",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -1176,7 +1176,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PPA-CF\\*\\* \\| 8 \\(8; 2024–26\\) \\| 0\\.38 \\(0\\.22–0\\.41\\)"
+        "regex": "\\*\\*PPA-CF\\*\\* \\| 9 \\(9; 2024–26\\) \\| 0\\.37 \\(0\\.22–0\\.41\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1184,7 +1184,7 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PA-CF 0\\.35 \\(n=13, interquartile 0\\.29–0\\.48\\) and PPA-CF 0\\.38 \\(n=8, range 0\\.22–0\\.41\\)"
+        "regex": "PA-CF 0\\.35 \\(n=13, interquartile 0\\.29–0\\.48\\) and PPA-CF 0\\.37 \\(n=9, range 0\\.22–0\\.41\\)"
       },
       {
         "page": "FDM-Part-VI-Polyamides.md",
@@ -1201,7 +1201,7 @@
     ],
     "must_not": [],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); §3.1, §6.2, §13.4",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -1386,7 +1386,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PLA 2\\.40 and 2\\.42 GPa on two Polymaker PLA Pro specimens from one video against 3–4"
+        "regex": "PLA 2\\.18–2\\.42 GPa on three Polymaker specimens against 3–4"
       },
       {
         "page": "FDM-Part-II-PLA-Family.md",
@@ -1415,7 +1415,7 @@
     ],
     "must_not": [],
     "source": "Table 6.1, Table A.2 notes (g)/(h); D.2 PLA TDS sources",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "stable"
   },
   {
@@ -1432,11 +1432,11 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PETG's 3\\.7 sits only just under its 4–8 cell"
+        "regex": "PETG's 3\\.6 sits only just under its 4–8 cell"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PETG\\*\\* \\| 32 \\(27; 2022–26 \\+ und\\.\\) \\|[^\\n]*\\| 3\\.7 \\(2\\.1–5\\.7\\) ◊"
+        "regex": "\\*\\*PETG\\*\\* \\| 36 \\(31; 2022–26 \\+ und\\.\\) \\|[^\\n]*\\| 3\\.6 \\(2\\.1–5\\.7\\) ◊"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
@@ -1461,7 +1461,7 @@
     ],
     "must_not": [],
     "source": "Table 7.1; Table A.2 note (f); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -1482,7 +1482,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "ABS \\(26\\.0 against 15–25, or 24\\.7 across the fourteen straight-ABS rows"
+        "regex": "ABS \\(24\\.7 against 15–25, or 22\\.8 across the sixteen straight-ABS rows"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1515,7 +1515,7 @@
     ],
     "must_not": [],
     "source": "Table 10.2; Table A.2 note (g); build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -1718,11 +1718,11 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "reads a 9\\.2 kJ/m<sup>2</sup> median over a 4\\.4–10\\.7 range at n = 3, roughly twice this cell"
+        "regex": "reads a 6\\.8 kJ/m<sup>2</sup> median over a 3\\.2–10\\.7 range at n = 4, straddling this cell"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "\\*\\*PPS-CF\\*\\* \\| 3 \\(3; 2025–26\\) \\|[^\\n]*\\| 9\\.2 \\(4\\.4–10\\.7\\)"
+        "regex": "\\*\\*PPS-CF\\*\\* \\| 4 \\(4; 2025–26\\) \\|[^\\n]*\\| 6\\.8 \\(3\\.2–10\\.7\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1980,50 +1980,50 @@
   },
   {
     "id": "measured-working-set-counts",
-    "claim": "MyTechFun 2026-07-16 FFF working set is 242 rows / 220 distinct products; Table A.4's 31 family rows tabulate 230 of them, 12 rows cited inline",
+    "claim": "MyTechFun 2026-09-20 FFF working set is 256 rows / 234 distinct products; Table A.4's 31 family rows tabulate 243 of them, 13 rows cited inline",
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "242-row working set covers 220 distinct brand-and-product names"
+        "regex": "256-row working set covers 234 distinct brand-and-product names"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "31 family rows tabulated here sum to 230 of the 242"
+        "regex": "31 family rows tabulated here sum to 243 of the 256"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "242 FFF-printed filament rows covering 220 distinct products"
+        "regex": "256 FFF-printed filament rows covering 234 distinct products"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "242-row FFF working set after removing vat-photopolymer"
+        "regex": "256-row FFF working set after removing vat-photopolymer"
       },
       {
         "page": "Source-Manifest.md",
-        "regex": "31 tabulated family rows cover 230 of those rows; the 12 untabulated rows"
+        "regex": "31 tabulated family rows cover 243 of those rows; the 13 untabulated rows"
       },
       {
         "page": "FDM-Part-V-Polyolefins.md",
-        "regex": "242 FFF-printed rows — 220 distinct products"
+        "regex": "256 FFF-printed rows — 234 distinct products"
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "53 styrenic rows out of 242"
+        "regex": "58 styrenic rows out of 256"
       }
     ],
     "must_not": [
       {
         "page": "*",
-        "regex": "\\b(?!242-)\\d{3}-row (?:FFF |MyTechFun )?working set"
+        "regex": "\\b(?!256-)\\d{3}-row (?:FFF |MyTechFun )?working set"
       },
       {
         "page": "*",
-        "regex": "\\b(?!220 )\\d{3} distinct (?:brand-and-)?products\\b(?![^.]{0,40}(?:collapsed|styrenic))"
+        "regex": "\\b(?!234 )\\d{3} distinct (?:brand-and-)?products\\b(?![^.]{0,40}(?:collapsed|styrenic))"
       }
     ],
     "note": "Observed drift not registrable as must_not because it is present: FDM-Part-VII-Polycarbonates.md line 67 says 'MyTechFun's 242-product printed-specimen set' — 242 is the row count, 220 the product count.",
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2119,11 +2119,11 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "ABS\\*\\* \\| 16 \\(16;[^\\n]*\\| 0\\.45 \\(0\\.23–0\\.72\\) ◊"
+        "regex": "ABS\\*\\* \\| 18 \\(18;[^\\n]*\\| 0\\.48 \\(0\\.23–0\\.72\\) ◊"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "ABS Z:XY 0\\.36 \\(6\\) in 2024 against 0\\.48 \\(5\\) in 2025–26 and 0\\.54 \\(3\\) undated — no monotone rig drift"
+        "regex": "ABS Z:XY 0\\.36 \\(6\\) in 2024 against 0\\.48 \\(7\\) in 2025–26 and 0\\.54 \\(3\\) undated"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -2131,11 +2131,11 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "ABS 0\\.45 \\(n=16\\)"
+        "regex": "ABS 0\\.48 \\(n=18\\)"
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "ABS bucket \\(two PC/ABS alloys included[^)]*\\) at a median 0\\.45 \\(n = 16\\)"
+        "regex": "ABS bucket \\(two PC/ABS alloys included[^)]*\\) at a median 0\\.48 \\(n = 18\\)"
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
@@ -2144,7 +2144,7 @@
     ],
     "must_not": [],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2153,11 +2153,11 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "PETG\\*\\* \\| 32 \\(27;[^\\n]*\\| 0\\.49 \\(0\\.18–0\\.74\\) ◊[^\\n]*\\| 3\\.7 \\(2\\.1–5\\.7\\) ◊"
+        "regex": "PETG\\*\\* \\| 36 \\(31;[^\\n]*\\| 0\\.47 \\(0\\.18–0\\.75\\)[^\\n]*\\| 3\\.6 \\(2\\.1–5\\.7\\) ◊"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "Izod 3\\.7 \\(9\\) in 2024 against 2\\.5 \\(12\\) in 2025–26"
+        "regex": "Izod 3\\.7 \\(9\\) in 2024 against 2\\.4 \\(16\\) in 2025–26"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2173,11 +2173,11 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PETG 0\\.49 \\(n=32\\)"
+        "regex": "PETG 0\\.47 \\(n=36\\)"
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "unfilled PETG at 0\\.49 \\(n = 32\\)"
+        "regex": "unfilled PETG at 0\\.47 \\(n = 36\\)"
       },
       {
         "page": "FDM-Part-IX-Specialty-Engineering.md",
@@ -2199,7 +2199,7 @@
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2208,7 +2208,7 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "PETG\\*\\* \\|[^\\n]*\\| 65 \\(61–74\\) <sub>n 29</sub>"
+        "regex": "PETG\\*\\* \\|[^\\n]*\\| 66 \\(61–74\\) <sub>n 33</sub>"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2238,7 +2238,7 @@
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2405,7 +2405,7 @@
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2495,7 +2495,7 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "ABS\\*\\* \\| 16 \\(16;[^\\n]*\\| 26\\.0 \\(9\\.0–165\\.4\\) ‡"
+        "regex": "ABS\\*\\* \\| 18 \\(18;[^\\n]*\\| 24\\.7 \\(9\\.0–165\\.4\\) ‡"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2503,7 +2503,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "ABS \\(26\\.0 against 15–25, or 24\\.7 across the fourteen straight-ABS rows"
+        "regex": "ABS \\(24\\.7 against 15–25, or 22\\.8 across the sixteen straight-ABS rows"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2536,7 +2536,7 @@
     ],
     "must_not": [],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2545,7 +2545,7 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "PPA-CF\\*\\* \\| 8 \\(8; 2024–26\\) \\| 0\\.38 \\(0\\.22–0\\.41\\) \\| 221 \\(210–225\\) \\| 6\\.7 \\(5\\.2–10\\.3\\) \\| 6320 \\(4606–7484\\)"
+        "regex": "PPA-CF\\*\\* \\| 9 \\(9; 2024–26\\) \\| 0\\.37 \\(0\\.22–0\\.41\\) \\| 222 \\(210–227\\) \\| 7\\.0 \\(5\\.2–10\\.3\\) \\| 6320 \\(4606–7484\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2569,12 +2569,12 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "PPA-CF 0\\.38 \\(n=8, range 0\\.22–0\\.41\\)"
+        "regex": "PPA-CF 0\\.37 \\(n=9, range 0\\.22–0\\.41\\)"
       }
     ],
     "must_not": [],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2583,7 +2583,7 @@
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "PPS-CF\\*\\* \\| 3 \\(3; 2025–26\\) \\| 0\\.30 \\(0\\.22–0\\.44\\) \\| 230 \\(230–230\\) † \\| 9\\.2 \\(4\\.4–10\\.7\\) \\| 5988 \\(3326–6653\\)"
+        "regex": "PPS-CF\\*\\* \\| 4 \\(4; 2025–26\\) \\| 0\\.37 \\(0\\.22–0\\.63\\) \\| 230 \\(230–239\\) † \\| 6\\.8 \\(3\\.2–10\\.7\\) \\| 4990 \\(3326–6653\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2591,7 +2591,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "9\\.2 kJ/m<sup>2</sup> median over a 4\\.4–10\\.7 range at n = 3"
+        "regex": "6\\.8 kJ/m<sup>2</sup> median over a 3\\.2–10\\.7 range at n = 4"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2621,7 +2621,7 @@
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2638,11 +2638,11 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "unfilled median across 134 measured rows is 0\\.48"
+        "regex": "unfilled median across 142 measured rows is 0\\.49"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "filled median is 0\\.41 across 103 filled rows"
+        "regex": "filled median is 0\\.41 across 109 filled rows"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -2704,7 +2704,7 @@
       }
     ],
     "source": "MyTechFun 2026-07-16 working set (D.1); §1.4, §3.1, §31.3 — re-based July 2026 from 60–85% / 40–60%",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2768,19 +2768,19 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "present on 23 rows \\(22 products\\) from 2025 onward"
+        "regex": "present on 37 rows \\(36 products\\) from 2025 onward"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "for 199 of the 205 rows in the working set that carry it — the six misses being the drag-fill duplicates"
+        "regex": "for 211 of the 219 rows in the working set that carry it — the eight misses being the drag-fill duplicates"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "23 rows of the 242-row working set — 22 distinct products"
+        "regex": "37 rows of the 256-row working set — 36 distinct products"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "six of its cells \\(Spectrum ASA-X CF/GF and ASA Kevlar, LDO ABS/ASA/ASA-CF\\) repeat three values across paired rows and are drag-fill artifacts"
+        "regex": "eight of its cells \\(Spectrum ASA-X CF/GF and ASA Kevlar, LDO ABS/ASA/ASA-CF, and both IPCON PPA rows\\) repeat four values across unrelated rows and are drag-fill artifacts"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2798,11 +2798,11 @@
     "must_not": [
       {
         "page": "*",
-        "regex": "\\b(?!23 rows)\\d{2} rows \\(\\d{2} products\\) from 2025 onward"
+        "regex": "\\b(?!37 rows)\\d{2} rows \\(\\d{2} products\\) from 2025 onward"
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2853,7 +2853,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "ASA-CF\\*\\* \\| 9 \\(5;"
+        "regex": "ASA-CF\\*\\* \\| 10 \\(6;"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2881,7 +2881,7 @@
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "46 distinct products once the two multi-color sets are collapsed"
+        "regex": "54 distinct products once the one multi-color set is collapsed"
       }
     ],
     "must_not": [
@@ -2891,7 +2891,7 @@
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
