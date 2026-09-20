@@ -90,7 +90,7 @@
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
-        "regex": "gap widens to 10\\.7 against 2\\.5"
+        "regex": "gap widens to 10\\.7 against 2\\.4"
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
@@ -99,7 +99,7 @@
     ],
     "must_not": [],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1)",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -112,7 +112,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PETG 65 °C \\(61–74, n = 29\\)"
+        "regex": "PETG 66 °C \\(61–74, n = 33\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -126,7 +126,7 @@
       }
     ],
     "source": "Table A.4 (generated)",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -1027,7 +1027,7 @@
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "Z near 30–50% of XY, median 0\\.41 across 103"
+        "regex": "Z near 30–50% of XY, median 0\\.41 across 109"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
@@ -1049,7 +1049,7 @@
       }
     ],
     "source": "MyTechFun 2026-07-16 workbook (D.1), Table A.4 Z:XY column; Revision-History measured cross-check pass July 2026",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -1058,7 +1058,7 @@
     "must": [
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "medians 0\\.48 and 0\\.41 across the MyTechFun printed-specimen database \\(n = 134 unfilled rows and 103 filled rows"
+        "regex": "medians 0\\.49 and 0\\.41 across the MyTechFun printed\\-specimen database \\(n = 142 unfilled rows and 109 filled rows"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -1070,7 +1070,7 @@
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "median 0\\.41 across 103 measured fiber-filled rows"
+        "regex": "median 0\\.41 across 109 measured fiber\\-filled rows"
       }
     ],
     "must_not": [],
@@ -1154,11 +1154,11 @@
       },
       {
         "page": "FDM-Part-IX-Specialty-Engineering.md",
-        "regex": "0\\.49 for PETG \\(n = 32\\)"
+        "regex": "0\\.47 for PETG \\(n = 36\\)"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
-        "regex": "0\\.49 median for unfilled PETG"
+        "regex": "0\\.47 median for unfilled PETG"
       }
     ],
     "must_not": [],
@@ -1428,7 +1428,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "unfilled median 3\\.7 \\(n = 32\\), PETG-CF 4\\.0 \\(n = 11\\), PETG-GF 3\\.8 \\(n = 3\\)"
+        "regex": "unfilled median 3\\.6 \\(n = 36\\), PETG\\-CF 4\\.0 \\(n = 11\\), PETG\\-GF 3\\.8 \\(n = 3\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1448,15 +1448,15 @@
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
-        "regex": "32 unfilled PETG rows span 2\\.1–5\\.7 kJ/m<sup>2</sup> with a median of 3\\.7, against a median of 6\\.1 for the 44 standard-PLA rows"
+        "regex": "36 unfilled PETG rows span 2\\.1–5\\.7 kJ/m<sup>2</sup> with a median of 3\\.6, against a median of 6\\.1 for the 44 standard\\-PLA rows"
       },
       {
         "page": "FDM-Part-VII-Polycarbonates.md",
-        "regex": "indistinguishable from printed PETG \\(3\\.7, n = 32\\)"
+        "regex": "indistinguishable from printed PETG \\(3\\.6, n = 36\\)"
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "PETG 3\\.7 \\(n = 32\\) → 4\\.0 \\(CF, n = 11\\) and 3\\.8 \\(GF, n = 3\\)"
+        "regex": "PETG 3\\.6 \\(n = 36\\) → 4\\.0 \\(CF, n = 11\\) and 3\\.8 \\(GF, n = 3\\)"
       }
     ],
     "must_not": [],
@@ -1478,7 +1478,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "ABS \\(26\\.0, n = 16, against 15–25, a bucket that also absorbs two PC/ABS blends\\)"
+        "regex": "ABS \\(24\\.7, n = 18, against 15–25, a bucket that also absorbs two PC/ABS blends\\)"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1498,7 +1498,7 @@
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "median 24\\.7 kJ/m<sup>2</sup> \\(n = 14; the two PC/ABS alloys excluded"
+        "regex": "median 22\\.8 kJ/m<sup>2</sup> \\(n = 16; the two PC/ABS alloys excluded"
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
@@ -1506,11 +1506,11 @@
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "A\\.2 15–25 kJ/m<sup>2</sup>; printed medians 24\\.7 for straight ABS and 21\\.8 for ASA"
+        "regex": "A\\.2 15–25 kJ/m<sup>2</sup>; printed medians 22\\.8 for straight ABS and 21\\.8 for ASA"
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "ABS 26\\.0 kJ/m² \\(n = 16; 24\\.7 across the fourteen straight-ABS rows"
+        "regex": "ABS 24\\.7 kJ/m² \\(n = 18; 22\\.8 across the sixteen straight-ABS rows"
       }
     ],
     "must_not": [],
@@ -1587,7 +1587,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PPA-CF \\(6\\.7, range 5\\.2–10\\.3, n = 8, against 6–10"
+        "regex": "PPA\\-CF \\(7\\.0, range 5\\.2–10\\.3, n = 9, against 6–10"
       },
       {
         "page": "FDM-Appendices.md",
@@ -1608,7 +1608,7 @@
     ],
     "must_not": [],
     "source": "Table 14.5; D.6 Bambu Lab PPA-CF TDS V1.0, Raise3D and Qidi PPA/PAHT-CF TDS rows",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "market"
   },
   {
@@ -2027,12 +2027,12 @@
     "volatility": "process"
   },
   {
-    "id": "measured-twelve-cohort-flags",
-    "claim": "◊ marks the twelve Table A.4 cells where a test-date cohort of at least three rows departs from the pooled median by more than 15% (cohorts 2022–23, 2024, 2025–26, undated)",
+    "id": "measured-cohort-flag-count",
+    "claim": "◊ marks the thirteen Table A.4 cells where a test-date cohort of at least three rows departs from the pooled median by more than 15% (cohorts 2022–23, 2024, 2025–26, undated)",
     "must": [
       {
         "page": "FDM-Appendices.md",
-        "regex": "◊ marks the twelve cells where a cohort of at least three rows departs from the pooled median by more than 15%"
+        "regex": "◊ marks the thirteen cells where a cohort of at least three rows departs from the pooled median by more than 15%"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2058,11 +2058,11 @@
     "must_not": [
       {
         "page": "*",
-        "regex": "(?:eleven|thirteen|ten|fourteen|\\b1[0-9]) (?:◊-flagged |generation-sensitive )?cells where a cohort"
+        "regex": "(?:eleven|twelve|ten|fourteen|\\b1[0-9]) (?:◊-flagged |generation-sensitive )?cells where a cohort"
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "process"
   },
   {
@@ -2161,15 +2161,15 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "unfilled median 3\\.7 \\(n = 32\\)"
+        "regex": "unfilled median 3\\.6 \\(n = 36\\)"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
-        "regex": "32 unfilled PETG rows span 2\\.1–5\\.7 kJ/m<sup>2</sup> with a median of 3\\.7"
+        "regex": "36 unfilled PETG rows span 2\\.1–5\\.7 kJ/m<sup>2</sup> with a median of 3\\.6"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
-        "regex": "0\\.49 median for unfilled PETG"
+        "regex": "0\\.47 median for unfilled PETG"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -2181,15 +2181,15 @@
       },
       {
         "page": "FDM-Part-IX-Specialty-Engineering.md",
-        "regex": "0\\.49 for PETG \\(n = 32\\)"
+        "regex": "0\\.47 for PETG \\(n = 36\\)"
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "PETG 3\\.7 \\(n = 32\\)"
+        "regex": "PETG 3\\.6 \\(n = 36\\)"
       },
       {
         "page": "FDM-Part-VII-Polycarbonates.md",
-        "regex": "printed PETG \\(3\\.7, n = 32\\)"
+        "regex": "printed PETG \\(3\\.6, n = 36\\)"
       }
     ],
     "must_not": [
@@ -2212,19 +2212,19 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "median of 64\\.5 °C across the 28 of 31 genuine PETG rows"
+        "regex": "median of 66 °C across the 32 of 35 genuine PETG rows"
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "29 of its 32 rows carrying a reading because the dataset files Extrudr's PCTG under PETG"
+        "regex": "33 of its 36 rows carrying a reading because the dataset files Extrudr's PCTG under PETG"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
-        "regex": "65 °C median \\(61–74 °C observed\\) for unfilled PETG"
+        "regex": "66 °C median \\(61–74 °C observed\\) for unfilled PETG"
       },
       {
         "page": "FDM-Part-II-PLA-Family.md",
-        "regex": "64\\.5 °C median for unfilled PETG"
+        "regex": "66 °C median for unfilled PETG"
       },
       {
         "page": "FDM-Part-V-Polyolefins.md",
@@ -2507,7 +2507,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "ABS \\(26\\.0, n = 16, against 15–25"
+        "regex": "ABS \\(24\\.7, n = 18, against 15–25"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2515,7 +2515,7 @@
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "median 24\\.7 kJ/m<sup>2</sup> \\(n = 14"
+        "regex": "median 22\\.8 kJ/m<sup>2</sup> \\(n = 16"
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
@@ -2523,7 +2523,7 @@
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "ABS 26\\.0 kJ/m² \\(n = 16"
+        "regex": "ABS 24\\.7 kJ/m² \\(n = 18"
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
@@ -2531,7 +2531,7 @@
       },
       {
         "page": "FDM-Part-VII-Polycarbonates.md",
-        "regex": "printed ABS \\(26\\.0, n = 16\\)"
+        "regex": "printed ABS \\(24\\.7, n = 18\\)"
       }
     ],
     "must_not": [],
@@ -2557,11 +2557,11 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PPA-CF \\(6\\.7, range 5\\.2–10\\.3, n = 8"
+        "regex": "PPA\\-CF \\(7\\.0, range 5\\.2–10\\.3, n = 9"
       },
       {
         "page": "FDM-Part-VI-Polyamides.md",
-        "regex": "eight PPA-CF products span 210–225 °C, median 221 °C, at n = 8"
+        "regex": "nine PPA-CF products span 210–227 °C, median 222 °C, at n ="
       },
       {
         "page": "FDM-Part-VI-Polyamides.md",
@@ -2599,19 +2599,19 @@
       },
       {
         "page": "FDM-Part-X-High-Temperature-Polymers.md",
-        "regex": "All three PPS-CF products in the MyTechFun set \\(n = 3\\) report exactly 230 °C"
+        "regex": "Three of the four PPS-CF products in the MyTechFun set \\(n = 4\\) report exactly 230 °C"
       },
       {
         "page": "FDM-Part-X-High-Temperature-Polymers.md",
-        "regex": "180–215 °C against a right-censored ≥230 °C for the CF grades, and the 30-second secant flexural modulus to 982–2065 MPa against 3326–6653 MPa"
+        "regex": "180–215 °C against 230–239 °C for the CF grades, three of the four right-censored at 230"
       },
       {
         "page": "FDM-Part-X-High-Temperature-Polymers.md",
-        "regex": "4\\.4–10\\.7 kJ/m<sup>2</sup> across the three PPS-CF products"
+        "regex": "3\\.2–10\\.7 kJ/m<sup>2</sup> across the four PPS-CF products"
       },
       {
         "page": "FDM-Part-X-High-Temperature-Polymers.md",
-        "regex": "the two medians, 0\\.29 and 0\\.30, are indistinguishable"
+        "regex": "the two medians no longer coincide: 0\\.29 unfilled against 0\\.37 for the CF grades"
       }
     ],
     "must_not": [
@@ -2630,11 +2630,11 @@
     "must": [
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "35–60% of XY for unfilled polymers and 30–50% for fiber-reinforced grades — medians 0\\.48 and 0\\.41"
+        "regex": "35–60% of XY for unfilled polymers and 30–50% for fiber\\-reinforced grades — medians 0\\.49 and 0\\.41"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "n = 134 unfilled rows and 103 filled rows carrying the ratio"
+        "regex": "n = 142 unfilled rows and 109 filled rows carrying the ratio"
       },
       {
         "page": "FDM-Part-I-Foundations.md",
@@ -2654,7 +2654,7 @@
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "median 0\\.41 across 103 measured fiber-filled rows"
+        "regex": "median 0\\.41 across 109 measured fiber\\-filled rows"
       },
       {
         "page": "FDM-Part-III-Polyester-Family.md",
@@ -2670,11 +2670,11 @@
       },
       {
         "page": "FDM-Part-II-PLA-Family.md",
-        "regex": "238 rows carrying a Z:XY ratio"
+        "regex": "251 rows carrying a Z:XY ratio"
       },
       {
         "page": "FDM-Part-VII-Polycarbonates.md",
-        "regex": "238 rows that carry the ratio"
+        "regex": "251 rows that carry the ratio"
       },
       {
         "page": "FDM-Part-V-Polyolefins.md",
@@ -2721,7 +2721,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "five of the PC row's fourteen, four of ABS's sixteen, three of ASA's eleven and three of standard PLA's forty-four, with one apiece in the heat-modified PLA, unfilled PA, PA-CF and PPS rows"
+        "regex": "five of the PC row's fourteen, four of ABS's eighteen, three of ASA's eleven and three of standard PLA's forty-four, with one apiece in the heat-modified PLA, unfilled PA, PA-CF and PPS rows"
       },
       {
         "page": "FDM-Appendices.md",
@@ -2729,7 +2729,7 @@
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
-        "regex": "five of those 25 rows sit above the ~40 kJ/m<sup>2</sup> mark"
+        "regex": "five of those 27 rows sit above the \\~40 kJ/m<sup>2</sup> mark"
       },
       {
         "page": "FDM-Part-VII-Polycarbonates.md",
@@ -2745,7 +2745,7 @@
       },
       {
         "page": "FDM-Part-XII-Cross-cutting-workflows.md",
-        "regex": "19 of 138 unfilled rows did not break against 1 of 103 fiber-filled"
+        "regex": "18 of the 145 unfilled rows carrying a digital-pendulum Izod value did not break, against 1 of the 109 fiber-filled"
       }
     ],
     "must_not": [
@@ -2755,7 +2755,7 @@
       }
     ],
     "source": "build-table-a4.py over the MyTechFun 2026-07-16 workbook (D.1); Table A.4 and its cohort notes",
-    "checked": "August 2026",
+    "checked": "September 2026",
     "volatility": "stable"
   },
   {
@@ -2784,11 +2784,11 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "confirmed here for one property on 22 products"
+        "regex": "confirmed here for one property on 36 products"
       },
       {
         "page": "FDM-Part-IX-Specialty-Engineering.md",
-        "regex": "fourth-lowest of the 199 rows carrying that column once Table A\\.4's six drag-fill duplicates are set aside, against a 2065 MPa set median"
+        "regex": "fifth-lowest of the 211 rows in the working set that carry that column once Tabl"
       },
       {
         "page": "FDM-Part-II-PLA-Family.md",
@@ -2861,7 +2861,7 @@
       },
       {
         "page": "FDM-Appendices.md",
-        "regex": "PET-GF row's seven rows are two products, ASA-CF's nine are five, and PETG-GF's three are two"
+        "regex": "PET-GF row's seven rows are two products, ASA-CF's ten are "
       },
       {
         "page": "FDM-Appendices.md",
@@ -2877,7 +2877,7 @@
       },
       {
         "page": "FDM-Part-I-Foundations.md",
-        "regex": "five of the 32 PETG rows are one Polymaker product tested in five colors"
+        "regex": "five of the 36 PETG rows are one Polymaker product tested in five colors"
       },
       {
         "page": "FDM-Part-IV-Styrenics-Family.md",
