@@ -5213,5 +5213,244 @@
     "source": "Table 15.2 note (c) (D.6: Prusament PC Blend Carbon Fiber material page and TDS V2.0-OY)",
     "checked": "October 2026",
     "volatility": "market"
+  },
+  {
+    "id": "pcpbt-class-still-sold",
+    "claim": "PC/PBT as a class is still sold (Extrudr DuraPro PC/PBT); only Polymaker's PC-PBT is discontinued",
+    "must": [
+      {
+        "page": "FDM-Part-VII-Polycarbonates.md",
+        "regex": "PC/PBT\\*\\* is the other alloy the consumer tier names explicitly, and it is still sold"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "the product carrying it has been withdrawn"
+      }
+    ],
+    "source": "D.6: Extrudr DuraPro PC/PBT product pages (October 2026)",
+    "checked": "October 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "foaming-elastomer-supplier-count",
+    "claim": "Foaming elastomers are a small niche, not a two-supplier market (Bedrock 3D sells a foaming TPU)",
+    "must": [
+      {
+        "page": "FDM-Part-VIII-Thermoplastic-Elastomers.md",
+        "regex": "rather than a two-supplier market"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "Foaming elastomers are a two-supplier consumer market"
+      }
+    ],
+    "source": "D.6: Bedrock 3D Foaming TPU product page (October 2026)",
+    "checked": "October 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "pa11cf-impact-standing",
+    "claim": "Prusament PA11-CF is not the impact leader among reinforced nylons on printed specimens (two rigs)",
+    "must": [
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "the fiber's brittleness trade \\(§13\\.4\\) applies to it as to any carbon-filled grade"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "does not place it at the head of the reinforced nylons"
+      },
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "agree that it does not lead the reinforced nylons"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "impact-toughness leader among reinforced nylons"
+      }
+    ],
+    "source": "D.1/D.6: 3DPIceland Labs filament testing database (build 2026-10-13, read 2026-10-18); Table A.4 (MyTechFun)",
+    "checked": "October 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "matte-pla-mechanical-cost",
+    "claim": "Matte PLA's mechanical cost against the same vendor's standard grade is neither reliably modest nor uniform",
+    "must": [
+      {
+        "page": "FDM-Part-II-PLA-Family.md",
+        "regex": "mechanical cost against the same vendor's standard grade is neither reliably modest nor uniform"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "usually with a modest mechanical penalty"
+      }
+    ],
+    "source": "D.1/D.6: 3DPIceland Labs filament testing database (build 2026-10-13, read 2026-10-18)",
+    "checked": "October 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "nylon-cf-substitution-z-loss",
+    "claim": "An XY-justified nylon-CF brand swap can give up a third of Z strength or more; no single XY percentage",
+    "must": [
+      {
+        "page": "FDM-Part-VI-Polyamides.md",
+        "regex": "can give up a third of the Z strength or more"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "shift the printed XY envelope by 10–25%"
+      },
+      {
+        "page": "*",
+        "regex": "can give up roughly a third of the Z strength"
+      }
+    ],
+    "source": "D.1/D.6: 3DPIceland Labs filament testing database (build 2026-10-13, read 2026-10-18)",
+    "checked": "October 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "printed-parts-two-sources",
+    "claim": "MyTechFun and the 3DPIceland Labs database are the volume's two printed-part sources at scale; 3DPIceland ranks below MyTechFun and carries its own disclaimer",
+    "must": [
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "one of two sources here that measure \\*printed parts\\* at scale"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "Use only for fun, not for any professional comparison"
+      },
+      {
+        "page": "FDM-Appendices.md",
+        "regex": "It ranks below the MyTechFun set as a source"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "the only source here that measures \\*printed parts\\* at scale"
+      }
+    ],
+    "source": "D.1/D.6: 3DPIceland Labs filament testing database (build 2026-10-13, read 2026-10-18)",
+    "checked": "October 2026",
+    "volatility": "market"
+  },
+  {
+    "id": "pp-cf-printed-stiffness-order",
+    "claim": "No printed-part CF-over-GF stiffness ordering is established for Prusament PP (the two rigs disagree)",
+    "must": [
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "the order against PP-GF is unsettled"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "The CF grade's light-load stiffness advantage is unconfirmed while two rigs disagree on it"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "no printed-part stiffness ordering is established"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "Stiffness is not a settled argument either way"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "its printed-part lead over PP-GF is unconfirmed"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "Read the CF grade as the stiffer choice for light or brief loads"
+      },
+      {
+        "page": "*",
+        "regex": "Highest small-strain stiffness"
+      },
+      {
+        "page": "*",
+        "regex": "wins on stiffness per unit mass"
+      },
+      {
+        "page": "*",
+        "regex": "PP-CF where stiffness per unit mass is the binding constraint"
+      },
+      {
+        "page": "*",
+        "regex": "PP-CF \\(stiffness-driven\\)"
+      }
+    ],
+    "source": "D.1/D.6: 3DPIceland Labs filament testing database (build 2026-10-13, read 2026-10-18); MyTechFun (D.6)",
+    "checked": "October 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "pp-impact-vs-unfilled-pa",
+    "claim": "Fiber-filled PP's printed impact is well below unfilled ABS and ASA but not reliably below unfilled PA (the two printed rigs disagree on PA)",
+    "must": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "not reliably below unfilled PA"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "not reliably below unfilled PA"
+      },
+      {
+        "page": "FDM-Part-V-Polyolefins.md",
+        "regex": "do not assume PA is the tougher choice"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "well below unfilled ABS, ASA or PA"
+      }
+    ],
+    "source": "D.1/D.6: 3DPIceland Labs filament testing database (build 2026-10-13, read 2026-10-18); Table A.4 (MyTechFun)",
+    "checked": "October 2026",
+    "volatility": "process"
+  },
+  {
+    "id": "pctg-impact-step-up-scoped",
+    "claim": "PCTG's impact step-up over PETG holds only on the named grade's own printed result; the two printed rigs disagree",
+    "must": [
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "an impact step-up only on the named grade's own printed data"
+      },
+      {
+        "page": "FDM-Part-XII-Cross-cutting-workflows.md",
+        "regex": "PCTG for impact on the named grade's own printed data"
+      }
+    ],
+    "must_not": [
+      {
+        "page": "*",
+        "regex": "PCTG \\(toughness step-up\\)"
+      },
+      {
+        "page": "*",
+        "regex": "PCTG for impact, PC blend"
+      }
+    ],
+    "source": "D.1/D.6: 3DPIceland Labs filament testing database (build 2026-10-13, read 2026-10-18); Table A.4 (MyTechFun)",
+    "checked": "October 2026",
+    "volatility": "process"
   }
 ]
