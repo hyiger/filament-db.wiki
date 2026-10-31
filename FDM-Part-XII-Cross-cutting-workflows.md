@@ -315,7 +315,7 @@ Support material is the most common multi-material application. Three strategies
 
 **Same-material supports** use the same filament for both model and support, distinguishing them via geometry (sparse infill, thin walls, spaced from the model surface). No filament cost premium; removal requires mechanical separation. The default approach for single-extruder FDM without multi-material capability.
 
-**Breakaway interface supports** — vendor-specific products like Polymaker PolySupport or specialty PPA-compatible breakaway filaments — print as the support body but with a deliberately weak bond to the model material. Snap apart on cool-down. The middle ground: lower cost than soluble supports, better surface finish than same-material supports.
+**Breakaway interface supports** — vendor-specific products like Polymaker PolySupport or specialty PET- and PPA-compatible breakaway filaments ([§20.5](FDM-Part-XI-Support-and-Niche#205-breakaway-supports-for-engineering-polymers)) — print as the support body but with a deliberately weak bond to the model material. Snap apart on cool-down. The middle ground: lower cost than soluble supports, better surface finish than same-material supports.
 
 **Hybrid strategies** are common in production work. A PC-blend model with HIPS body supports and HIPS interface layers — HIPS-on-PC is a verified weak pair, so the interface releases cleanly from the PC body without limonene dissolution, and the support volume cost is cheap HIPS. (A PCTG interface does not work here: PC and copolyesters bond strongly, so the interface welds rather than releases. For low-temperature work, the PETG/PLA pairing — either as model or as interface — is the analogous verified weak pair.)
 

@@ -2,7 +2,7 @@
 
 ## Part XI — Support and niche polymers
 
-_Support filaments — the soluble PVA/BVOH pair and their proprietary alternatives — and the niche polymers PHA, PCL, and PVB — two biodegradables and the IPA-smoothable PVB: polymers chosen for what they enable (dissolvable interfaces, warm-water post-forming, IPA smoothing, industrial compostability) rather than for their mechanical envelope._
+_Support filaments — the soluble PVA/BVOH pair, their proprietary alternatives, and breakaway supports for engineering polymers — and the niche polymers PHA, PCL, and PVB — two biodegradables and the IPA-smoothable PVB: polymers chosen for what they enable (dissolvable interfaces, warm-water post-forming, IPA smoothing, industrial compostability) rather than for their mechanical envelope._
 
 _Chapters: [20 Soluble support polymers](#20-soluble-support-polymers-pva-bvoh-proprietary) · [21 Niche polymers](#21-niche-polymers-pha-pcl-pvb)_
 
@@ -34,6 +34,7 @@ BVOH is a more recent soluble support chemistry — a copolymer of butenediol an
 | **Verbatim** | BVOH | BVOH | European mainstream; its property and process figures come from the Verbatim Europe product page, read 19 September 2026 and ledgered ([D.6](FDM-Appendices#d6-source-ledger)) — the vendor's own datasheet PDF sits behind a marketing-portal login and was not retrieved, so they carry product-page provenance with no document revision behind them rather than a versioned sheet, and the page publishes no test methods ([§20.2](FDM-Part-XI-Support-and-Niche#202-bvoh-butenediol-vinyl-alcohol-copolymer)); the vendor's own pairing list is ABS, PLA and PET — an adhesion claim on its page rather than a test result, so confirm on the actual support-and-model pair |
 | **FormFutura** | Atlas Support | PVA-class | European specialty; multi-material PLA workflow focus |
 | **Specialty break-away** | PolySupport (Polymaker); Bambu's application-named breakaway range — Support for PLA, Support for PLA/PETG, Support for ABS, Support for PA/PET (the older Support W catalog name is legacy) | Mechanical breakaway | Not soluble; mechanical removal; pair by the model material the product names rather than by polymer family — suitable when soluble supports are not available or compatibility is the issue |
+| **Siraya Tech** | Support PET Ivory; Support PPA Ivory | Mechanical breakaway; base polymer undisclosed | The product names give the model material, not the support's chemistry; each lists the other's main nylon targets as unsuitable, and both require a wipe tower or wall on dual-extrusion hardware ([§20.5](FDM-Part-XI-Support-and-Niche#205-breakaway-supports-for-engineering-polymers), Table [20.2](FDM-Part-XI-Support-and-Niche#table-202--siraya-tech-breakaway-support-filaments-published-figures)) |
 
 The consumer support-filament landscape by brand and class. The Polymaker PolyDissolve S1 product is a PVA-based support for PLA, TPU, PVB and nylon workflows; Verbatim BVOH (or Fiberlogy BVOH) is the consumer-tier default for BVOH-class soluble supports; the eSun PVA is the consumer-tier default for budget PLA-only workflows.
 
@@ -45,6 +46,47 @@ Notes:
 Soluble supports require dual-extruder, IDEX, or single-nozzle multi-material hardware. Single-nozzle systems that share the melt zone between model and support filaments introduce a purge requirement at every filament transition — typically 50–200 mm<sup>3</sup> of purge per swap. Soluble support workflows can generate purge-tower volumes that exceed the model volume on small parts, which is the principal cost-of-printing argument against soluble supports for casual users. Dual-hotend and IDEX systems do not have this purge tax but introduce mechanical complexity in the toolhead.
 
 **Dissolution workflow.** Submerge the printed part in water with gentle agitation — about 25–35 °C for PLA models, since hours-long soaks above ~40 °C relax residual stress and can warp PLA (T<sub>g</sub> 55–65 °C); the 40–60 °C bath that speeds dissolution is appropriate only for higher-T<sub>g</sub> models (PETG or ABS on BVOH supports). Small parts dissolve in 1–4 hours at the warm end, longer in PLA-safe cooler baths; large parts overnight either way. Mechanical removal of bulk support material before dissolution accelerates the process significantly — peel away accessible support, then submerge for the trapped interior. Disposal of the loaded water is settled by two documents, not by a hobby-scale rule of thumb: the disposal section of the exact product's SDS (PVA/BVOH formulations differ in additives and pigments) and the local or institutional wastewater authority's rules. Check both before any volume goes to a sink; where permission is uncertain, collect the water and evaporate it to a solid residue for ordinary solid-waste disposal instead. Large volumes, concentrated solutions, pigmented waste, and industrial print waste are waste-stream decisions, not sink decisions. Prolonged dissolution will load the water with polymer to the point that refresh is needed.
+
+#### 20.5 Breakaway supports for engineering polymers
+
+Breakaway supports are not soluble. They print as a support body or interface with a deliberately weak bond to the model and are removed by hand once the part has cooled ([§25.3](FDM-Part-XII-Cross-cutting-workflows#253-support-filament-strategies)). Siraya Tech's two ivory products are covered here because their user guides publish a small property block, which lets the product label be tested against numbers. Both guides are unversioned, undated vendor pages ([D.6](FDM-Appendices#d6-source-ledger)), so every figure below carries product-page provenance rather than a versioned sheet.
+
+##### Table 20.2 — Siraya Tech breakaway support filaments: published figures
+
+| **Property** | **Support PET Ivory** | **Support PPA Ivory** |
+| --- | --- | --- |
+| **Density (ISO 1183), g/cm<sup>3</sup>** | 1.15 | 1, published as a rounded value |
+| **Water absorption (ISO 62 Method 1)** | 0.4% | 0.4% |
+| **Melting temperature (ISO 11357), °C** | 168 | 219 |
+| **Nozzle, °C** | 260–280 | 270–300 (stated baseline 280) |
+| **Build plate, °C** | 70–90 | 80–100 |
+| **Print speed, mm/s** | 30–120 | 30–120 |
+| **Cooling fan** | Off | Off |
+| **Retraction distance, mm** | 0.6–2 | 1–3 |
+| **Retraction speed, mm/min** | 1800–3600 | 1800–3600 |
+| **Documented model materials** | PET, ABS, ASA, PPS, TPU and PA12, with or without carbon or glass fiber | Siraya Tech PPA, PPA-CF, PPA-GF and PPA-CF Core; PA6 |
+| **Excluded** | PA6 and PPA | PA12 ("does not work well") |
+| **Nozzle hardware** | Hardened steel or higher-grade wear-resistant nozzle recommended, 0.4–1.0 mm; heater block at least 12 mm | Hardened steel or higher-grade wear-resistant nozzle mandatory; heater block at least 12 mm highly recommended |
+| **Printer** | Dual printhead, IDEX or 2-in/1-out | The same layouts, with a high-temperature enclosed chamber |
+| **Drying** | 80–100 °C for 4–6 h once it has absorbed moisture | 80–100 °C for 4–6 h before every use |
+| **Storage and printing** | Dry box below 15% RH after opening; reseal in the foil bag with desiccant | Print from a sealed dry box at or below 15% RH; reseal in the barrier bag with desiccant |
+| **Support settings** | Z distance 0 mm; XY 0.3–0.6 mm; infill 15–20%; 3–5 dense layers; 0–1 walls; raft separation 0 mm | Z distance 0 mm; XY 0.3–0.6 mm; infill 15–25%; 3–5 dense layers; 0–1 walls; raft separation 0 mm |
+
+Notes:
+- The Support PPA guide says its non-percentage values are rounded to the nearest integer, so its density of 1 only places the figure below 1.5 and is no evidence of a value near 1.00. The Support PET guide carries a similar rounding note yet publishes 1.15, so the two density cells are not on equal footing.
+- Neither guide states the ISO 62 immersion time. The 0.4% figures therefore cannot be compared with the saturated moisture column of Table [13.1](FDM-Part-VI-Polyamides#table-131--aliphatic-nylon-subtypes-in-commercial-fdm-filament), and the guides' moisture warnings are vendor statements rather than measurements of uptake in air.
+
+**Composition is undisclosed, and the numbers only narrow it.** Neither guide names a base polymer, and nothing published makes either product a PET or a PPA: the name identifies what the support is printed against. Support PPA's 219 °C sits inside both the PA6 (215–225 °C) and PA612 (210–220 °C) bands of Table [13.1](FDM-Part-VI-Polyamides#table-131--aliphatic-nylon-subtypes-in-commercial-fdm-filament). Support PET's 168 °C sits below PA12's 175–180 °C and below the ~180–215 °C CoPA band of the same table, so it matches no listed nylon as published. As [§14.1](FDM-Part-VI-Polyamides#141-chemistry-the-ppa-subtype-family) sets out for PPA, a reported melting temperature is a screen that narrows the candidates, and comonomers, additives and blending can all move it.
+
+**The exclusions are the most useful published clue.** Support PET accepts PA12 and refuses PA6 and PPA, and Support PPA does the reverse. That split follows amide density ([§13.1](FDM-Part-VI-Polyamides#131-chemistry-and-the-dominant-subtypes)): PA6 and PPA are amide-rich, and PA12 is the most hydrocarbon-like nylon in the chapter. A consistent reading is that each support carries a polyamide phase matched to its target group. This is an inference from the two lists, not a statement by Siraya Tech.
+
+**One informal burn screen, on Support PPA only.** In the author's single, unreplicated screen in October 2026, about 2 g in an open torch flame burned with black, sooty, acrid smoke whose odour the author judged styrene-like, close to the smell of printing ASA. It left about 1.7 g of a hard, tar-like residue that had not been fully consumed. Heavy soot suggests an aromatic component, but odour is subjective, and PC or other aromatic polymers also soot. The residue is unburned polymer and char rather than ash, so the mass loss says nothing about filler content. This is a clue rather than a method: a burn test identifies nothing, and its smoke should not be breathed.
+
+**Working hypothesis, unverified.** The reading that best fits the above is a compounded polyamide blend: a PA6-class phase with an ABS- or ASA-type styrenic for Support PPA, and a PA12-like or copolyamide phase with a similar second phase for Support PET, each possibly filled. PA/ABS alloys are an established class of compounded resin, an immiscible second phase is a plausible way to keep a nylon bond breakable, and a filler would fit the wear-resistant nozzle wording and the brittleness of the author's Support PET spool. Three things stand against treating this as settled. Support PET's melting temperature is about 10 °C below PA12's. No filler has been measured in either product, and neither guide says why it asks for a wear-resistant nozzle. For Support PPA, a PC blend with a crystalline polyester would also soot and could melt near 219 °C; only the subjective odour argues against it.
+
+**What would settle it.** Compositional analysis is the route, as in [§14.1](FDM-Part-VI-Polyamides#141-chemistry-the-ppa-subtype-family): reference-supported infrared spectroscopy, with DSC for the transitions. Thermogravimetry or a complete loss-on-ignition gives the inorganic content ([§2.5](FDM-Part-I-Foundations#25-filler-designations-and-content-disclosure)). Solvent extraction in MEK is a useful screen, because a styrenic phase should dissolve while a polyamide does not; DSC or infrared on the residue then shows what remains. None of this has been run on either product.
+
+**Practical reading.** Pair from the product's list rather than from the chemistry guess. Support PPA's list names Siraya Tech's own printability-modified PPA grades (Chapter [14](FDM-Part-VI-Polyamides#14-ppa--semi-aromatic-polyamides--deep-dive)) plus PA6, so a higher-melting PPA from another maker is outside it and needs testing on the actual pair. Treat both products as wear-restricted until a filler measurement says otherwise. Both guides make a wipe tower or wall mandatory on dual-extrusion hardware, because support idling in the standby nozzle heat-ages. Both recommend Siraya Tech Grip on the build surface, and the Support PET guide allows PVP glue as an alternative. Both also advise leaving the support attached during annealing as a scaffold against shrinkage, but neither gives a temperature ceiling, and Support PET's 168 °C melting temperature is the hard limit on that advice. The guides do not rate the spool either, so check its limit before drying at the top of the range ([§30.4](FDM-Part-XII-Cross-cutting-workflows#304-spool-substrates-and-temperature-limits)).
 
 ### 21. Niche polymers (PHA, PCL, PVB)
 
